@@ -557,6 +557,10 @@ Speaker tags as the Japanese tag names them.
 - Ryuu's Kansai はん = -han (Komaki-han, Misato-han); Ryuu's 嬢ちゃん = missy. Musashiyama's でごわす: plain, dim
   speech, no dialect spelling. Kenbukan's 館長 = the Master (not Principal/Director: Director is 院長先生).
 - さん on a common noun (ラーメン屋さん, 巫女さん) carries no "-san": the check skips glossary terms whose English is lowercase.
+- Item lore (review of b372-b375): Chinese legend and novel figures in pinyin (Jiang Ziya, Nezha, Taiyi Zhenren, Daji,
+  Zhuge Liang, Yang Ren); 封神演義 = Investiture of the Gods, 西遊記 = Journey to the West, 五行 = Five Elements;
+  無銘 = "of unknown make"; Hakkenden beads: "A sword with the power of <Justice>, one of Princess Fuse's eight spirit
+  beads in the Hakkenden." Japanese gods and people keep Japanese readings (Juroujin, Ame no Tajikarao).
 
 ## Name variables
 

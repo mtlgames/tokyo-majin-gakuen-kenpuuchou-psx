@@ -2,6 +2,7 @@
 
     python -X utf8 tools/tm.py pull     # NDS script/ja + script/en -> script/tm_nds.json (committed snapshot)
     python -X utf8 tools/tm.py fill     # add TM English to script/en/<sid>.json for ids without English (never overwrites)
+    python -X utf8 tools/tm.py fill-event   # technique/unit names, nicknames from NDS skills/units.json -> EVENT
     python -X utf8 tools/tm.py stats
 NDS repo: env NDS_REPO, default ../tokyo-majin-gakuen-kenpuuchou. Matching key: speaker + text with ruby readings,
 line breaks and spaces dropped and ・・・ written as … (the NDS port's form).
@@ -55,12 +56,36 @@ def fill():
         print(sid, n, 'added')
 
 
+def event_tm():
+    """NDS skills.json / units.json English keyed by (EVENT field, Japanese): technique and unit names."""
+    ja = {n: json.loads((NDS / 'script/ja' / f'{n}.json').read_text('utf-8')) for n in ('skills', 'units')}
+    en = {n: json.loads((NDS / 'script/en' / f'{n}.json').read_text('utf-8')) for n in ('skills', 'units')}
+    tech = {v['ja']: en['skills']['names'][k] for k, v in ja['skills']['names'].items() if k in en['skills']['names']}
+    tech.update({k: v for k, v in en['skills']['others'].items() if k not in tech})
+    return {'tech': tech, 'surname': en['units']['fields'], 'given': en['units']['fields'], 'nickname': en['units']['nicks']}
+
+
+def fill_event():
+    """script/en/EVENT.json from the NDS tables (never overwrites; kana readings left out)."""
+    tm, f = event_tm(), ROOT / 'script/en/EVENT.json'
+    en = json.loads(f.read_text('utf-8')) if f.exists() else {}
+    new = {}
+    for m in json.loads((ROOT / 'script/ja/EVENT.json').read_text('utf-8')):
+        hit = tm.get(m['field'], {}).get(m['text'].replace('剄', '勁'))   # PS1 writes 発剄, the NDS port 発勁
+        if hit and hit.strip():
+            new[m['id']] = hit
+    f.write_text(json.dumps(dict(sorted({**new, **en}.items())), ensure_ascii=False, indent=1), 'utf-8', newline='\n')
+    print(sum(k not in en for k in new), 'added ->', f)
+
+
 if __name__ == '__main__':
     cmd = sys.argv[1]
     if cmd == 'pull':
         pull()
     elif cmd == 'fill':
         fill()
+    elif cmd == 'fill-event':
+        fill_event()
     elif cmd == 'stats':
         tot = hit = 0
         for _, m, h in matches():

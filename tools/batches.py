@@ -81,18 +81,25 @@ def choice_msgs(only=None):
 
 
 def table_msgs(only=None):
-    """Chats, item descriptions, combo incantations. Widths are the widest Japanese row (not yet measured in game).
-    shortcut: EVENT (technique/unit/place names) left out until its on-screen widths are measured."""
+    """Chats, item descriptions, combo incantations, battle strings. Widths are the widest Japanese row (not yet
+    measured in game). shortcut: EVENT names have no width check and kana readings stay Japanese until a battle
+    screen is measured (most EVENT English comes from the NDS port: tools/tm.py fill-event)."""
     import combo
+    import event
     import item
     import talk
     sp = sc.speakers()
-    for name, mod in (('TALK', talk), ('ITEM', item), ('COMBO', combo)):
+    for name, mod in (('TALK', talk), ('ITEM', item), ('COMBO', combo), ('EVENT', event)):
         if only and name not in only:
             continue
         for m in json.loads((ROOT / 'script/ja' / f'{name}.json').read_text('utf-8')):
             speaker, form = '-', 'talk' if name == 'TALK' else name.lower()
-            if name == 'TALK' and m['kind'] == 'choice':
+            if name == 'EVENT':
+                if m['field'].endswith('kana'):
+                    continue
+                form, limit = m['field'], f'1 line, short (Japanese is {len(m["text"])} cells; width not measured)'
+                fit = lambda en, m=m: [event.encode_en(m, en)]
+            elif name == 'TALK' and m['kind'] == 'choice':
                 form, limit = 'choice', f'1 line, {talk.CHOICE_CELLS * 2} letters'
                 fit = lambda en, m=m: list(talk.rows_en(m, en, sp).values())
             elif name == 'TALK':
@@ -109,7 +116,7 @@ def table_msgs(only=None):
 
 
 SOURCES = {'scenario': scenario_msgs, 'choice': choice_msgs, 'table': table_msgs}
-TABLES = ('TALK', 'ITEM', 'COMBO')
+TABLES = ('TALK', 'ITEM', 'COMBO', 'EVENT')
 
 
 def file_of(i):
