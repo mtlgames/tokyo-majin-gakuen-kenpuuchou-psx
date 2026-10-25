@@ -315,6 +315,11 @@ def unify():
                 key += (asked,)
             else:
                 asked = d['text']
+            if i in en and '！？' in d['text'] and '？！' not in d['text'] and re.search(r'\?!(?!!)', en[i]):
+                en[i], n = re.sub(r'\?!(?!!)', '!?', en[i]), n + 1     # house style: ！？ = "!?"
+            spaced = re.sub(r'(\w)--(\w)', r'\1 -- \2', en.get(i, ''))
+            if d.get('kind') == 'caption' and i in en and spaced != en[i] and len(spaced) <= 2 * sc.LIMIT['caption']:
+                en[i], n = spaced, n + 1     # captions: "Inn -- Lobby" where it fits; tight "--" otherwise
             if i in en and (len(d['text']) >= 12 or d.get('kind') == 'choice'):  # short lines change with context
                 e = first.setdefault(key, en[i])
                 if en[i] != e:
