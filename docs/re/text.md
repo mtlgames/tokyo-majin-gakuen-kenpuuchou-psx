@@ -101,8 +101,13 @@ op 0/10/11/12 (4 B), op 9 (12 B), op 5 = `u16 0, u32 target` (8 B), target = off
   is tategaki down the right edge; `build.py EXE_PATCH` draws text at (20 + 12k, 14) and transposes the band
   (quads 6x8, rgb1/rgb2 setters swapped). Room: 21 quads = 19 chars + the 2 fade ends (also the VRAM column,
   21 x 12 rows, and the 23-halfword backlog row with its two ■ marks).
-- Same function, mode byte base+0x217A1 set: full-screen tategaki text (16 columns x 20 rows, grids base+0x210F4
-  / 0x21244, x 0x121 - 18*col): the red opening poem uses it. Not yet found which script command fills it.
+- **Recaps (`lsNN..le`, DATA/OL/Sxx_A.ARC)** - verified 2026-10-26. Command `l` (jump table 0x80017300 + 4*(c -
+  'a'), handler 0x8006B3AC): `ls` sets mode byte base+0x217A1 (full-screen tategaki, 16 lines x 20 chars, grids
+  base+0x210F4 / 0x21244, per-line wipe base+0x213A9), `le` next line (VRAM pen base+0x139B8, x 0x180, y += 12),
+  `lo` ends. Drawn by 0x800687A4 (0x80068B24 loop): line c at x 0x127 - 18c, char k at y 40 + 14k, red.
+  `build.py EXE_PATCH` lays lines out as rows: x 70 + 12k, y 12 + 14c (15 cells, centred). The scenario loader
+  0x80065944 reads OL\S%02d_A.ARC (chapter byte) when word 0x80104D80 is set; to see one, set it at the warp
+  (chapter 1 part 2 shows S01_A).
 
 ## ITEM.ARC - guess (structure only)
 

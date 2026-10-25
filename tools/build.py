@@ -41,6 +41,13 @@ EXE_PATCH = [
     (0x80068D84, 0x24040118, 0x00152403),   # addiu a0, zero, 0x118 -> sra a0, s5, 16
     (0x80068D88, 0x00152C03, 0x2405000E),   # sra a1, s5, 16      -> addiu a1, zero, 14
     (0x80068DB4, 0x3C02000E, 0x3C02000C),   # lui v0, 14          -> lui v0, 12
+    # Recaps (ls..le, full-screen tategaki): line c / char k was x = 0x127 - 18c - wipe, y = 40 + 14k;
+    # now rows: x = 70 + 12k + 11 - wipe (half-width 5), y = 12 + 14c
+    (0x80068BC4, 0x24040127, 0x26840051),   # addiu a0, zero, 0x127 -> addiu a0, s4, 81
+    (0x80068C0C, 0x24040121, 0x2684004B),   # addiu a0, zero, 0x121 -> addiu a0, s4, 75
+    (0x80068C14, 0x00962023, 0x00000000),   # subu a0, a0, s6     -> nop
+    (0x80068C20, 0x00152C03, 0x26C5000C),   # sra a1, s5, 16      -> addiu a1, s6, 12
+    (0x80068C70, 0x25080012, 0x2508000E),   # addiu t0, t0, 18    -> 14                 per line
 ]
 
 
