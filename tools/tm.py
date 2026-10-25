@@ -92,8 +92,49 @@ def fill_event():
     print(sum(k not in en for k in new), 'added ->', f)
 
 
+def exe_tm():
+    """{Japanese without spaces or breaks: English} from the NDS item, goods, skill, ui and popup tables."""
+    flat = lambda s: re.sub(r'[\s　]', '', s)
+    tm = {}
+
+    def pair(ja, en):          # parallel walk: string leaves under the same keys
+        if isinstance(ja, str) and isinstance(en, str) and en.strip():
+            tm.setdefault(flat(ja), en)
+        elif isinstance(ja, dict) and isinstance(en, dict):
+            for k in ja.keys() & en.keys():
+                pair(ja[k]['ja'] if isinstance(ja[k], dict) and 'ja' in ja[k] else ja[k], en[k])
+    for n in ('items', 'goods', 'skills'):
+        pair(*(json.loads((NDS / 'script' / s / f'{n}.json').read_text('utf-8')) for s in ('ja', 'en')))
+    for sec in json.loads((NDS / 'script/en/ui.json').read_text('utf-8')).values():
+        for ja, en in sec.values():
+            tm.setdefault(flat(ja), en)
+    for ja, en in json.loads((NDS / 'script/en/popups.json').read_text('utf-8')).items():
+        tm.setdefault(flat(ja), en.strip())
+    return tm
+
+
+def fill_exe():
+    """script/en/EXE.json from exe_tm() where the English fits the string's slot (never overwrites)."""
+    import exe
+    tm, f = exe_tm(), ROOT / 'script/en/EXE.json'
+    en = json.loads(f.read_text('utf-8')) if f.exists() else {}
+    new, miss = {}, 0
+    for m in json.loads((ROOT / 'script/ja/EXE.json').read_text('utf-8')):
+        hit = tm.get(re.sub(r'[\s　]', '', m['text']))
+        if hit and m['id'] not in en:
+            try:
+                exe.encode_en(m, hit.replace('\n', ' '))
+                new[m['id']] = hit.replace('\n', ' ')
+            except ValueError:
+                miss += 1
+    f.write_text(json.dumps(dict(sorted({**new, **en}.items())), ensure_ascii=False, indent=1), 'utf-8', newline='\n')
+    print(len(new), 'added ->', f, f'({miss} more matched but did not fit)')
+
+
 if __name__ == '__main__':
     cmd = sys.argv[1]
+    if cmd == 'fill-exe':
+        fill_exe()
     if cmd == 'pull':
         pull()
     elif cmd == 'fill':

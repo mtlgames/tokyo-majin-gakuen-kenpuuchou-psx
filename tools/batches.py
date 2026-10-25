@@ -87,9 +87,18 @@ def table_msgs(only=None):
     screen is measured (most EVENT English comes from the NDS port: tools/tm.py fill-event)."""
     import combo
     import event
+    import exe
     import item
     import talk
     sp = sc.speakers()
+    if not only or 'EXE' in only:
+        for m in json.loads((ROOT / 'script/ja/EXE.json').read_text('utf-8')):
+            if m['id'] in exe.PACKED:
+                continue
+            n = m['text'].count('\r') + 1
+            yield {'id': m['id'], 'file': 'EXE', 'speaker': '-', 'form': 'exe', 'jp': m['text'].replace('\r', '\n'),
+                   'limit': f'{exe.width(m) * 2} letters a row' + (f', <= {n} rows' if n > 1 else ', 1 line'),
+                   'fit': lambda en, m=m: [exe.encode_en(m, en)]}
     for name, mod in (('TALK', talk), ('ITEM', item), ('COMBO', combo), ('EVENT', event)):
         if only and name not in only:
             continue
@@ -117,7 +126,7 @@ def table_msgs(only=None):
 
 
 SOURCES = {'scenario': scenario_msgs, 'choice': choice_msgs, 'table': table_msgs}
-TABLES = ('TALK', 'ITEM', 'COMBO', 'EVENT')
+TABLES = ('TALK', 'ITEM', 'COMBO', 'EVENT', 'EXE')
 
 
 def file_of(i):

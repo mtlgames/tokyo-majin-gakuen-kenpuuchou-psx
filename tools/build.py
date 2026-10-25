@@ -128,9 +128,21 @@ def _all():
                     errors.append(str(e))
         if new:
             out[mod.PATH] = mod.rebuild(ents, new)
+    import exe as exe_str
+    f = ROOT / 'script/en/EXE.json'
+    en, new, exe = json.loads(f.read_text('utf-8')) if f.exists() else {}, {}, exe_str.load()
+    for m in exe_str.parse(exe):
+        if m['id'] in exe_str.PACKED:
+            continue
+        text = en.get(m['id']) or (exe_str.marker(m) if MARKER else None)
+        if text is not None:
+            try:
+                new[m['id']] = exe_str.encode_en(m, text)
+            except ValueError as e:
+                errors.append(str(e))
     if errors:
         print(f'{len(errors)} messages left Japanese (overflow):', *errors[:20], sep='\n  ')
-    exe = bytearray((ROOT / 'work/disc1/tree/SLPS_014.32').read_bytes())
+    exe = bytearray(exe_str.rebuild(exe, new))
     for addr, old, new in EXE_PATCH:
         o = addr - font.EXE_BASE
         assert exe[o:o + 4] == old.to_bytes(4, 'little'), hex(addr)

@@ -21,8 +21,19 @@ for field, en in (('given', 'Takamizawa'), ('place', 'x' * 40)):
         pass
 if not (ROOT / 'work/disc1/tree').is_dir():
     print('skip: no work/disc1/tree'); sys.exit()
-for tool in ('talk', 'item', 'combo'):
+for tool in ('talk', 'item', 'combo', 'exe'):
     r = subprocess.run([sys.executable, '-X', 'utf8', ROOT / f'tools/{tool}.py', 'roundtrip'], capture_output=True,
                        text=True)
     assert r.returncode == 0, tool + ': ' + r.stdout[-2000:] + r.stderr
+
+# an EXE string too long for its slot moves into space a shortened one freed, and its pointers follow it
+import exe
+orig = exe.load()
+ms = [m for m in exe.parse(orig) if not m['fixed'] and exe.pointers(orig).get(exe.offset(m['id']) + exe.BASE)]
+big, small = ms[0], max(ms[1:], key=lambda m: m['slot'])
+long = b'x' * (big['slot'] + 3)
+out = exe.rebuild(orig, {big['id']: long, small['id']: b'y'})
+p = exe.pointers(orig)[exe.offset(big['id']) + exe.BASE][0]
+to = int.from_bytes(out[p:p + 4], 'little') - exe.BASE
+assert out[to:to + len(long) + 1] == long + b'\0' and out[exe.offset(small['id']):][:2] == b'y\0'
 print('ok')
