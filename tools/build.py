@@ -7,6 +7,7 @@ build/files/discN/<path>; rebuild with mkpsxiso from a layout whose changed file
 """
 import argparse
 import hashlib
+import json
 import re
 import subprocess
 import sys
@@ -31,9 +32,54 @@ def unpack(n):
     return work
 
 
+MARKER = False      # --marker: untranslated messages show their id (phase 5 marker build)
+_ALL = None
+
+
+def _all():
+    """{disc path: bytes} for every changed file on either disc, computed once so both discs share pair codes."""
+    global _ALL
+    if _ALL is not None:
+        return _ALL
+    import arc
+    import font
+    import glyphs
+    import scenario as sc
+    sp, out, errors = sc.speakers(), {}, []
+    for sid, path, ents, ti in sc.scripts():
+        f = ROOT / 'script/en' / f'{sid}.json'
+        en = json.loads(f.read_text('utf-8')) if f.exists() else {}
+
+        def enc(m):
+            text = en.get(m.id) or (f'{m.id[-4:]} {sid} marker text' if MARKER else None)
+            if text is None:
+                return None
+            try:
+                return sc.encode_en(m, text, sp)
+            except ValueError as e:
+                errors.append(str(e))
+                return None
+        old = sc.text_of(ents[ti])
+        new = sc.rebuild(old, sid, enc)
+        if new != old:
+            ents = list(ents)
+            ents[ti] = new
+            out[path] = arc.build(ents, arc.SECTOR)       # every scenario ARC header is one sector
+    if errors:
+        print(f'{len(errors)} messages left Japanese (overflow):', *errors[:20], sep='\n  ')
+    exe = bytearray((ROOT / 'work/disc1/tree/SLPS_014.32').read_bytes())
+    for pair, ch in glyphs.PAIRS.items():
+        o = font.offset(int.from_bytes(ch.encode('cp932'), 'big'))
+        exe[o:o + font.SIZE] = font.pack(glyphs.pair_rows(pair))
+    out['SLPS_014.32'] = out['SLPS_014.33'] = bytes(exe)
+    print(len(glyphs.PAIRS), 'letter pairs of', len(glyphs.POOL))
+    _ALL = out
+    return out
+
+
 def changes(n, tree):
-    """{disc path ('DATA/A1/S01_1.ARC'): new bytes}. Patchers plug in here."""
-    return {}
+    """{disc path ('DATA/A1/S01_1.ARC'): new bytes} for the files this disc holds."""
+    return {p: d for p, d in _all().items() if (tree / p).is_file()}
 
 
 def layout(work, files):
@@ -82,7 +128,9 @@ if __name__ == '__main__':
     ap = argparse.ArgumentParser()
     ap.add_argument('--disc', type=int, choices=(1, 2))
     ap.add_argument('--identity', action='store_true')
+    ap.add_argument('--marker', action='store_true', help='untranslated messages show their id (debug only)')
     a = ap.parse_args()
+    MARKER = a.marker
     check_rom.check()
     for n in [a.disc] if a.disc else [1, 2]:
         build(n, a.identity)

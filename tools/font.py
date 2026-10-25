@@ -1,0 +1,58 @@
+"""Dialogue font in the EXE (docs/re/text.md): 12x11 px, 1 bpp, 22 bytes per glyph (11 big-endian u16 rows, pixel
+x = bit 15-x). Kanji tables are JIS-ordered: level 1 (SJIS 0x889F-) at 0x800D392C, level 2 (0x989F-) at 0x800E37FC.
+
+    python -X utf8 tools/font.py show TEXT OUT.png      # render kanji from the original EXE (checks the index)
+"""
+import sys
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]
+EXE_BASE = 0x8000F800           # RAM address of file offset 0
+LEVEL1, LEVEL2 = 0x800D392C, 0x800E37FC
+W, H, SIZE = 12, 11, 22
+
+
+def jis_index(code: int) -> tuple:
+    """SJIS kanji code -> (table address, glyph index)."""
+    lead, trail = code >> 8, code & 0xFF
+    row = (lead - 0x81 if lead < 0xA0 else lead - 0xC1) * 2 + (trail >= 0x9F)   # 0-based ku - 1
+    ten = trail - (0x9F if trail >= 0x9F else 0x40 if trail < 0x7F else 0x41)
+    ku = row + 1
+    if 16 <= ku <= 47:
+        return LEVEL1, (ku - 16) * 94 + ten
+    if 48 <= ku <= 84:
+        return LEVEL2, (ku - 48) * 94 + ten
+    raise ValueError(f'{code:04x} is not a kanji')
+
+
+def offset(code: int) -> int:
+    table, i = jis_index(code)
+    return table - EXE_BASE + i * SIZE
+
+
+def read(exe: bytes, code: int) -> list:
+    o = offset(code)
+    return [int.from_bytes(exe[o + 2 * y:o + 2 * y + 2], 'big') for y in range(H)]
+
+
+def pack(rows) -> bytes:
+    """rows: H strings of W chars ('#' = ink) -> 22 glyph bytes."""
+    out = bytearray()
+    for r in rows:
+        v = sum(1 << (15 - x) for x, c in enumerate(r) if c == '#')
+        out += v.to_bytes(2, 'big')
+    return bytes(out)
+
+
+if __name__ == '__main__':
+    if sys.argv[1] == 'show':
+        from PIL import Image
+        exe = (ROOT / 'work/disc1/tree/SLPS_014.32').read_bytes()
+        text = sys.argv[2]
+        im = Image.new('L', (W * len(text), H), 0)
+        for k, ch in enumerate(text):
+            for y, v in enumerate(read(exe, int.from_bytes(ch.encode('cp932'), 'big'))):
+                for x in range(W):
+                    if v >> (15 - x) & 1:
+                        im.putpixel((k * W + x, y), 255)
+        im.resize((im.width * 4, im.height * 4), Image.NEAREST).save(sys.argv[3])

@@ -5,10 +5,11 @@ Skill: translate-retro-game (Claude Code: plugin, enabled in .claude/settings.js
 Sister project: the NDS port, `H:\translation\tokyo-majin-gakuen-kenpuuchou` (env `NDS_REPO`). Same style, glossary and rulings; English is shared through a translation memory (D14).
 
 ## Commands (run from repo root)
-- Build:    not built yet (phase 3+). Will check the dump against `rom.sha1` first.
+- Build:    `python -X utf8 tools/build.py [--disc N] [--marker]` -> build/tmgk-en-disc{1,2}.bin/.cue (~10 s; checks `rom.sha1`, unpacks discs to work/ once). `--identity`: no changes, asserts original SHA-1. `--marker`: untranslated lines show their id (debug only).
+- Extract:  `python -X utf8 tools/scenario.py extract` -> script/ja/Sxx_n.json (`roundtrip` = re-encode test). English: script/en/Sxx_n.json (id -> text). NDS TM: `python -X utf8 tools/tm.py pull|fill|stats` (script/tm_nds.json).
 - Check:    `python -X utf8 tools/check.py` (tests + lint; the pre-commit hook runs this)
 - Smoke:    `python -X utf8 $SKILL/scripts/emu.py "rom/Tokyo Majin Gakuen - Kenpuuchou (Japan) (Disc 1) (You).cue" --out work/qa/smoke --route tools/routes/boot.txt --smoke` (swap in the build's .cue once one exists). Title at ~f5400; Japanese games confirm with circle.
-- Warp:     not built yet (phase 2: `tools/debug/`; never ask the user to play to a scene)
+- Warp:     `python -X utf8 tools/debug/warp.py 08_1 [--cue build/tmgk-en-disc1.cue] [--state-out]` -> work/qa/warp/08_1/sheet.png; `all` runs all 72 parts; `--list`. Never ask the user to play to a scene. Dialogue advances with R1 in emu.py.
 - Release:  not built yet; xdelta per .bin, never publish without the user.
 - Clean:    `python -X utf8 tools/clean.py`
 
@@ -23,6 +24,7 @@ Sister project: the NDS port, `H:\translation\tokyo-majin-gakuen-kenpuuchou` (en
 - Subagents: dispatch the `.claude/agents/` types (translator, reviewer, visual-qa, playtester), never general-purpose: their short tool list cuts each agent's start-up context from ~43k to ~9k tokens.
 - The user's decisions, with the options and reasons: `docs/decisions.md`. Read it before asking the user anything; add each new ruling there the same session.
 - Player bug reports: GitHub issues (`gh issue list --label bug`). Copy the attached save into `work/states/`, reproduce in the emulator, fix, commit with `Fixes #N`, and update `docs/status.md`.
+- English = letter pairs on borrowed level-2 kanji codes (glyphs.py, font.py; EXE font patched). ASCII letters in script lines are commands, never text. Box: 22 cells x 2 rows incl. the speaker tag.
 - User playtests in DuckStation: close it before building (it locks the .bin). No user saves: the debug tool reaches scenes.
 
 ## Status

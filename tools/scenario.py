@@ -106,6 +106,48 @@ def encode_ja(m: Message) -> list:
     return out
 
 
+ROW_CELLS = 22          # widest Japanese row incl. the speaker tag (measured over all scripts); the box has 23
+MAX_ROWS = 2
+LIMIT = {'caption': 14, 'recap': 15}        # widest Japanese caption / recap line
+
+
+def encode_en(m: Message, en: str, speakers: dict) -> list:
+    """English for one message -> its script lines (pair-encoded, wrapped). Raises ValueError when it doesn't fit."""
+    import glyphs
+    if m.kind in LIMIT:
+        if '\n' in en or glyphs.cells(en) > LIMIT[m.kind]:
+            raise ValueError(f'{m.id}: {m.kind} holds one line of {LIMIT[m.kind]} cells')
+        body = glyphs.encode(en)
+        return [b'fi' + body + b'foc' + m.eol.encode()] if m.kind == 'caption' else \
+            [m.code.encode() + body + b'le' + m.eol.encode()]
+    tag, tag_cells = b'', 0
+    if m.kind == 'dialog':
+        name = speakers.get(m.speaker)
+        tag = b'[ ' + (glyphs.encode(name) if name else m.speaker.encode('cp932')) + b' ]'
+        tag_cells = 2 + (glyphs.cells(name) if name else len(m.speaker))
+    try:
+        rows = glyphs.wrap(en, ROW_CELLS - tag_cells)
+    except ValueError as e:
+        raise ValueError(f'{m.id}: {e}') from None
+    if len(rows) > MAX_ROWS:
+        raise ValueError(f'{m.id}: needs {len(rows)} rows, box holds {MAX_ROWS}')
+    out = []
+    for k, row in enumerate(rows):
+        head = tag if k == 0 else (FW_SPACE * tag_cells).encode('cp932')
+        tail = b'r' if k < len(rows) - 1 else (m.end + m.eol).encode()
+        out.append(head + glyphs.encode(row) + tail)
+    return out
+
+
+def speakers():
+    """glossary.md Speakers table: JP -> EN."""
+    text = (ROOT / 'glossary.md').read_text('utf-8')
+    sec = text.split('## Speakers', 1)[1].split('\n## ', 1)[0]
+    return {a.strip(): b.strip() for a, b, *_ in (l.strip('|').split('|') for l in sec.splitlines()
+                                                  if l.startswith('|') and not l.startswith('|---'))
+            if a.strip() != 'JP'}
+
+
 def rebuild(data: bytes, sid: str, encode) -> bytes:
     lines = data.split(b'\r\n')
     for m in reversed(parse(data, sid)):

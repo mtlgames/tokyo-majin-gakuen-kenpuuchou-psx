@@ -5,5 +5,5 @@ per file; a font with no known licence doesn't go into a release.
 
 | File | Source (URL, version) | Licence | Redistributable in a patch | Used for | Changes made |
 |---|---|---|---|---|---|
-| <fonts/vwf_8px.png> | <drawn for this project> | <MIT, same as repo> | yes | <dialogue VWF> | <-> |
-| <fonts/Title.ttf> | <url, v1.2> | <OFL 1.1> | <yes, as rendered glyphs> | <typeset.py title cards> | <-> |
+| `font/latin.txt` | drawn for the NDS sister project (same author) | MIT, same as repo | yes | dialogue letter pairs (glyphs.py) | copied as is; build drops blank row 0 for the 11-row PS1 glyph |
+| `font/reserved.txt` | generated (`tools/jpinv.py --reserved`) | - | n/a | kanji the pair codes must not take | - |
