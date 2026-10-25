@@ -48,6 +48,14 @@ errors (check those lines are as tight as the meaning allows).
   surname-first names; summarising a rambling Urami line instead of translating it; one character's slang leaking
   into another's voice (Aoi and Hinano never speak rough).
 
+## Notes from earlier batches (reviewer findings)
+- Answers to negative questions: 「行かないのか？」「ええ」 = "No, I'm not." (agrees with the negative), never "Yes".
+- American English: "you guys"/"you kids", never "you lot"; spell out small numbers in dialogue ("two months").
+- A ruby joke keeps both layers: ¦女の子«よけいなモノ» = "'extras' (girls)", not just "girls".
+- Make referents explicit when the Japanese is clear but English "his/her" would point at the wrong person.
+- Laughs: へへへ = "Heh heh", ふふふ/うふふ (Misato, Maria) = "Hee hee" or "Fufu"; Urami = "Hee hee~".
+- Repeated branch lines (same Japanese in two routes) get the same English.
+
 ## Consistency
 Never edit `glossary.md`, other batches or any tool. For a recurring name or term not in the glossary, pick a form,
 use it consistently, and report it.
