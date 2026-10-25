@@ -12,4 +12,9 @@ Addresses are for the dump in `rom.sha1` unless a note says otherwise.
 
 | File | Covers | State |
 |---|---|---|
-| <text.md> | <encoding, control codes, pointer tables> | <verified / partly guessed> |
+| `disc.md` | disc layout, identity rebuild, ARC container, scenario archives | verified |
+| `text.md` | script dialect, flow entry, message box, font in EXE, draw routines, text inventory | partly guessed (flow keying, heap room) |
+| `graphics.md` | picture-text survey | preliminary |
+
+Helpers: `tools/arc.py` (ARC), `tools/jpinv.py` (SJIS inventory), `tools/vramview.py` (VRAM dump viewer),
+`tools/lua/dump.lua` (VRAM + RAM dump at a frame).
