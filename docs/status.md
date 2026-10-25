@@ -15,10 +15,23 @@ Updated at the end of every session. Keep it to what the next session needs; his
   - Phase 5: letter pairs on level-2 kanji codes not used by any original text (font/reserved.txt, 2,892 codes;
     875 used so far), glyphs written into the EXE font. Box 22 cells x 2 rows incl. tag (measured). Script growth
     spike: S01_1 at 203 KB (1.9x) plays through, so flow entries key on labels, not offsets.
+  - Phase 4/5 (tables, 2026-10-25): extract + roundtrip + marker build for chats (`tools/talk.py`, 2,646 msgs),
+    EVENT.ARC strings (`tools/event.py`, 1,143 distinct: techniques, char/unit names, battle goals/places; MSCD
+    bytecode, jumps relocated by `tools/mscd.py`), item descriptions (`tools/item.py`, 654), combo incantations
+    (`tools/combo.py`, SYSTEM.ARC 80-116, 196 lines). Widths are the widest Japanese row, not yet measured in game.
 - **Next:**
-  1. Extract the other text: TALK.ARC (MSCD chats, 164k chars), ITEM.ARC descriptions, EXE strings (menus,
-     techniques, items, save messages), EVENT.ARC (MSCD), SYSTEM.ARC 80-116 lines, name entry. Each needs its own
-     renderer check (EXE menus may use other fonts/widths).
+  1. Renderer checks for the tables in the marker build: chat (schedule screen, 【話】), battle goal/place/unit
+     names, item and equipment windows, combo cut-in. Kana readings (EVENT *-kana) left Japanese until a screen
+     shows them. Blocker for chats: a warped chapter end has no party ("主人公は予定入力できません！"). Chapter 1
+     played from cold boot reaches the first battle's formation screen (`work/states/01_formation.sstate`,
+     hero + 京一) after four entry screens (name, reading, nickname, hometown, birthday: Start, circle, left,
+     circle each; states `work/states/01_1-{named,nick,born,bday}.sstate`) and a floor menu; mashing
+     `--mash-key r1+circle` gets through menus. The battle needs real input. Roster is NOT in game state
+     [0x801053B4] (only +0x34 chapter, +0x72 part, +0x76.. affinity 500-based u16 table differ): find the roster
+     (RAM search on a party join, or the save format) and add a party option to warp.lua.
+  2. EXE strings (~1,000 runs at 0x80010000-0x80018FFF: save/menu messages, schedule help, technique
+     descriptions; ~half reached by data pointers, the rest by code): needs pointer work + relocation.
+     Name entry screens (hero name, reading, nickname) are graphics/EXE.
   2. Phase 6: translate the ~43.5k scenario messages without English (translator agents, `.claude/agents/`),
      glossary from NDS; feed new English back to NDS (D14: write a PS1->NDS TM export).
   3. Graphics survey with warps (`docs/re/graphics.md`); name entry screen (削除/取消/決定/終了 seen).
