@@ -297,12 +297,17 @@ def write_en(file, en):
 
 def unify():
     """Same speaker + same Japanese in one script (branch repeats, chats repeated across chapters) -> the English
-    of the first one translated. Chat choices unify at any length: the same menu option reads the same everywhere."""
+    of the first one translated. Chat choices unify at any length, but only under the same question: 好き after
+    "do you like flowers?" is not 好き after "do you like me?"."""
     n = 0
     for f in sorted((ROOT / 'script/ja').glob('S*.json')) + [ROOT / 'script/ja/TALK.json']:
-        en, first, k = english(f.stem), {}, n
+        en, first, k, asked = english(f.stem), {}, n, None
         for d in json.loads(f.read_text('utf-8')):
             i, key = d['id'], (d['speaker'], d['text'])
+            if d.get('kind') == 'choice':
+                key += (asked,)
+            else:
+                asked = d['text']
             if i in en and (len(d['text']) >= 12 or d.get('kind') == 'choice'):  # short lines change with context
                 e = first.setdefault(key, en[i])
                 if en[i] != e:
