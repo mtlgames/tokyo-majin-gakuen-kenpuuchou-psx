@@ -127,7 +127,8 @@ def encode_en(m: Message, en: str, speakers: dict) -> list:
         tag = b'[ ' + (glyphs.encode(name) if name else m.speaker.encode('cp932')) + b' ]'
         tag_cells = 2 + (glyphs.cells(name) if name else len(m.speaker))
     try:
-        rows = glyphs.wrap(en, ROW_CELLS - tag_cells)
+        # the engine counts each ASCII byte of '[ name ]' as a char: tag rows hold 2 fewer than the indented ones
+        rows = glyphs.wrap(en, lambda k: ROW_CELLS - tag_cells - (2 if tag and k % MAX_ROWS == 0 else 0))
     except ValueError as e:
         raise ValueError(f'{m.id}: {e}') from None
     if len(rows) > MAX_ROWS * MAX_BOXES:

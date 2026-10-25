@@ -64,7 +64,8 @@ def scenario_msgs(only=None):
             if m.kind in sc.LIMIT:
                 limit = f'1 line, {sc.LIMIT[m.kind] * 2} letters'
             else:
-                limit = f'{(sc.ROW_CELLS - tag_cells) * 2} letters x 2 rows a box, <= {sc.MAX_BOXES} boxes'
+                first = sc.ROW_CELLS - tag_cells - (2 if m.kind == 'dialog' else 0)     # see sc.encode_en
+                limit = f'{first * 2}+{(sc.ROW_CELLS - tag_cells) * 2} letters (2 rows) a box, <= {sc.MAX_BOXES} boxes'
             yield {'id': m.id, 'file': f.stem, 'speaker': tag, 'form': m.kind, 'limit': limit, 'jp': m.text,
                    'fit': lambda en, m=m: sc.encode_en(m, en, sp)}
 

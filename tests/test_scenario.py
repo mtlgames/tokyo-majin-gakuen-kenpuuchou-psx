@@ -14,6 +14,12 @@ assert sc._display(s) == '¦喧嘩«けんか»売った{pm}か、『｜《》�
 m = sc.Message('T-0001', 'dialog', 0, 1, '京一', '', '_', '', [6])
 lines = sc.encode_en(m, 'word ' * 20, {'京一': 'Kyouichi'})     # 16 cells = 32 letters a row -> 4 rows
 assert len(lines) == 4 and lines[1].endswith(b'wc') and lines[2].startswith(b'[ ') and lines[3].endswith(b'_'), lines
+# the engine shows ROW_CELLS chars a row and counts each ASCII byte of '[ name ]' as one (S01_1-0091 lost "Aoi,")
+m = sc.Message('T-0002', 'dialog', 0, 1, '美里', '', '_', '', [6])
+for line in sc.encode_en(m, 'Misato, "beautiful hometown." Aoi, the hollyhock--', {'美里': 'Misato'}):
+    body = line.rstrip(b'_').removesuffix(b'r')
+    chars = sum(1 for b in body if b < 0x80) + sum(1 for b in body if b >= 0x80) // 2
+    assert chars <= sc.ROW_CELLS, (line, chars)
 # choice slots: replaced in place, NUL-padded; over CHOICE_MAX bytes is refused
 flow = b'\x00\x02\x00\x00' + 'はい'.encode('cp932') + b'\0' * 32 + b'\x00\x02\x00\x01' + 'いいえ'.encode('cp932') + b'\0' * 30
 assert [c[2] for c in sc.choices(flow, 'T')] == ['はい', 'いいえ']
