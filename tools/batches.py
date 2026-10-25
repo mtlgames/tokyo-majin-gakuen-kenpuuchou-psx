@@ -33,6 +33,7 @@ HIRA = re.compile(r'[぀-ゟ]+')
 # honorific after a name in the Japanese -> what the English must show (glossary rulings D3/D7)
 HONORIFIC = [(r'さん|サン', '-san'), (r'くん|クン|君', '-kun'), (r'ちゃん|チャン', '-chan'), (r'先輩|センパイ', 'senpai'),
              (r'先生|せんせ[いー]?|センセ[イー]?', 'sensei')]
+TITLES = {'Director', 'Headmaster'}
 
 
 def glossary():
@@ -261,6 +262,8 @@ def check(name):
                 # shortcut: captions/recaps are one 14-cell line until their real width is measured; terms may drop
                 (warn if m['form'] in sc.LIMIT else errs).append(f'{i}: glossary {a} = {e} missing')
             for jh, eh in HONORIFIC:
+                if e in TITLES or not e[:1].isupper():
+                    break       # 院長センセー = "the Director", ラーメン屋さん = "ramen shop": titles and common nouns take none
                 if re.search(re.escape(a) + f'(?:{jh})', jp) and eh not in en.lower():
                     errs.append(f'{i}: {a}+honorific -> "{eh}" missing')
     for e in errs:

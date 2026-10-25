@@ -287,7 +287,7 @@ Speaker tags as the Japanese tag names them.
 | 新宿 | Shinjuku |  |
 | 旧校舎 | Old School Building |  |
 | 《力》 | <Power> |  |
-| 鬼道 | Kidou (Demon Path) |  |
+| 鬼道 | Kidou | gloss once where it is explained: "Kidou, the Demon Path" |
 | 龍脈 | Dragon Vein |  |
 | 先生 | -sensei | マリア先生 / マリアせんせ = Maria-sensei; bare せんせ = sensei; never Ms./Mr./teach |
 | 愛 | Love |  |
@@ -414,6 +414,30 @@ Speaker tags as the Japanese tag names them.
 | 長刀部 | Naginata Club | 師範代 = assistant instructor |
 | 電脳研究会 | Computer Club | also 電脳研 |
 | 江戸川 | Edogawa |  |
+| ジル・ローゼス | Jill Roses | ジル様 = Jill-sama; her 学院 = the institute |
+| メフィスト | Mephisto |  |
+| 《鍵》 | <Key> | plural <Keys> |
+| 宝珠 | orb | also bare 珠 |
+| 目黒不動 | Meguro Fudou | 下目黒瀧泉寺 = Ryuusenji Temple in Shimo-Meguro |
+| 大田区 | Ota Ward |  |
+| ローゼンクロイツ学院 | Rosenkreuz Academy |  |
+| 《火走り》 | <Firestarter> |  |
+| 千年王国 | Thousand-Year Kingdom |  |
+| 《死の天使》 | <the Angel of Death> |  |
+| 鉤十字 | swastika | Nazi sense: Hakenkreuz |
+| 五色の摩尼 | Five-Color Mani | 五色の宝珠 = Five-Color Orbs; 江戸五色不動 = the Five-Color Fudou of Edo |
+| 目白不動 | Mejiro Fudou | 目赤不動 Meaka, 目黄不動 Meki, 目青不動 Meao Fudou |
+| 豊島区 | Toshima Ward | 文京区 = Bunkyou Ward; 世田谷区 = Setagaya Ward |
+| 五色不動 | Five-Color Fudou | bare 不動 = Fudou temple |
+| 白蛾先生 | Hakuga-sensei | Amano's name for Ryuuzan |
+| 九角鬼修 | Kishuu Kozunu |  |
+| 卑弥呼 | Himiko | 邪馬台国 = Yamatai |
+| 安倍晴明 | Abe no Seimei | 陰陽道 = Onmyoudou |
+| 修験道 | Shugendou |  |
+| 天海大僧正 | the high priest Tenkai |  |
+| 《四匹の獣》 | <Four Beasts> | 《細い木》 = <Slender Tree> |
+| 《宿星》 | <Destiny Star> | 星宿 = <Seishuku> |
+| 第三帝国 | Third Reich | 帝国 = the Empire |
 | 影向の松 | Yougou Pine | ruby ようこ゛う = ようごう (゛ is the dakuten); 善養寺 = Zenyouji Temple |
 | 新宿通り | Shinjuku-dori |  |
 | 覚羅高 | Kagura High | 墨田覚羅高 = Sumida Kagura High |
@@ -438,6 +462,27 @@ Speaker tags as the Japanese tag names them.
 | 邪手 | Evil Hand | Magatsu's power |
 | 《器》 | <Vessel> | 黄龍の器 = Vessel of Kouryuu |
 | ファウスト | Faust | Ｄｒ．ファウスト = Dr. Faust |
+| 柳生新陰流 | Yagyuu Shinkage-ryuu |  |
+| 等々力 | Todoroki | 世田谷区等々力 = Todoroki, Setagaya Ward |
+| 班長 | group leader | 班長サン = Leader-san; 班 = group |
+| 修学旅行 | school trip | 旅のしおり = trip handbook |
+| 京都 | Kyoto |  |
+| 金閣寺 | Kinkakuji | caption "Kinkakuji Temple"; 金閣 = the Golden Pavilion; 鏡湖池 = Kyoukochi |
+| 仁和寺 | Ninnaji | 竜安寺 = Ryouanji; 二条城 = Nijou Castle; 五重塔 = five-story pagoda |
+| 天狗様 | Tengu-sama | bare 天狗 in dialogue = tengu (lowercase, no -san); 鞍馬天狗 = Kurama Tengu; 大天狗 = daitengu |
+| 鞍馬寺 | Kurama Temple | 魔王大僧正 = Maou Daisoujou; 多聞天 = Tamonten |
+| 魔呪石 | Gamarei stone |  |
+| 徐福 | Xu Fu | 秦の始皇帝 = the First Emperor of Qin |
+| 舞妓 | maiko |  |
+| 縁日 | festival | 花園の祭 = the Hanazono festival |
+| 帰宅部 | Go-Home Club |  |
+| 演劇部 | Drama Club |  |
+| 大宇宙高校 | Oozora High | 大宇宙戦隊コスモレンジャー = Oozora Sentai, Cosmo Rangers; コスモレッド = Cosmo Red (Black, Pink, Green) |
+| 真神戦隊 | Magami Sentai |  |
+| 練馬 | Nerima |  |
+| おみくじ | fortune slip | 大吉/吉/中吉/凶/大凶 = Great Blessing/Blessing/Middle Blessing/Curse/Great Curse |
+| 正義の味方 | heroes of justice |  |
+| 浴衣 | yukata |  |
 
 ## Decisions from earlier batches
 
@@ -453,12 +498,16 @@ Speaker tags as the Japanese tag names them.
 - Clubs capitalised like 新聞部: 空手部 = Karate Club ("karate members" fine in running text). 主将 = Captain,
   押忍 = Osu!, 隊長 (Kyouichi teasing Shigure) = Commander. 廃屋 = abandoned building/house; 死人«ゾンビ» = zombies.
 - 大将 = "Boss" when Kyouichi calls Daigo that; a military rank otherwise (General, Admiral).
+- The Five and Genin: 九角様 = Lord Kozunu. ¦学院長«ジル»様 = Jill-sama (the reading is said); Jill's children
+  ¦２１«トニー» = "No. 21, Tony". Ryuuzan: 嬢ちゃん = young lady, ふぉふぉふぉ = "Ho ho ho".
 - Hinano's 様 = -sama (Komaki-sama, Daigo-sama). ブン屋 = newshound.
 - Alan's mangled names keep the mangling: アオーイ = Aoooi, コマーキ = Komaaki, キョーチ = Kyochi, エリー = Ellie,
   ニポン = Nippon. Hinano/Yukino: 姉様 = Nee-sama, 雛 = Hina; 小蒔様 = Komaki-sama.
 - Emphasis dots (傍点) = CAPS on the stressed word, or nothing. No asterisks anywhere: sounds as words
   ("Sniff...", "Cough...").
 - 主人公 (the hero): menus only; in dialogue use {pm}/{pn} as the Japanese does.
+- Kyoto yakuza: 兄貴/アニキ (to the Underboss) = Big Bro; 組長«おやじ» = the old man. Caption 宿内―ロビー = "Inn -- Lobby".
+- さん on a common noun (ラーメン屋さん, 巫女さん) carries no "-san": the check skips glossary terms whose English is lowercase.
 
 ## Name variables
 
