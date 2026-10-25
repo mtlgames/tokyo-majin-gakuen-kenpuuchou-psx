@@ -6,7 +6,7 @@ Dialogue:  '[ speaker ]row1r' CRLF '<full-width-space indent>row2wc'
 Narration: a line starting with a non-ASCII char and no tag.  Caption: 'fi<text>foc'.
 Inline codes: l<base>(<reading>) ruby; pm / pn / pa / prNN name variables.
 
-    python -X utf8 tools/scenario.py extract      # -> script/ja/Sxx_n.json (never touches script/en)
+    python -X utf8 tools/scenario.py extract      # -> script/ja/Sxx_n.json + CHOICE.json (never touches script/en)
     python -X utf8 tools/scenario.py roundtrip    # every script: re-encoding the Japanese gives the original bytes
 """
 import json
@@ -160,6 +160,36 @@ def rebuild(data: bytes, sid: str, encode) -> bytes:
     return b'\r\n'.join(lines)
 
 
+# Choice menus live in the flow (second-last entry): '00 02 00 nn' then the text in a NUL-padded 36-byte slot
+CHOICE = re.compile(rb'\x00\x02\x00[\s\S]((?:[\x81-\x9f\xe0-\xfc][\x40-\x7e\x80-\xfc])+)\x00')
+CHOICE_MAX = 34         # text bytes; the longest original, + its NUL, stays clear of the next slot's head
+
+
+def choices(flow, sid):
+    """[(id 'S07_2-C01', offset, display text)] of the choice lines in one flow."""
+    out = []
+    for m in CHOICE.finditer(flow):
+        try:
+            text = m.group(1).decode('cp932')
+        except UnicodeDecodeError:
+            continue
+        out.append((f'{sid}-C{len(out) + 1:02d}', m.start(1), text))
+    return out
+
+
+def patch_choices(flow, sid, encode):
+    """encode(id, text) -> bytes or None (keep). Raises ValueError for a line over CHOICE_MAX bytes."""
+    new = bytearray(flow)
+    for cid, o, text in choices(flow, sid):
+        b = encode(cid, text)
+        if b is None:
+            continue
+        if len(b) > CHOICE_MAX:
+            raise ValueError(f'{cid}: choice holds {CHOICE_MAX} letters, got {len(b)}')
+        new[o:o + CHOICE_MAX + 1] = b.ljust(CHOICE_MAX + 1, b'\0')
+    return bytes(new)
+
+
 def scripts(trees=(ROOT / 'work/disc1/tree', ROOT / 'work/disc2/tree')):
     """(sid 'S01_1', disc path, arc entries, text index) for every scenario script; OL/ (Old School) included."""
     seen = set()
@@ -181,12 +211,14 @@ def _cli():
     if cmd == 'extract':
         out = ROOT / 'script' / 'ja'
         out.mkdir(parents=True, exist_ok=True)
-        n = 0
+        n, ch = 0, []
         for sid, _, ents, ti in scripts():
             msgs = [asdict(m) for m in parse(text_of(ents[ti]), sid)]
             n += len(msgs)
             (out / f'{sid}.json').write_text(json.dumps(msgs, ensure_ascii=False, indent=1), 'utf-8', newline='\n')
-        print('wrote', out, n, 'messages')
+            ch += [{'id': cid, 'text': t} for cid, _, t in choices(ents[ti - 1], sid)]
+        (out / 'CHOICE.json').write_text(json.dumps(ch, ensure_ascii=False, indent=1), 'utf-8', newline='\n')
+        print('wrote', out, n, 'messages', len(ch), 'choices')
     elif cmd == 'roundtrip':
         bad = 0
         for sid, _, ents, ti in scripts():
@@ -194,6 +226,10 @@ def _cli():
             if rebuild(t, sid, encode_ja) != t:
                 bad += 1
                 print('MISMATCH', sid)
+            fl = ents[ti - 1]
+            if patch_choices(fl, sid, lambda _, s: s.encode('cp932')) != fl:
+                bad += 1
+                print('CHOICE MISMATCH', sid)
             covered = {k for m in parse(t, sid) for k in range(m.first, m.last + 1)}
             for k, (s, _) in enumerate(_lines(t)):
                 # text the parser missed; '/N comment' labels and 'command/comment' lines are dev notes, not shown

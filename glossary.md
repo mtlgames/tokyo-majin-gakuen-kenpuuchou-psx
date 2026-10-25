@@ -389,8 +389,32 @@ Speaker tags as the Japanese tag names them.
 | 罰ゲーム | penalty game |  |
 | ルポライター | freelance reporter |  |
 | 未の方角 | the direction of the Sheep |  |
-| 大将 | Boss | Kyouichi's name for Daigo |
+| 乃木大将 | General Nogi | 東郷 = Tougou; 靖国神社 = Yasukuni Shrine |
+| 巫女 | shrine maiden |  |
+| 龍神 | Dragon God |  |
+| 風水 | feng shui | 地相占術 = geomancy |
+| 四神 | the Four Gods | 玄武 Genbu, 朱雀 Suzaku, 青龍 Seiryuu, 白虎 Byakko |
+| 《塔》 | <Tower> |  |
+| 白蛾翁 | Hakuga-ou |  |
+| 須佐乃男命 | Susanoo-no-Mikoto | 熊野 = Kumano |
+| 諸手上段 | Morote Joudan |  |
+| 骨董屋 | antique shop | Kisaragi's |
+| 北区 | Kita Ward |  |
 | 鬼道五人衆 | Kidou Five | "the Kidou Five" |
+| 鬼道門 | Kidou Gate | 《鬼道門》 = <Kidou Gate>; 《門》 = <Gate> |
+| 黄泉の門 | Gate of Yomi |  |
+| 鬼門 | Demon Gate | 《鬼門》 = <Demon Gate> |
+| 《選ばれし者》 | <Chosen One> |  |
+| 御屋形様 | my lord | the Five and Genin to Kozunu |
+| 瘴気 | miasma |  |
+| 妖怪 | yokai | 百鬼夜行 = Hyakki Yakou, the night parade |
+| 常世 | the eternal world |  |
+| 補習 | remedial class |  |
+| 鎌鼬 | kamaitachi | 《鎌鼬》 = <Kamaitachi> |
+| 長刀部 | Naginata Club | 師範代 = assistant instructor |
+| 電脳研究会 | Computer Club | also 電脳研 |
+| 江戸川 | Edogawa |  |
+| 新宿通り | Shinjuku-dori |  |
 | 覚羅高 | Kagura High | 墨田覚羅高 = Sumida Kagura High |
 | 桜塚高校 | Sakurazuka High |  |
 | ゆきみヶ原高校 | Yukimigahara High |  |
@@ -427,6 +451,10 @@ Speaker tags as the Japanese tag names them.
 - A ruby reading that replaces a name (天野さん«かのじょ» = "her") may say the reading; the check accepts it.
 - Clubs capitalised like 新聞部: 空手部 = Karate Club ("karate members" fine in running text). 主将 = Captain,
   押忍 = Osu!, 隊長 (Kyouichi teasing Shigure) = Commander. 廃屋 = abandoned building/house; 死人«ゾンビ» = zombies.
+- 大将 = "Boss" when Kyouichi calls Daigo that; a military rank otherwise (General, Admiral).
+- Hinano's 様 = -sama (Komaki-sama, Daigo-sama). ブン屋 = newshound.
+- Alan's mangled names keep the mangling: アオーイ = Aoooi, コマーキ = Komaaki, キョーチ = Kyochi, エリー = Ellie,
+  ニポン = Nippon. Hinano/Yukino: 姉様 = Nee-sama, 雛 = Hina; 小蒔様 = Komaki-sama.
 - Emphasis dots (傍点) = CAPS on the stressed word, or nothing. No asterisks anywhere: sounds as words
   ("Sniff...", "Cough...").
 - 主人公 (the hero): menus only; in dialogue use {pm}/{pn} as the Japanese does.

@@ -5,6 +5,7 @@ r"""Translation batches for translator agents (docs/translator-brief.md): split,
     python -X utf8 tools/batches.py merge b001 b002 ..     # checked batches -> script/en/<file>.json
     python -X utf8 tools/batches.py pairs b001             # -> work/tl/b001.pairs.txt for the reviewer
     python -X utf8 tools/batches.py stats
+    python -X utf8 tools/batches.py unify                  # branch repeats (same speaker + Japanese) -> same English
 work/tl/<b>.tsv: '# ctx' lead-in lines, then id<TAB>speaker<TAB>form<TAB>limit<TAB>jp (rows joined by ' / ').
 work/tl/<b>.out.tsv (agent): id<TAB>English, one line each; '\n' (backslash n) forces a row break.
 work/tl/<b>.terms.txt: the glossary rows whose Japanese occurs in the batch.
@@ -64,7 +65,18 @@ def scenario_msgs(only=None):
                    'fit': lambda en, m=m: sc.encode_en(m, en, sp)}
 
 
-SOURCES = {'scenario': scenario_msgs}
+def choice_msgs(only=None):
+    def fit(en):
+        if '\n' in en or len(glyphs.encode(en)) > sc.CHOICE_MAX:
+            raise ValueError(f'choice holds one line of {sc.CHOICE_MAX} letters')
+        return [en]
+    for d in json.loads((ROOT / 'script/ja/CHOICE.json').read_text('utf-8')):
+        if not only or d['id'].rsplit('-', 1)[0] in only or 'CHOICE' in only:
+            yield {'id': d['id'], 'file': 'CHOICE', 'speaker': '-', 'form': 'choice',
+                   'limit': f'1 line, {sc.CHOICE_MAX} letters', 'jp': d['text'], 'fit': fit}
+
+
+SOURCES = {'scenario': scenario_msgs, 'choice': choice_msgs}
 
 
 def all_msgs(only=None):
@@ -227,13 +239,31 @@ def merge(names):
         out, _ = read_out(name)
         files = collections.defaultdict(dict)
         for i, en in out.items():
-            files[i.rsplit('-', 1)[0]][i] = en.replace('\\n', '\n')
+            files['CHOICE' if re.search(r'-C\d+$', i) else i.rsplit('-', 1)[0]][i] = en.replace('\\n', '\n')
         for file, new in files.items():
-            f = ROOT / 'script/en' / f'{file}.json'
-            en = english(file)
-            en.update(new)
-            f.write_text(json.dumps(dict(sorted(en.items())), ensure_ascii=False, indent=1), 'utf-8', newline='\n')
+            write_en(file, {**english(file), **new})
         print(name, 'merged', len(out))
+
+
+def write_en(file, en):
+    (ROOT / 'script/en' / f'{file}.json').write_text(json.dumps(dict(sorted(en.items())), ensure_ascii=False, indent=1),
+                                                    'utf-8', newline='\n')
+
+
+def unify():
+    """Same speaker + same Japanese in one script (branch repeats) -> the English of the first one translated."""
+    n = 0
+    for f in sorted((ROOT / 'script/ja').glob('S*.json')):
+        en, first, k = english(f.stem), {}, n
+        for d in json.loads(f.read_text('utf-8')):
+            i, key = d['id'], (d['speaker'], d['text'])
+            if i in en and len(d['text']) >= 12:     # short lines (そうね・・・) change meaning with context
+                e = first.setdefault(key, en[i])
+                if en[i] != e:
+                    en[i], n = e, n + 1
+        if n > k:
+            write_en(f.stem, en)
+    print('unified', n, 'repeats')
 
 
 def pairs(name):
@@ -267,7 +297,7 @@ def stats():
 
 if __name__ == '__main__':
     ap = argparse.ArgumentParser()
-    ap.add_argument('cmd', choices=['split', 'check', 'merge', 'pairs', 'stats'])
+    ap.add_argument('cmd', choices=['split', 'check', 'merge', 'pairs', 'stats', 'unify'])
     ap.add_argument('batches', nargs='*')
     ap.add_argument('--source', default='scenario', choices=list(SOURCES))
     ap.add_argument('--only', type=lambda s: set(s.split(',')))
@@ -283,5 +313,7 @@ if __name__ == '__main__':
     elif a.cmd == 'pairs':
         for b in a.batches:
             pairs(b)
+    elif a.cmd == 'unify':
+        unify()
     else:
         stats()

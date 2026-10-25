@@ -43,7 +43,8 @@ errors (check those lines are as tight as the meaning allows).
 - Name variables: copy every `{pm}` `{pn}` `{pa}` `{prNN}` exactly. `{prNN}` already includes the honorific the game
   picks: never write `{pr01}-kun`. No letters glued on (`{pn}s`), no a/an right before one. `{pm}-kun` is fine.
 - `・・・` -> `...`, `―――` -> `--`, `～` only for characters who draw words out (Urami, Takamizawa).
-- Numbers: write them as the Japanese has them (digits stay digits), no ordinal suffix after a variable.
+- Numbers: words below ten in dialogue, digits for 10 and up, years, times and stats (see the notes below); no
+  ordinal suffix after a variable.
 - Mistakes earlier fan translations made here: "Ms. Maria" (must be Maria-sensei); dropping 先輩 ("the senior");
   surname-first names; summarising a rambling Urami line instead of translating it; one character's slang leaking
   into another's voice (Aoi and Hinano never speak rough).

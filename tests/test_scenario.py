@@ -14,6 +14,16 @@ assert sc._display(s) == '¦喧嘩«けんか»売った{pm}か、『｜《》�
 m = sc.Message('T-0001', 'dialog', 0, 1, '京一', '', '_', '', [6])
 lines = sc.encode_en(m, 'word ' * 20, {'京一': 'Kyouichi'})     # 16 cells = 32 letters a row -> 4 rows
 assert len(lines) == 4 and lines[1].endswith(b'wc') and lines[2].startswith(b'[ ') and lines[3].endswith(b'_'), lines
+# choice slots: replaced in place, NUL-padded; over CHOICE_MAX bytes is refused
+flow = b'\x00\x02\x00\x00' + 'はい'.encode('cp932') + b'\0' * 32 + b'\x00\x02\x00\x01' + 'いいえ'.encode('cp932') + b'\0' * 30
+assert [c[2] for c in sc.choices(flow, 'T')] == ['はい', 'いいえ']
+new = sc.patch_choices(flow, 'T', lambda cid, _: b'YES' if cid == 'T-C01' else None)
+assert len(new) == len(flow) and new[4:8] == b'YES\0' and new[40:] == flow[40:]
+try:
+    sc.patch_choices(flow, 'T', lambda *_: b'x' * 35)
+    assert False
+except ValueError:
+    pass
 if not (ROOT / 'work/disc1/tree').is_dir():
     print('skip: no work/disc1/tree'); sys.exit()
 r = subprocess.run([sys.executable, '-X', 'utf8', ROOT / 'tools/scenario.py', 'roundtrip'], capture_output=True, text=True)

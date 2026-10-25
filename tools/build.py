@@ -46,6 +46,12 @@ def _all():
     import glyphs
     import scenario as sc
     sp, out, errors = sc.speakers(), {}, []
+    f = ROOT / 'script/en/CHOICE.json'
+    choice_en = json.loads(f.read_text('utf-8')) if f.exists() else {}
+
+    def enc_choice(cid, _):
+        text = choice_en.get(cid) or (cid[-3:] if MARKER else None)
+        return None if text is None else glyphs.encode(text)
     for sid, path, ents, ti in sc.scripts():
         f = ROOT / 'script/en' / f'{sid}.json'
         en = json.loads(f.read_text('utf-8')) if f.exists() else {}
@@ -61,9 +67,14 @@ def _all():
                 return None
         old = sc.text_of(ents[ti])
         new = sc.rebuild(old, sid, enc)
-        if new != old:
+        try:
+            flow = sc.patch_choices(ents[ti - 1], sid, enc_choice)
+        except ValueError as e:
+            errors.append(str(e))
+            flow = ents[ti - 1]
+        if new != old or flow != ents[ti - 1]:
             ents = list(ents)
-            ents[ti] = new
+            ents[ti], ents[ti - 1] = new, flow
             out[path] = arc.build(ents, arc.SECTOR)       # every scenario ARC header is one sector
     import combo
     import event
