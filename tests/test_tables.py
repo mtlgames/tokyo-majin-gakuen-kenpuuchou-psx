@@ -52,7 +52,8 @@ assert sc.encode_en(sc.Message('T', 'dialog', 0, 0, m['text'], 'x', 'wc', ''), '
 # packed labels keep every label on its cells (the code blits fixed 12 px slices)
 m = next(m for m in exe.parse(orig) if m['id'] == 'EXE-800112F0')
 assert len(exe.encode_en(m, 'Details|Close|Select unit')) == len(m['text'].encode('cp932'))
-for bad in ('Details|Close', 'Detailsxx|Close|Select unit'):
+assert len(exe.encode_en(m, 'Detailsxx|Close|Select unit')) == len(m['text'].encode('cp932'))  # strip fallback
+for bad in ('Details|Close', 'Details of the unit|Close|Select unit'):
     try:
         exe.encode_en(m, bad)
         assert False, bad

@@ -45,6 +45,12 @@ PACKED = {'EXE-800112D4': (7, 4, 2),       # 敵味方切り替え 並び替え 
           'EXE-800110E0': (4, 4, 2),       # 【属性】【種別】なし
           'EXE-80011188': (4, 4),          # 【属性】【種別】
           'EXE-80018060': (2, 2),          # 下取 購入 (shop)
+          'EXE-80017734': (2, 5, 2, 4),    # 苗字, 名前: the name-entry boxes sit on the spaces after each label
+          'EXE-80017718': (3, 10),         # あだ名 (nickname entry)
+          'EXE-800176E0': (3, 10),         # 出身地 (hometown entry)
+          'EXE-80011218': (3, 6, 4, 4, 4),     # 　武器 装飾品１ 装飾品２ header, values drawn on the spaces
+          'EXE-80016D80': (2, 3),          # はい いいえ
+          'EXE-80017578': None,            # 愛同喜友悩悲怒冷無 emotion row
           'EXE-80010B10': None, 'EXE-80010F0C': None, 'EXE-80011090': None, 'EXE-80017178': None,
           'EXE-8001758C': None, 'EXE-80103C38': None}
 
@@ -95,19 +101,27 @@ def parse(exe, debug=False):
     instead (memory card TTY output, never on screen: their slots are free space)."""
     code, out = set(code_refs(exe)), []
     r = refs(exe)
+
+    def text(o, end):
+        if o % 4 or not r.get(o + BASE):
+            return None
+        try:
+            s = exe[o:end].decode('cp932')
+        except UnicodeDecodeError:
+            return None
+        if not FULL.search(s) or HALF_KANA.search(s) or re.search(r'[\0-\x09\x0b\x0c\x0e-\x1f\x7f]', s) \
+                or ('\n' in s) != debug:
+            return None
+        return s
+
     for lo, hi in POOLS:
         for m in STR.finditer(exe, lo, hi or len(exe)):
-            o = m.start()
-            if o % 4 or not r.get(o + BASE):
+            # a string right after a pointer table shares its run of non-NUL bytes: then try each word in the run
+            o = next((o for o in [m.start()] + list(range(m.start() + 4 - m.start() % 4, m.end() - 1, 4))
+                      if text(o, m.end() - 1)), None)
+            if o is None:
                 continue
-            try:
-                s = m.group()[:-1].decode('cp932')
-            except UnicodeDecodeError:
-                continue
-            if not FULL.search(s) or HALF_KANA.search(s) or re.search(r'[\0-\x09\x0b\x0c\x0e-\x1f\x7f]', s) \
-                    or ('\n' in s) != debug:
-                continue
-            s = VAR.sub(r'{\g<0>}', s)
+            s = VAR.sub(r'{\g<0>}', text(o, m.end() - 1))
             # the slot stops at the next byte in use or the next referenced word (an empty string, a zero datum)
             end = m.end()
             while end < len(exe) and exe[end] == 0 and not (end % 4 == 0 and r.get(end + BASE)):
@@ -133,9 +147,13 @@ def encode_en(m, en):
     import glyphs
     if m['id'] in PACKED:
         cells, labels = PACKED[m['id']], en.split('|')
-        if cells is None or len(labels) != len(cells) or any(glyphs.cells(t) > c for t, c in zip(labels, cells)):
+        if cells is None or len(labels) != len(cells):
             raise ValueError(f'{m["id"]}: packed labels of {cells} cells, got {en!r}')
-        return b''.join(glyphs.encode(t.ljust(2 * c)) for t, c in zip(labels, cells))
+        try:        # a label too wide for pairs becomes a condensed strip on its cells
+            return b''.join(glyphs.encode(t.ljust(2 * c)) if glyphs.cells(t) <= c else
+                            glyphs.strip(t, c).ljust(c, '　').encode('cp932') for t, c in zip(labels, cells))
+        except ValueError as e:
+            raise ValueError(f'{m["id"]}: {e}') from None
     w, a = width(m), int(m['id'][4:], 16)
     if SPEAKERS[0] <= a < SPEAKERS[1]:
         return glyphs.encode(en)

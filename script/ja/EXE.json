@@ -1,5 +1,11 @@
 [
  {
+  "id": "EXE-800105D0",
+  "text": "最後に保存したデータがありません！",
+  "slot": 36,
+  "fixed": false
+ },
+ {
   "id": "EXE-800105F4",
   "text": "システムファイルをセーブしますか？",
   "slot": 36,
@@ -220,6 +226,12 @@
   "text": "回戦闘やり直し",
   "slot": 16,
   "fixed": true
+ },
+ {
+  "id": "EXE-80010C6C",
+  "text": "日本舞踊同好会",
+  "slot": 16,
+  "fixed": false
  },
  {
   "id": "EXE-80010C7C",
@@ -462,6 +474,12 @@
   "fixed": true
  },
  {
+  "id": "EXE-80011218",
+  "text": "　武器　　　　　　装飾品１　　　　装飾品２",
+  "slot": 44,
+  "fixed": false
+ },
+ {
   "id": "EXE-80011244",
   "text": "　総合攻撃力　総合防御力　総合精神力　倒した数",
   "slot": 48,
@@ -580,6 +598,12 @@
   "text": "移動できる場所はありません！",
   "slot": 32,
   "fixed": true
+ },
+ {
+  "id": "EXE-80011638",
+  "text": "変身技はすでに使用中です！",
+  "slot": 28,
+  "fixed": false
  },
  {
   "id": "EXE-80011654",
@@ -753,6 +777,12 @@
   "id": "EXE-80011978",
   "text": "移動不可",
   "slot": 16,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80011A10",
+  "text": "満月に宿る狂気の光を全身に受けて\r放つ、最強の爪撃。",
+  "slot": 52,
   "fixed": false
  },
  {
@@ -4152,6 +4182,12 @@
   "fixed": true
  },
  {
+  "id": "EXE-80016D80",
+  "text": "はいいいえ",
+  "slot": 12,
+  "fixed": true
+ },
+ {
   "id": "EXE-80016D8C",
   "text": "用＞　　効果力　",
   "slot": 20,
@@ -4168,6 +4204,12 @@
   "text": "この装備を捨ててもよろしいですか？",
   "slot": 40,
   "fixed": true
+ },
+ {
+  "id": "EXE-80016E80",
+  "text": "プレイ時間",
+  "slot": 12,
+  "fixed": false
  },
  {
   "id": "EXE-80016E8C",
@@ -4227,6 +4269,12 @@
   "id": "EXE-80016F18",
   "text": "フレーム",
   "slot": 16,
+  "fixed": true
+ },
+ {
+  "id": "EXE-80016F40",
+  "text": "旧校舎に入りますか？",
+  "slot": 24,
   "fixed": true
  },
  {
@@ -4290,6 +4338,12 @@
   "fixed": true
  },
  {
+  "id": "EXE-80017070",
+  "text": "新聞を見る",
+  "slot": 16,
+  "fixed": false
+ },
+ {
   "id": "EXE-80017118",
   "text": "ちーくん",
   "slot": 12,
@@ -4344,10 +4398,22 @@
   "fixed": true
  },
  {
+  "id": "EXE-80017578",
+  "text": "愛同喜友悩悲怒冷無",
+  "slot": 20,
+  "fixed": true
+ },
+ {
   "id": "EXE-8001758C",
   "text": "自動遅速ログ",
   "slot": 20,
   "fixed": true
+ },
+ {
+  "id": "EXE-800176E0",
+  "text": "出身地　　　　　　　　　　",
+  "slot": 28,
+  "fixed": false
  },
  {
   "id": "EXE-800176FC",
@@ -4920,9 +4986,21 @@
   "fixed": false
  },
  {
+  "id": "EXE-80017E98",
+  "text": "日付が存在しません",
+  "slot": 20,
+  "fixed": true
+ },
+ {
   "id": "EXE-80017EAC",
   "text": "これでいいですか？",
   "slot": 20,
+  "fixed": true
+ },
+ {
+  "id": "EXE-8001803C",
+  "text": "福袋の中身は・以上の通りでした。",
+  "slot": 36,
   "fixed": true
  },
  {
@@ -4995,6 +5073,12 @@
   "id": "EXE-800181F0",
   "text": "売却しますが、よろしいですか？",
   "slot": 33,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80018300",
+  "text": "如月骨董品店",
+  "slot": 16,
   "fixed": false
  },
  {
@@ -5512,6 +5596,12 @@
   "text": "木床",
   "slot": 9,
   "fixed": false
+ },
+ {
+  "id": "EXE-80103DFC",
+  "text": "【",
+  "slot": 4,
+  "fixed": true
  },
  {
   "id": "EXE-80103E00",
@@ -6378,6 +6468,12 @@
   "fixed": true
  },
  {
+  "id": "EXE-801047A0",
+  "text": "警　告",
+  "slot": 8,
+  "fixed": true
+ },
+ {
   "id": "EXE-801047C8",
   "text": "音響",
   "slot": 8,
@@ -7036,6 +7132,12 @@
   "text": "なし",
   "slot": 12,
   "fixed": true
+ },
+ {
+  "id": "EXE-80104DFC",
+  "text": "装備",
+  "slot": 8,
+  "fixed": false
  },
  {
   "id": "EXE-80104E04",

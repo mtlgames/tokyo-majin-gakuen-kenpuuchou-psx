@@ -73,3 +73,8 @@ Updated at the end of every session. Keep it to what the next session needs; his
   `work/states/01_formation-fresh.sstate` is one (stale again after the next build that changes pairs).
 - **Gotcha:** in emu.py, R1 advances dialogue; circle/cross did nothing there (title accepts Start + circle).
   PCSX-Redux Lua bit ops are signed 32-bit: `x & 0xFFE00000 ~= 0x80000000` is always true; compare shifted bits.
+- **Gotcha:** emu.py runs without `--sav` use `tools/pcsx/memcard{1,2}.mcd`, which persist: an r1+circle mash can
+  save the game, and then New Game boots into "Loading the last saved data" (warp 01_1 skips name entry). Fix:
+  move the cards away (2026-10-26 copies in `work/states/memcard*-autosaved.mcd`).
+- **Verified 2026-10-26 (cold boot):** name / nickname / hometown entry labels English and clear of the boxes
+  ("Family", "Given", "Nickname", "Hometown"); default nickname "Hi-chan" correct (the earlier 亜 was stale state).
