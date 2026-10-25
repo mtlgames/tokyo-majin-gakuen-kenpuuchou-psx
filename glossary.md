@@ -559,8 +559,10 @@ Speaker tags as the Japanese tag names them.
 - さん on a common noun (ラーメン屋さん, 巫女さん) carries no "-san": the check skips glossary terms whose English is lowercase.
 - Item lore (review of b372-b375): Chinese legend and novel figures in pinyin (Jiang Ziya, Nezha, Taiyi Zhenren, Daji,
   Zhuge Liang, Yang Ren); 封神演義 = Investiture of the Gods, 西遊記 = Journey to the West, 五行 = Five Elements;
-  無銘 = "of unknown make"; Hakkenden beads: "A sword with the power of <Justice>, one of Princess Fuse's eight spirit
-  beads in the Hakkenden." Japanese gods and people keep Japanese readings (Juroujin, Ame no Tajikarao).
+  無銘 = "of unknown make"; Hakkenden beads: "A sword holding <Justice>, one of Princess Fuse's eight spirit beads in
+  the Hakkenden." Japanese gods and people keep Japanese readings (Juroujin, Ame no Tajikarao). 羅刹女 = Luocha,
+  張道陵 = Zhang Daoling, 饕餮 = the Taotie, 山海経 = Shanhaijing, 奇門遁甲 = Qimen Dunjia, 独角児大王 = the One-Horned
+  Rhino King (Journey to the West kings by English title, as Golden Horn, Yellow Brow).
 
 ## Name variables
 
