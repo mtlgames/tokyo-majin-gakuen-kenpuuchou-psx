@@ -39,9 +39,13 @@ Updated at the end of every session. Keep it to what the next session needs; his
      hero + 京一) after four entry screens (name, reading, nickname, hometown, birthday: Start, circle, left,
      circle each; states `work/states/01_1-{named,nick,born,bday}.sstate`) and a floor menu; mashing
      `--mash-key r1+circle` gets through menus. The battle needs real input.
-  2. EXE strings (~1,000 runs at 0x80010000-0x80018FFF: save/menu messages, schedule help, technique
-     descriptions; ~half reached by data pointers, the rest by code): needs pointer work + relocation.
-     Name entry screens (hero name, reading, nickname) are graphics/EXE.
+  2. EXE strings: tooling DONE 2026-10-26 (`tools/exe.py`, docs/re/text.md §EXE strings): 1,204 strings, in-place
+     insert + relocation of data-pointed ones into freed space, verified in emulator (status screen equipment,
+     technique descriptions, "This unit is required!"). 171 English from the NDS tables (`tm.py fill-exe`); NEXT:
+     translate the rest with translators (`batches.py split --source table --only EXE`; limits = Japanese width,
+     right for technique descriptions; equipment names have ~13 cells on the status screen, so widen item-name
+     limits once shop/list windows are measured). 12 packed label sets (`exe.PACKED`) need their readers traced.
+     The playtest's untranslated hint boxes, warnings, end-turn confirm, unit-list headers are all EXE strings.
   2. Phase 6 rest. Battle playtest 2026-10-26 (`work/play/battle-en2`, `work/play/kyou`): FIXED the formation
      crash on Kyouichi (EVENT names overflowed 7-byte record fields, docs/re/text.md) and clipped dialogue row
      ends (tag counted 2 short). Names over 6 letters are condensed strips; flagged short forms (D9 last resort)
@@ -59,5 +63,10 @@ Updated at the end of every session. Keep it to what the next session needs; his
   short for the full script (~2,892 codes): fallback = free level-1 kanji codes.
 - **Open bugs:** none.
 - **Waiting on the user:** nothing.
+- **Gotcha:** a savestate keeps the EXE in RAM (font, pair glyphs, EXE strings): one made on an older build shows
+  wrong glyphs (pair codes move between builds) and old menus. Test from a cold boot: `warp.py 01_1 --cue
+  build/... --state-out`, mash R1 only to each entry screen (circle types into name slots), there Start, circle,
+  left, circle (+ left, circle on the confirm), then r1+circle mash to the formation (~100k frames);
+  `work/states/01_formation-fresh.sstate` is one (stale again after the next build that changes pairs).
 - **Gotcha:** in emu.py, R1 advances dialogue; circle/cross did nothing there (title accepts Start + circle).
   PCSX-Redux Lua bit ops are signed 32-bit: `x & 0xFFE00000 ~= 0x80000000` is always true; compare shifted bits.

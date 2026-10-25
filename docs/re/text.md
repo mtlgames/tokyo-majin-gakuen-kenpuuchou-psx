@@ -113,3 +113,17 @@ op 0/10/11/12 (4 B), op 9 (12 B), op 5 = `u16 0, u32 target` (8 B), target = off
 
 362 entries: ~190 bare SJIS descriptions (CR = row break, rows ~17 chars), ~170 TIMs, ~20 sub-archives (u32
 offset list, 0x800-aligned) of description + TIM pairs (equipment). 304 unique sub-archive texts.
+
+## EXE strings (`tools/exe.py`) - roundtrip verified; insert verified in emulator 2026-10-26
+
+C literal pools at file 0x800-0x9000 (RAM 0x80010000-) and 0xF4000- (0x80103800-), 4-byte aligned, NUL-padded.
+1,204 on-screen strings (full-width text, referenced): ~1,080 by data pointers (tables), 126 by lui/addiu in code
+(pinned: must fit their slot). LF-terminated strings are memory-card printf debug lines, not shown. Rows split by CR
+(technique descriptions: 2 rows of 16 cells under a 【属性】【種別】 header, box measured = the Japanese width).
+`{pn}`/`{pm}` name variables appear (nickname suffix forms at 0x80104AF4-). Packed label sets drawn by substring
+(`部活勉強休息遊び話`, `無愛悩喜友同悲冷怒`, `敵味方切り替え並び替え終了`.. `exe.PACKED`) are not translated until
+their readers are traced. Status screen: equipment name box ~13 cells ("Wristband" fits; JP リストバンド is 6).
+Second glyph indexer `0x800228D4` (status screen, name entry; table-driven per half-row, tables 0x800F5B9C /
+0x800F5C1C) agrees with `font.jis_index` for every pool code (checked).
+- Name entry: pressing circle on the grid types the char under the cursor (0x8007C478 writes the slot): an r1+circle
+  mash across a name screen fills slots with 亜. Mash R1 only up to each entry screen.
