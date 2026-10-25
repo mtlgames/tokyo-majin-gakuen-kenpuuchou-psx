@@ -565,7 +565,11 @@ Speaker tags as the Japanese tag names them.
   Rhino King (Journey to the West kings by English title, as Golden Horn, Yellow Brow).
 - Polish pass (2026-10-26): 本立寺 = Honryuuji, 兵法家伝書 = Heihou Kadensho, 総合学園 = all-in-one academy,
   守護天使«フラガ» (Urami) = Fraga, caption 裏通り = Back Alley, 3バカトリオ = the Idiot Trio, 押忍/オスッ = Osu!,
-  部長 (sports club) = captain, 母なる海 = the mother sea.
+  部長 (sports club) = captain, 母なる海 = the mother sea, 稲妻シュート = Lightning Shot, 不謹慎 = in poor taste,
+  仙丹 = immortal's elixir, 封神演義 = Investiture of the Gods, 五行 = Five Elements, 兇剣 = murderous blade
+  (妖刀 = cursed blade). Item cures: "Cures X" / "Cures X for allies", X = the equipment status name (Poison,
+  Paralyze, Petrify, Sleep, Confuse, Charm, Blind, Curse).
+  Dropped g ("stayin'", "somethin'") is allowed for Ryuu and Akai only; everyone else: "gonna"/"ain't" at most.
 
 ## Name variables
 
