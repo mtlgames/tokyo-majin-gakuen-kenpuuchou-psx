@@ -36,4 +36,14 @@ out = exe.rebuild(orig, {big['id']: long, small['id']: b'y'})
 p = exe.pointers(orig)[exe.offset(big['id']) + exe.BASE][0]
 to = int.from_bytes(out[p:p + 4], 'little') - exe.BASE
 assert out[to:to + len(long) + 1] == long + b'\0' and out[exe.offset(small['id']):][:2] == b'y\0'
+
+# packed labels keep every label on its cells (the code blits fixed 12 px slices)
+m = next(m for m in exe.parse(orig) if m['id'] == 'EXE-800112F0')
+assert len(exe.encode_en(m, 'Details|Close|Select unit')) == len(m['text'].encode('cp932'))
+for bad in ('Details|Close', 'Detailsxx|Close|Select unit'):
+    try:
+        exe.encode_en(m, bad)
+        assert False, bad
+    except ValueError:
+        pass
 print('ok')

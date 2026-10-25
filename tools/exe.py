@@ -21,9 +21,16 @@ STR = re.compile(rb'[^\0]+\0')
 FULL = re.compile(r'[　-ヿ一-鿿！-～]')
 HALF_KANA = re.compile(r'[｡-ﾟ]')
 VAR = re.compile(r'pm|pn')                          # name variables, shown {pm} {pn} as in the scenario
-# label sets the code draws by substring (fixed byte offsets): left Japanese until each reader is traced
-PACKED = {'EXE-80010B10', 'EXE-80010F0C', 'EXE-80011090', 'EXE-800110E0', 'EXE-80011188', 'EXE-800112D4',
-          'EXE-800112F0', 'EXE-8001130C', 'EXE-80017178', 'EXE-8001758C', 'EXE-80018060', 'EXE-80103C38'}
+# label sets drawn whole into VRAM, then blitted in 12 px slices: {id: cells of each label}. English is the labels
+# joined by '|', each padded to its cells. Untraced ones (None) stay Japanese.
+PACKED = {'EXE-800112D4': (7, 4, 2),       # 敵味方切り替え 並び替え 終了 (unit list footer, 0x800379B0)
+          'EXE-800112F0': (4, 3, 6),       # 詳細表示 閉じる ユニット選択
+          'EXE-8001130C': (4, 3),          # 並び替え 閉じる
+          'EXE-800110E0': (4, 4, 2),       # 【属性】【種別】なし
+          'EXE-80011188': (4, 4),          # 【属性】【種別】
+          'EXE-80018060': (2, 2),          # 下取 購入 (shop)
+          'EXE-80010B10': None, 'EXE-80010F0C': None, 'EXE-80011090': None, 'EXE-80017178': None,
+          'EXE-8001758C': None, 'EXE-80103C38': None}
 
 
 def load(tree=ROOT / 'work/disc1/tree'):
@@ -107,6 +114,11 @@ def encode_en(m, en):
     """English -> slot bytes (pair-encoded, rows CR-joined, no wider or taller than the Japanese). ValueError if not.
     shortcut: window widths are the Japanese ones until measured in game"""
     import glyphs
+    if m['id'] in PACKED:
+        cells, labels = PACKED[m['id']], en.split('|')
+        if cells is None or len(labels) != len(cells) or any(glyphs.cells(t) > c for t, c in zip(labels, cells)):
+            raise ValueError(f'{m["id"]}: packed labels of {cells} cells, got {en!r}')
+        return b''.join(glyphs.encode(t.ljust(2 * c)) for t, c in zip(labels, cells))
     try:
         rows = glyphs.wrap(en, width(m))
     except ValueError as e:

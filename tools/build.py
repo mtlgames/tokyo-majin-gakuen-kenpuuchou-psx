@@ -132,7 +132,7 @@ def _all():
     f = ROOT / 'script/en/EXE.json'
     en, new, exe = json.loads(f.read_text('utf-8')) if f.exists() else {}, {}, exe_str.load()
     for m in exe_str.parse(exe):
-        if m['id'] in exe_str.PACKED:
+        if m['id'] in exe_str.PACKED and exe_str.PACKED[m['id']] is None:
             continue
         text = en.get(m['id']) or (exe_str.marker(m) if MARKER else None)
         if text is not None:

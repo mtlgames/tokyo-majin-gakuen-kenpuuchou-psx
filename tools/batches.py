@@ -93,7 +93,7 @@ def table_msgs(only=None):
     sp = sc.speakers()
     if not only or 'EXE' in only:
         for m in json.loads((ROOT / 'script/ja/EXE.json').read_text('utf-8')):
-            if m['id'] in exe.PACKED:
+            if m['id'] in exe.PACKED:       # hand-written: labels joined by '|', each padded to its cells
                 continue
             n = m['text'].count('\r') + 1
             yield {'id': m['id'], 'file': 'EXE', 'speaker': '-', 'form': 'exe', 'jp': m['text'].replace('\r', '\n'),

@@ -1,5 +1,11 @@
 {
- "EXE-80010F20": "Daigo is missing: he can't make plans!",
+ "EXE-800110E0": "Element:|Type:|None",
+ "EXE-80011188": "Element:|Type:",
+ "EXE-800112D4": "Switch side|Sort|End",
+ "EXE-800112F0": "Details|Close|Select unit",
+ "EXE-8001130C": "Sort|Close",
+ "EXE-80018060": "Sell|Buy",
+ "EXE-80010F20":"Daigo is missing: he can't make plans!",
  "EXE-80010F48": "The hero can't make plans!",
  "EXE-80010F68": "Plans already set, nothing more to do!",
  "EXE-80010F90": "This unit is required!",
