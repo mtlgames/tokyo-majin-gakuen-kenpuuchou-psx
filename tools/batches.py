@@ -76,7 +76,42 @@ def choice_msgs(only=None):
                    'limit': f'1 line, {sc.CHOICE_MAX} letters', 'jp': d['text'], 'fit': fit}
 
 
-SOURCES = {'scenario': scenario_msgs, 'choice': choice_msgs}
+def table_msgs(only=None):
+    """Chats, item descriptions, combo incantations. Widths are the widest Japanese row (not yet measured in game).
+    shortcut: EVENT (technique/unit/place names) left out until its on-screen widths are measured."""
+    import combo
+    import item
+    import talk
+    sp = sc.speakers()
+    for name, mod in (('TALK', talk), ('ITEM', item), ('COMBO', combo)):
+        if only and name not in only:
+            continue
+        for m in json.loads((ROOT / 'script/ja' / f'{name}.json').read_text('utf-8')):
+            speaker, form = '-', 'talk' if name == 'TALK' else name.lower()
+            if name == 'TALK' and m['kind'] == 'choice':
+                form, limit = 'choice', f'1 line, {talk.CHOICE_CELLS * 2} letters'
+                fit = lambda en, m=m: list(talk.rows_en(m, en, sp).values())
+            elif name == 'TALK':
+                speaker = sp.get(m['speaker'], m['speaker'] or '-')
+                tag = 2 + (glyphs.cells(speaker) if m['speaker'] in sp else len(m['speaker'] or '')) \
+                    if m['speaker'] else 0
+                limit = f'{(talk.ROW_CELLS - tag) * 2} letters x 3 rows'
+                fit = lambda en, m=m: list(talk.rows_en(m, en, sp).values())
+            else:
+                limit = f'{mod.ROW_CELLS * 2} letters a row' + (', <= 3 rows' if name == 'ITEM' else '')
+                fit = lambda en, m=m, mod=mod: [mod.encode_en(m, en)]
+            yield {'id': m['id'], 'file': name, 'speaker': speaker, 'form': form, 'limit': limit, 'jp': m['text'],
+                   'fit': fit}
+
+
+SOURCES = {'scenario': scenario_msgs, 'choice': choice_msgs, 'table': table_msgs}
+TABLES = ('TALK', 'ITEM', 'COMBO')
+
+
+def file_of(i):
+    """The script/en file a message id belongs to."""
+    head = i.split('-')[0]
+    return 'CHOICE' if re.search(r'-C\d+$', i) else head if head in TABLES else i.rsplit('-', 1)[0]
 
 
 def all_msgs(only=None):
@@ -176,7 +211,7 @@ def term_in(term, jp):
 
 def check(name):
     sp, terms = glossary()
-    byid = {m['id']: m for m in all_msgs({r[0].rsplit('-', 1)[0] for r in read_in(name)})}
+    byid = {m['id']: m for m in all_msgs({file_of(r[0]) for r in read_in(name)})}
     ids = [r[0] for r in read_in(name)]
     out, dup = read_out(name)
     errs, warn = [], []
@@ -239,7 +274,7 @@ def merge(names):
         out, _ = read_out(name)
         files = collections.defaultdict(dict)
         for i, en in out.items():
-            files['CHOICE' if re.search(r'-C\d+$', i) else i.rsplit('-', 1)[0]][i] = en.replace('\\n', '\n')
+            files[file_of(i)][i] = en.replace('\\n', '\n')
         for file, new in files.items():
             write_en(file, {**english(file), **new})
         print(name, 'merged', len(out))
@@ -269,7 +304,7 @@ def unify():
 def pairs(name):
     rows = read_in(name)
     out, _ = read_out(name)
-    msgs = all_msgs({r[0].rsplit('-', 1)[0] for r in rows})
+    msgs = all_msgs({file_of(r[0]) for r in rows})
     pos = {m['id']: k for k, m in enumerate(msgs)}
     lines = []
     for r in rows:

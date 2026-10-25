@@ -16,6 +16,10 @@ The last entry of each scenario ARC is a plain SJIS, CRLF script in **the same d
 - Second-last entry = **flow** bytecode: u16 BE count (0x141 in S01_1), then 6-byte records (u16 BE id, u32 BE
   offset into the flow itself). **Guess:** keyed by label id, not by text offset (as on NDS), so text may change
   length. Prove in the engine spike.
+- **Choice menus are in the flow, not the text** (verified 2026-10-25, 07_2 Voodoo menu): each option is
+  `00 02 00 nn` (nn = option index) then NUL-padded SJIS in a 36-byte slot; 710 options in 40 flows, longest 34
+  bytes. Replaced in place, no relocation (`scenario.choices` / `patch_choices`, script/ja/CHOICE.json); the
+  menu shows ~22 cells, the slot caps English at 34 letters.
 - RAM (S01_1, prologue): text at 0x8017BB10, flow right after at 0x80195B14 (heap blocks; a 2-word header precedes
   the text). Largest text entry: S08_1 125 KB. **Unknown:** heap room for grown text; measure in the spike.
 
