@@ -2,8 +2,8 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 6 (translate) running. Scenario 19,352/47,108 messages English after wave 3 (b001-b124 of 347 batches;
-  choice menus b348-b351; `work/tl/`, `tools/batches.py split|check|merge|pairs|stats|unify`). After each merge run
+- **Phase:** 6 (translate) running. Scenario 45,088/47,108 messages English after wave 9 (b001-b326 of 347 batches
+  merged; choice menus b348-b351 merged; waves 5-9 not yet reviewed; `work/tl/`, `tools/batches.py split|check|merge|pairs|stats|unify`). After each merge run
   `unify` (branch repeats -> first English; lines under 12 chars skipped: their meaning shifts with context). Flow per wave: 10 translator agents x 4 batches ->
   check -> merge -> pairs -> 10 reviewer agents; Importants fixed in script/en, Minors to `docs/polish.md`, translator
   NEW TERM/UNSURE to glossary.md / `work/tl/reports.md`. Last build 2026-10-25: 1,154 of 2,892 letter pairs used.

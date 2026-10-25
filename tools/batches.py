@@ -171,7 +171,7 @@ def split(source, only, max_chars, max_n):
                     if c['file'] == m['file']:
                         e = en_cache[c['file']].get(c['id'])
                         lines.append(f'# ctx\t{c["speaker"]}\t{c["jp"].replace(chr(10), " / ")}' +
-                                     (f'\t{e}' if e else ''))
+                                     (f'\t{e.replace(chr(10), " / ")}' if e else ''))
             prev = i
             lines.append('\t'.join([m['id'], m['speaker'] or '-', m['form'], m['limit'], m['jp'].replace('\n', ' / ')]))
         out.write_text('\n'.join(lines) + '\n', 'utf-8', newline='\n')

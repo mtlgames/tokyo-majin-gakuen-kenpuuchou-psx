@@ -515,6 +515,16 @@ Speaker tags as the Japanese tag names them.
 | 花札 | hanafuda | 五光 = Five Brights; 四光 = Four Brights; コイコイ = Koi-koi |
 | ヤマタノオロチ | Yamata no Orochi | bare オロチ / 大蛇«オロチ» = Orochi; クシナダ = Kushinada; スサノオ = Susanoo |
 | 諸羽 | Moroha | 霧島っちゃん (Tatewaki) = Kirishima-chan |
+| 黒逆十字会 | Black Inverted Cross Society | its サバト = Sabbath; 熾天使ルシフェル = the seraph Lucifel |
+| 妖閉空間 | Youhei Space | 妖«あやかし» = ayakashi |
+| 時逆の迷宮 | Labyrinth of Reversed Time | 六道輪廻 = the Six Paths of rebirth |
+| 陰の器 | Vessel of Shadow | 《陰の器》 = <Vessel of Shadow>; 《陽の器》 = <Vessel of Light> |
+| 天龍院 | Tenryuuin | 天龍院高校 = Tenryuuin High |
+| 上野 | Ueno | 上野寛永寺 = Kan'eiji Temple, Ueno |
+| 恐怖の大王 | King of Terror | Nostradamus; 対の塔 = twin towers |
+| 品川公園 | Shinagawa Park |  |
+| 新宿駅東口 | Shinjuku Station East Exit | 新宿駅西口 = Shinjuku West Exit |
+| 逢魔ヶ淵高校 | Oumagafuchi High |  |
 
 ## Decisions from earlier batches
 
