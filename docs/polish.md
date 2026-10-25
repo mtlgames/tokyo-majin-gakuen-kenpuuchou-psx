@@ -6,6 +6,12 @@ One pass at the end of phase 6; per-batch rounds for Minors cost more than they 
 - S02_1-0001 (caption) - "A Few Days Ago--Magami Academy Old School Building" doesn't fit the 14-cell caption;
   measure the caption width (engine) before shortening.
 - S02_1-0231 - tagged 醍醐 in the source but Kyouichi's register; check in game who speaks.
+- Urami's うふふ～: b014/b016 (S03_1-0464..0823, ~20 lines) use "Ufufufu~", later batches "Hee hee~" (glossary).
+  Pick one (a bulk change needs the user's OK).
+- Laughs in general (フフフ/うふふ for Maria and Misato all "Hee hee"): vary in polish.
+- "you lot" (British) for Inugami/Umon in S03_1, S04_1, S04_2: "you kids"/"you guys".
+- Wave 1 reviewer Minors (b005-b044) are in the review reports, not copied here: rerun a reviewer per scenario in
+  the polish pass rather than replaying them.
 
 ## b003/b004 (S02_1)
 - S02_1-0019/0246 - unify "Class 3-C--After School" dash spacing in captions.
