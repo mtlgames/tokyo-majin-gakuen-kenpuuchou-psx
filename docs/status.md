@@ -50,8 +50,7 @@ Updated at the end of every session. Keep it to what the next session needs; his
         path (EXE) or short captions; b) battle-start banner (place + goal) is graphics, Japanese;
      c) formation message "は強制参加です。", item-drop box (item name, <味方用> 効果力), status panel
         labels and kana readings, command menus: EXE strings / graphics; d) battle map ally info box empty
-        (not compared with the original); e) stray kanji after the nickname in "[Girl] Ooh, Hi-chan 園" (old
-        build, recheck); f) name order on panels is surname first (JP), D13 wants given first: the list shows one
+        (not compared with the original); e) FIXED stray 園 after the nickname (stale name-entry slot); f) name order on panels is surname first (JP), D13 wants given first: the list shows one
         field, so swapping needs the readers traced. Opening poem (red vertical text) is not scenario text.
      Captions that can't fit 28 letters with " -- " (docs/polish.md); NDS repo to read script/tm_ps1.json.
   3. Graphics survey with warps (`docs/re/graphics.md`); name entry screen (削除/取消/決定/終了 seen).

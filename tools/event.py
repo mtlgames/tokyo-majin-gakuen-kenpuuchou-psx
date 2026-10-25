@@ -53,6 +53,10 @@ def encode_en(m, en):
     whose given record is empty (the panels draw surname + space + given)."""
     if m['field'] not in ('surname', 'given'):
         b = glyphs.encode(en)
+        if m['field'] == 'nickname':
+            # name entry (0x8008703C) loads the 6 slots up to the NUL and keeps stale ones after it, which the
+            # confirm loop packs in ("Hi-chan 園"); full-width spaces fill every slot and count as empty
+            b += '　'.encode('cp932') * ((LIMIT['nickname'] - len(b)) // 2)
         if len(b) > LIMIT.get(m['field'], len(b)):
             raise ValueError(f'{m["id"]}: {len(b)} bytes, the {m["field"]} field holds {LIMIT[m["field"]]}')
         return b

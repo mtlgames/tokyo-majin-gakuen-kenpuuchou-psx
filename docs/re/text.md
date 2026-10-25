@@ -86,6 +86,11 @@ op 0/10/11/12 (4 B), op 9 (12 B), op 5 = `u16 0, u32 target` (8 B), target = off
   (`$gp+0x1a64`). `0x80041660` (formation portrait caption) builds surname + 　 + given in a 16-byte stack
   buffer: "Houraiji　Kyouichi" (19 B) overwrote $ra and crashed (PC 8004172C). event.py enforces the sizes; long
   names are condensed strips (glyphs.strip), enemy names may spill into an empty given record.
+- **Name entry slots** (verified, watch + disasm 2026-10-26): 6 halfword slots at `[[0x801054C0]+0x256CC]+0x52A`
+  in a heap block that is not cleared (it held a CD sector). Init (`0x8008703C`, also `0x80088900`) copies the
+  record's name (+0x21 for the nickname) until a NUL slot; confirm (`0x80089AFC`) packs every slot that is not 0
+  or 0x8140 back into the record. A 4-code English default left slot 6 stale -> "Hi-chan 園"; event.py pads
+  nicknames with 0x8140 to all 6 slots.
 - **Display widths** (playtest 2026-10-26): formation list name ~3 cells, status header surname / given 3 cells
   each, enemy panel ~5.3 cells (surname + given), technique menu ~11 cells.
 - **Scene captions (`fi..foc`) draw vertically** (tategaki, one cell per row): English pairs read top to bottom.

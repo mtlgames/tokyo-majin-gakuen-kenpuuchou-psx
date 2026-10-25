@@ -21,6 +21,8 @@ MKPSX = ROOT / 'tools/mkpsxiso/mkpsxiso-2.30-win64'
 CUE = {1: 'rom/Tokyo Majin Gakuen - Kenpuuchou (Japan) (Disc 1) (You).cue',
        2: 'rom/Tokyo Majin Gakuen - Kenpuuchou (Japan) (Disc 2) (In).cue'}
 SHA1 = {1: 'd070def2df83851bcd6ba9b906e631eb7fb679a4', 2: 'b52c7a92c156e0561f2762c4680ab7a090facc82'}
+# (RAM address, original word, new word) in SLPS_014.32 (docs/re/text.md)
+EXE_PATCH = []
 
 
 def unpack(n):
@@ -103,6 +105,10 @@ def _all():
     if errors:
         print(f'{len(errors)} messages left Japanese (overflow):', *errors[:20], sep='\n  ')
     exe = bytearray((ROOT / 'work/disc1/tree/SLPS_014.32').read_bytes())
+    for addr, old, new in EXE_PATCH:
+        o = addr - font.EXE_BASE
+        assert exe[o:o + 4] == old.to_bytes(4, 'little'), hex(addr)
+        exe[o:o + 4] = new.to_bytes(4, 'little')
     for pair, ch in glyphs.PAIRS.items():
         o = font.offset(int.from_bytes(ch.encode('cp932'), 'big'))
         exe[o:o + font.SIZE] = font.pack(glyphs.pair_rows(pair))
