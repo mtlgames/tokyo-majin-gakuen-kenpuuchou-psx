@@ -140,7 +140,7 @@ def _cli():
         for sid, _, ents, ti in scripts():
             msgs = [asdict(m) for m in parse(text_of(ents[ti]), sid)]
             n += len(msgs)
-            (out / f'{sid}.json').write_text(json.dumps(msgs, ensure_ascii=False, indent=1), 'utf-8')
+            (out / f'{sid}.json').write_text(json.dumps(msgs, ensure_ascii=False, indent=1), 'utf-8', newline='\n')
         print('wrote', out, n, 'messages')
     elif cmd == 'roundtrip':
         bad = 0

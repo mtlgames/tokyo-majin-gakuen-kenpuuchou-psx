@@ -29,7 +29,7 @@ def pull():
         for m in json.loads((NDS / 'script/ja' / en_f.name).read_text('utf-8')):
             if m['id'] in en:
                 tm.setdefault(key(m['speaker'], m['text']), {'en': en[m['id']], 'nds': m['id']})
-    TM.write_text(json.dumps(tm, ensure_ascii=False, indent=1), 'utf-8')
+    TM.write_text(json.dumps(tm, ensure_ascii=False, indent=1), 'utf-8', newline='\n')
     print(len(tm), 'NDS lines ->', TM)
 
 
@@ -51,7 +51,7 @@ def fill():
         n = sum(k not in en for k in new)
         en = {**new, **en}                                   # existing English wins
         f.parent.mkdir(parents=True, exist_ok=True)
-        f.write_text(json.dumps(dict(sorted(en.items())), ensure_ascii=False, indent=1), 'utf-8')
+        f.write_text(json.dumps(dict(sorted(en.items())), ensure_ascii=False, indent=1), 'utf-8', newline='\n')
         print(sid, n, 'added')
 
 
