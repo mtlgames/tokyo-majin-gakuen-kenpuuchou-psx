@@ -363,6 +363,8 @@ Speaker tags as the Japanese tag names them.
 | 如月骨董品店 | Kisaragi Antiques |  |
 | ラーメン屋 | ramen shop | 王華 = Ouka (the ramen shop) |
 | 鬼 | oni |  |
+| アン子 | Anko | Kyouko's nickname |
+| 歌舞伎町 | Kabukichou |  |
 | 主人公 | (the hero) | menus only; in dialogue use {pm}/{pn} as the Japanese does |
 
 ## Name variables

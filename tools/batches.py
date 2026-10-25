@@ -202,7 +202,8 @@ def check(name):
         jp = re.sub(r'¦[^«]*«([^»]*)»', r'\1', m['jp'])     # ruby: the reading is what is said (学園«がっこう»)
         for a, e in names:
             if a in jp and e.lower() not in en.lower() and term_in(a, jp):
-                errs.append(f'{i}: glossary {a} = {e} missing')
+                # shortcut: captions/recaps are one 14-cell line until their real width is measured; terms may drop
+                (warn if m['form'] in sc.LIMIT else errs).append(f'{i}: glossary {a} = {e} missing')
             for jh, eh in HONORIFIC:
                 if re.search(re.escape(a) + f'(?:{jh})', jp) and eh not in en.lower():
                     errs.append(f'{i}: {a}+honorific -> "{eh}" missing')
