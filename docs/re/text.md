@@ -51,3 +51,24 @@ The last entry of each scenario ARC is a plain SJIS, CRLF script in **the same d
 | `DATA/SYSTEM.ARC` 80-116 | 5.3k | plain SJIS line lists (battle quotes / incantations) |
 | `DATA/EVENT.ARC` (MSCD) | 5.2k | enemy technique names, battle goals (全ての敵を倒せ！) |
 | `DATA/MAP.ARC` | small | mostly false hits in images; check |
+
+## MSCD message sets (`tools/mscd.py`) - TALK verified by roundtrip; EVENT parse verified, edit safety a guess
+
+Block: `MSCD`, u32 2, u32 size (whole block), u32 0, then 4-aligned records `u16 op, u16 id, ...`:
+op 8 = `u16 n` + n bytes SJIS incl. NUL (padded to 4); op 7 = `u16 0, u16 0, u32 value` (12 B); in EVENT also
+op 0/10/11/12 (4 B), op 9 (12 B), op 5 = `u16 0, u32 target` (8 B), target = offset from the first record
+(all 96 jumps land on a record start, all backward). So EVENT text can grow if op-5 targets are relocated.
+
+- **TALK.ARC** (`tools/talk.py`, `script/ja/TALK.json`): 25 entries, each a u32 offset list (first = list size,
+  last = end) of MSCD blocks; 378 chats, every one the same shape: ids 0-2 opening (3 rows, `【name】` on row 1,
+  rows 2-3 indented by the tag width), 3-5 the choices (<= 7 cells), 9-11 / 23-25 / 37-39 the replies, op 7 =
+  affinity changes. Only ops 7 and 8, no inline codes; the engine reads by id (guess: length-safe; check in game).
+  Shown from the between-chapter schedule screen, option 【話】 (talk with a party member). A warped chapter has no
+  party (only the hero, who can't be scheduled), so reaching a chat needs the party set or a played chapter.
+- **EVENT.ARC**: 86 entries, one bare block each: technique table (entry 0: name + half-width-kana reading, ids
+  0x46/0x47), per-battle scripts with goals (全ての敵を倒せ！).
+
+## ITEM.ARC - guess (structure only)
+
+362 entries: ~190 bare SJIS descriptions (CR = row break, rows ~17 chars), ~170 TIMs, ~20 sub-archives (u32
+offset list, 0x800-aligned) of description + TIM pairs (equipment). 304 unique sub-archive texts.

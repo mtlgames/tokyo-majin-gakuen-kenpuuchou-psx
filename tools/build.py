@@ -65,6 +65,30 @@ def _all():
             ents = list(ents)
             ents[ti] = new
             out[path] = arc.build(ents, arc.SECTOR)       # every scenario ARC header is one sector
+    import combo
+    import event
+    import item
+    import talk
+    tables = [  # (module, script/en name, marker text, encoder)
+        (talk, 'TALK', lambda m: m['id'][5:] if m['kind'] == 'choice' else f'{m["id"]} marker',
+         lambda m, t: talk.rows_en(m, t, sp)),
+        # shortcut: the half-width-kana readings stay Japanese until a screen showing them is found
+        (event, 'EVENT', lambda m: None if m['field'].endswith('kana') else m['id'][-4:], event.encode_en),
+        (item, 'ITEM', lambda m: f'{m["id"]} marker', item.encode_en),
+        (combo, 'COMBO', lambda m: f'{m["id"][6:]} marker', combo.encode_en)]
+    for mod, name, marker, encode in tables:
+        f = ROOT / 'script/en' / f'{name}.json'
+        en = json.loads(f.read_text('utf-8')) if f.exists() else {}
+        (ents, _), new = mod.load(), {}
+        for m in mod.parse(ents):
+            text = en.get(m['id']) or (marker(m) if MARKER else None)
+            if text is not None:
+                try:
+                    new[m['id']] = encode(m, text)
+                except ValueError as e:
+                    errors.append(str(e))
+        if new:
+            out[mod.PATH] = mod.rebuild(ents, new)
     if errors:
         print(f'{len(errors)} messages left Japanese (overflow):', *errors[:20], sep='\n  ')
     exe = bytearray((ROOT / 'work/disc1/tree/SLPS_014.32').read_bytes())

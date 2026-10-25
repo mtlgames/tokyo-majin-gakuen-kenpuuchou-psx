@@ -1,0 +1,6860 @@
+[
+ {
+  "id": "EVENT-0000",
+  "field": "tech",
+  "text": "掌　打",
+  "count": 84
+ },
+ {
+  "id": "EVENT-0001",
+  "field": "tech-kana",
+  "text": "ｼｮｳ ﾀﾞ",
+  "count": 84
+ },
+ {
+  "id": "EVENT-0002",
+  "field": "tech",
+  "text": "龍星脚",
+  "count": 84
+ },
+ {
+  "id": "EVENT-0003",
+  "field": "tech-kana",
+  "text": "ﾘｭｳｾｲｷｬｸ",
+  "count": 84
+ },
+ {
+  "id": "EVENT-0004",
+  "field": "tech",
+  "text": "結跏跌坐",
+  "count": 84
+ },
+ {
+  "id": "EVENT-0005",
+  "field": "tech-kana",
+  "text": "ｹｯｶﾌｻﾞ",
+  "count": 84
+ },
+ {
+  "id": "EVENT-0006",
+  "field": "tech",
+  "text": "掌底・発剄",
+  "count": 87
+ },
+ {
+  "id": "EVENT-0007",
+  "field": "tech-kana",
+  "text": "ｼｮｳﾃｲ ﾊｯｹｲ",
+  "count": 87
+ },
+ {
+  "id": "EVENT-0008",
+  "field": "tech",
+  "text": "雪蓮掌",
+  "count": 84
+ },
+ {
+  "id": "EVENT-0009",
+  "field": "tech-kana",
+  "text": "ｾﾂﾚﾝｼｮｳ",
+  "count": 84
+ },
+ {
+  "id": "EVENT-0010",
+  "field": "tech",
+  "text": "円空破",
+  "count": 86
+ },
+ {
+  "id": "EVENT-0011",
+  "field": "tech-kana",
+  "text": "ｴﾝｸｳﾊ",
+  "count": 86
+ },
+ {
+  "id": "EVENT-0012",
+  "field": "tech",
+  "text": "各　務",
+  "count": 84
+ },
+ {
+  "id": "EVENT-0013",
+  "field": "tech-kana",
+  "text": "ｶ ｶﾞﾐ",
+  "count": 84
+ },
+ {
+  "id": "EVENT-0014",
+  "field": "tech",
+  "text": "巫　炎",
+  "count": 84
+ },
+ {
+  "id": "EVENT-0015",
+  "field": "tech-kana",
+  "text": "ﾌ ｴ ﾝ",
+  "count": 84
+ },
+ {
+  "id": "EVENT-0016",
+  "field": "tech",
+  "text": "螺旋掌",
+  "count": 85
+ },
+ {
+  "id": "EVENT-0017",
+  "field": "tech-kana",
+  "text": "ﾗｾﾝｼｮｳ",
+  "count": 85
+ },
+ {
+  "id": "EVENT-0018",
+  "field": "tech",
+  "text": "八　雲",
+  "count": 84
+ },
+ {
+  "id": "EVENT-0019",
+  "field": "tech-kana",
+  "text": "ﾔ ｸ ﾓ",
+  "count": 84
+ },
+ {
+  "id": "EVENT-0020",
+  "field": "tech",
+  "text": "秘拳・鳳凰",
+  "count": 84
+ },
+ {
+  "id": "EVENT-0021",
+  "field": "tech-kana",
+  "text": "ﾋｹﾝ   ﾎｳｵｳ",
+  "count": 84
+ },
+ {
+  "id": "EVENT-0022",
+  "field": "tech",
+  "text": "秘拳・黄龍",
+  "count": 84
+ },
+ {
+  "id": "EVENT-0023",
+  "field": "tech-kana",
+  "text": "ﾋｹﾝ   ｺｳﾘｭｳ",
+  "count": 84
+ },
+ {
+  "id": "EVENT-0024",
+  "field": "tech",
+  "text": "諸手上段",
+  "count": 2
+ },
+ {
+  "id": "EVENT-0025",
+  "field": "tech-kana",
+  "text": "ﾓﾛﾃ",
+  "count": 2
+ },
+ {
+  "id": "EVENT-0026",
+  "field": "tech",
+  "text": "受け流し",
+  "count": 4
+ },
+ {
+  "id": "EVENT-0027",
+  "field": "tech",
+  "text": "剣掌・発剄",
+  "count": 2
+ },
+ {
+  "id": "EVENT-0028",
+  "field": "tech-kana",
+  "text": "ｹﾝｼｮｳ ﾊｯｹｲ",
+  "count": 2
+ },
+ {
+  "id": "EVENT-0029",
+  "field": "tech",
+  "text": "八相斬り",
+  "count": 3
+ },
+ {
+  "id": "EVENT-0030",
+  "field": "tech-kana",
+  "text": "ﾊｯｿｳ",
+  "count": 3
+ },
+ {
+  "id": "EVENT-0031",
+  "field": "tech",
+  "text": "剣掌・旋",
+  "count": 3
+ },
+ {
+  "id": "EVENT-0032",
+  "field": "tech-kana",
+  "text": "ｹﾝｼｮｳ ﾂﾑｼﾞ",
+  "count": 3
+ },
+ {
+  "id": "EVENT-0033",
+  "field": "tech",
+  "text": "矢落とし",
+  "count": 5
+ },
+ {
+  "id": "EVENT-0034",
+  "field": "tech",
+  "text": "地摺り青眼",
+  "count": 2
+ },
+ {
+  "id": "EVENT-0035",
+  "field": "tech-kana",
+  "text": "ｼﾞｽﾞ  ｾｲｶﾞﾝ",
+  "count": 2
+ },
+ {
+  "id": "EVENT-0036",
+  "field": "tech",
+  "text": "剣掌・鬼剄",
+  "count": 4
+ },
+ {
+  "id": "EVENT-0037",
+  "field": "tech-kana",
+  "text": "ｹﾝｼｮｳ ｷｹｲ",
+  "count": 4
+ },
+ {
+  "id": "EVENT-0038",
+  "field": "tech",
+  "text": "朧残月",
+  "count": 2
+ },
+ {
+  "id": "EVENT-0039",
+  "field": "tech-kana",
+  "text": "ｵﾎﾞﾛｻﾞﾝｹﾞﾂ",
+  "count": 2
+ },
+ {
+  "id": "EVENT-0040",
+  "field": "tech",
+  "text": "剣掌奥義・円空旋",
+  "count": 2
+ },
+ {
+  "id": "EVENT-0041",
+  "field": "tech-kana",
+  "text": "ｹﾝｼｮｳ     ｴﾝｸｳｾﾝ",
+  "count": 2
+ },
+ {
+  "id": "EVENT-0042",
+  "field": "tech",
+  "text": "剣聖・陽炎細雪",
+  "count": 2
+ },
+ {
+  "id": "EVENT-0043",
+  "field": "tech-kana",
+  "text": "ｹﾝｾｲ  ｶｹﾞﾛｳｻｻﾒﾕｷ",
+  "count": 2
+ },
+ {
+  "id": "EVENT-0044",
+  "field": "tech",
+  "text": "剣聖・天地無双",
+  "count": 2
+ },
+ {
+  "id": "EVENT-0045",
+  "field": "tech-kana",
+  "text": "ｹﾝｾｲ      ﾑｿｳ",
+  "count": 2
+ },
+ {
+  "id": "EVENT-0046",
+  "field": "tech",
+  "text": "癒しの光",
+  "count": 2
+ },
+ {
+  "id": "EVENT-0047",
+  "field": "tech-kana",
+  "text": "ｲﾔ",
+  "count": 3
+ },
+ {
+  "id": "EVENT-0048",
+  "field": "tech",
+  "text": "やすらぎの光",
+  "count": 2
+ },
+ {
+  "id": "EVENT-0049",
+  "field": "tech",
+  "text": "力天使の緑",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0050",
+  "field": "tech-kana",
+  "text": "_ｳﾞｧｰﾁｬｰ",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0051",
+  "field": "tech",
+  "text": "癒しの風",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0052",
+  "field": "tech",
+  "text": "主天使の黒",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0053",
+  "field": "tech-kana",
+  "text": "_ﾄﾞﾐﾆｵﾝ",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0054",
+  "field": "tech",
+  "text": "奇跡の光",
+  "count": 2
+ },
+ {
+  "id": "EVENT-0055",
+  "field": "tech-kana",
+  "text": "ｷｾｷ",
+  "count": 3
+ },
+ {
+  "id": "EVENT-0056",
+  "field": "tech",
+  "text": "座天使の白",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0057",
+  "field": "tech-kana",
+  "text": "_ｿ ﾛ ﾈ",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0058",
+  "field": "tech",
+  "text": "智天使の青",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0059",
+  "field": "tech-kana",
+  "text": "_ｹ ﾙ ﾌﾞ",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0060",
+  "field": "tech",
+  "text": "奇跡の風",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0061",
+  "field": "tech",
+  "text": "ジハード",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0062",
+  "field": "tech",
+  "text": "天使の光",
+  "count": 2
+ },
+ {
+  "id": "EVENT-0063",
+  "field": "tech",
+  "text": "熾天使の紅",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0064",
+  "field": "tech-kana",
+  "text": "_ｾ ﾗ ﾌ",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0065",
+  "field": "tech",
+  "text": "ミドルキック",
+  "count": 2
+ },
+ {
+  "id": "EVENT-0066",
+  "field": "tech",
+  "text": "ハードブロー",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0067",
+  "field": "tech",
+  "text": "スピンキック",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0068",
+  "field": "tech",
+  "text": "稲妻レッグラリアート",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0069",
+  "field": "tech",
+  "text": "虎　爪",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0070",
+  "field": "tech-kana",
+  "text": "ｺ ｿ ｳ",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0071",
+  "field": "tech",
+  "text": "破岩掌",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0072",
+  "field": "tech-kana",
+  "text": "ﾊｶﾞﾝｼｮｳ",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0073",
+  "field": "tech",
+  "text": "虎　蹴",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0074",
+  "field": "tech-kana",
+  "text": "ｺｼｭｳ",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0075",
+  "field": "tech",
+  "text": "虎　咆",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0076",
+  "field": "tech-kana",
+  "text": "ｺﾎｳ",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0077",
+  "field": "tech",
+  "text": "猛虎連爪",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0078",
+  "field": "tech-kana",
+  "text": "ﾓｳｺﾚﾝｿｳ",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0079",
+  "field": "tech",
+  "text": "四神覚醒・白虎変",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0080",
+  "field": "tech-kana",
+  "text": "ｼｼﾞﾝｶｸｾｲ ﾋﾞｬｯｺﾍﾝ",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0081",
+  "field": "tech",
+  "text": "立ち引き",
+  "count": 2
+ },
+ {
+  "id": "EVENT-0082",
+  "field": "tech-kana",
+  "text": "    ﾋﾞ",
+  "count": 2
+ },
+ {
+  "id": "EVENT-0083",
+  "field": "tech",
+  "text": "嚆　矢",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0084",
+  "field": "tech-kana",
+  "text": "ｺ ｳ ｼ",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0085",
+  "field": "tech",
+  "text": "生気体の呼吸",
+  "count": 2
+ },
+ {
+  "id": "EVENT-0086",
+  "field": "tech-kana",
+  "text": "ｾｲｷﾀｲ",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0087",
+  "field": "tech",
+  "text": "弓返り",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0088",
+  "field": "tech-kana",
+  "text": "ﾕ ｶﾞｴ",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0089",
+  "field": "tech",
+  "text": "通し矢",
+  "count": 2
+ },
+ {
+  "id": "EVENT-0090",
+  "field": "tech",
+  "text": "相射ち",
+  "count": 2
+ },
+ {
+  "id": "EVENT-0091",
+  "field": "tech-kana",
+  "text": "ｱｲｳ",
+  "count": 2
+ },
+ {
+  "id": "EVENT-0092",
+  "field": "tech",
+  "text": "火　龍",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0093",
+  "field": "tech-kana",
+  "text": "ｶ  ﾘｭｳ",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0094",
+  "field": "tech",
+  "text": "二本射ち",
+  "count": 2
+ },
+ {
+  "id": "EVENT-0095",
+  "field": "tech-kana",
+  "text": "    ｳ",
+  "count": 2
+ },
+ {
+  "id": "EVENT-0096",
+  "field": "tech",
+  "text": "三がけ弓返り",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0097",
+  "field": "tech-kana",
+  "text": "ﾐﾂ    ﾕ ｶﾞｴ",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0098",
+  "field": "tech",
+  "text": "疾風射ち",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0099",
+  "field": "tech-kana",
+  "text": "ﾊﾔﾃ ｳ",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0100",
+  "field": "tech",
+  "text": "奥義・九龍烈火",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0101",
+  "field": "tech-kana",
+  "text": "      ｸﾘｭｳﾚｯｶ",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0102",
+  "field": "tech",
+  "text": "奥義・鬼哭飛燕",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0103",
+  "field": "tech-kana",
+  "text": "      ｷｺｸﾋｴﾝ",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0104",
+  "field": "tech",
+  "text": "水月突き",
+  "count": 2
+ },
+ {
+  "id": "EVENT-0105",
+  "field": "tech-kana",
+  "text": "ｽｲｹﾞﾂ",
+  "count": 2
+ },
+ {
+  "id": "EVENT-0106",
+  "field": "tech",
+  "text": "ライトニングボルト",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0107",
+  "field": "tech",
+  "text": "ライトバスター",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0108",
+  "field": "tech",
+  "text": "雷神突き",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0109",
+  "field": "tech-kana",
+  "text": "ﾗｲｼﾞﾝ",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0110",
+  "field": "tech",
+  "text": "旋風輪",
+  "count": 2
+ },
+ {
+  "id": "EVENT-0111",
+  "field": "tech-kana",
+  "text": "ｾﾝﾌﾟｳﾘﾝ",
+  "count": 2
+ },
+ {
+  "id": "EVENT-0112",
+  "field": "tech",
+  "text": "落雷閃",
+  "count": 2
+ },
+ {
+  "id": "EVENT-0113",
+  "field": "tech-kana",
+  "text": "    ｾﾝ",
+  "count": 2
+ },
+ {
+  "id": "EVENT-0114",
+  "field": "tech",
+  "text": "雷光ブラスター",
+  "count": 2
+ },
+ {
+  "id": "EVENT-0115",
+  "field": "tech",
+  "text": "ライトニングストーム",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0116",
+  "field": "tech",
+  "text": "轟雷旋風輪",
+  "count": 2
+ },
+ {
+  "id": "EVENT-0117",
+  "field": "tech-kana",
+  "text": "ｺﾞｳﾗｲｾﾝﾌﾟｳﾘﾝ",
+  "count": 2
+ },
+ {
+  "id": "EVENT-0118",
+  "field": "tech",
+  "text": "雷獣咆哮",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0119",
+  "field": "tech-kana",
+  "text": "ﾗｲｼﾞｭｳﾎｳｺｳ",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0120",
+  "field": "tech",
+  "text": "雷神降臨乱舞",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0121",
+  "field": "tech-kana",
+  "text": "    ｺｳﾘﾝﾗﾝﾌﾞ",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0122",
+  "field": "tech",
+  "text": "クロロフォルム",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0123",
+  "field": "tech",
+  "text": "励まし",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0124",
+  "field": "tech-kana",
+  "text": "ﾊｹﾞ",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0125",
+  "field": "tech",
+  "text": "ナースの微笑み",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0126",
+  "field": "tech",
+  "text": "ナースプレイ",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0127",
+  "field": "tech",
+  "text": "愛の点滴",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0128",
+  "field": "tech-kana",
+  "text": "    ﾃﾝﾃｷ",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0129",
+  "field": "tech",
+  "text": "ニトロ",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0130",
+  "field": "tech",
+  "text": "舞子のおまじない",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0131",
+  "field": "tech",
+  "text": "女神の光",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0132",
+  "field": "tech",
+  "text": "ハングウィップ",
+  "count": 2
+ },
+ {
+  "id": "EVENT-0133",
+  "field": "tech",
+  "text": "ローズウィップ",
+  "count": 2
+ },
+ {
+  "id": "EVENT-0134",
+  "field": "tech",
+  "text": "魅惑のウインク",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0135",
+  "field": "tech-kana",
+  "text": "ﾐﾜｸ",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0136",
+  "field": "tech",
+  "text": "ブラッシュウィップ",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0137",
+  "field": "tech",
+  "text": "激励の投げキッス",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0138",
+  "field": "tech-kana",
+  "text": "ｹﾞｷﾚｲ",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0139",
+  "field": "tech",
+  "text": "ガードウィップ",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0140",
+  "field": "tech",
+  "text": "誘惑の手招き",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0141",
+  "field": "tech-kana",
+  "text": "ﾕｳﾜｸ",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0142",
+  "field": "tech",
+  "text": "メデューサウィップ",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0143",
+  "field": "tech",
+  "text": "ヒドラウィップ",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0144",
+  "field": "tech",
+  "text": "トルネードウィップ",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0145",
+  "field": "tech",
+  "text": "悩殺ダイナマイト",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0146",
+  "field": "tech-kana",
+  "text": "ﾉｳｻﾂ",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0147",
+  "field": "tech",
+  "text": "クィーンズウィップ",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0148",
+  "field": "tech",
+  "text": "魔女結び",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0149",
+  "field": "tech-kana",
+  "text": "    ﾑｽ",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0150",
+  "field": "tech",
+  "text": "魔呪の石",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0151",
+  "field": "tech-kana",
+  "text": "ﾏｼﾞｭ",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0152",
+  "field": "tech",
+  "text": "メビウスの輪",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0153",
+  "field": "tech",
+  "text": "アーリマンの闇の粉",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0154",
+  "field": "tech",
+  "text": "オルムズドの光の粉",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0155",
+  "field": "tech",
+  "text": "邪　香",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0156",
+  "field": "tech-kana",
+  "text": "ｼﾞｬ ｺｳ",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0157",
+  "field": "tech",
+  "text": "パックの壷",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0158",
+  "field": "tech-kana",
+  "text": "        ﾂﾎﾞ",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0159",
+  "field": "tech",
+  "text": "星の杯",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0160",
+  "field": "tech-kana",
+  "text": "    ｻｶｽﾞｷ",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0161",
+  "field": "tech",
+  "text": "魔呪の釘",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0162",
+  "field": "tech-kana",
+  "text": "ﾏｼﾞｭ  ｸｷﾞ",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0163",
+  "field": "tech",
+  "text": "後ろ向きの祝福",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0164",
+  "field": "tech-kana",
+  "text": "          ｼｭｸﾌｸ",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0165",
+  "field": "tech",
+  "text": "愚者たちの影",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0166",
+  "field": "tech-kana",
+  "text": "ｸﾞｼｬ      ｶｹﾞ",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0167",
+  "field": "tech",
+  "text": "ソロモンの大魔法書",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0168",
+  "field": "tech",
+  "text": "正拳突き",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0169",
+  "field": "tech-kana",
+  "text": "ｾｲｹﾝ",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0170",
+  "field": "tech",
+  "text": "上段足刀",
+  "count": 2
+ },
+ {
+  "id": "EVENT-0171",
+  "field": "tech-kana",
+  "text": "    ｿｸﾄｳ",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0172",
+  "field": "tech",
+  "text": "楓流し",
+  "count": 3
+ },
+ {
+  "id": "EVENT-0173",
+  "field": "tech-kana",
+  "text": "ｶｴﾃﾞ",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0174",
+  "field": "tech",
+  "text": "鷹翼打ち",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0175",
+  "field": "tech-kana",
+  "text": "ﾖｳﾖｸ",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0176",
+  "field": "tech",
+  "text": "不動練気法",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0177",
+  "field": "tech-kana",
+  "text": "    ﾚﾝｷﾎｳ",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0178",
+  "field": "tech",
+  "text": "寸指破",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0179",
+  "field": "tech-kana",
+  "text": "ｽﾝｼﾊ",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0180",
+  "field": "tech",
+  "text": "弧月蹴",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0181",
+  "field": "tech-kana",
+  "text": "ｺｹﾞﾂｼｭｳ",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0182",
+  "field": "tech",
+  "text": "華厳踵",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0183",
+  "field": "tech-kana",
+  "text": "ｹｺﾞﾝｼｮｳ",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0184",
+  "field": "tech",
+  "text": "猛虎十字撃",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0185",
+  "field": "tech-kana",
+  "text": "ﾓｳｺ",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0186",
+  "field": "tech",
+  "text": "修羅・無双乱撃",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0187",
+  "field": "tech-kana",
+  "text": "ｼｭﾗ   ﾑｿｳﾗﾝｹﾞｷ",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0188",
+  "field": "tech",
+  "text": "如影斬",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0189",
+  "field": "tech-kana",
+  "text": "ｼﾞｮｴｲｻﾞﾝ",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0190",
+  "field": "tech",
+  "text": "地天斬",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0191",
+  "field": "tech-kana",
+  "text": "ﾁﾃﾝｻﾞﾝ",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0192",
+  "field": "tech",
+  "text": "飛水八相",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0193",
+  "field": "tech-kana",
+  "text": "ﾋｽｲﾊｯｿｳ",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0194",
+  "field": "tech",
+  "text": "白刃返し",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0195",
+  "field": "tech-kana",
+  "text": "ﾊｸｼﾞﾝ",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0196",
+  "field": "tech",
+  "text": "闘拳返し",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0197",
+  "field": "tech-kana",
+  "text": "ﾄｳｹﾝ",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0198",
+  "field": "tech",
+  "text": "水裂斬",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0199",
+  "field": "tech-kana",
+  "text": "    ｻﾞﾝ",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0200",
+  "field": "tech",
+  "text": "飛水十字",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0201",
+  "field": "tech-kana",
+  "text": "ﾋｽｲ",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0202",
+  "field": "tech",
+  "text": "幻水の術",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0203",
+  "field": "tech-kana",
+  "text": "ｹﾞﾝｽｲ",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0204",
+  "field": "tech",
+  "text": "飛水影縫",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0205",
+  "field": "tech-kana",
+  "text": "ﾋｽｲｶｹﾞﾇｲ",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0206",
+  "field": "tech",
+  "text": "水流尖の術",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0207",
+  "field": "tech-kana",
+  "text": "ｽｲﾘｭｳｾﾝ",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0208",
+  "field": "tech",
+  "text": "飛水流奥義・瀧遡刃",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0209",
+  "field": "tech-kana",
+  "text": "ﾋｽｲﾘｭｳ      ﾘｭｳｿｼﾞﾝ",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0210",
+  "field": "tech",
+  "text": "四神覚醒・玄武変",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0211",
+  "field": "tech-kana",
+  "text": "ｼｼﾞﾝｶｸｾｲ ｹﾞﾝﾌﾞﾍﾝ",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0212",
+  "field": "tech",
+  "text": "Ｂｕｌｌ’ｓ　Ｅｙｅ",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0213",
+  "field": "tech-kana",
+  "text": "_ﾌﾞﾙｽﾞｱｲ",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0214",
+  "field": "tech",
+  "text": "Ｑｕｉｃｋ　Ｄｒａｗ",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0215",
+  "field": "tech-kana",
+  "text": "_ｸｲｯｸﾄﾞﾛｳ",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0216",
+  "field": "tech",
+  "text": "ＯｎｅＨａｌｌＳｈｏｔ",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0217",
+  "field": "tech-kana",
+  "text": "_ﾜﾝﾎｰﾙｼｮｯﾄ",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0218",
+  "field": "tech",
+  "text": "Ｆｒｅｅｚｅ　Ｓｈｏｔ",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0219",
+  "field": "tech-kana",
+  "text": "_ﾌﾘｰｽﾞｼｮｯﾄ",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0220",
+  "field": "tech",
+  "text": "Ｊａｃｋ　Ｐｏｔ",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0221",
+  "field": "tech-kana",
+  "text": "_ｼﾞｬｯｸﾎﾟｯﾄ",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0222",
+  "field": "tech",
+  "text": "Ｂａｃｋ　Ｓｈｏｔ",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0223",
+  "field": "tech-kana",
+  "text": "_ﾊﾞｯｸｼｮｯﾄ",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0224",
+  "field": "tech",
+  "text": "Ｈａｒｄ　Ｒａｉｎ",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0225",
+  "field": "tech-kana",
+  "text": "_ﾊｰﾄﾞﾚｲﾝ",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0226",
+  "field": "tech",
+  "text": "ＧｏＴｏ　Ｈｅａｖｅｎ",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0227",
+  "field": "tech-kana",
+  "text": "_ｺﾞｰﾄｳﾍﾌﾞﾝ",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0228",
+  "field": "tech",
+  "text": "Ｂｒｅａｋ　Ｎｏｗ",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0229",
+  "field": "tech-kana",
+  "text": "_ﾌﾞﾚｲｸﾅｳ",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0230",
+  "field": "tech",
+  "text": "Ｆｌａｓｈ　Ｓｈｏｔ",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0231",
+  "field": "tech-kana",
+  "text": "_ﾌﾗｯｼｭｼｮｯﾄ",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0232",
+  "field": "tech",
+  "text": "ＲＩＰ　Ｓｈｏｔ",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0233",
+  "field": "tech-kana",
+  "text": "_ﾘｯﾌﾟｼｮｯﾄ",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0234",
+  "field": "tech",
+  "text": "四神覚醒・青龍変",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0235",
+  "field": "tech-kana",
+  "text": "ｼｼﾞﾝｶｸｾｲ ｾｲﾘｭｳﾍﾝ",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0236",
+  "field": "tech",
+  "text": "下段薙ぎ",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0237",
+  "field": "tech-kana",
+  "text": "    ﾅ",
+  "count": 2
+ },
+ {
+  "id": "EVENT-0238",
+  "field": "tech",
+  "text": "八相薙ぎ",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0239",
+  "field": "tech-kana",
+  "text": "ﾊｯｿｳﾅ",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0240",
+  "field": "tech",
+  "text": "巻き落とし",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0241",
+  "field": "tech-kana",
+  "text": "ﾏ   ｵ",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0242",
+  "field": "tech",
+  "text": "二段薙ぎ",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0243",
+  "field": "tech-kana",
+  "text": "ﾆﾀﾞﾝﾅ",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0244",
+  "field": "tech",
+  "text": "流水の構え",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0245",
+  "field": "tech-kana",
+  "text": "ﾘｭｳｽｲ ｶﾏ",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0246",
+  "field": "tech",
+  "text": "三段薙ぎ",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0247",
+  "field": "tech",
+  "text": "草薙奥義・護宝封陣",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0248",
+  "field": "tech-kana",
+  "text": "ｸｻﾅｷﾞ     ｺﾞﾎｳﾌｳｼﾞﾝ",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0249",
+  "field": "tech",
+  "text": "草薙奥義・臥龍閃",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0250",
+  "field": "tech-kana",
+  "text": "ｸｻﾅｷﾞ     ｶﾞﾘｭｳｾﾝ",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0251",
+  "field": "tech",
+  "text": "鳴弦・蟇目",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0252",
+  "field": "tech-kana",
+  "text": "ﾒｲｹﾞﾝ ﾋｷﾒ",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0253",
+  "field": "tech-kana",
+  "text": "ｾｲｷﾀｲ   ｺｷｭｳ",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0254",
+  "field": "tech",
+  "text": "鳴弦・玄象",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0255",
+  "field": "tech-kana",
+  "text": "ﾒｲｹﾞﾝ ｹﾞﾝｼｮｳ",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0256",
+  "field": "tech",
+  "text": "鳴弦・滝口",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0257",
+  "field": "tech-kana",
+  "text": "ﾒｲｹﾞﾝ ﾀｷｸﾞﾁ",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0258",
+  "field": "tech",
+  "text": "鳴弦・巫覡",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0259",
+  "field": "tech-kana",
+  "text": "ﾒｲｹﾞﾝ ﾌｹﾞｷ",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0260",
+  "field": "tech",
+  "text": "五月雨射ち",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0261",
+  "field": "tech-kana",
+  "text": "ｻﾐﾀﾞﾚ",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0262",
+  "field": "tech",
+  "text": "鳴弦・草薙",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0263",
+  "field": "tech-kana",
+  "text": "ﾒｲｹﾞﾝ ｸｻﾅｷﾞ",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0264",
+  "field": "tech",
+  "text": "草薙奥義・吼龍引き",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0265",
+  "field": "tech-kana",
+  "text": "ｸｻﾅｷﾞ     ｺｳﾘｭｳﾋﾞ",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0266",
+  "field": "tech",
+  "text": "アーカーシャ",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0267",
+  "field": "tech",
+  "text": "アグニ・サラマンデル",
+  "count": 2
+ },
+ {
+  "id": "EVENT-0268",
+  "field": "tech",
+  "text": "アミアントゥス",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0269",
+  "field": "tech",
+  "text": "アエトネアンアグラ",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0270",
+  "field": "tech",
+  "text": "サバオ・フェニックス",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0271",
+  "field": "tech",
+  "text": "ディ・イェツィラー",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0272",
+  "field": "tech",
+  "text": "デュミナス・レイ",
+  "count": 2
+ },
+ {
+  "id": "EVENT-0273",
+  "field": "tech",
+  "text": "アニマムンディ",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0274",
+  "field": "tech",
+  "text": "ダンシングキャット",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0275",
+  "field": "tech",
+  "text": "マッドスラッシュ",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0276",
+  "field": "tech",
+  "text": "シュオルアナス",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0277",
+  "field": "tech",
+  "text": "四神覚醒・朱雀変",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0278",
+  "field": "tech-kana",
+  "text": "ｼｼﾞﾝｶｸｾｲ ｽｻﾞｸﾍﾝ",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0279",
+  "field": "tech",
+  "text": "コスモフラッシュ",
+  "count": 3
+ },
+ {
+  "id": "EVENT-0280",
+  "field": "tech",
+  "text": "絶対正義無敵斬り",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0281",
+  "field": "tech-kana",
+  "text": "            ｷﾞ",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0282",
+  "field": "tech",
+  "text": "コスモヒーリング",
+  "count": 3
+ },
+ {
+  "id": "EVENT-0283",
+  "field": "tech",
+  "text": "発進！コスモロボ！！",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0284",
+  "field": "tech",
+  "text": "銀河流星斬",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0285",
+  "field": "tech-kana",
+  "text": "        ｻﾞﾝ",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0286",
+  "field": "tech",
+  "text": "大リーグストライク",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0287",
+  "field": "tech",
+  "text": "超広角プラズマスイング",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0288",
+  "field": "tech-kana",
+  "text": "  ｺｳｶｸ",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0289",
+  "field": "tech",
+  "text": "大彗星一文字斬り",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0290",
+  "field": "tech-kana",
+  "text": "  ｽｲｾｲ  ﾓﾝｼﾞ",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0291",
+  "field": "tech",
+  "text": "神速魔球・Ｘ",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0292",
+  "field": "tech-kana",
+  "text": "ｼﾝｿｸ",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0293",
+  "field": "tech",
+  "text": "超次元竜巻打法",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0294",
+  "field": "tech",
+  "text": "オーロラ稲妻返し",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0295",
+  "field": "tech",
+  "text": "超究極大銀河Ｖの字斬り",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0296",
+  "field": "tech-kana",
+  "text": "                  ｷﾞ",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0297",
+  "field": "tech",
+  "text": "キリモミキック",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0298",
+  "field": "tech",
+  "text": "黒き弾丸稲妻・Ｚ",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0299",
+  "field": "tech",
+  "text": "亜空間フェイント",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0300",
+  "field": "tech",
+  "text": "光分子スライディング",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0301",
+  "field": "tech",
+  "text": "黒崎商店スマッシュ",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0302",
+  "field": "tech",
+  "text": "超高速ブラックキック",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0303",
+  "field": "tech",
+  "text": "必殺七次元シュート",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0304",
+  "field": "tech",
+  "text": "練馬ブラスター",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0305",
+  "field": "tech",
+  "text": "Ｄ・Ｃ・ボンバー",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0306",
+  "field": "tech-kana",
+  "text": "_ﾀﾞｲﾅﾐｯｸ ｷｬﾉﾝ ﾎﾞﾝﾊﾞｰ",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0307",
+  "field": "tech",
+  "text": "大回転Ｆ・Ｋ・Ｋ",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0308",
+  "field": "tech-kana",
+  "text": "_      ﾌｧｲﾅﾙ ｷﾘﾓﾐ ｷｯｸ",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0309",
+  "field": "tech",
+  "text": "ミルキーウェーブ",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0310",
+  "field": "tech",
+  "text": "エメラルド後転飛び",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0311",
+  "field": "tech",
+  "text": "アウエルバッハ宙返り",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0312",
+  "field": "tech",
+  "text": "ムーンサルト・プリズム",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0313",
+  "field": "tech",
+  "text": "クリスタル１／２ひねり",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0314",
+  "field": "tech",
+  "text": "ダイアモンドスパイラル",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0315",
+  "field": "tech",
+  "text": "ディメンションアタック",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0316",
+  "field": "tech",
+  "text": "ムーンライト・ダンス",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0317",
+  "field": "tech",
+  "text": "スターダスト・ツカハラ",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0318",
+  "field": "tech",
+  "text": "Ｆ・グラディエーション",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0319",
+  "field": "tech-kana",
+  "text": "_ﾌｧｲﾅﾙ",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0320",
+  "field": "tech",
+  "text": "流し斬り",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0321",
+  "field": "tech-kana",
+  "text": "    ｷﾞ",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0322",
+  "field": "tech",
+  "text": "洗　礼",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0323",
+  "field": "tech",
+  "text": "打ち下ろし",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0324",
+  "field": "tech",
+  "text": "螺旋斬り",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0325",
+  "field": "tech-kana",
+  "text": "ﾗｾﾝｷﾞ",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0326",
+  "field": "tech",
+  "text": "リッターシュラーク",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0327",
+  "field": "tech",
+  "text": "旋・三連",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0328",
+  "field": "tech-kana",
+  "text": "ﾂﾑｼﾞ",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0329",
+  "field": "tech",
+  "text": "龍破斬",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0330",
+  "field": "tech-kana",
+  "text": "ﾘｭｳﾊｻﾞﾝ",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0331",
+  "field": "tech",
+  "text": "覇王斬",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0332",
+  "field": "tech-kana",
+  "text": "ﾊｵｳｻﾞﾝ",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0333",
+  "field": "tech",
+  "text": "歌１",
+  "count": 2
+ },
+ {
+  "id": "EVENT-0334",
+  "field": "tech",
+  "text": "歌２",
+  "count": 2
+ },
+ {
+  "id": "EVENT-0335",
+  "field": "tech",
+  "text": "歌３",
+  "count": 2
+ },
+ {
+  "id": "EVENT-0336",
+  "field": "tech",
+  "text": "歌４",
+  "count": 2
+ },
+ {
+  "id": "EVENT-0337",
+  "field": "tech",
+  "text": "歌５",
+  "count": 2
+ },
+ {
+  "id": "EVENT-0338",
+  "field": "tech",
+  "text": "歌６",
+  "count": 2
+ },
+ {
+  "id": "EVENT-0339",
+  "field": "tech",
+  "text": "歌７",
+  "count": 2
+ },
+ {
+  "id": "EVENT-0340",
+  "field": "tech",
+  "text": "歌８",
+  "count": 2
+ },
+ {
+  "id": "EVENT-0341",
+  "field": "tech",
+  "text": "歌９",
+  "count": 2
+ },
+ {
+  "id": "EVENT-0342",
+  "field": "tech",
+  "text": "歌１０",
+  "count": 2
+ },
+ {
+  "id": "EVENT-0343",
+  "field": "tech",
+  "text": "歌１１",
+  "count": 2
+ },
+ {
+  "id": "EVENT-0344",
+  "field": "tech",
+  "text": "歌１２",
+  "count": 2
+ },
+ {
+  "id": "EVENT-0345",
+  "field": "tech",
+  "text": "活剄",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0346",
+  "field": "tech-kana",
+  "text": "ｶｯｹｲ",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0347",
+  "field": "tech",
+  "text": "提膝弧斬",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0348",
+  "field": "tech-kana",
+  "text": "ﾃｲｼﾂｺｻﾞﾝ",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0349",
+  "field": "tech",
+  "text": "龍尾下閃",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0350",
+  "field": "tech-kana",
+  "text": "ﾘｭｳﾋﾞｶｾﾝ",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0351",
+  "field": "tech",
+  "text": "飛撃反身",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0352",
+  "field": "tech-kana",
+  "text": "ﾋｹﾞｷﾊﾝｼﾝ",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0353",
+  "field": "tech",
+  "text": "脇陰当身",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0354",
+  "field": "tech-kana",
+  "text": "ｷｮｳｲﾝﾄｳｼﾝ",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0355",
+  "field": "tech",
+  "text": "光撃掌",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0356",
+  "field": "tech-kana",
+  "text": "ｺｳｹﾞｷｼｮｳ",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0357",
+  "field": "tech",
+  "text": "風旋撩刀",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0358",
+  "field": "tech-kana",
+  "text": "ﾌｳｾﾝﾘｮｳﾄｳ",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0359",
+  "field": "tech",
+  "text": "落虎牙劈",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0360",
+  "field": "tech-kana",
+  "text": "ﾗｸｺｶﾞﾍｷ",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0361",
+  "field": "tech",
+  "text": "天吼前刺",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0362",
+  "field": "tech-kana",
+  "text": "ﾃﾝｺｳｾﾞﾝｼ",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0363",
+  "field": "tech",
+  "text": "黄龍螺旋昇",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0364",
+  "field": "tech-kana",
+  "text": "ｺｳﾘｭｳﾗｾﾝｼｮｳ",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0365",
+  "field": "tech",
+  "text": "風　牙",
+  "count": 2
+ },
+ {
+  "id": "EVENT-0366",
+  "field": "tech-kana",
+  "text": "ﾌ ｳ ｶﾞ",
+  "count": 2
+ },
+ {
+  "id": "EVENT-0367",
+  "field": "tech",
+  "text": "鬼倒し",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0368",
+  "field": "tech",
+  "text": "昇龍脚",
+  "count": 2
+ },
+ {
+  "id": "EVENT-0369",
+  "field": "tech-kana",
+  "text": "ｼｮｳﾘｭｳｷｬｸ",
+  "count": 2
+ },
+ {
+  "id": "EVENT-0370",
+  "field": "tech",
+  "text": "水月蹴",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0371",
+  "field": "tech-kana",
+  "text": "ｽｲｹﾞﾂｼｭｳ",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0372",
+  "field": "tech",
+  "text": "空　牙",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0373",
+  "field": "tech-kana",
+  "text": "ｸ ｳ ｶﾞ",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0374",
+  "field": "tech",
+  "text": "龍閃脚",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0375",
+  "field": "tech-kana",
+  "text": "  ｾﾝｷｬｸ",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0376",
+  "field": "tech",
+  "text": "龍落踵",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0377",
+  "field": "tech-kana",
+  "text": "  ﾗｸｼｮｳ",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0378",
+  "field": "tech",
+  "text": "双龍脚",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0379",
+  "field": "tech-kana",
+  "text": "    ｷｬｸ",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0380",
+  "field": "tech",
+  "text": "天鳳双破",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0381",
+  "field": "tech-kana",
+  "text": "ﾃﾝﾎｳｿｳﾊ",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0382",
+  "field": "tech",
+  "text": "龍神翔",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0383",
+  "field": "tech-kana",
+  "text": "    ｼｮｳ",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0384",
+  "field": "tech",
+  "text": "裏・龍神翔",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0385",
+  "field": "tech-kana",
+  "text": "        ﾝｼｮｳ",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0386",
+  "field": "tech",
+  "text": "龍牙咆哮蹴",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0387",
+  "field": "tech-kana",
+  "text": "    ﾎｳｺｳｼｭｳ",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0388",
+  "field": "tech",
+  "text": "牡　丹",
+  "count": 2
+ },
+ {
+  "id": "EVENT-0389",
+  "field": "tech-kana",
+  "text": "ﾎﾞﾀ ﾝ",
+  "count": 2
+ },
+ {
+  "id": "EVENT-0390",
+  "field": "tech",
+  "text": "紅　葉",
+  "count": 2
+ },
+ {
+  "id": "EVENT-0391",
+  "field": "tech-kana",
+  "text": "ﾓ ﾐ ｼﾞ",
+  "count": 2
+ },
+ {
+  "id": "EVENT-0392",
+  "field": "tech",
+  "text": "月見酒",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0393",
+  "field": "tech",
+  "text": "花見酒",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0394",
+  "field": "tech",
+  "text": "十一・空刹",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0395",
+  "field": "tech-kana",
+  "text": "ﾄｲﾁ   ｸｳｾﾂ",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0396",
+  "field": "tech",
+  "text": "喰付・邪妖",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0397",
+  "field": "tech-kana",
+  "text": "ｸｯﾂｷ  ｼﾞｬﾖｳ",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0398",
+  "field": "tech",
+  "text": "赤短・舞炎",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0399",
+  "field": "tech-kana",
+  "text": "  ﾀﾝ  ﾌｴﾝ",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0400",
+  "field": "tech",
+  "text": "青短・吹雪",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0401",
+  "field": "tech-kana",
+  "text": "  ﾀﾝ  ﾌﾌﾞｷ",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0402",
+  "field": "tech",
+  "text": "猪鹿蝶・紫雷",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0403",
+  "field": "tech-kana",
+  "text": "ｲﾉｼｶﾁｮｳ ｼﾗｲ",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0404",
+  "field": "tech",
+  "text": "絶場・素十九",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0405",
+  "field": "tech-kana",
+  "text": "ｾﾞﾂﾊﾞ ｽ",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0406",
+  "field": "tech",
+  "text": "四光夢幻殺",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0407",
+  "field": "tech-kana",
+  "text": "    ﾑｹﾞﾝ",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0408",
+  "field": "tech",
+  "text": "五光狂幻殺",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0409",
+  "field": "tech-kana",
+  "text": "    ｷｮｳｹﾞﾝ",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0410",
+  "field": "tech",
+  "text": "掌　決",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0411",
+  "field": "tech-kana",
+  "text": "ｼｮｳ ｹﾂ",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0412",
+  "field": "tech",
+  "text": "呪詛返し",
+  "count": 3
+ },
+ {
+  "id": "EVENT-0413",
+  "field": "tech-kana",
+  "text": "ｼﾞｭｿ",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0414",
+  "field": "tech",
+  "text": "物忌鬼招守",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0415",
+  "field": "tech-kana",
+  "text": "ﾓﾉｲｷｼｮｳｼｭ",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0416",
+  "field": "tech",
+  "text": "牛王宝印霊薬",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0417",
+  "field": "tech-kana",
+  "text": "ｺﾞｵｳﾎｳｲﾝﾘｮｳﾔｸ",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0418",
+  "field": "tech",
+  "text": "式役・水龍",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0419",
+  "field": "tech-kana",
+  "text": "ｼｷｴｷ  ｽｲﾘｭｳ",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0420",
+  "field": "tech",
+  "text": "式役・地龍",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0421",
+  "field": "tech-kana",
+  "text": "ｼｷｴｷ  ﾁﾘｭｳ",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0422",
+  "field": "tech",
+  "text": "式招来・法城",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0423",
+  "field": "tech-kana",
+  "text": "ｼｷｼｮｳﾗｲ ﾎｳｼﾞｮｳ",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0424",
+  "field": "tech",
+  "text": "早九字",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0425",
+  "field": "tech-kana",
+  "text": "ｿｳｸｼﾞ",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0426",
+  "field": "tech",
+  "text": "式招来・天聖",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0427",
+  "field": "tech-kana",
+  "text": "ｼｷｼｮｳﾗｲ ﾃﾝｾｲ",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0428",
+  "field": "tech",
+  "text": "七星降臨護法陣",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0429",
+  "field": "tech-kana",
+  "text": "ｼﾁｾｲｺｳﾘﾝｺﾞﾎｳｼﾞﾝ",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0430",
+  "field": "tech",
+  "text": "鬼神招来・十二神将",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0431",
+  "field": "tech-kana",
+  "text": "ｷｼﾝｼｮｳﾗｲ  ｼﾞｭｳﾆｼﾞﾝｼｮｳ",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0432",
+  "field": "tech",
+  "text": "四角四堺・鬼邪滅殺",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0433",
+  "field": "tech-kana",
+  "text": "ｼｶｸｼｻｶｲ   ｷｼﾞｬﾒｯｻﾂ",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0434",
+  "field": "tech",
+  "text": "神威薙ぎ",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0435",
+  "field": "tech-kana",
+  "text": "ｶﾑｲﾅ",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0436",
+  "field": "tech",
+  "text": "呪禁吸扇",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0437",
+  "field": "tech-kana",
+  "text": "ｼﾞｭｺﾞﾝｷｭｳｾﾝ",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0438",
+  "field": "tech",
+  "text": "春風の舞",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0439",
+  "field": "tech-kana",
+  "text": "ｼｭﾝﾌﾟｳ",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0440",
+  "field": "tech",
+  "text": "朧　蝶",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0441",
+  "field": "tech-kana",
+  "text": "ｵﾎﾞﾛﾁｮｳ",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0442",
+  "field": "tech",
+  "text": "勾魔の舞",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0443",
+  "field": "tech-kana",
+  "text": "ｺｳﾏ",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0444",
+  "field": "tech",
+  "text": "疫神飛襲",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0445",
+  "field": "tech-kana",
+  "text": "ｴｷｼﾞﾝﾋｼｭｳ",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0446",
+  "field": "tech",
+  "text": "雅三段",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0447",
+  "field": "tech-kana",
+  "text": "ﾐﾔﾋﾞ",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0448",
+  "field": "tech",
+  "text": "追　儺",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0449",
+  "field": "tech-kana",
+  "text": "ﾂｲ  ﾅ",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0450",
+  "field": "tech",
+  "text": "妖姫の舞",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0451",
+  "field": "tech-kana",
+  "text": "ｱﾔﾋﾒ",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0452",
+  "field": "tech",
+  "text": "霧氷桜",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0453",
+  "field": "tech-kana",
+  "text": "ﾑﾋｮｳｻﾞｸﾗ",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0454",
+  "field": "tech",
+  "text": "羅候七殺",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0455",
+  "field": "tech-kana",
+  "text": "ﾗｺﾞｳｼﾁｾﾂ",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0456",
+  "field": "tech",
+  "text": "天后不動明斬扇",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0457",
+  "field": "tech-kana",
+  "text": "ﾃﾝｺｳﾌﾄﾞｳﾐｮｳｻﾞﾝｾﾝ",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0458",
+  "field": "tech",
+  "text": "四神方陣",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0459",
+  "field": "tech-kana",
+  "text": "ｼｼﾞﾝﾎｳｼﾞﾝ",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0460",
+  "field": "tech",
+  "text": "妖魔折伏方陣",
+  "count": 2
+ },
+ {
+  "id": "EVENT-0461",
+  "field": "tech-kana",
+  "text": "ﾖｳﾏｼｬｸﾌﾞｸﾎｳｼﾞﾝ",
+  "count": 2
+ },
+ {
+  "id": "EVENT-0462",
+  "field": "tech",
+  "text": "里見八方陣",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0463",
+  "field": "tech-kana",
+  "text": "ｻﾄﾐﾊﾁﾎｳｼﾞﾝ",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0464",
+  "field": "tech",
+  "text": "妖華三方陣",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0465",
+  "field": "tech-kana",
+  "text": "ﾖｳｶｻﾝﾎｳｼﾞﾝ",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0466",
+  "field": "tech",
+  "text": "草薙龍殺陣",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0467",
+  "field": "tech-kana",
+  "text": "ｸｻﾅｷﾞﾘｭｳｻﾂｼﾞﾝ",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0468",
+  "field": "tech",
+  "text": "阿修羅活殺陣",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0469",
+  "field": "tech-kana",
+  "text": "ｱｼｭﾗｶｯｻﾂｼﾞﾝ",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0470",
+  "field": "tech",
+  "text": "歌仙・桜吹雪",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0471",
+  "field": "tech-kana",
+  "text": "ｶｾﾝ   ｻｸﾗﾌﾌﾞｷ",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0472",
+  "field": "tech",
+  "text": "不動禁仁宮陣",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0473",
+  "field": "tech-kana",
+  "text": "ﾌﾄﾞｳｷﾝﾆｸｼﾞﾝ",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0474",
+  "field": "tech",
+  "text": "ビックバンアタック",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0475",
+  "field": "tech",
+  "text": "陰陽霊符陣",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0476",
+  "field": "tech-kana",
+  "text": "ｵﾝﾐｮｳﾚｲﾌｼﾞﾝ",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0477",
+  "field": "tech",
+  "text": "サハスラーラ",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0478",
+  "field": "tech",
+  "text": "霊歌・剣乃舞",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0479",
+  "field": "tech-kana",
+  "text": "ﾚｲｶ   ﾂﾙｷﾞﾉﾏｲ",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0480",
+  "field": "tech",
+  "text": "霊宝五色方陣",
+  "count": 2
+ },
+ {
+  "id": "EVENT-0481",
+  "field": "tech-kana",
+  "text": "ﾚｲﾎｳｺﾞｼｷﾎｳｼﾞﾝ",
+  "count": 2
+ },
+ {
+  "id": "EVENT-0482",
+  "field": "tech",
+  "text": "アッシュストーム",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0483",
+  "field": "tech",
+  "text": "真・阿修羅活殺陣",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0484",
+  "field": "tech-kana",
+  "text": "ｼﾝ  ｱｼｭﾗｶｯｻﾂｼﾞﾝ",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0485",
+  "field": "tech",
+  "text": "ドラゴンプラチナス",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0486",
+  "field": "tech",
+  "text": "秘占魔方陣",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0487",
+  "field": "tech-kana",
+  "text": "ﾋｾﾝﾏﾎｳｼﾞﾝ",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0488",
+  "field": "tech",
+  "text": "裏秘占魔方陣",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0489",
+  "field": "tech-kana",
+  "text": "ｳﾗﾋｾﾝﾏﾎｳｼﾞﾝ",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0490",
+  "field": "tech",
+  "text": "武神龍撃陣",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0491",
+  "field": "tech-kana",
+  "text": "ﾌﾞｼﾝﾘｭｳｹﾞｷｼﾞﾝ",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0492",
+  "field": "tech",
+  "text": "桃源極楽陣",
+  "count": 2
+ },
+ {
+  "id": "EVENT-0493",
+  "field": "tech-kana",
+  "text": "ﾄｳｹﾞﾝｺﾞｸﾗｸｼﾞﾝ",
+  "count": 2
+ },
+ {
+  "id": "EVENT-0494",
+  "field": "tech",
+  "text": "黄龍菩薩陣",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0495",
+  "field": "tech-kana",
+  "text": "ｺｳﾘｭｳﾎﾞｻﾂｼﾞﾝ",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0496",
+  "field": "tech",
+  "text": "Ｍ・ビッグバンアタック",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0497",
+  "field": "tech-kana",
+  "text": "_ﾒｷｼｶﾝ",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0498",
+  "field": "tech",
+  "text": "双龍螺旋脚",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0499",
+  "field": "tech-kana",
+  "text": "ｿｳﾘｭｳﾗｾﾝｷｬｸ",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0500",
+  "field": "tech",
+  "text": "アポカリプス・ケルブ",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0501",
+  "field": "tech",
+  "text": "陰陽符術・十二神将",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0502",
+  "field": "tech-kana",
+  "text": "ｵﾝﾐｮｳﾌｼﾞｭﾂ ｼﾞｭｳﾆｼﾝｼｮｳ",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0503",
+  "field": "tech",
+  "text": "六芒魔法陣",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0504",
+  "field": "tech-kana",
+  "text": "ﾛｸﾎﾞｳﾏﾎｳｼﾞﾝ",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0505",
+  "field": "tech",
+  "text": "春雷の舞",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0506",
+  "field": "tech-kana",
+  "text": "ｼｭﾝﾗｲ ﾏｲ",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0507",
+  "field": "tech",
+  "text": "紫龍黎光方陣",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0508",
+  "field": "tech-kana",
+  "text": "ｼﾘｭｳﾚｲｺｳﾎｳｼﾞﾝ",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0509",
+  "field": "tech",
+  "text": "呪言降霊陣",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0510",
+  "field": "tech-kana",
+  "text": "ｼﾞｭｺﾞﾝｺｳﾚｲｼﾞﾝ",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0511",
+  "field": "tech",
+  "text": "炎の剣",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0512",
+  "field": "tech-kana",
+  "text": "_ﾌﾚｲﾐﾝｸﾞｿｰﾄﾞ",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0513",
+  "field": "tech",
+  "text": "黄泉迷符陣",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0514",
+  "field": "tech-kana",
+  "text": "ﾖﾓﾂﾒｲﾌｼﾞﾝ",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0515",
+  "field": "tech",
+  "text": "フレイム・スナイパー",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0516",
+  "field": "tech",
+  "text": "ビッグバンアタック・Ｉ",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0517",
+  "field": "tech-kana",
+  "text": "            _ｲﾝﾀｰﾅｼｮﾅﾙ",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0518",
+  "field": "tech",
+  "text": "楼桜友花方陣",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0519",
+  "field": "tech-kana",
+  "text": "ﾛｳｵｳﾕｳｶﾎｳｼﾞﾝ",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0520",
+  "field": "surname",
+  "text": "緋勇",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0521",
+  "field": "given",
+  "text": "龍麻",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0522",
+  "field": "surname-kana",
+  "text": "ﾋﾕｳ",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0523",
+  "field": "given-kana",
+  "text": "ﾀﾂﾏ",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0524",
+  "field": "nickname",
+  "text": "ひーちゃん",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0525",
+  "field": "surname",
+  "text": "蓬莱寺",
+  "count": 2
+ },
+ {
+  "id": "EVENT-0526",
+  "field": "given",
+  "text": "京一",
+  "count": 2
+ },
+ {
+  "id": "EVENT-0527",
+  "field": "surname-kana",
+  "text": "ﾎｳﾗｲｼﾞ",
+  "count": 2
+ },
+ {
+  "id": "EVENT-0528",
+  "field": "given-kana",
+  "text": "ｷｮｳｲﾁ",
+  "count": 2
+ },
+ {
+  "id": "EVENT-0529",
+  "field": "nickname",
+  "text": "きょう君",
+  "count": 2
+ },
+ {
+  "id": "EVENT-0530",
+  "field": "surname",
+  "text": "美里",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0531",
+  "field": "given",
+  "text": "葵",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0532",
+  "field": "surname-kana",
+  "text": "ﾐｻﾄ",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0533",
+  "field": "given-kana",
+  "text": "ｱｵｲ",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0534",
+  "field": "nickname",
+  "text": "みさっちゃん",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0535",
+  "field": "surname",
+  "text": "醍醐",
+  "count": 2
+ },
+ {
+  "id": "EVENT-0536",
+  "field": "given",
+  "text": "雄矢",
+  "count": 2
+ },
+ {
+  "id": "EVENT-0537",
+  "field": "surname-kana",
+  "text": "ﾀﾞｲｺﾞ",
+  "count": 2
+ },
+ {
+  "id": "EVENT-0538",
+  "field": "given-kana",
+  "text": "ﾕｳﾔ",
+  "count": 2
+ },
+ {
+  "id": "EVENT-0539",
+  "field": "nickname",
+  "text": "ゆーちゃん",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0540",
+  "field": "surname",
+  "text": "桜井",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0541",
+  "field": "given",
+  "text": "小蒔",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0542",
+  "field": "surname-kana",
+  "text": "ｻｸﾗｲ",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0543",
+  "field": "given-kana",
+  "text": "ｺﾏｷ",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0544",
+  "field": "nickname",
+  "text": "こまリン",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0545",
+  "field": "surname",
+  "text": "雨紋",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0546",
+  "field": "given",
+  "text": "雷人",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0547",
+  "field": "surname-kana",
+  "text": "ｳﾓﾝ",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0548",
+  "field": "given-kana",
+  "text": "ﾗｲﾄ",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0549",
+  "field": "nickname",
+  "text": "ライちゃん",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0550",
+  "field": "surname",
+  "text": "高見沢",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0551",
+  "field": "given",
+  "text": "舞子",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0552",
+  "field": "surname-kana",
+  "text": "ﾀｶﾐｻﾞﾜ",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0553",
+  "field": "given-kana",
+  "text": "ﾏｲｺ",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0554",
+  "field": "nickname",
+  "text": "たかちゃん",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0555",
+  "field": "surname",
+  "text": "藤咲",
+  "count": 2
+ },
+ {
+  "id": "EVENT-0556",
+  "field": "given",
+  "text": "亜理沙",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0557",
+  "field": "surname-kana",
+  "text": "ﾌｼﾞｻｷ",
+  "count": 2
+ },
+ {
+  "id": "EVENT-0558",
+  "field": "given-kana",
+  "text": "ｱﾘｻ",
+  "count": 2
+ },
+ {
+  "id": "EVENT-0559",
+  "field": "nickname",
+  "text": "さきリン",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0560",
+  "field": "surname",
+  "text": "裏密",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0561",
+  "field": "given",
+  "text": "ミサ",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0562",
+  "field": "surname-kana",
+  "text": "ｳﾗﾐﾂ",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0563",
+  "field": "given-kana",
+  "text": " ",
+  "count": 3
+ },
+ {
+  "id": "EVENT-0564",
+  "field": "nickname",
+  "text": "ミサちゃん",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0565",
+  "field": "surname",
+  "text": "紫暮",
+  "count": 2
+ },
+ {
+  "id": "EVENT-0566",
+  "field": "given",
+  "text": "兵庫",
+  "count": 2
+ },
+ {
+  "id": "EVENT-0567",
+  "field": "surname-kana",
+  "text": "ｼｸﾞﾚ",
+  "count": 2
+ },
+ {
+  "id": "EVENT-0568",
+  "field": "given-kana",
+  "text": "ﾋｮｳｺﾞ",
+  "count": 2
+ },
+ {
+  "id": "EVENT-0569",
+  "field": "nickname",
+  "text": "ひょうちゃん",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0570",
+  "field": "surname",
+  "text": "如月",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0571",
+  "field": "given",
+  "text": "翡翠",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0572",
+  "field": "surname-kana",
+  "text": "ｷｻﾗｷﾞ",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0573",
+  "field": "given-kana",
+  "text": "ﾋｽｲ",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0574",
+  "field": "nickname",
+  "text": "きさちゃん",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0575",
+  "field": "surname",
+  "text": "アラン",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0576",
+  "field": "given",
+  "text": "蔵人",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0577",
+  "field": "surname-kana",
+  "text": " ",
+  "count": 2
+ },
+ {
+  "id": "EVENT-0578",
+  "field": "given-kana",
+  "text": "ｸﾛｳﾄﾞ",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0579",
+  "field": "nickname",
+  "text": "エセ外人",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0580",
+  "field": "surname",
+  "text": "織部",
+  "count": 2
+ },
+ {
+  "id": "EVENT-0581",
+  "field": "given",
+  "text": "雪乃",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0582",
+  "field": "surname-kana",
+  "text": "ｵﾘﾍﾞ",
+  "count": 2
+ },
+ {
+  "id": "EVENT-0583",
+  "field": "given-kana",
+  "text": "ﾕｷﾉ",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0584",
+  "field": "nickname",
+  "text": "ゆきのっち",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0585",
+  "field": "given",
+  "text": "雛乃",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0586",
+  "field": "given-kana",
+  "text": "ﾋﾅﾉ",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0587",
+  "field": "nickname",
+  "text": "ひなのっち",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0588",
+  "field": "surname",
+  "text": "マリィ",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0589",
+  "field": "given",
+  "text": "クレア",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0590",
+  "field": "nickname",
+  "text": "マリリン",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0591",
+  "field": "surname",
+  "text": "紅井",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0592",
+  "field": "given",
+  "text": "猛",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0593",
+  "field": "surname-kana",
+  "text": "ｱｶｲ",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0594",
+  "field": "given-kana",
+  "text": "ﾀｹｼ",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0595",
+  "field": "nickname",
+  "text": "レッド",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0596",
+  "field": "surname",
+  "text": "黒崎",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0597",
+  "field": "given",
+  "text": "隼人",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0598",
+  "field": "surname-kana",
+  "text": "ｸﾛｻｷ",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0599",
+  "field": "given-kana",
+  "text": "ﾊﾔﾄ",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0600",
+  "field": "nickname",
+  "text": "ブラック",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0601",
+  "field": "surname",
+  "text": "本郷",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0602",
+  "field": "given",
+  "text": "桃香",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0603",
+  "field": "surname-kana",
+  "text": "ﾎﾝｺﾞｳ",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0604",
+  "field": "given-kana",
+  "text": "ﾓﾓｶ",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0605",
+  "field": "nickname",
+  "text": "ピンク",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0606",
+  "field": "surname",
+  "text": "霧島",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0607",
+  "field": "given",
+  "text": "諸羽",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0608",
+  "field": "surname-kana",
+  "text": "ｷﾘｼﾏ",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0609",
+  "field": "given-kana",
+  "text": "ﾓﾛﾊ",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0610",
+  "field": "nickname",
+  "text": "もろちゃん",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0611",
+  "field": "surname",
+  "text": "舞園",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0612",
+  "field": "given",
+  "text": "さやか",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0613",
+  "field": "surname-kana",
+  "text": "ﾏｲｿﾞﾉ",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0614",
+  "field": "nickname",
+  "text": "さやちゃん",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0615",
+  "field": "surname",
+  "text": "劉",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0616",
+  "field": "given",
+  "text": "弦月",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0617",
+  "field": "surname-kana",
+  "text": "ﾘｭｳ",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0618",
+  "field": "given-kana",
+  "text": "ｼｪﾝﾕｴ",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0619",
+  "field": "nickname",
+  "text": "りゅうちゃん",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0620",
+  "field": "surname",
+  "text": "壬生",
+  "count": 2
+ },
+ {
+  "id": "EVENT-0621",
+  "field": "given",
+  "text": "紅葉",
+  "count": 2
+ },
+ {
+  "id": "EVENT-0622",
+  "field": "surname-kana",
+  "text": "ﾐﾌﾞ",
+  "count": 2
+ },
+ {
+  "id": "EVENT-0623",
+  "field": "given-kana",
+  "text": "ｸﾚﾊ",
+  "count": 2
+ },
+ {
+  "id": "EVENT-0624",
+  "field": "nickname",
+  "text": "くれちゃん",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0625",
+  "field": "surname",
+  "text": "村雨",
+  "count": 2
+ },
+ {
+  "id": "EVENT-0626",
+  "field": "given",
+  "text": "祇孔",
+  "count": 2
+ },
+ {
+  "id": "EVENT-0627",
+  "field": "surname-kana",
+  "text": "ﾑﾗｻﾒ",
+  "count": 2
+ },
+ {
+  "id": "EVENT-0628",
+  "field": "given-kana",
+  "text": "ｼｺｳ",
+  "count": 2
+ },
+ {
+  "id": "EVENT-0629",
+  "field": "nickname",
+  "text": "さめちゃん",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0630",
+  "field": "surname",
+  "text": "御門",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0631",
+  "field": "given",
+  "text": "晴明",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0632",
+  "field": "surname-kana",
+  "text": "ﾐｶﾄﾞ",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0633",
+  "field": "given-kana",
+  "text": "ﾊﾙｱｷ",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0634",
+  "field": "nickname",
+  "text": "はるちゃん",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0635",
+  "field": "surname",
+  "text": "天后",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0636",
+  "field": "given",
+  "text": "芙蓉",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0637",
+  "field": "surname-kana",
+  "text": "ﾃﾝｺｳ",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0638",
+  "field": "given-kana",
+  "text": "ﾌﾖｳ",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0639",
+  "field": "nickname",
+  "text": "てんこうさん",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0640",
+  "field": "surname",
+  "text": "比良坂",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0641",
+  "field": "given",
+  "text": "紗代",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0642",
+  "field": "surname-kana",
+  "text": "ﾋﾗｻｶ",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0643",
+  "field": "given-kana",
+  "text": "ｻﾖ",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0644",
+  "field": "nickname",
+  "text": "さよちゃん",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0645",
+  "field": "tech",
+  "text": "ひっかき",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0646",
+  "field": "tech",
+  "text": "ヘビータックル",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0647",
+  "field": "tech",
+  "text": "喧嘩フック",
+  "count": 5
+ },
+ {
+  "id": "EVENT-0648",
+  "field": "tech-kana",
+  "text": "ｹﾝｶ",
+  "count": 6
+ },
+ {
+  "id": "EVENT-0649",
+  "field": "surname",
+  "text": "佐久間",
+  "count": 2
+ },
+ {
+  "id": "EVENT-0650",
+  "field": "given",
+  "text": "猪三",
+  "count": 2
+ },
+ {
+  "id": "EVENT-0651",
+  "field": "surname-kana",
+  "text": "ｻ ｸ ﾏ",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0652",
+  "field": "given-kana",
+  "text": "ｲｿﾞｳ",
+  "count": 2
+ },
+ {
+  "id": "EVENT-0653",
+  "field": "surname",
+  "text": "不良",
+  "count": 39
+ },
+ {
+  "id": "EVENT-0654",
+  "field": "goal",
+  "text": "佐久間を倒せ！",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0655",
+  "field": "place",
+  "text": "体育館裏",
+  "count": 2
+ },
+ {
+  "id": "EVENT-0656",
+  "field": "goal",
+  "text": "醍醐を倒せ！",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0657",
+  "field": "place",
+  "text": "レスリング部",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0658",
+  "field": "tech",
+  "text": "超音波",
+  "count": 5
+ },
+ {
+  "id": "EVENT-0659",
+  "field": "tech-kana",
+  "text": "ﾁｮｳｵﾝﾊﾟ",
+  "count": 5
+ },
+ {
+  "id": "EVENT-0660",
+  "field": "tech",
+  "text": "吸血",
+  "count": 20
+ },
+ {
+  "id": "EVENT-0661",
+  "field": "tech-kana",
+  "text": "ｷｭｳｹﾂ",
+  "count": 20
+ },
+ {
+  "id": "EVENT-0662",
+  "field": "tech",
+  "text": "怪音波",
+  "count": 4
+ },
+ {
+  "id": "EVENT-0663",
+  "field": "tech-kana",
+  "text": "ｶｲｵﾝﾊﾟ",
+  "count": 4
+ },
+ {
+  "id": "EVENT-0664",
+  "field": "surname",
+  "text": "蝙蝠",
+  "count": 13
+ },
+ {
+  "id": "EVENT-0665",
+  "field": "surname-kana",
+  "text": "ｺｳﾓﾘ",
+  "count": 13
+ },
+ {
+  "id": "EVENT-0666",
+  "field": "surname",
+  "text": "大蝙蝠",
+  "count": 9
+ },
+ {
+  "id": "EVENT-0667",
+  "field": "surname-kana",
+  "text": "ｵｵｺｳﾓﾘ",
+  "count": 9
+ },
+ {
+  "id": "EVENT-0668",
+  "field": "goal",
+  "text": "全ての敵を倒せ！",
+  "count": 69
+ },
+ {
+  "id": "EVENT-0669",
+  "field": "place",
+  "text": "真神学園旧校舎",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0670",
+  "field": "tech",
+  "text": "体当たり",
+  "count": 10
+ },
+ {
+  "id": "EVENT-0671",
+  "field": "tech",
+  "text": "噛みつき",
+  "count": 3
+ },
+ {
+  "id": "EVENT-0672",
+  "field": "tech-kana",
+  "text": "ｶ",
+  "count": 3
+ },
+ {
+  "id": "EVENT-0673",
+  "field": "tech",
+  "text": "突き",
+  "count": 14
+ },
+ {
+  "id": "EVENT-0674",
+  "field": "tech",
+  "text": "袈裟斬り",
+  "count": 14
+ },
+ {
+  "id": "EVENT-0675",
+  "field": "tech-kana",
+  "text": "ｹ ｻ ｷﾞ",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0676",
+  "field": "surname",
+  "text": "野犬",
+  "count": 11
+ },
+ {
+  "id": "EVENT-0677",
+  "field": "surname",
+  "text": "狂犬",
+  "count": 11
+ },
+ {
+  "id": "EVENT-0678",
+  "field": "surname",
+  "text": "剣　鬼",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0679",
+  "field": "surname-kana",
+  "text": "ｹﾝ  ｷ",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0680",
+  "field": "place",
+  "text": "新宿区中央公園",
+  "count": 6
+ },
+ {
+  "id": "EVENT-0681",
+  "field": "tech",
+  "text": "突っつく",
+  "count": 6
+ },
+ {
+  "id": "EVENT-0682",
+  "field": "tech",
+  "text": "喰いちぎる",
+  "count": 11
+ },
+ {
+  "id": "EVENT-0683",
+  "field": "tech-kana",
+  "text": "ｸ",
+  "count": 2
+ },
+ {
+  "id": "EVENT-0684",
+  "field": "surname",
+  "text": "鴉",
+  "count": 18
+ },
+ {
+  "id": "EVENT-0685",
+  "field": "surname-kana",
+  "text": "ｶﾗｽ",
+  "count": 19
+ },
+ {
+  "id": "EVENT-0686",
+  "field": "place",
+  "text": "渋谷区路地裏",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0687",
+  "field": "tech",
+  "text": "夜叉飛天の音",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0688",
+  "field": "tech-kana",
+  "text": "ﾔｼｬﾋﾃﾝ    ﾈ",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0689",
+  "field": "tech",
+  "text": "美幻の音",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0690",
+  "field": "tech-kana",
+  "text": "ﾋﾞｹﾞﾝ ﾈ",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0691",
+  "field": "tech",
+  "text": "目潰し",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0692",
+  "field": "tech-kana",
+  "text": "ﾒﾂﾌﾞ",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0693",
+  "field": "surname",
+  "text": "唐栖",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0694",
+  "field": "given",
+  "text": "亮一",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0695",
+  "field": "given-kana",
+  "text": "ﾘｮｳｲﾁ",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0696",
+  "field": "goal",
+  "text": "唐栖を倒せ！",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0697",
+  "field": "place",
+  "text": "渋谷区・代々木公園",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0698",
+  "field": "tech",
+  "text": "狂気の刃",
+  "count": 10
+ },
+ {
+  "id": "EVENT-0699",
+  "field": "tech-kana",
+  "text": "ｷｮｳｷ  ﾔｲﾊﾞ",
+  "count": 10
+ },
+ {
+  "id": "EVENT-0700",
+  "field": "tech",
+  "text": "取り憑く",
+  "count": 18
+ },
+ {
+  "id": "EVENT-0701",
+  "field": "tech-kana",
+  "text": "ﾄ   ﾂ",
+  "count": 18
+ },
+ {
+  "id": "EVENT-0702",
+  "field": "tech",
+  "text": "石投げ",
+  "count": 3
+ },
+ {
+  "id": "EVENT-0703",
+  "field": "tech",
+  "text": "第三夜",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0704",
+  "field": "tech-kana",
+  "text": "ﾀﾞｲｻﾝﾔ",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0705",
+  "field": "tech",
+  "text": "夢十夜",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0706",
+  "field": "tech-kana",
+  "text": "ﾕﾒｼﾞｭｳﾔ",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0707",
+  "field": "surname",
+  "text": "死神",
+  "count": 14
+ },
+ {
+  "id": "EVENT-0708",
+  "field": "surname",
+  "text": "悪霊",
+  "count": 7
+ },
+ {
+  "id": "EVENT-0709",
+  "field": "surname",
+  "text": "夢魔",
+  "count": 3
+ },
+ {
+  "id": "EVENT-0710",
+  "field": "surname-kana",
+  "text": "_ﾅｲﾄﾒｱ",
+  "count": 3
+ },
+ {
+  "id": "EVENT-0711",
+  "field": "given",
+  "text": "亜里沙",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0712",
+  "field": "surname",
+  "text": "嵯峨野",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0713",
+  "field": "given",
+  "text": "麗司",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0714",
+  "field": "surname-kana",
+  "text": "ｻｶﾞﾔ",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0715",
+  "field": "given-kana",
+  "text": "ﾚｲｼﾞ",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0716",
+  "field": "goal",
+  "text": "嵯峨野を倒せ！",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0717",
+  "field": "place",
+  "text": "夢の砂漠",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0718",
+  "field": "tech",
+  "text": "上段突き",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0719",
+  "field": "tech-kana",
+  "text": "ｼﾞｮｳﾀﾞﾝ",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0720",
+  "field": "tech-kana",
+  "text": "ｼﾞｮｳﾀﾞﾝｿｸﾄｳ",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0721",
+  "field": "tech-kana",
+  "text": "ｶｴﾃﾞﾅｶﾞ",
+  "count": 2
+ },
+ {
+  "id": "EVENT-0722",
+  "field": "surname",
+  "text": "茶帯",
+  "count": 5
+ },
+ {
+  "id": "EVENT-0723",
+  "field": "surname-kana",
+  "text": "ﾁｬｵﾋﾞ",
+  "count": 5
+ },
+ {
+  "id": "EVENT-0724",
+  "field": "surname",
+  "text": "黒帯",
+  "count": 3
+ },
+ {
+  "id": "EVENT-0725",
+  "field": "surname-kana",
+  "text": "ｸﾛｵﾋﾞ",
+  "count": 3
+ },
+ {
+  "id": "EVENT-0726",
+  "field": "surname",
+  "text": "副将",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0727",
+  "field": "surname-kana",
+  "text": "ﾌｸｼｮｳ",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0728",
+  "field": "place",
+  "text": "鎧扇寺高校空手部",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0729",
+  "field": "tech",
+  "text": "ナイフ投げ",
+  "count": 8
+ },
+ {
+  "id": "EVENT-0730",
+  "field": "tech",
+  "text": "脳天割り",
+  "count": 7
+ },
+ {
+  "id": "EVENT-0731",
+  "field": "tech-kana",
+  "text": "ﾉｳﾃﾝ",
+  "count": 5
+ },
+ {
+  "id": "EVENT-0732",
+  "field": "tech",
+  "text": "邪閃光",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0733",
+  "field": "tech-kana",
+  "text": "ｼﾞｬｾﾝｺｳ",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0734",
+  "field": "tech",
+  "text": "邪手掌握",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0735",
+  "field": "tech-kana",
+  "text": "ｼﾞｬｼｭｼｮｳｱｸ",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0736",
+  "field": "surname",
+  "text": "手下",
+  "count": 71
+ },
+ {
+  "id": "EVENT-0737",
+  "field": "surname",
+  "text": "凶津",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0738",
+  "field": "given",
+  "text": "煉児",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0739",
+  "field": "surname-kana",
+  "text": "ﾏｶﾞﾂ",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0740",
+  "field": "given-kana",
+  "text": "ﾚﾝｼﾞ",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0741",
+  "field": "place",
+  "text": "杉並区・工事現場",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0742",
+  "field": "tech",
+  "text": "噛み付き",
+  "count": 26
+ },
+ {
+  "id": "EVENT-0743",
+  "field": "tech-kana",
+  "text": "ｶ   ﾂ",
+  "count": 26
+ },
+ {
+  "id": "EVENT-0744",
+  "field": "tech",
+  "text": "猛毒液",
+  "count": 3
+ },
+ {
+  "id": "EVENT-0745",
+  "field": "tech-kana",
+  "text": "ﾓｳﾄﾞｸｴｷ",
+  "count": 3
+ },
+ {
+  "id": "EVENT-0746",
+  "field": "surname",
+  "text": "亡者",
+  "count": 21
+ },
+ {
+  "id": "EVENT-0747",
+  "field": "place",
+  "text": "品川区・廃屋",
+  "count": 2
+ },
+ {
+  "id": "EVENT-0748",
+  "field": "tech",
+  "text": "石化液",
+  "count": 2
+ },
+ {
+  "id": "EVENT-0749",
+  "field": "tech-kana",
+  "text": "ｾｷｶｴｷ",
+  "count": 2
+ },
+ {
+  "id": "EVENT-0750",
+  "field": "tech",
+  "text": "吠える",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0751",
+  "field": "tech-kana",
+  "text": "ﾎ",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0752",
+  "field": "tech",
+  "text": "殴りつける",
+  "count": 26
+ },
+ {
+  "id": "EVENT-0753",
+  "field": "tech-kana",
+  "text": "ﾅｸﾞ",
+  "count": 26
+ },
+ {
+  "id": "EVENT-0754",
+  "field": "tech",
+  "text": "プードゥル・ゼドアール",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0755",
+  "field": "tech",
+  "text": "クー・ナーム",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0756",
+  "field": "surname",
+  "text": "傑作",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0757",
+  "field": "surname",
+  "text": "腐童",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0758",
+  "field": "surname-kana",
+  "text": "ﾌﾄﾞｳ",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0759",
+  "field": "surname",
+  "text": "死蝋",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0760",
+  "field": "given",
+  "text": "英二",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0761",
+  "field": "surname-kana",
+  "text": "ｼﾛｳ",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0762",
+  "field": "given-kana",
+  "text": "ｴｲｼﾞ",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0763",
+  "field": "place",
+  "text": "地下生物研究所",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0764",
+  "field": "tech",
+  "text": "毒ひっかき",
+  "count": 5
+ },
+ {
+  "id": "EVENT-0765",
+  "field": "tech-kana",
+  "text": "ﾄﾞｸ",
+  "count": 5
+ },
+ {
+  "id": "EVENT-0766",
+  "field": "tech",
+  "text": "麻痺ひっかき",
+  "count": 3
+ },
+ {
+  "id": "EVENT-0767",
+  "field": "tech-kana",
+  "text": "ﾏ ﾋ",
+  "count": 3
+ },
+ {
+  "id": "EVENT-0768",
+  "field": "tech",
+  "text": "クーペ・デガジュマン",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0769",
+  "field": "tech",
+  "text": "フランコナード",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0770",
+  "field": "surname",
+  "text": "深き者",
+  "count": 16
+ },
+ {
+  "id": "EVENT-0771",
+  "field": "surname-kana",
+  "text": "ﾌｶｷﾓﾉ",
+  "count": 16
+ },
+ {
+  "id": "EVENT-0772",
+  "field": "surname",
+  "text": "水岐",
+  "count": 2
+ },
+ {
+  "id": "EVENT-0773",
+  "field": "given",
+  "text": "涼",
+  "count": 2
+ },
+ {
+  "id": "EVENT-0774",
+  "field": "surname-kana",
+  "text": "ﾐｽﾞｷ",
+  "count": 2
+ },
+ {
+  "id": "EVENT-0775",
+  "field": "given-kana",
+  "text": "ﾘｮｳ",
+  "count": 2
+ },
+ {
+  "id": "EVENT-0776",
+  "field": "place",
+  "text": "港区・下水道",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0777",
+  "field": "tech",
+  "text": "脚薙",
+  "count": 7
+ },
+ {
+  "id": "EVENT-0778",
+  "field": "tech-kana",
+  "text": "ｱｼﾅｷﾞ",
+  "count": 7
+ },
+ {
+  "id": "EVENT-0779",
+  "field": "tech",
+  "text": "分身斬り",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0780",
+  "field": "tech-kana",
+  "text": "ﾌﾞﾝｼﾝ",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0781",
+  "field": "tech",
+  "text": "水桜閣",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0782",
+  "field": "tech-kana",
+  "text": "ｽｲﾛｳｶｸ",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0783",
+  "field": "tech",
+  "text": "水吐き",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0784",
+  "field": "tech-kana",
+  "text": "ﾐｽﾞﾊ",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0785",
+  "field": "surname",
+  "text": "下忍水",
+  "count": 7
+ },
+ {
+  "id": "EVENT-0786",
+  "field": "surname",
+  "text": "水角",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0787",
+  "field": "surname-kana",
+  "text": "ｽｲｶｸ",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0788",
+  "field": "place",
+  "text": "ダゴンの地下神殿",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0789",
+  "field": "surname",
+  "text": "下忍風",
+  "count": 15
+ },
+ {
+  "id": "EVENT-0790",
+  "field": "surname",
+  "text": "中忍風",
+  "count": 6
+ },
+ {
+  "id": "EVENT-0791",
+  "field": "place",
+  "text": "江戸川区・地下洞窟",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0792",
+  "field": "tech",
+  "text": "八相風破弾",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0793",
+  "field": "tech-kana",
+  "text": "ﾊｯｿｳﾌｳﾊﾀﾞﾝ",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0794",
+  "field": "tech",
+  "text": "風裂かまいたち",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0795",
+  "field": "tech-kana",
+  "text": "ﾌｳﾚﾂ",
+  "count": 4
+ },
+ {
+  "id": "EVENT-0796",
+  "field": "tech",
+  "text": "かぶりつき",
+  "count": 3
+ },
+ {
+  "id": "EVENT-0797",
+  "field": "tech",
+  "text": "不気味な風",
+  "count": 2
+ },
+ {
+  "id": "EVENT-0798",
+  "field": "tech-kana",
+  "text": "ﾌﾞｷﾐ    ｶｾﾞ",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0799",
+  "field": "surname",
+  "text": "風角",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0800",
+  "field": "surname-kana",
+  "text": "ﾌｳｶｸ",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0801",
+  "field": "surname",
+  "text": "盲目者",
+  "count": 2
+ },
+ {
+  "id": "EVENT-0802",
+  "field": "surname-kana",
+  "text": "ﾓｳﾓｸﾉﾓﾉ",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0803",
+  "field": "place",
+  "text": "盲目の者の神殿",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0804",
+  "field": "tech",
+  "text": "斬首",
+  "count": 5
+ },
+ {
+  "id": "EVENT-0805",
+  "field": "tech-kana",
+  "text": "ｻﾞﾝｼｭ",
+  "count": 5
+ },
+ {
+  "id": "EVENT-0806",
+  "field": "surname",
+  "text": "下忍岩",
+  "count": 5
+ },
+ {
+  "id": "EVENT-0807",
+  "field": "surname-kana",
+  "text": "ｻｸﾏ",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0808",
+  "field": "surname",
+  "text": "下忍",
+  "count": 16
+ },
+ {
+  "id": "EVENT-0809",
+  "field": "surname",
+  "text": "中忍",
+  "count": 8
+ },
+ {
+  "id": "EVENT-0810",
+  "field": "surname",
+  "text": "炎角",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0811",
+  "field": "surname-kana",
+  "text": "ｴﾝｶｸ",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0812",
+  "field": "place",
+  "text": "龍山邸・竹林",
+  "count": 2
+ },
+ {
+  "id": "EVENT-0813",
+  "field": "tech",
+  "text": "中段足刀",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0814",
+  "field": "tech-kana",
+  "text": "ﾁｭｳﾀﾞﾝｿｸﾄｳ",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0815",
+  "field": "tech",
+  "text": "砕岩蹴",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0816",
+  "field": "tech-kana",
+  "text": "ｻｲｶﾞﾝｼｭｳ",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0817",
+  "field": "surname",
+  "text": "岩角",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0818",
+  "field": "surname-kana",
+  "text": "ｶﾞﾝｶｸ",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0819",
+  "field": "tech",
+  "text": "ＰＫスティング",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0820",
+  "field": "tech",
+  "text": "ＰＫマグナム",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0821",
+  "field": "tech",
+  "text": "リリス・アバーサ",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0822",
+  "field": "tech",
+  "text": "ケフィウスブロー",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0823",
+  "field": "tech",
+  "text": "レグルス・スウェイ",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0824",
+  "field": "tech",
+  "text": "ウェガ・スウェイ",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0825",
+  "field": "tech",
+  "text": "ヴァルヴァロッサペイン",
+  "count": 2
+ },
+ {
+  "id": "EVENT-0826",
+  "field": "tech",
+  "text": "ハーケンクロイツ",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0827",
+  "field": "surname",
+  "text": "トニー",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0828",
+  "field": "surname",
+  "text": "サラ",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0829",
+  "field": "surname",
+  "text": "イワン",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0830",
+  "field": "surname",
+  "text": "ジル",
+  "count": 2
+ },
+ {
+  "id": "EVENT-0831",
+  "field": "given",
+  "text": "Ｒ・Ｈ",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0832",
+  "field": "place",
+  "text": "Ｒクロイツ学院地下",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0833",
+  "field": "tech-kana",
+  "text": "ﾗｲｺｳ",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0834",
+  "field": "tech",
+  "text": "ブリザード・ヘイル",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0835",
+  "field": "surname",
+  "text": "雷角",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0836",
+  "field": "surname-kana",
+  "text": "ﾗｲｶｸ",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0837",
+  "field": "place",
+  "text": "Ｒクロイツ学院屋上",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0838",
+  "field": "surname",
+  "text": "中忍水",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0839",
+  "field": "surname",
+  "text": "中忍岩",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0840",
+  "field": "surname",
+  "text": "下忍炎",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0841",
+  "field": "surname",
+  "text": "中忍炎",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0842",
+  "field": "surname",
+  "text": "下忍雷",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0843",
+  "field": "surname",
+  "text": "中忍雷",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0844",
+  "field": "place",
+  "text": "新宿区・路地裏",
+  "count": 2
+ },
+ {
+  "id": "EVENT-0845",
+  "field": "tech",
+  "text": "炎獄輪",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0846",
+  "field": "tech-kana",
+  "text": "ｴﾝｺﾞｸﾘﾝ",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0847",
+  "field": "tech",
+  "text": "邪流尖",
+  "count": 4
+ },
+ {
+  "id": "EVENT-0848",
+  "field": "tech-kana",
+  "text": "ｼﾞｬﾘｭｳｾﾝ",
+  "count": 4
+ },
+ {
+  "id": "EVENT-0849",
+  "field": "tech",
+  "text": "死旋風",
+  "count": 3
+ },
+ {
+  "id": "EVENT-0850",
+  "field": "tech-kana",
+  "text": "ｼｾﾝﾌﾟｳ",
+  "count": 3
+ },
+ {
+  "id": "EVENT-0851",
+  "field": "tech",
+  "text": "猛激突",
+  "count": 3
+ },
+ {
+  "id": "EVENT-0852",
+  "field": "tech-kana",
+  "text": "ﾓｳｹﾞｷﾄﾂ",
+  "count": 3
+ },
+ {
+  "id": "EVENT-0853",
+  "field": "tech",
+  "text": "雷刃光",
+  "count": 4
+ },
+ {
+  "id": "EVENT-0854",
+  "field": "tech-kana",
+  "text": "ﾗｲｼﾞﾝｺｳ",
+  "count": 4
+ },
+ {
+  "id": "EVENT-0855",
+  "field": "tech",
+  "text": "鬼道閃",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0856",
+  "field": "tech-kana",
+  "text": "ｷﾄﾞｳｾﾝ",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0857",
+  "field": "tech",
+  "text": "乱れ緋牡丹",
+  "count": 2
+ },
+ {
+  "id": "EVENT-0858",
+  "field": "tech-kana",
+  "text": "ﾐﾀﾞ  ﾋﾎﾞﾀﾝ",
+  "count": 2
+ },
+ {
+  "id": "EVENT-0859",
+  "field": "surname",
+  "text": "炎角鬼",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0860",
+  "field": "surname-kana",
+  "text": "ｴﾝｶｸｷ",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0861",
+  "field": "surname",
+  "text": "水角鬼",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0862",
+  "field": "surname-kana",
+  "text": "ｽｲｶｸｷ",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0863",
+  "field": "surname",
+  "text": "風角鬼",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0864",
+  "field": "surname-kana",
+  "text": "ﾌｳｶｸｷ",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0865",
+  "field": "surname",
+  "text": "岩角鬼",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0866",
+  "field": "surname-kana",
+  "text": "ｶﾞﾝｶｸｷ",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0867",
+  "field": "surname",
+  "text": "雷角鬼",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0868",
+  "field": "surname-kana",
+  "text": "ﾗｲｶｸｷ",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0869",
+  "field": "surname",
+  "text": "九角",
+  "count": 3
+ },
+ {
+  "id": "EVENT-0870",
+  "field": "given",
+  "text": "天童",
+  "count": 3
+ },
+ {
+  "id": "EVENT-0871",
+  "field": "surname-kana",
+  "text": "ｺｽﾞﾇ",
+  "count": 3
+ },
+ {
+  "id": "EVENT-0872",
+  "field": "given-kana",
+  "text": "ﾃﾝﾄﾞｳ",
+  "count": 3
+ },
+ {
+  "id": "EVENT-0873",
+  "field": "place",
+  "text": "等々力不動尊境内",
+  "count": 2
+ },
+ {
+  "id": "EVENT-0874",
+  "field": "tech",
+  "text": "鬼鳴念",
+  "count": 5
+ },
+ {
+  "id": "EVENT-0875",
+  "field": "tech-kana",
+  "text": "ｷﾒｲﾈﾝ",
+  "count": 5
+ },
+ {
+  "id": "EVENT-0876",
+  "field": "surname",
+  "text": "邪霊",
+  "count": 5
+ },
+ {
+  "id": "EVENT-0877",
+  "field": "goal",
+  "text": "九角を倒せ！",
+  "count": 2
+ },
+ {
+  "id": "EVENT-0878",
+  "field": "surname",
+  "text": "ボス",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0879",
+  "field": "tech",
+  "text": "喧嘩キック",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0880",
+  "field": "surname",
+  "text": "若頭",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0881",
+  "field": "surname-kana",
+  "text": "ﾜｶｶﾞｼﾗ",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0882",
+  "field": "goal",
+  "text": "若頭を倒せ！",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0883",
+  "field": "place",
+  "text": "京都・山中工事現場",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0884",
+  "field": "surname",
+  "text": "鬼",
+  "count": 18
+ },
+ {
+  "id": "EVENT-0885",
+  "field": "place",
+  "text": "新宿区・裏通り",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0886",
+  "field": "tech",
+  "text": "蛇撃",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0887",
+  "field": "tech-kana",
+  "text": "ｼﾞｬｹﾞｷ",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0888",
+  "field": "tech",
+  "text": "蛇睨",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0889",
+  "field": "tech-kana",
+  "text": "ｼﾞｬｹﾞｲ",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0890",
+  "field": "surname",
+  "text": "帯脇",
+  "count": 3
+ },
+ {
+  "id": "EVENT-0891",
+  "field": "given",
+  "text": "斬己",
+  "count": 3
+ },
+ {
+  "id": "EVENT-0892",
+  "field": "surname-kana",
+  "text": "ﾀﾃﾜｷ",
+  "count": 3
+ },
+ {
+  "id": "EVENT-0893",
+  "field": "given-kana",
+  "text": "ｷﾘｺ",
+  "count": 3
+ },
+ {
+  "id": "EVENT-0894",
+  "field": "place",
+  "text": "鳳銘高校屋上",
+  "count": 2
+ },
+ {
+  "id": "EVENT-0895",
+  "field": "tech",
+  "text": "八色の雲気",
+  "count": 6
+ },
+ {
+  "id": "EVENT-0896",
+  "field": "tech-kana",
+  "text": "ﾔｼｷ   ｳﾝｷ",
+  "count": 6
+ },
+ {
+  "id": "EVENT-0897",
+  "field": "tech",
+  "text": "邪念",
+  "count": 8
+ },
+ {
+  "id": "EVENT-0898",
+  "field": "tech-kana",
+  "text": "ｼﾞｬﾈﾝ",
+  "count": 8
+ },
+ {
+  "id": "EVENT-0899",
+  "field": "surname",
+  "text": "鬼火",
+  "count": 8
+ },
+ {
+  "id": "EVENT-0900",
+  "field": "surname-kana",
+  "text": "ｵﾆﾋﾞ",
+  "count": 8
+ },
+ {
+  "id": "EVENT-0901",
+  "field": "goal",
+  "text": "帯脇を倒せ！",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0902",
+  "field": "tech",
+  "text": "ローキック",
+  "count": 2
+ },
+ {
+  "id": "EVENT-0903",
+  "field": "tech",
+  "text": "平手打ち",
+  "count": 2
+ },
+ {
+  "id": "EVENT-0904",
+  "field": "tech-kana",
+  "text": "ﾋﾗﾃ",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0905",
+  "field": "surname",
+  "text": "狐憑き",
+  "count": 11
+ },
+ {
+  "id": "EVENT-0906",
+  "field": "surname-kana",
+  "text": "ｷﾂﾈﾂ",
+  "count": 11
+ },
+ {
+  "id": "EVENT-0907",
+  "field": "surname",
+  "text": "猫憑き",
+  "count": 10
+ },
+ {
+  "id": "EVENT-0908",
+  "field": "surname-kana",
+  "text": "ﾈｺﾂ",
+  "count": 10
+ },
+ {
+  "id": "EVENT-0909",
+  "field": "surname",
+  "text": "蛙憑き",
+  "count": 9
+ },
+ {
+  "id": "EVENT-0910",
+  "field": "surname-kana",
+  "text": "ｶｴﾙﾂ",
+  "count": 9
+ },
+ {
+  "id": "EVENT-0911",
+  "field": "place",
+  "text": "豊島区・廃屋",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0912",
+  "field": "tech-kana",
+  "text": "ﾋﾗﾃ ｳ",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0913",
+  "field": "tech",
+  "text": "憑物降し・狐",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0914",
+  "field": "tech-kana",
+  "text": "ﾂｷﾓﾉｵﾛ    ｷﾂﾈ",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0915",
+  "field": "tech",
+  "text": "憑物降し・狸",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0916",
+  "field": "tech-kana",
+  "text": "ﾂｷﾓﾉｵﾛ    ﾀﾇｷ",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0917",
+  "field": "surname",
+  "text": "火怒呂",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0918",
+  "field": "given",
+  "text": "丑光",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0919",
+  "field": "surname-kana",
+  "text": "ﾎﾄﾞﾛ",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0920",
+  "field": "given-kana",
+  "text": "ｳｼﾐﾂ",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0921",
+  "field": "goal",
+  "text": "火怒呂を倒せ！",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0922",
+  "field": "place",
+  "text": "東池袋中央公園",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0923",
+  "field": "goal",
+  "text": "壬生を倒せ！",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0924",
+  "field": "place",
+  "text": "葛飾区・地下鉄駅",
+  "count": 2
+ },
+ {
+  "id": "EVENT-0925",
+  "field": "tech",
+  "text": "地獄張り手",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0926",
+  "field": "tech-kana",
+  "text": "ｼﾞｺﾞｸﾊ  ﾃ",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0927",
+  "field": "tech",
+  "text": "首捻り",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0928",
+  "field": "tech-kana",
+  "text": "ｸﾋﾞﾋﾈ",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0929",
+  "field": "tech-kana",
+  "text": "ｳ   ﾅｶﾞ",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0930",
+  "field": "tech",
+  "text": "呪剣・阿修羅",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0931",
+  "field": "tech-kana",
+  "text": "ｼﾞｭｹﾝ ｱｼｭﾗ",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0932",
+  "field": "surname",
+  "text": "武蔵山",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0933",
+  "field": "given",
+  "text": "太一",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0934",
+  "field": "surname-kana",
+  "text": "ﾑｻｼﾔﾏ",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0935",
+  "field": "given-kana",
+  "text": "ﾀｲﾁ",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0936",
+  "field": "surname",
+  "text": "八剣",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0937",
+  "field": "given",
+  "text": "右近",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0938",
+  "field": "surname-kana",
+  "text": "ﾔﾂﾙｷﾞ",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0939",
+  "field": "given-kana",
+  "text": "ｳｺﾝ",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0940",
+  "field": "goal",
+  "text": "村雨を倒せ！",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0941",
+  "field": "place",
+  "text": "歌舞伎町裏通り",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0942",
+  "field": "tech-kana",
+  "text": "ﾂ",
+  "count": 2
+ },
+ {
+  "id": "EVENT-0943",
+  "field": "tech-kana",
+  "text": "ｼﾞｭｿｶﾞｴ",
+  "count": 2
+ },
+ {
+  "id": "EVENT-0944",
+  "field": "tech",
+  "text": "獣神招来・三十六禽舞",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0945",
+  "field": "tech-kana",
+  "text": "ｼﾞｭｳｼﾝｼｮｳﾗｲ     ｷﾝﾌﾞ",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0946",
+  "field": "tech",
+  "text": "聖衆・征祓",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0947",
+  "field": "tech-kana",
+  "text": "ｾｲｼｭｳ ｾｲﾌﾂ",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0948",
+  "field": "tech",
+  "text": "縦横滅陣",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0949",
+  "field": "tech-kana",
+  "text": "ｼﾞｭｳｵｳﾒﾂｼﾞﾝ",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0950",
+  "field": "surname",
+  "text": "式鴉",
+  "count": 8
+ },
+ {
+  "id": "EVENT-0951",
+  "field": "surname-kana",
+  "text": "ｼｷｶﾞﾗｽ",
+  "count": 8
+ },
+ {
+  "id": "EVENT-0952",
+  "field": "surname",
+  "text": "式鬼",
+  "count": 9
+ },
+ {
+  "id": "EVENT-0953",
+  "field": "surname-kana",
+  "text": "ｼｷｵﾆ",
+  "count": 9
+ },
+ {
+  "id": "EVENT-0954",
+  "field": "surname",
+  "text": "阿師谷",
+  "count": 2
+ },
+ {
+  "id": "EVENT-0955",
+  "field": "given",
+  "text": "伊周",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0956",
+  "field": "surname-kana",
+  "text": "ｱｼﾔ",
+  "count": 2
+ },
+ {
+  "id": "EVENT-0957",
+  "field": "given-kana",
+  "text": "ﾄﾓｱｷ",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0958",
+  "field": "given",
+  "text": "導摩",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0959",
+  "field": "given-kana",
+  "text": "ﾄﾞｳﾏ",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0960",
+  "field": "place",
+  "text": "富岡八幡宮境内",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0961",
+  "field": "surname",
+  "text": "田中",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0962",
+  "field": "surname-kana",
+  "text": "ﾀﾅｶ",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0963",
+  "field": "tech-kana",
+  "text": "ﾉｳﾃﾝﾜ",
+  "count": 2
+ },
+ {
+  "id": "EVENT-0964",
+  "field": "tech",
+  "text": "毒液",
+  "count": 7
+ },
+ {
+  "id": "EVENT-0965",
+  "field": "tech-kana",
+  "text": "ﾄﾞｸｴｷ",
+  "count": 7
+ },
+ {
+  "id": "EVENT-0966",
+  "field": "tech",
+  "text": "時空拗",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0967",
+  "field": "tech-kana",
+  "text": "ｼﾞｸｳﾖｳ",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0968",
+  "field": "tech",
+  "text": "妖空招魂",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0969",
+  "field": "tech-kana",
+  "text": "ﾖｳｸｳｼｮｳｺﾝ",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0970",
+  "field": "surname",
+  "text": "六道",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0971",
+  "field": "given",
+  "text": "世羅",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0972",
+  "field": "surname-kana",
+  "text": "ﾘｸﾄﾞｳ",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0973",
+  "field": "given-kana",
+  "text": "ｾﾗ",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0974",
+  "field": "goal",
+  "text": "六道を倒せ！",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0975",
+  "field": "place",
+  "text": "妖閉空間内",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0976",
+  "field": "tech",
+  "text": "闇の翼",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0977",
+  "field": "tech-kana",
+  "text": "ﾔﾐ  ﾂﾊﾞｻ",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0978",
+  "field": "surname",
+  "text": "マリア",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0979",
+  "field": "goal",
+  "text": "マリアを倒せ！",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0980",
+  "field": "place",
+  "text": "真神学園高校屋上",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0981",
+  "field": "tech-kana",
+  "text": "ｹ ｻ",
+  "count": 13
+ },
+ {
+  "id": "EVENT-0982",
+  "field": "surname",
+  "text": "剣鬼",
+  "count": 14
+ },
+ {
+  "id": "EVENT-0983",
+  "field": "surname-kana",
+  "text": "ｹﾝｷ",
+  "count": 14
+ },
+ {
+  "id": "EVENT-0984",
+  "field": "surname",
+  "text": "柳生",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0985",
+  "field": "given",
+  "text": "宗崇",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0986",
+  "field": "surname-kana",
+  "text": "ﾔｷﾞｭｳ",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0987",
+  "field": "given-kana",
+  "text": "ﾑﾈﾀｶ",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0988",
+  "field": "goal",
+  "text": "柳生を倒せ！",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0989",
+  "field": "place",
+  "text": "上野寛永寺境内",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0990",
+  "field": "tech",
+  "text": "耐え難き苦しみ",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0991",
+  "field": "tech-kana",
+  "text": "ﾀ   ｶﾞﾀ ｸﾙ",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0992",
+  "field": "tech",
+  "text": "醜き欲望",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0993",
+  "field": "tech-kana",
+  "text": "ﾐﾆｸ ﾖｸﾎﾞｳ",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0994",
+  "field": "surname",
+  "text": "渦王須",
+  "count": 2
+ },
+ {
+  "id": "EVENT-0995",
+  "field": "surname-kana",
+  "text": "ｶｵｽ",
+  "count": 2
+ },
+ {
+  "id": "EVENT-0996",
+  "field": "goal",
+  "text": "渦王須を倒せ！",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0997",
+  "field": "place",
+  "text": "上野寛永寺内",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0998",
+  "field": "tech",
+  "text": "朱ノ炎",
+  "count": 1
+ },
+ {
+  "id": "EVENT-0999",
+  "field": "tech",
+  "text": "白ノ光",
+  "count": 1
+ },
+ {
+  "id": "EVENT-1000",
+  "field": "tech",
+  "text": "蒼ノ流",
+  "count": 1
+ },
+ {
+  "id": "EVENT-1001",
+  "field": "tech",
+  "text": "玄ノ闇",
+  "count": 1
+ },
+ {
+  "id": "EVENT-1002",
+  "field": "tech",
+  "text": "黄ノ力",
+  "count": 1
+ },
+ {
+  "id": "EVENT-1003",
+  "field": "surname",
+  "text": "宝玉朱",
+  "count": 1
+ },
+ {
+  "id": "EVENT-1004",
+  "field": "surname-kana",
+  "text": "ｼｭｷﾞｮｸ",
+  "count": 1
+ },
+ {
+  "id": "EVENT-1005",
+  "field": "surname",
+  "text": "宝玉白",
+  "count": 1
+ },
+ {
+  "id": "EVENT-1006",
+  "field": "surname-kana",
+  "text": "ﾊｸｷﾞｮｸ",
+  "count": 1
+ },
+ {
+  "id": "EVENT-1007",
+  "field": "surname",
+  "text": "宝玉蒼",
+  "count": 1
+ },
+ {
+  "id": "EVENT-1008",
+  "field": "surname-kana",
+  "text": "ｿｳｷﾞｮｸ",
+  "count": 1
+ },
+ {
+  "id": "EVENT-1009",
+  "field": "surname",
+  "text": "宝玉玄",
+  "count": 1
+ },
+ {
+  "id": "EVENT-1010",
+  "field": "surname-kana",
+  "text": "ｺｸｷﾞｮｸ",
+  "count": 1
+ },
+ {
+  "id": "EVENT-1011",
+  "field": "goal",
+  "text": "宝珠を破壊せよ！",
+  "count": 1
+ },
+ {
+  "id": "EVENT-1012",
+  "field": "place",
+  "text": "？？？",
+  "count": 1
+ },
+ {
+  "id": "EVENT-1013",
+  "field": "tech-kana",
+  "text": "      ﾅ",
+  "count": 2
+ },
+ {
+  "id": "EVENT-1014",
+  "field": "tech",
+  "text": "蟲毒の黒糸",
+  "count": 1
+ },
+ {
+  "id": "EVENT-1015",
+  "field": "tech-kana",
+  "text": "ｺﾄﾞｸ  ｸﾛｲﾄ",
+  "count": 1
+ },
+ {
+  "id": "EVENT-1016",
+  "field": "tech",
+  "text": "黒糸縛り",
+  "count": 1
+ },
+ {
+  "id": "EVENT-1017",
+  "field": "tech-kana",
+  "text": "ｸﾛｲﾄｼﾊﾞ",
+  "count": 1
+ },
+ {
+  "id": "EVENT-1018",
+  "field": "surname",
+  "text": "用心棒",
+  "count": 1
+ },
+ {
+  "id": "EVENT-1019",
+  "field": "tech",
+  "text": "遠吠え",
+  "count": 1
+ },
+ {
+  "id": "EVENT-1020",
+  "field": "tech-kana",
+  "text": "ﾄｳﾎﾞ",
+  "count": 1
+ },
+ {
+  "id": "EVENT-1021",
+  "field": "tech",
+  "text": "切り裂く",
+  "count": 1
+ },
+ {
+  "id": "EVENT-1022",
+  "field": "tech",
+  "text": "ルナティックスレイ",
+  "count": 1
+ },
+ {
+  "id": "EVENT-1023",
+  "field": "surname",
+  "text": "犬神",
+  "count": 1
+ },
+ {
+  "id": "EVENT-1024",
+  "field": "given",
+  "text": "杜人",
+  "count": 1
+ },
+ {
+  "id": "EVENT-1025",
+  "field": "surname-kana",
+  "text": "ｲﾇｶﾞﾐ",
+  "count": 1
+ },
+ {
+  "id": "EVENT-1026",
+  "field": "given-kana",
+  "text": "ﾓﾘﾋﾄ",
+  "count": 1
+ },
+ {
+  "id": "EVENT-1027",
+  "field": "tech-kana",
+  "text": "ﾀｲｱ",
+  "count": 2
+ },
+ {
+  "id": "EVENT-1028",
+  "field": "tech",
+  "text": "雷撃",
+  "count": 3
+ },
+ {
+  "id": "EVENT-1029",
+  "field": "tech-kana",
+  "text": "ﾗｲｹﾞｷ",
+  "count": 3
+ },
+ {
+  "id": "EVENT-1030",
+  "field": "tech",
+  "text": "風裂",
+  "count": 3
+ },
+ {
+  "id": "EVENT-1031",
+  "field": "tech",
+  "text": "毒噛み付き",
+  "count": 4
+ },
+ {
+  "id": "EVENT-1032",
+  "field": "tech-kana",
+  "text": "ﾄﾞｸｶ  ﾂ",
+  "count": 4
+ },
+ {
+  "id": "EVENT-1033",
+  "field": "surname",
+  "text": "雪女郎",
+  "count": 5
+ },
+ {
+  "id": "EVENT-1034",
+  "field": "surname",
+  "text": "雷獣",
+  "count": 3
+ },
+ {
+  "id": "EVENT-1035",
+  "field": "surname-kana",
+  "text": "ﾗｲｼﾞｭｳ",
+  "count": 3
+ },
+ {
+  "id": "EVENT-1036",
+  "field": "surname",
+  "text": "飯綱",
+  "count": 3
+ },
+ {
+  "id": "EVENT-1037",
+  "field": "surname-kana",
+  "text": "ｲﾂﾞﾅ",
+  "count": 3
+ },
+ {
+  "id": "EVENT-1038",
+  "field": "surname",
+  "text": "管狐",
+  "count": 4
+ },
+ {
+  "id": "EVENT-1039",
+  "field": "place",
+  "text": "旧校舎",
+  "count": 40
+ },
+ {
+  "id": "EVENT-1040",
+  "field": "surname",
+  "text": "清姫",
+  "count": 2
+ },
+ {
+  "id": "EVENT-1041",
+  "field": "surname-kana",
+  "text": "ｷﾖﾋﾒ",
+  "count": 2
+ },
+ {
+  "id": "EVENT-1042",
+  "field": "surname",
+  "text": "八咫鴉",
+  "count": 2
+ },
+ {
+  "id": "EVENT-1043",
+  "field": "surname-kana",
+  "text": "ﾔﾀｶﾞﾗｽ",
+  "count": 2
+ },
+ {
+  "id": "EVENT-1044",
+  "field": "surname",
+  "text": "殺人鬼",
+  "count": 13
+ },
+ {
+  "id": "EVENT-1045",
+  "field": "surname-kana",
+  "text": "ｻﾂｼﾞﾝｷ",
+  "count": 13
+ },
+ {
+  "id": "EVENT-1046",
+  "field": "surname",
+  "text": "亡鬼",
+  "count": 4
+ },
+ {
+  "id": "EVENT-1047",
+  "field": "surname-kana",
+  "text": "ﾓｳｷ",
+  "count": 4
+ },
+ {
+  "id": "EVENT-1048",
+  "field": "tech",
+  "text": "ひっかく",
+  "count": 15
+ },
+ {
+  "id": "EVENT-1049",
+  "field": "tech",
+  "text": "人形",
+  "count": 4
+ },
+ {
+  "id": "EVENT-1050",
+  "field": "surname",
+  "text": "天邪鬼",
+  "count": 4
+ },
+ {
+  "id": "EVENT-1051",
+  "field": "surname",
+  "text": "狐火",
+  "count": 4
+ },
+ {
+  "id": "EVENT-1052",
+  "field": "surname-kana",
+  "text": "ｷﾂﾈﾋﾞ",
+  "count": 4
+ },
+ {
+  "id": "EVENT-1053",
+  "field": "surname",
+  "text": "泥田坊",
+  "count": 5
+ },
+ {
+  "id": "EVENT-1054",
+  "field": "surname",
+  "text": "人形",
+  "count": 4
+ },
+ {
+  "id": "EVENT-1055",
+  "field": "tech-kana",
+  "text": "ﾌﾞｷﾐ",
+  "count": 1
+ },
+ {
+  "id": "EVENT-1056",
+  "field": "tech",
+  "text": "ポイズンブレス",
+  "count": 3
+ },
+ {
+  "id": "EVENT-1057",
+  "field": "surname-kana",
+  "text": "ﾓｳﾓｸﾉ",
+  "count": 1
+ },
+ {
+  "id": "EVENT-1058",
+  "field": "given-kana",
+  "text": "ﾓﾉ",
+  "count": 1
+ },
+ {
+  "id": "EVENT-1059",
+  "field": "surname",
+  "text": "鳧蹊",
+  "count": 3
+ },
+ {
+  "id": "EVENT-1060",
+  "field": "surname-kana",
+  "text": "ﾌｹｲ",
+  "count": 3
+ },
+ {
+  "id": "EVENT-1061",
+  "field": "surname",
+  "text": "タクヒ",
+  "count": 4
+ },
+ {
+  "id": "EVENT-1062",
+  "field": "surname",
+  "text": "吸血鬼",
+  "count": 12
+ },
+ {
+  "id": "EVENT-1063",
+  "field": "surname-kana",
+  "text": "ｷｭｳｹﾂｷ",
+  "count": 12
+ },
+ {
+  "id": "EVENT-1064",
+  "field": "surname",
+  "text": "緑竜",
+  "count": 3
+ },
+ {
+  "id": "EVENT-1065",
+  "field": "surname-kana",
+  "text": "ﾘｮｸﾘｭｳ",
+  "count": 3
+ },
+ {
+  "id": "EVENT-1066",
+  "field": "tech",
+  "text": "アイスブレス",
+  "count": 5
+ },
+ {
+  "id": "EVENT-1067",
+  "field": "surname",
+  "text": "氷竜",
+  "count": 5
+ },
+ {
+  "id": "EVENT-1068",
+  "field": "surname-kana",
+  "text": "ﾋｮｳﾘｭｳ",
+  "count": 5
+ },
+ {
+  "id": "EVENT-1069",
+  "field": "surname",
+  "text": "人魂",
+  "count": 3
+ },
+ {
+  "id": "EVENT-1070",
+  "field": "surname-kana",
+  "text": "ﾋﾄﾀﾞﾏ",
+  "count": 3
+ },
+ {
+  "id": "EVENT-1071",
+  "field": "surname",
+  "text": "大獄丸",
+  "count": 3
+ },
+ {
+  "id": "EVENT-1072",
+  "field": "surname",
+  "text": "馬絆",
+  "count": 2
+ },
+ {
+  "id": "EVENT-1073",
+  "field": "surname-kana",
+  "text": "ﾊﾞﾊﾝ",
+  "count": 2
+ },
+ {
+  "id": "EVENT-1074",
+  "field": "surname",
+  "text": "河童",
+  "count": 5
+ },
+ {
+  "id": "EVENT-1075",
+  "field": "surname-kana",
+  "text": "ｶｯﾊﾟ",
+  "count": 5
+ },
+ {
+  "id": "EVENT-1076",
+  "field": "surname",
+  "text": "ミサキ",
+  "count": 3
+ },
+ {
+  "id": "EVENT-1077",
+  "field": "tech",
+  "text": "ファイアブレス",
+  "count": 6
+ },
+ {
+  "id": "EVENT-1078",
+  "field": "surname",
+  "text": "炎竜",
+  "count": 6
+ },
+ {
+  "id": "EVENT-1079",
+  "field": "surname-kana",
+  "text": "ｴﾝﾘｭｳ",
+  "count": 6
+ },
+ {
+  "id": "EVENT-1080",
+  "field": "surname",
+  "text": "釣瓶火",
+  "count": 7
+ },
+ {
+  "id": "EVENT-1081",
+  "field": "surname-kana",
+  "text": "ﾂﾙﾍﾞﾋﾞ",
+  "count": 7
+ },
+ {
+  "id": "EVENT-1082",
+  "field": "tech",
+  "text": "亡者の叫び",
+  "count": 1
+ },
+ {
+  "id": "EVENT-1083",
+  "field": "tech-kana",
+  "text": "ﾓｳｼﾞｬ ｻｹ",
+  "count": 1
+ },
+ {
+  "id": "EVENT-1084",
+  "field": "surname",
+  "text": "土蜘蛛",
+  "count": 2
+ },
+ {
+  "id": "EVENT-1085",
+  "field": "surname-kana",
+  "text": "ﾂﾁｸﾞﾓ",
+  "count": 2
+ },
+ {
+  "id": "EVENT-1086",
+  "field": "surname",
+  "text": "疫神",
+  "count": 2
+ },
+ {
+  "id": "EVENT-1087",
+  "field": "surname-kana",
+  "text": "ｴｷｶﾞﾐ",
+  "count": 2
+ },
+ {
+  "id": "EVENT-1088",
+  "field": "surname",
+  "text": "鬼女",
+  "count": 3
+ },
+ {
+  "id": "EVENT-1089",
+  "field": "surname-kana",
+  "text": "ｷｼﾞｮ",
+  "count": 3
+ },
+ {
+  "id": "EVENT-1090",
+  "field": "surname",
+  "text": "水虎",
+  "count": 2
+ },
+ {
+  "id": "EVENT-1091",
+  "field": "surname-kana",
+  "text": "ｽｲｺ",
+  "count": 2
+ },
+ {
+  "id": "EVENT-1092",
+  "field": "tech",
+  "text": "氷結",
+  "count": 3
+ },
+ {
+  "id": "EVENT-1093",
+  "field": "tech-kana",
+  "text": "ﾋｮｳｹﾂ",
+  "count": 1
+ },
+ {
+  "id": "EVENT-1094",
+  "field": "tech",
+  "text": "斬裂",
+  "count": 3
+ },
+ {
+  "id": "EVENT-1095",
+  "field": "tech-kana",
+  "text": "ｻﾞﾝﾚﾂ",
+  "count": 3
+ },
+ {
+  "id": "EVENT-1096",
+  "field": "surname",
+  "text": "兵主部",
+  "count": 3
+ },
+ {
+  "id": "EVENT-1097",
+  "field": "surname-kana",
+  "text": "ﾋｮｳｽﾍﾞ",
+  "count": 3
+ },
+ {
+  "id": "EVENT-1098",
+  "field": "surname",
+  "text": "反魂鬼",
+  "count": 2
+ },
+ {
+  "id": "EVENT-1099",
+  "field": "surname-kana",
+  "text": "ﾊﾝｺﾞﾝｷ",
+  "count": 2
+ },
+ {
+  "id": "EVENT-1100",
+  "field": "tech",
+  "text": "呪いの刃",
+  "count": 7
+ },
+ {
+  "id": "EVENT-1101",
+  "field": "tech-kana",
+  "text": "ﾉﾛ  ﾔｲﾊﾞ",
+  "count": 7
+ },
+ {
+  "id": "EVENT-1102",
+  "field": "surname",
+  "text": "口裂女",
+  "count": 5
+ },
+ {
+  "id": "EVENT-1103",
+  "field": "surname-kana",
+  "text": "ｸﾁｻｹ",
+  "count": 5
+ },
+ {
+  "id": "EVENT-1104",
+  "field": "surname",
+  "text": "餓鬼",
+  "count": 3
+ },
+ {
+  "id": "EVENT-1105",
+  "field": "surname-kana",
+  "text": "ｶﾞｷ",
+  "count": 3
+ },
+ {
+  "id": "EVENT-1106",
+  "field": "surname",
+  "text": "鵺",
+  "count": 2
+ },
+ {
+  "id": "EVENT-1107",
+  "field": "surname-kana",
+  "text": "ﾇｴ",
+  "count": 2
+ },
+ {
+  "id": "EVENT-1108",
+  "field": "surname",
+  "text": "黄泉津",
+  "count": 5
+ },
+ {
+  "id": "EVENT-1109",
+  "field": "given",
+  "text": "醜女",
+  "count": 5
+ },
+ {
+  "id": "EVENT-1110",
+  "field": "surname-kana",
+  "text": "ﾖ ﾓ ﾂ",
+  "count": 5
+ },
+ {
+  "id": "EVENT-1111",
+  "field": "given-kana",
+  "text": "ｼｺﾒ",
+  "count": 5
+ },
+ {
+  "id": "EVENT-1112",
+  "field": "surname",
+  "text": "蛟",
+  "count": 3
+ },
+ {
+  "id": "EVENT-1113",
+  "field": "surname-kana",
+  "text": "ﾐｽﾞﾁ",
+  "count": 3
+ },
+ {
+  "id": "EVENT-1114",
+  "field": "surname",
+  "text": "魍魎",
+  "count": 2
+ },
+ {
+  "id": "EVENT-1115",
+  "field": "surname-kana",
+  "text": "ﾓｳﾘｮｳ",
+  "count": 2
+ },
+ {
+  "id": "EVENT-1116",
+  "field": "surname",
+  "text": "火之鳥",
+  "count": 3
+ },
+ {
+  "id": "EVENT-1117",
+  "field": "surname-kana",
+  "text": "ﾋﾉﾄﾘ",
+  "count": 3
+ },
+ {
+  "id": "EVENT-1118",
+  "field": "surname",
+  "text": "鴉天狗",
+  "count": 2
+ },
+ {
+  "id": "EVENT-1119",
+  "field": "surname",
+  "text": "野衾",
+  "count": 2
+ },
+ {
+  "id": "EVENT-1120",
+  "field": "surname-kana",
+  "text": "ﾉﾌﾞｽﾏ",
+  "count": 2
+ },
+ {
+  "id": "EVENT-1121",
+  "field": "surname",
+  "text": "風狸",
+  "count": 2
+ },
+ {
+  "id": "EVENT-1122",
+  "field": "surname-kana",
+  "text": "ﾌｳﾘ",
+  "count": 2
+ },
+ {
+  "id": "EVENT-1123",
+  "field": "surname",
+  "text": "鎌鼬",
+  "count": 4
+ },
+ {
+  "id": "EVENT-1124",
+  "field": "surname-kana",
+  "text": "ｶﾏｲﾀﾁ",
+  "count": 4
+ },
+ {
+  "id": "EVENT-1125",
+  "field": "surname",
+  "text": "牛鬼",
+  "count": 2
+ },
+ {
+  "id": "EVENT-1126",
+  "field": "surname-kana",
+  "text": "ｳｼｵﾆ",
+  "count": 2
+ },
+ {
+  "id": "EVENT-1127",
+  "field": "surname",
+  "text": "死人憑",
+  "count": 2
+ },
+ {
+  "id": "EVENT-1128",
+  "field": "surname-kana",
+  "text": "ｼﾋﾞﾄﾂｷ",
+  "count": 2
+ },
+ {
+  "id": "EVENT-1129",
+  "field": "tech",
+  "text": "デスブレス",
+  "count": 3
+ },
+ {
+  "id": "EVENT-1130",
+  "field": "surname",
+  "text": "黒竜",
+  "count": 3
+ },
+ {
+  "id": "EVENT-1131",
+  "field": "surname-kana",
+  "text": "ｺｸﾘｭｳ",
+  "count": 3
+ },
+ {
+  "id": "EVENT-1132",
+  "field": "surname",
+  "text": "護法",
+  "count": 1
+ },
+ {
+  "id": "EVENT-1133",
+  "field": "given",
+  "text": "童子",
+  "count": 2
+ },
+ {
+  "id": "EVENT-1134",
+  "field": "surname-kana",
+  "text": "ｺﾞﾎｳ",
+  "count": 1
+ },
+ {
+  "id": "EVENT-1135",
+  "field": "given-kana",
+  "text": "ﾄﾞｳｼﾞ",
+  "count": 2
+ },
+ {
+  "id": "EVENT-1136",
+  "field": "surname",
+  "text": "茨木",
+  "count": 1
+ },
+ {
+  "id": "EVENT-1137",
+  "field": "surname-kana",
+  "text": "ｲﾊﾞﾗｷﾞ",
+  "count": 1
+ },
+ {
+  "id": "EVENT-1138",
+  "field": "surname",
+  "text": "玉藻前",
+  "count": 1
+ },
+ {
+  "id": "EVENT-1139",
+  "field": "surname-kana",
+  "text": "ﾀﾏﾓﾏｴ",
+  "count": 1
+ },
+ {
+  "id": "EVENT-1140",
+  "field": "tech-kana",
+  "text": "ﾋｮｳｹﾂｻﾞﾝ",
+  "count": 2
+ },
+ {
+  "id": "EVENT-1141",
+  "field": "surname",
+  "text": "麒麟",
+  "count": 1
+ },
+ {
+  "id": "EVENT-1142",
+  "field": "surname-kana",
+  "text": "ｷﾘﾝ",
+  "count": 1
+ }
+]
