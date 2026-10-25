@@ -463,9 +463,6 @@ Speaker tags as the Japanese tag names them.
 | 《器》 | <Vessel> | 黄龍の器 = Vessel of Kouryuu |
 | ファウスト | Faust | Ｄｒ．ファウスト = Dr. Faust |
 | 柳生新陰流 | Yagyuu Shinkage-ryuu |  |
-| 等々力 | Todoroki | 世田谷区等々力 = Todoroki, Setagaya Ward |
-| 班長 | group leader | 班長サン = Leader-san; 班 = group |
-| 修学旅行 | school trip | 旅のしおり = trip handbook |
 | 京都 | Kyoto |  |
 | 金閣寺 | Kinkakuji | caption "Kinkakuji Temple"; 金閣 = the Golden Pavilion; 鏡湖池 = Kyoukochi |
 | 仁和寺 | Ninnaji | 竜安寺 = Ryouanji; 二条城 = Nijou Castle; 五重塔 = five-story pagoda |
@@ -473,16 +470,51 @@ Speaker tags as the Japanese tag names them.
 | 鞍馬寺 | Kurama Temple | 魔王大僧正 = Maou Daisoujou; 多聞天 = Tamonten |
 | 魔呪石 | Gamarei stone |  |
 | 徐福 | Xu Fu | 秦の始皇帝 = the First Emperor of Qin |
-| 舞妓 | maiko |  |
-| 縁日 | festival | 花園の祭 = the Hanazono festival |
 | 帰宅部 | Go-Home Club |  |
 | 演劇部 | Drama Club |  |
 | 大宇宙高校 | Oozora High | 大宇宙戦隊コスモレンジャー = Oozora Sentai, Cosmo Rangers; コスモレッド = Cosmo Red (Black, Pink, Green) |
 | 真神戦隊 | Magami Sentai |  |
 | 練馬 | Nerima |  |
-| おみくじ | fortune slip | 大吉/吉/中吉/凶/大凶 = Great Blessing/Blessing/Middle Blessing/Curse/Great Curse |
-| 正義の味方 | heroes of justice |  |
-| 浴衣 | yukata |  |
+| 中野 | Nakano | さぎもり高 = Sagimori High |
+| 鳳銘高校 | Houmei High |  |
+| 池袋 | Ikebukuro | 豊島区 = Toshima Ward |
+| 平成の歌姫 | Heisei Diva |  |
+| 憑依師 | possessor | lowercase; 憑き物 = tsukimono |
+| サンシャイン通り | Sunshine Street | 池袋東口 = Ikebukuro East Exit; 池袋大橋 = Ikebukuro Oohashi Bridge |
+| 南池袋公園 | Minami-Ikebukuro Park | 東池袋中央公園 = East Ikebukuro Central Park |
+| 雑司ヶ谷霊園 | Zoushigaya Cemetery | 護国寺 = Gokokuji |
+| 狗狸沼高校 | Kurinuma High |  |
+| 華月高 | Kagetsu High | 台東区 = Taitou Ward |
+| 東京拘置所 | Sugamo Prison | ruby スガモプリズン |
+| 拳武館 | Kenbukan | no "the"; 拳武館高校 = Kenbukan High; 局中法度 = Kyokuchuu Hatto |
+| 副館長 | Vice-Master | Kenbukan; 館長 = the Master |
+| 鬼剄 | Kikei | 発剄 = hakkei; 剄 = kei; 活剄 = Huojin |
+| 武蔵山 | Musashiyama | 武蔵山太一 = Taichi Musashiyama |
+| 帝釈天 | Taishakuten | 芝又帝釈天 = Shibamata Taishakuten; 葛飾 = Katsushika; 刑場 = execution grounds |
+| 清蓮学院 | Seiren Academy |  |
+| 呪符 | talisman | 御札 = charm; お守り = good-luck charm |
+| 新撰組 | Shinsengumi |  |
+| 晴明様 | Haruaki / Seimei | Fuyou's 晴明様 = Haruaki-sama (Mikado); Mikado's own 晴明様 = Lord Seimei (his ancestor) |
+| 蘆屋道満 | Douman Ashiya | 道満様 = Lord Douman; 阿師谷 = Ashiya; 阿師谷導摩 = Douma Ashiya |
+| 十二神将 | Twelve Heavenly Generals | 神将 = Heavenly Generals |
+| オカマ | queen | Tomoaki; no "drag" |
+| 綱護高校 | Tsunamori High | 江東区 = Koutou Ward; 富岡八幡宮 = Tomioka Hachimangu |
+| 皇神 | Sumegami | ruby すめがみ; 千代田皇神 = Chiyoda Sumegami |
+| 封龍 | Fonglong | ruby フォンロン; 客家封龍 = Hakka Fonglong |
+| 弦麻 | Genma | hero's father; 弦麻殿 = Genma-dono |
+| 楢崎道心 | Doushin Narasaki | 道心先生 = Doushin-sensei |
+| 凶星 | Evil Star | 《凶星の者》 = <One of the Evil Star>; 魔星 = Demon Star |
+| 龍命の塔 | Tower of Ryuumei |  |
+| 式神 | shikigami | 依代 = host |
+| 日比谷公園 | Hibiya Park | 千代田区 = Chiyoda Ward; 浜離宮恩寵庭園 = Hama-rikyuu Gardens |
+| 伊賦夜坂 | Ifuya Slope |  |
+| 黄龍の穴 | Kouryuu's Lair | 龍穴 = dragon lair; 《龍穴》 = <Dragon's Lair> |
+| 東京都庁 | City Hall | 新東京都庁舎 = the new City Hall; 都庁 = City Hall |
+| 言霊 | kotodama | 《言霊》 = <Kotodama> |
+| 寛永寺 | Kan'eiji | 東叡山 = Mount Touei; 比叡山 = Mount Hiei |
+| 花札 | hanafuda | 五光 = Five Brights; 四光 = Four Brights; コイコイ = Koi-koi |
+| ヤマタノオロチ | Yamata no Orochi | bare オロチ / 大蛇«オロチ» = Orochi; クシナダ = Kushinada; スサノオ = Susanoo |
+| 諸羽 | Moroha | 霧島っちゃん (Tatewaki) = Kirishima-chan |
 
 ## Decisions from earlier batches
 
@@ -507,6 +539,13 @@ Speaker tags as the Japanese tag names them.
   ("Sniff...", "Cough...").
 - 主人公 (the hero): menus only; in dialogue use {pm}/{pn} as the Japanese does.
 - Kyoto yakuza: 兄貴/アニキ (to the Underboss) = Big Bro; 組長«おやじ» = the old man. Caption 宿内―ロビー = "Inn -- Lobby".
+- Everyday words, not checked: 修学旅行 = school trip, 旅のしおり = trip handbook, 縁日 = festival (or fair), 舞妓 = maiko,
+  浴衣 = yukata, おみくじ = fortune slip (大吉/吉/中吉/凶/大凶 = Great Blessing/Blessing/Middle Blessing/Curse/Great Curse),
+  正義の味方 = heroes of justice, 男女 (insult for Komaki/Yukino) = tomboy, 等々力 = Todoroki (等々力不動 = Todoroki
+  Fudou), 班長 = group leader (班長サン = Leader-san), 方陣 (Doushin's hidden space) = barrier (Tenkai's geomantic
+  方陣 = formation; 方陣技 = Combo).
+- Ryuu's Kansai はん = -han (Komaki-han, Misato-han); Ryuu's 嬢ちゃん = missy. Musashiyama's でごわす: plain, dim
+  speech, no dialect spelling. Kenbukan's 館長 = the Master (not Principal/Director: Director is 院長先生).
 - さん on a common noun (ラーメン屋さん, 巫女さん) carries no "-san": the check skips glossary terms whose English is lowercase.
 
 ## Name variables

@@ -258,7 +258,7 @@ def check(name):
         for a, e in names:
             if a in jp and any(a != b and a in b and b in jp for b, _ in names):
                 continue        # 鬼道 inside 鬼道衆: the longer term is checked instead
-            if a in jp and e.lower() not in en.lower() and term_in(a, jp):
+            if a in jp and not any(x.lower() in en.lower() for x in e.split(' / ')) and term_in(a, jp):
                 # shortcut: captions/recaps are one 14-cell line until their real width is measured; terms may drop
                 (warn if m['form'] in sc.LIMIT else errs).append(f'{i}: glossary {a} = {e} missing')
             for jh, eh in HONORIFIC:
