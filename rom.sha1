@@ -1,2 +1,3 @@
-# SHA-1 of the supported dump, in sha1sum format (`sha1sum -c rom.sha1` works too). One line per file for discs.
-<sha1>  rom/<file>
+# SHA-1 of the supported dump, in sha1sum format (`sha1sum -c rom.sha1` works too). Redump: Tokyo Majin Gakuen - Kenpuuchou (Japan).
+d070def2df83851bcd6ba9b906e631eb7fb679a4  rom/Tokyo Majin Gakuen - Kenpuuchou (Japan) (Disc 1) (You).bin
+b52c7a92c156e0561f2762c4680ab7a090facc82  rom/Tokyo Majin Gakuen - Kenpuuchou (Japan) (Disc 2) (In).bin

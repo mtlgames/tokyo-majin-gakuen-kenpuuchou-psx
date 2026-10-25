@@ -1,0 +1,6 @@
+# boot to title (~f5400), Start, then confirm New Game (circle)
+5600 -
+6 start
+120 -
+6 circle
+1200 -

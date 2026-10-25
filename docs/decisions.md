@@ -4,11 +4,21 @@ The user's rulings on scope, style and trade-offs, newest last. Read before aski
 decision replaces one, mark the old one "replaced by D<n>" instead of deleting it. Binding term spellings live in
 `glossary.md`; this file holds the why.
 
+D1-D13 come from the NDS sister project (`docs/decisions.md` there, same numbers); the user asked to follow the same
+style and glossary (2026-10-25). Engine-specific parts of them (digraph font, pair codes) don't carry over.
+
 | # | Date | Question | Options offered | Decision and reason |
 |---|---|---|---|---|
-| D1 | <yyyy-mm-dd> | Honorifics and name order | keep (-san), drop; JP or Western order | <...> |
-| D2 | <yyyy-mm-dd> | Romanization source for names | official art, earlier patch, Hepburn | <...> |
-| D3 | <yyyy-mm-dd> | Credits | stay Japanese, translate | <...> |
-| D4 | <yyyy-mm-dd> | Abbreviations | engine work first (default), abbreviate | <...> |
-| D5 | <yyyy-mm-dd> | Graphics text left in Japanese | none (default), list | <...> |
-| D6 | <yyyy-mm-dd> | Specs and plans | need approval, pre-approved | <...> |
+| D1 | 2026-10-07 | Target language | - | English. Don't assume Vietnamese from the username. |
+| D2 | 2026-10-07 | How to translate | API script, in-session | Claude translates in-session (no API script); the user reviews. |
+| D3 | 2026-10-07 | Honorifics and name order | keep (-san), drop; JP or Western order | Keep the Japanese flavour: honorifics (-kun/-san/-senpai/-sensei), given name first (Tatsuma Hiyuu). |
+| D4 | 2026-10-07 | Romanization source for names | official art, earlier patch, Hepburn | Anime romanization (Kyouichi, Daigo). Technique names romanized, English gloss where it helps. |
+| D7 | 2026-10-20 | Address terms | English, romaji | Anime-fansub style: romaji address terms (nee-chan, onee-san, onii-chan, -chan, Senpai, sensei, Transfer-kun); family nouns stay English. Details in `glossary.md`. |
+| D9 | 2026-10-25 | Abbreviations | engine work first (default), abbreviate | Default: full names and terms; engine work (wider box, VWF, relocation) before shortening; abbreviate only as a flagged last resort. |
+| D10 | 2026-10-25 | Graphics text left in Japanese | none (default), list | None: translate title, banners, cards and "those alike" too. |
+| D12 | 2026-10-25 | Boss/enemy panel name | given name, surname, full | Stay true to the original: show what the Japanese shows (full name when it fits). |
+| D13 | 2026-10-25 | Name order on status panels and save slots | keep, given first | Given name first everywhere (as D3 and dialogue). |
+| D14 | 2026-10-25 | Reuse the NDS English | shared memory, copy one-way, fresh | Shared translation memory: where the Japanese line matches, use the NDS English; new PS1 translations go into a memory the NDS repo can read too, so both stay in sync. |
+| D15 | 2026-10-25 | Specs and plans | need approval, pre-approved | Pre-approved: run through checkpoints, report at phase ends. |
+| D16 | 2026-10-25 | Staff credits | stay Japanese, translate | Translate: romanized staff names, English roles. |
+| D17 | 2026-10-25 | Playtest emulator, saves | - | DuckStation, no memory card: the debug tool must reach every scene. |
