@@ -365,7 +365,44 @@ Speaker tags as the Japanese tag names them.
 | 鬼 | oni |  |
 | アン子 | Anko | Kyouko's nickname |
 | 歌舞伎町 | Kabukichou |  |
-| 主人公 | (the hero) | menus only; in dialogue use {pm}/{pn} as the Japanese does |
+| 桜井 | Sakurai | 桜井ちゃん = Sakurai-chan |
+| 遠野 | Tohno |  |
+| 葵 | Aoi | 葵ちゃん = Aoi-chan |
+| 魔人学園 | Majin Academy | Umon's nickname for Magami |
+| 《念》 | <Will> |  |
+| 《力もつ者》 | <Those with Power> | 《もたざる者》 = <Those without> |
+| 村正 | Muramasa |  |
+| 妖刀 | cursed blade |  |
+| 国立博物館 | National Museum |  |
+| 日本大刀剣展 | Great Japanese Sword Exhibition |  |
+| 日光 | Nikkou | 日光東照宮 = Nikkou Toushouguu; 華厳の滝 = Kegon Falls |
+| 八咫烏 | Yatagarasu | also 八咫鴉 |
+| 天照大神 | Amaterasu Oomikami |  |
+| 天海 | Tenkai |  |
+| 墨田区 | Sumida Ward |  |
+| 保健室 | nurse's office |  |
+| 職員室 | staff room |  |
+| 都庁 | City Hall |  |
+| 御札 | charm |  |
+| 地縛霊 | earthbound spirit |  |
+| 総番 | top dog |  |
+| 罰ゲーム | penalty game |  |
+| ルポライター | freelance reporter |  |
+| 未の方角 | the direction of the Sheep |  |
+| 大将 | Boss | Kyouichi's name for Daigo |
+
+## Decisions from earlier batches
+
+- Historical people given name first: Ieyasu Tokugawa, Musashi Miyamoto, Kiyoyasu Matsudaira; 聖徳太子 = Prince Shoutoku.
+- Address forms: 美里ちゃん = Misato-chan, ミサちゃん = Misa-chan, アン子ちゃん = Anko-chan, 雨紋クン = Umon-kun,
+  醍醐君 = Daigo-kun, 犬神センセー = Inugami-sensei; a student's bare センセ/せんせー to a teacher = "Sensei".
+- ネエちゃん / お姉ちゃん as a noun for women (not an address) = English ("babes", "older girls").
+- Kyouko's drawn-out ～ is dropped (only Urami and Takamizawa keep "~"). Urami's うふふ～ = "Hee hee~".
+- Recaps (Old School "story so far", 15 cells): inverted order is fine to fit ("To Magami Academy in Shinjuku /
+  transfers {pn} {pm}.").
+- Captions over 28 letters may drop "Magami Academy" until the caption width is measured (docs/polish.md).
+- A ruby reading that replaces a name (天野さん«かのじょ» = "her") may say the reading; the check accepts it.
+- 主人公 (the hero): menus only; in dialogue use {pm}/{pn} as the Japanese does.
 
 ## Name variables
 
