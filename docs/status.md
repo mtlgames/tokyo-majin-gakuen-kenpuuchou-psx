@@ -46,9 +46,13 @@ Updated at the end of every session. Keep it to what the next session needs; his
      `exe.SPEAKERS` (37 names strcmp'd against the speaker tag, 0x800776B0) are filled by the build from the
      glossary Speakers table (they were mismatched before; runtime hit of the lookup not yet seen). `exe.TABLES`
      lists take their widest entry's width: UNVERIFIED on screen (terrain, nicknames, equipment types).
-     Still Japanese: clubs list 0x80103B48.. (3 cells, English 4-5; find the screen and its width), 新聞部,
-     射界/耐性 (1-cell vertical, code-fixed), 青龍 "Seiryuu" (2 cells), nicknames -senpai/-sama/-cchi, 6 untraced
-     `exe.PACKED` sets, KEEP_JP grids. EXE free space is nearly gone (dedupe of moved strings bought some).
+     `exe.FIELDS` (traced): club names centred on the screen (20 cells); address forms (table 0x800FAA38, = prNN,
+     7 cells). glyphs.NAME_CELLS from the entry boxes: pm/pn 3, pa 6. FIXED: 福袋・+god strcat into a 16-byte
+     stack buffer (0x80092660) overflowed with "Lucky Bag"+"Byakko"; now packed 4+3 cells, test guards it.
+     strcpy/strcat audit (100 sites): no other constant-source growth; 40 sites copy from records/registers
+     (names, items: EVENT sizes cover those known). Still Japanese: 射界/耐性 (1-cell vertical, code-fixed),
+     如月骨董品店 (6 cells), emotion row, 6 untraced `exe.PACKED` sets, KEEP_JP grids. Short forms (D9 flagged):
+     "News Club" (新聞部, 3-cell VRAM label), "Enter Old School?". EXE free space is nearly gone.
   2. Phase 6 rest. Battle playtest 2026-10-26 (`work/play/battle-en2`, `work/play/kyou`): FIXED the formation
      crash on Kyouichi (EVENT names overflowed 7-byte record fields, docs/re/text.md) and clipped dialogue row
      ends (tag counted 2 short). Names over 6 letters are condensed strips; flagged short forms (D9 last resort)

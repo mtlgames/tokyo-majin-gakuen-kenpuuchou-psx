@@ -49,6 +49,14 @@ name = sc.speakers()[m['text']]
 assert sc.encode_en(sc.Message('T', 'dialog', 0, 0, m['text'], 'x', 'wc', ''), 'x', {m['text']: name})[0].startswith(
     b'[ ' + exe.encode_en(m, name) + b' ]')
 
+# 福袋・ + a god is strcat'd into a 16-byte stack buffer (0x80092660)
+import json
+en = json.loads((ROOT / 'script/en/EXE.json').read_text('utf-8'))
+ms = {m['id']: m for m in exe.parse(orig)}
+pre = len(exe.encode_en(ms['EXE-80104DC0'], en['EXE-80104DC0']))
+for g in ('EXE-80104DC8', 'EXE-80104DD0', 'EXE-80104DD8', 'EXE-80104DE0'):
+    assert pre + len(exe.encode_en(ms[g], en[g])) < 16, g
+
 # packed labels keep every label on its cells (the code blits fixed 12 px slices)
 m = next(m for m in exe.parse(orig) if m['id'] == 'EXE-800112F0')
 assert len(exe.encode_en(m, 'Details|Close|Select unit')) == len(m['text'].encode('cp932'))

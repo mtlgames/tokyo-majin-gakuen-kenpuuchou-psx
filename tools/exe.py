@@ -32,7 +32,12 @@ STRIPS = ITEMS + ((0x800169F0, 0x80016BFC), (0x80016FD4, 0x80016FD8))     # + th
 SPEAKERS = (0x80104C18, 0x80104D38)
 # pointer-table lists (terrain, nicknames, equipment types): every entry is as wide as the list's widest Japanese one.
 # shortcut: assumes each list is drawn left-aligned in one field; check each screen when it is reached
-TABLES = ((0x80103D60, 0x80103DF8), (0x80104AF4, 0x80104B84), (0x80104E50, 0x80104EDC))
+TABLES = ((0x80103D60, 0x80103DF8), (0x80104E50, 0x80104EDC))
+# measured fields {(lo, hi): cells}: club names (table 0x800F6464 + 4*club) are centred on the 320 px screen
+# by 0x8002B9C4 (x = (320 - 12n) / 2)
+# how each character addresses the hero (0x800FAA38 + 4*(3*char + form), read by 0x80067240) is dialogue's prNN,
+# which the scenario budgets at glyphs.PR_CELLS
+FIELDS = {(0x80103B48, 0x80103BD0): 20, (0x80010C6C, 0x80010C70): 20, (0x80104AF4, 0x80104B84): 7}
 # stay Japanese whatever script/en holds: name-entry kana/A-Z grids (typing reads the code under the cursor), the
 # digit table, column grids laid out with full-width spaces (birthday, history headers) until each is traced
 KEEP_JP = ((0x8001778C, 0x80017AD8), (0x80018338, 0x8001833C), (0x80016FF0, 0x80016FF4), (0x800176FC, 0x80017700),
@@ -51,6 +56,10 @@ PACKED = {'EXE-800112D4': (7, 4, 2),       # 敵味方切り替え 並び替え 
           'EXE-80011218': (3, 6, 4, 4, 4),     # 　武器 装飾品１ 装飾品２ header, values drawn on the spaces
           'EXE-80016D80': (2, 3),          # はい いいえ
           'EXE-80017578': None,            # 愛同喜友悩悲怒冷無 emotion row
+          # 0x80092660 strcpys 福袋・ then strcats a god into a 16-byte stack buffer, drawn in a 7-cell field:
+          # 4 + 3 cells keep it to 14 bytes
+          'EXE-80104DC0': (4,), 'EXE-80104DC8': (3,), 'EXE-80104DD0': (3,), 'EXE-80104DD8': (3,),
+          'EXE-80104DE0': (3,),
           'EXE-80010B10': None, 'EXE-80010F0C': None, 'EXE-80011090': None, 'EXE-80017178': None,
           'EXE-8001758C': None, 'EXE-80103C38': None}
 
@@ -162,6 +171,7 @@ def encode_en(m, en):
     for lo, hi in TABLES:
         if lo <= a < hi:
             w = max(w, _table_width(lo, hi))
+    w = max([w] + [c for (lo, hi), c in FIELDS.items() if lo <= a < hi])
     try:
         # rows that already fit stay as written: spaces line labels up with numbers and icons the game draws
         rows = en.split('\n') if all(glyphs.cells(r) <= w for r in en.split('\n')) else glyphs.wrap(en, w)

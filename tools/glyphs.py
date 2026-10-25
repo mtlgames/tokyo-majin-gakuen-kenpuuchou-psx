@@ -14,7 +14,7 @@ RESERVED_TXT = ROOT / 'font/reserved.txt'
 CELL = 12
 TOKEN = re.compile(r'\{(pr\d+|pm|pn|pa)\}')
 _SPLIT = re.compile(r'(\{(?:pr\d+|pm|pn|pa)\})')
-NAME_CELLS = {'pm': 4, 'pn': 4, 'pa': 4}     # shortcut: player names assumed <= 4 full-width chars; check name entry
+NAME_CELLS = {'pm': 3, 'pn': 3, 'pa': 6}     # name entry boxes: surname 3, given 3, nickname 6 (seen 2026-10-26)
 PR_CELLS = 7                                 # shortcut: longest cast name 7 chars (as NDS)
 NORMALIZE = str.maketrans({'‘': "'", '’': "'", '“': '"', '”': '"', '—': '--', '–': '-', '…': '...', ' ': ' '})
 
