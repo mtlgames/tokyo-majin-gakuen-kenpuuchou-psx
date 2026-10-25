@@ -22,7 +22,26 @@ CUE = {1: 'rom/Tokyo Majin Gakuen - Kenpuuchou (Japan) (Disc 1) (You).cue',
        2: 'rom/Tokyo Majin Gakuen - Kenpuuchou (Japan) (Disc 2) (In).cue'}
 SHA1 = {1: 'd070def2df83851bcd6ba9b906e631eb7fb679a4', 2: 'b52c7a92c156e0561f2762c4680ab7a090facc82'}
 # (RAM address, original word, new word) in SLPS_014.32 (docs/re/text.md)
-EXE_PATCH = []
+EXE_PATCH = [
+    # Scene captions (fi..foc) drawn across the top instead of down the right edge (docs/re/text.md).
+    # Shadow band: quad (c, r) of char k was x = 278 + 8c, y = 14 + 7r + 14k, 8x7; now transposed:
+    (0x800666E8, 0x24420116, 0x2442000C),   # addiu v0, v0, 0x116 -> addiu v0, v0, 12   y = 12 + 8c
+    (0x800666F0, 0xA7A20038, 0xA7A2003A),   # sh v0, 0x38(sp)     -> sh v0, 0x3a(sp)
+    (0x800666F4, 0x000310C0, 0x00031023),   # sll v0, v1, 3       -> negu v0, v1
+    (0x800666F8, 0x00431023, 0x30420006),   # subu v0, v0, v1     -> andi v0, v0, 6     6r (r is 0 or 1)
+    (0x800666FC, 0x2442000E, 0x24420008),   # addiu v0, v0, 14    -> addiu v0, v0, 8    x = 8 + 6r + 12k
+    (0x80066704, 0xA7A2003A, 0xA7A20038),   # sh v0, 0x3a(sp)     -> sh v0, 0x38(sp)
+    (0x80066708, 0x24020008, 0x24020006),   # addiu v0, zero, 8   -> 6                  w
+    (0x80066710, 0x24020007, 0x24020008),   # addiu v0, zero, 7   -> 8                  h
+    (0x8006679C, 0x26B5000E, 0x26B5000C),   # addiu s5, s5, 14    -> 12                 per char
+    (0x800685F8, 0x0C007AF3, 0x0C007B08),   # jal set rgb1        -> set rgb2: corner colours transpose too
+    (0x8006863C, 0x0C007B08, 0x0C007AF3),   # jal set rgb2        -> set rgb1
+    # Glyphs: char k was x = 0x118, y = 30 + 14k; now x = 20 + 12k, y = 14
+    (0x80068CC8, 0x3C15001E, 0x3C150014),   # lui s5, 30          -> lui s5, 20
+    (0x80068D84, 0x24040118, 0x00152403),   # addiu a0, zero, 0x118 -> sra a0, s5, 16
+    (0x80068D88, 0x00152C03, 0x2405000E),   # sra a1, s5, 16      -> addiu a1, zero, 14
+    (0x80068DB4, 0x3C02000E, 0x3C02000C),   # lui v0, 14          -> lui v0, 12
+]
 
 
 def unpack(n):

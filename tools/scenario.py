@@ -109,7 +109,8 @@ def encode_ja(m: Message) -> list:
 ROW_CELLS = 22          # widest Japanese row incl. the speaker tag (measured over all scripts); the box has 23
 MAX_ROWS = 2
 MAX_BOXES = 3           # shortcut: a style cap, not an engine limit (S01_1 grown 1.9x plays); raise if lines need it
-LIMIT = {'caption': 14, 'recap': 15}        # widest Japanese caption / recap line
+# caption: 21 shadow quads hold 19 chars + 2 fade ends (build.py EXE_PATCH draws them across); recap: widest JP line
+LIMIT = {'caption': 19, 'recap': 15}
 
 
 def encode_en(m: Message, en: str, speakers: dict) -> list:

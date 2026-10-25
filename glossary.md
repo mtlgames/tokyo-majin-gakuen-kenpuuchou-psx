@@ -535,7 +535,9 @@ Speaker tags as the Japanese tag names them.
 - Kyouko's drawn-out ～ is dropped (only Urami and Takamizawa keep "~"). Urami's うふふ～ = "Hee hee~".
 - Recaps (Old School "story so far", 15 cells): inverted order is fine to fit ("To Magami Academy in Shinjuku /
   transfers {pn} {pm}.").
-- Captions over 28 letters may drop "Magami Academy" until the caption width is measured (docs/polish.md).
+- Captions (one line across the top, 38 letters, measured): "Place -- Sub-place" for ｜｜｜ (or ｜｜), e.g.
+  "Magami Academy -- Class 3-C", "Class 3-C -- After School", "Shinjuku Ward -- Central Park". 正門(前) = Main
+  Gate, 校門(前) = School Gate, 区 = Ward. One Japanese caption = one English everywhere (p28).
 - A ruby reading that replaces a name (天野さん«かのじょ» = "her") may say the reading; the check accepts it.
 - Clubs capitalised like 新聞部: 空手部 = Karate Club ("karate members" fine in running text). 主将 = Captain,
   押忍 = Osu!, 隊長 (Kyouichi teasing Shigure) = Commander. 廃屋 = abandoned building/house; 死人«ゾンビ» = zombies.

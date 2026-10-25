@@ -93,7 +93,16 @@ op 0/10/11/12 (4 B), op 9 (12 B), op 5 = `u16 0, u32 target` (8 B), target = off
   nicknames with 0x8140 to all 6 slots.
 - **Display widths** (playtest 2026-10-26): formation list name ~3 cells, status header surname / given 3 cells
   each, enemy panel ~5.3 cells (surname + given), technique menu ~11 cells.
-- **Scene captions (`fi..foc`) draw vertically** (tategaki, one cell per row): English pairs read top to bottom.
+- **Scene captions (`fi..foc`)** - verified (disasm + emulator, 2026-10-26). The parser (`fi` at 0x8006B5E4)
+  calls put-char 0x8006764C per char: glyph into a VRAM column (pen base+0x139B0, x 0x220, y += 12), count at
+  base+0x213C9 (base = [0x801054C0]). Drawn by 0x800687A4 tail (0x80068CA4..): glyph k from texture (0x80, 12k,
+  11x11) to screen (0x118, 30 + 14k); behind it a dark gouraud band, 21 chars x 4 POLY_G4 quads (8x7) built at
+  0x800666A8 (x 278, y 14 + 14k), corner colours set per frame by 0x8006845C (fade via base+0x139C0). Original
+  is tategaki down the right edge; `build.py EXE_PATCH` draws text at (20 + 12k, 14) and transposes the band
+  (quads 6x8, rgb1/rgb2 setters swapped). Room: 21 quads = 19 chars + the 2 fade ends (also the VRAM column,
+  21 x 12 rows, and the 23-halfword backlog row with its two ■ marks).
+- Same function, mode byte base+0x217A1 set: full-screen tategaki text (16 columns x 20 rows, grids base+0x210F4
+  / 0x21244, x 0x121 - 18*col): the red opening poem uses it. Not yet found which script command fills it.
 
 ## ITEM.ARC - guess (structure only)
 
