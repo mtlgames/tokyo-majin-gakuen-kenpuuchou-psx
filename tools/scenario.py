@@ -108,6 +108,7 @@ def encode_ja(m: Message) -> list:
 
 ROW_CELLS = 22          # widest Japanese row incl. the speaker tag (measured over all scripts); the box has 23
 MAX_ROWS = 2
+MAX_BOXES = 3           # shortcut: a style cap, not an engine limit (S01_1 grown 1.9x plays); raise if lines need it
 LIMIT = {'caption': 14, 'recap': 15}        # widest Japanese caption / recap line
 
 
@@ -129,12 +130,14 @@ def encode_en(m: Message, en: str, speakers: dict) -> list:
         rows = glyphs.wrap(en, ROW_CELLS - tag_cells)
     except ValueError as e:
         raise ValueError(f'{m.id}: {e}') from None
-    if len(rows) > MAX_ROWS:
-        raise ValueError(f'{m.id}: needs {len(rows)} rows, box holds {MAX_ROWS}')
+    if len(rows) > MAX_ROWS * MAX_BOXES:
+        raise ValueError(f'{m.id}: needs {len(rows)} rows, {MAX_BOXES} boxes hold {MAX_ROWS * MAX_BOXES}')
+    # English longer than one box goes on in more boxes (same tag), each but the last waiting for a press
+    more = (m.end if re.fullmatch(r'w\d+c', m.end) else 'wc').encode()
     out = []
     for k, row in enumerate(rows):
-        head = tag if k == 0 else (FW_SPACE * tag_cells).encode('cp932')
-        tail = b'r' if k < len(rows) - 1 else (m.end + m.eol).encode()
+        head = tag if k % MAX_ROWS == 0 else (FW_SPACE * tag_cells).encode('cp932')
+        tail = (m.end + m.eol).encode() if k == len(rows) - 1 else b'r' if k % MAX_ROWS < MAX_ROWS - 1 else more
         out.append(head + glyphs.encode(row) + tail)
     return out
 

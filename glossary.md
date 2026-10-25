@@ -45,6 +45,228 @@ Speaker tags as the Japanese tag names them.
 | 女の先生 | Female Teacher |
 | 最後に並んでいる女生徒 | Last Girl in Line |
 | 杏子・小蒔 | Kyouko & Komaki |
+| 天野 | Amano |
+| 藤咲 | Fujisaki |
+| 比良坂 | Hirasaka |
+| 高見沢 | Takamizawa |
+| 雛乃 | Hinano |
+| 龍山 | Ryuuzan |
+| マリィ | Marie |
+| マリイ | Marie |
+| 舞園 | Maizono |
+| 雨紋 | Umon |
+| アラン | Alan |
+| 雪乃 | Yukino |
+| 劉 | Ryuu |
+| 如月 | Kisaragi |
+| 御門 | Mikado |
+| 霧島 | Kirishima |
+| 村雨 | Murasame |
+| 道心 | Doushin |
+| 紫暮 | Shigure |
+| 本郷 | Hongou |
+| 壬生 | Mibu |
+| 死蝋 | Shirou |
+| 岩山 | Iwayama |
+| 水岐 | Mizuki |
+| 八剣 | Yatsurugi |
+| 秋月 | Akizuki |
+| 九角 | Kozunu |
+| 凶津 | Magatsu |
+| ジル | Jill |
+| 唐栖 | Karasu |
+| 紅井 | Akai |
+| 芙蓉 | Fuyou |
+| 黒崎 | Kurosaki |
+| 摩紀 | Maki |
+| 帯脇 | Tatewaki |
+| 明 | Akira |
+| 六道 | Rikudou |
+| 嵯峨野 | Sagaya |
+| 伊周 | Tomoaki |
+| 柳生 | Yagyuu |
+| 炎角 | Enkaku |
+| 風角 | Fuukaku |
+| 岩角 | Gankaku |
+| 水角 | Suikaku |
+| 雷角 | Raikaku |
+| 田中 | Tanaka |
+| 下忍 | Genin |
+| 朋子 | Tomoko |
+| 隆 | Takashi |
+| サラ | Sarah |
+| トニー | Tony |
+| イワン | Ivan |
+| 武蔵山 | Musashiyama |
+| 火怒呂 | Hodoro |
+| 導摩 | Douma |
+| レッド | Red |
+| ブラック | Black |
+| ピンク | Pink |
+| 渦王須 | Kaosu |
+| 腐童 | Rot Child |
+| 亜里沙 | Arisa |
+| 天狗 | Tengu |
+| 英司 | Eiji |
+| エル | El |
+| 晴明 | Haruaki |
+| さやか | Sayaka |
+| 若頭 | Underboss |
+| 男の声 | Man's Voice |
+| 若い男 | Young Man |
+| 青年 | Youth |
+| 不良Ａ | Thug A |
+| 不良Ｂ | Thug B |
+| 不良Ｃ | Thug C |
+| 少女 | Young Girl |
+| 少女の声 | Young Girl's Voice |
+| 少年 | Boy |
+| 少年Ａ | Boy A |
+| 少年Ｂ | Boy B |
+| 少年の声 | Boy's Voice |
+| 栗色の髪の少女 | Auburn-Haired Girl |
+| 黒髪の少女 | Black-Haired Girl |
+| 金髪の少女 | Blonde Girl |
+| 活発な少女 | Lively Girl |
+| 水着の少女 | Girl in Swimsuit |
+| 鬼面の男 | Oni-Masked Man |
+| 鬼面の女 | Oni-Masked Woman |
+| 中国人青年 | Chinese Youth |
+| 男 | Man |
+| 屋台の男 | Stall Keeper |
+| 屋台のおやじ | Stall Keeper |
+| 店のおやじ | Shopkeeper |
+| 伊周の影 | Tomoaki's Shadow |
+| 柄の悪い男 | Rough Man |
+| 金髪の男 | Blond Man |
+| 頭に響く声 | Inner Voice |
+| 老人 | Old Man |
+| 老人の声 | Old Man's Voice |
+| 老女 | Old Woman |
+| 村の老女 | Old Villager |
+| 声 | Voice |
+| 声Ａ | Voice A |
+| 声Ｂ | Voice B |
+| 呼び声 | Calling Voice |
+| 話し声 | Voices |
+| 謎の声 | Mysterious Voice |
+| 不気味な声 | Eerie Voice |
+| 空から響く声 | Voice from Above |
+| ふたりの声 | Two Voices |
+| チンピラ | Punk |
+| チンピラＡ | Punk A |
+| チンピラＢ | Punk B |
+| チンピラＣ | Punk C |
+| チンピラＤ | Punk D |
+| チンピラＥ | Punk E |
+| チンピラたち | Punks |
+| 物静かな少年 | Quiet Boy |
+| 人影 | Figure |
+| 刀を持った男 | Man with Sword |
+| 白服の男 | Man in White |
+| 漆黒の男 | Man in Black |
+| 道着の男 | Man in a Gi |
+| 制服の男 | Man in Uniform |
+| スーツの男 | Man in a Suit |
+| スーツの女 | Woman in a Suit |
+| コートの女 | Woman in a Coat |
+| 着物を着た女 | Woman in Kimono |
+| 茶髪の女 | Brown-Haired Woman |
+| 長髪の男 | Long-Haired Man |
+| 細身の男 | Thin Man |
+| 細身の少年 | Thin Boy |
+| 色白の少年 | Pale Boy |
+| 黒人の少年 | Dark-Skinned Boy |
+| 車椅子の少年 | Boy in Wheelchair |
+| 目つきの悪い男 | Shifty-Eyed Man |
+| 目付きの悪い男 | Shifty-Eyed Man |
+| モヒカン男 | Mohawk Man |
+| 大男 | Big Man |
+| 中年男 | Middle-Aged Man |
+| 別の男 | Another Man |
+| 別の男の声 | Another Man's Voice |
+| 別の少年の声 | Another Boy's Voice |
+| 別の少女の声 | Another Girl's Voice |
+| 若い男の声 | Young Man's Voice |
+| 若い女の声 | Young Woman's Voice |
+| 幼い声 | Small Voice |
+| 幼い子供 | Small Child |
+| 大家 | Landlord |
+| 若い男教師 | Young Male Teacher |
+| 男教師 | Male Teacher |
+| 女教師 | Female Teacher |
+| 不良学生 | Delinquent |
+| 不良学生Ａ・Ｂ | Delinquents |
+| 不良の声 | Thug's Voice |
+| 男子学生 | Male Student |
+| 男生徒の声 | Student's Voice |
+| 生徒 | Student |
+| 社長 | President |
+| 警備員 | Guard |
+| 妙な外国人 | Odd Foreigner |
+| ＯＬ | Office Lady |
+| 助手 | Assistant |
+| 舎弟 | Henchman |
+| 舎弟Ａ | Henchman A |
+| 舎弟Ｂ | Henchman B |
+| 舎弟Ｃ | Henchman C |
+| 舎弟たち | Henchmen |
+| 組員 | Yakuza |
+| 組員Ａ | Yakuza A |
+| 組員Ｂ | Yakuza B |
+| 老神主 | Old Priest |
+| 僧服の老人 | Old Monk |
+| 若い僧 | Young Monk |
+| 客家の長老 | Hakka Elder |
+| 看護婦 | Nurse |
+| 看護婦？ | Nurse? |
+| 院長 | Director |
+| 部員 | Member |
+| 部員Ａ | Member A |
+| 部員Ｂ | Member B |
+| 部員Ｃ | Member C |
+| 部員たち | Members |
+| 若い剣士 | Young Swordsman |
+| 蛇の怨霊 | Serpent Spirit |
+| 放送委員 | PA Student |
+| 拳武館生徒 | Kenbukan Student |
+| 神代の生徒 | Kamishiro Student |
+| アナウンサー | Announcer |
+| スタッフ | Staff |
+| 女性客 | Customer |
+| 客 | Customer |
+| 見物人 | Onlooker |
+| 審判 | Referee |
+| 深き者たち | Deep Ones |
+| 異形の者 | Twisted One |
+| 巨大な影 | Giant Shadow |
+| 五人衆 | The Five |
+| ３人 | The Three |
+| 三人 | The Three |
+| 全員 | Everyone |
+| 犬の声 | Dog |
+| ＴＶからの声 | TV Voice |
+| 京一の声 | Kyouichi's Voice |
+| 小蒔の声 | Komaki's Voice |
+| 美里の声 | Misato's Voice |
+| 醍醐の声 | Daigo's Voice |
+| 杏子の声 | Kyouko's Voice |
+| 裏密の声 | Urami's Voice |
+| マリアの声 | Maria's Voice |
+| 犬神の声 | Inugami's Voice |
+| 藤咲の声 | Fujisaki's Voice |
+| 岩山の声 | Iwayama's Voice |
+| 比良坂の声 | Hirasaka's Voice |
+| 死蝋の声 | Shirou's Voice |
+| 水岐の声 | Mizuki's Voice |
+| 九角の声 | Kozunu's Voice |
+| 唐栖の声 | Karasu's Voice |
+| 伊周の声 | Tomoaki's Voice |
+| 京一・杏子 | Kyouichi & Kyouko |
+| 京一・小蒔 | Kyouichi & Komaki |
+| 小蒔・京一 | Komaki & Kyouichi |
+| 小蒔・杏子 | Komaki & Kyouko |
+| 黒崎・本郷 | Kurosaki & Hongou |
 
 ## Terms
 
@@ -76,3 +298,76 @@ Speaker tags as the Japanese tag names them.
 | 冷 | Cold |  |
 | 悩 | Worry |  |
 | 同 | Sympathy |  |
+| 天野絵莉 | Eri Amano | journalist |
+| 雨紋雷人 | Raito Umon |  |
+| 高見沢舞子 | Maiko Takamizawa | nurse |
+| 藤咲亜里沙 | Arisa Fujisaki |  |
+| 紫暮兵庫 | Hyougo Shigure |  |
+| 如月翡翠 | Hisui Kisaragi |  |
+| アラン蔵人 | Alan Kuroudo |  |
+| 織部雪乃 | Yukino Oribe |  |
+| 織部雛乃 | Hinano Oribe |  |
+| 織部 | Oribe | 織部神社 = Oribe Shrine |
+| マリィ・クレア | Marie Claire |  |
+| 紅井猛 | Takeshi Akai | Cosmo Red |
+| 黒崎隼人 | Hayato Kurosaki | Cosmo Black |
+| 本郷桃香 | Momoka Hongou | Cosmo Pink |
+| コスモレンジャー | Cosmo Rangers |  |
+| 霧島諸羽 | Moroha Kirishima |  |
+| 舞園さやか | Sayaka Maizono |  |
+| 劉弦月 | Ryuu Shenyue |  |
+| 壬生紅葉 | Kureha Mibu |  |
+| 村雨祇孔 | Shikou Murasame |  |
+| 御門晴明 | Haruaki Mikado |  |
+| 比良坂紗夜 | Sayo Hirasaka |  |
+| 岩山たか子 | Takako Iwayama | hospital director |
+| 龍山 | Ryuuzan | 龍山先生 = Ryuuzan-sensei |
+| 九角天童 | Tendou Kozunu |  |
+| 嵯峨野麗司 | Reiji Sagaya |  |
+| 唐栖亮一 | Ryouichi Karasu |  |
+| 凶津煉児 | Renji Magatsu |  |
+| 死蝋影司 | Eiji Shirou |  |
+| 水岐涼 | Ryou Mizuki |  |
+| 八剣右近 | Ukon Yatsurugi |  |
+| 秋月マサキ | Masaki Akizuki |  |
+| 帯脇斬己 | Kiriko Tatewaki |  |
+| 火怒呂丑光 | Ushimitsu Hodoro |  |
+| 阿師谷伊周 | Tomoaki Ashiya |  |
+| 六道世羅 | Sera Rikudou |  |
+| 柳生宗崇 | Munetaka Yagyuu |  |
+| 天后 | Tenkou |  |
+| 鬼道衆 | Kidoushuu | the demon clan; not "Demon Path Group" |
+| 外法 | Gehou | forbidden arts; "Gehou arts" where clearer |
+| 菩薩眼 | Bodhisattva Eye |  |
+| 黄龍 | Kouryuu | the Golden Dragon; 黄龍の器 = Vessel of Kouryuu |
+| 宿星 | Destiny Star |  |
+| 氣 | ki |  |
+| 陰陽師 | onmyouji |  |
+| 方陣技 | Combo |  |
+| 拳武館 | Kenbukan |  |
+| 神代高 | Kamishiro High |  |
+| 鎧扇寺 | Gaisenji | 鎧扇寺高 = Gaisenji High |
+| 桜ヶ丘 | Sakuragaoka | 桜ヶ丘中央病院 = Sakuragaoka Central Hospital |
+| 増上寺 | Zoujouji Temple |  |
+| 新聞部 | Newspaper Club |  |
+| 霊研 | Occult Club | 霊研究会 |
+| 剣道部 | Kendo Club |  |
+| 弓道部 | Archery Club |  |
+| レスリング部 | Wrestling Club |  |
+| 生徒会 | Student Council |  |
+| 蚩尤旗 | Shiyuuki | the comet |
+| 客家 | Hakka |  |
+| 渋谷 | Shibuya |  |
+| 代々木公園 | Yoyogi Park |  |
+| 中央公園 | Central Park | 新宿中央公園 = Shinjuku Central Park |
+| 如月骨董品店 | Kisaragi Antiques |  |
+| ラーメン屋 | ramen shop | 王華 = Ouka (the ramen shop) |
+| 鬼 | oni |  |
+| 主人公 | (the hero) | menus only; in dialogue use {pm}/{pn} as the Japanese does |
+
+## Name variables
+
+Keep every `{pm}` (hero surname), `{pn}` (hero given name), `{pa}` (hero nickname) and `{prNN}` (a cast member's
+name with the honorific the game picks) exactly as in the Japanese, same count. Given name first: `{pm}　{pn}` ->
+`{pn} {pm}`. `{prNN}` already carries its honorific: never add -kun/-san after it. Nothing glued on (no `{pn}'s`
+when avoidable; "{pn}'s" is allowed but no plural or suffix letters).
