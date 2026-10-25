@@ -6,11 +6,23 @@ local chapter = assert(CHAPTER, "set --var CHAPTER=N --var PART=N")
 local part = assert(PART, "set --var PART=N")
 local mem = PCSX.getMemPtr()
 local at = WARP_AT or 5500   -- title screen
+-- PARTY: bitmask of character ids (0 hero, 1 京一, 2 美里, 3 醍醐, 4 桜井 ..) to put in the party. Character table
+-- at [0x80105454], 26 entries of 0x19C; byte +0 bit 0x80 = in party (the schedule screen and its 【話】 read it).
+-- Set every frame from the warp on, since New Game rebuilds the table.
+local party = PARTY or 0
+local function rd32(a) local v = 0; for i = 0, 3 do v = v | (mem[a + i] << (8 * i)) end; return v end
+L.on_frame(function(n)
+  if party == 0 or n < at then return end
+  local t = rd32(0x105454)
+  if (t >> 21) & 0x7FF ~= 0x400 then return end   -- not yet a RAM pointer (bit ops are signed 32-bit here)
+  t = t & 0x1FFFFF
+  for k = 0, 25 do
+    if (party >> k) & 1 == 1 then mem[t + k * 0x19C] = mem[t + k * 0x19C] | 0x80 end
+  end
+end)
 L.on_frame(function(n)
   if n ~= at then return end
-  local st = 0
-  for i = 0, 3 do st = st | (mem[(0x1053B4 + i)] << (8 * i)) end
-  st = st & 0x1FFFFF
+  local st = rd32(0x1053B4) & 0x1FFFFF
   mem[st + 0x34] = chapter
   mem[st + 0x72] = part
   L.log(string.format("f%d warp: chapter %d, part %d", n, chapter, part))

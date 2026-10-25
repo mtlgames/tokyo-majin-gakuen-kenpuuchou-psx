@@ -64,7 +64,12 @@ op 0/10/11/12 (4 B), op 9 (12 B), op 5 = `u16 0, u32 target` (8 B), target = off
   rows 2-3 indented by the tag width), 3-5 the choices (<= 7 cells), 9-11 / 23-25 / 37-39 the replies, op 7 =
   affinity changes. Only ops 7 and 8, no inline codes; the engine reads by id (guess: length-safe; check in game).
   Shown from the between-chapter schedule screen, option 【話】 (talk with a party member). A warped chapter has no
-  party (only the hero, who can't be scheduled), so reaching a chat needs the party set or a played chapter.
+  party (only the hero, who can't be scheduled): `warp.py 01_2 --party 0,1,2,3,4` sets it.
+- **Character table** - verified (warp with party, schedule screen lists them; chat opens): `[0x80105454]`
+  (0x80145B5C), 26 entries of 0x19C, id at +0x59 (0 hero, 1 京一 ... 25 比良坂), name SJIS at +1, byte +0 bit 0x80 =
+  in party (played state: 0x90; 0x10 unknown), +0x198 = chosen schedule + 1. Schedule code 0x8002C93C (EXE).
+- **Schedule screen** (route): circle (予定), circle, down to the member, L1/R1 pick the activity (L1 once from 部 =
+  話), circle; the chat opens ~300 frames later. Chat choices: circle picks.
 - **EVENT.ARC**: 86 entries, one bare block each: technique table (entry 0: name + half-width-kana reading, ids
   0x46/0x47), per-battle scripts with goals (全ての敵を倒せ！).
 

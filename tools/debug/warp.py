@@ -3,6 +3,7 @@
     python -X utf8 tools/debug/warp.py 08_1 [--frames 12000] [--cue BUILD.cue] [--state-out] [--every 600]
     python -X utf8 tools/debug/warp.py all [-j 4]       # every scene, shots + sheet each (regenerates work/states)
     python -X utf8 tools/debug/warp.py --list
+    python -X utf8 tools/debug/warp.py 01_2 --party 0,1,2,3,4    # party for the schedule screen / chats
 -> work/qa/warp/<scene>/sheet.png (+ work/states/<scene>.sstate with --state-out, taken at the last frame).
 Scenes 14_x-23_x boot disc 2. Dialogue advances with R1 (mashed). Chapter cards play: the warp enters at the part's
 first line, the way the game does.
@@ -30,13 +31,15 @@ def disc(scene):
     return 2 if 14 <= int(scene[:2]) <= 23 else 1
 
 
-def run(scene, frames=12000, cue=None, state_out=False, every=600):
+def run(scene, frames=12000, cue=None, state_out=False, every=600, party=()):
     out = ROOT / 'work/qa/warp' / scene
     cmd = [sys.executable, '-X', 'utf8', f'{SKILL}/scripts/emu.py', cue or DISC[disc(scene)], '--out', str(out),
            '--route', 'tools/routes/boot.txt', '--script', 'tools/debug/warp.lua',
            '--var', f'CHAPTER={int(scene[:2]) - 1}', '--var', f'PART={SCENES.index(scene)}',
            '--mash', '60', '--mash-key', 'r1', '--frames', str(frames), '--shot-every', str(every),
            '--sheet', '--timeout', '1800']
+    if party:
+        cmd += ['--var', f'PARTY={sum(1 << k for k in party)}']
     if state_out:
         (ROOT / 'work/states').mkdir(parents=True, exist_ok=True)
         cmd += ['--state-out', str(ROOT / 'work/states' / f'{scene}.sstate')]
@@ -53,6 +56,8 @@ if __name__ == '__main__':
     ap.add_argument('--every', type=int, default=600)
     ap.add_argument('--cue', help='a built disc instead of the original (must be the right disc for the scene)')
     ap.add_argument('--state-out', action='store_true')
+    ap.add_argument('--party', type=lambda s: [int(k) for k in s.split(',')], default=(),
+                    help='character ids to add to the party, e.g. 0,1,2,3,4 (0 hero, 1 京一 ..; table in warp.lua)')
     ap.add_argument('-j', type=int, default=4)
     a = ap.parse_args()
     if a.list or not a.scene:
@@ -60,7 +65,8 @@ if __name__ == '__main__':
     todo = SCENES if a.scene == 'all' else [a.scene]
     assert all(s in SCENES for s in todo), f'unknown scene {a.scene}'
     with ThreadPoolExecutor(a.j) as ex:
-        res = list(ex.map(lambda s: run(s, a.frames, a.cue, a.state_out or a.scene == 'all', a.every), todo))
+        res = list(ex.map(lambda s: run(s, a.frames, a.cue, a.state_out or a.scene == 'all', a.every, a.party),
+                          todo))
     bad = [r for r in res if not r[1]]
     for s, ok, tail in res:
         print(s, 'ok' if ok else 'FAIL', *tail)

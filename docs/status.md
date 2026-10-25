@@ -20,15 +20,16 @@ Updated at the end of every session. Keep it to what the next session needs; his
     bytecode, jumps relocated by `tools/mscd.py`), item descriptions (`tools/item.py`, 654), combo incantations
     (`tools/combo.py`, SYSTEM.ARC 80-116, 196 lines). Widths are the widest Japanese row, not yet measured in game.
 - **Next:**
-  1. Renderer checks for the tables in the marker build: chat (schedule screen, 【話】), battle goal/place/unit
-     names, item and equipment windows, combo cut-in. Kana readings (EVENT *-kana) left Japanese until a screen
-     shows them. Blocker for chats: a warped chapter end has no party ("主人公は予定入力できません！"). Chapter 1
-     played from cold boot reaches the first battle's formation screen (`work/states/01_formation.sstate`,
+  1. Renderer checks for the tables in the marker build: battle goal/place/unit names, item and equipment
+     windows, combo cut-in. Kana readings (EVENT *-kana) left Japanese until a screen shows them.
+     Chat: DONE 2026-10-25 (marker shows tag, opening, 3 choices, reply; schedule list shows EVENT name ids):
+     `warp.py 01_2 --party 0,1,2,3,4 --frames 30000 --state-out` ends on the schedule screen, route in
+     `docs/re/text.md` §Character table; states `work/states/{sched_party,01_chat}[-marker].sstate`. Chat box
+     widths not measured yet (choice box looks ~7 cells, opening rows full width).
+     Chapter 1 played from cold boot reaches the first battle's formation screen (`work/states/01_formation.sstate`,
      hero + 京一) after four entry screens (name, reading, nickname, hometown, birthday: Start, circle, left,
      circle each; states `work/states/01_1-{named,nick,born,bday}.sstate`) and a floor menu; mashing
-     `--mash-key r1+circle` gets through menus. The battle needs real input. Roster is NOT in game state
-     [0x801053B4] (only +0x34 chapter, +0x72 part, +0x76.. affinity 500-based u16 table differ): find the roster
-     (RAM search on a party join, or the save format) and add a party option to warp.lua.
+     `--mash-key r1+circle` gets through menus. The battle needs real input.
   2. EXE strings (~1,000 runs at 0x80010000-0x80018FFF: save/menu messages, schedule help, technique
      descriptions; ~half reached by data pointers, the rest by code): needs pointer work + relocation.
      Name entry screens (hero name, reading, nickname) are graphics/EXE.
@@ -40,3 +41,4 @@ Updated at the end of every session. Keep it to what the next session needs; his
 - **Open bugs:** none.
 - **Waiting on the user:** nothing.
 - **Gotcha:** in emu.py, R1 advances dialogue; circle/cross did nothing there (title accepts Start + circle).
+  PCSX-Redux Lua bit ops are signed 32-bit: `x & 0xFFE00000 ~= 0x80000000` is always true; compare shifted bits.
