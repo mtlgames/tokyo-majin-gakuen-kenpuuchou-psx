@@ -1,0 +1,1526 @@
+[
+ {
+  "id": "S16_3-0001",
+  "kind": "dialog",
+  "first": 4,
+  "last": 5,
+  "speaker": "帯脇",
+  "text": "この我が・・・、\n人間如きに・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S16_3-0002",
+  "kind": "dialog",
+  "first": 6,
+  "last": 7,
+  "speaker": "帯脇",
+  "text": "これは・・・、我の求むる\n¦体«うつわ»ではなかったのか・・・？",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S16_3-0003",
+  "kind": "dialog",
+  "first": 8,
+  "last": 8,
+  "speaker": "帯脇",
+  "text": "うぐッ・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S16_3-0004",
+  "kind": "dialog",
+  "first": 24,
+  "last": 25,
+  "speaker": "帯脇",
+  "text": "ううッ・・・、\nク・・・クソッ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S16_3-0005",
+  "kind": "dialog",
+  "first": 26,
+  "last": 27,
+  "speaker": "帯脇",
+  "text": "¦大蛇«オロチ»と¦融合«ゆうこ゛う»した俺様は、\n不死身じゃなかったのかッ！？",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S16_3-0006",
+  "kind": "dialog",
+  "first": 28,
+  "last": 28,
+  "speaker": "帯脇",
+  "text": "あのホラ吹きめッ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S16_3-0007",
+  "kind": "dialog",
+  "first": 29,
+  "last": 30,
+  "speaker": "帯脇",
+  "text": "恨んでやる・・・。\n恨んでやるぞ、¦あ«・»¦の«・»¦野«・»¦郎«・»！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S16_3-0008",
+  "kind": "dialog",
+  "first": 33,
+  "last": 33,
+  "speaker": "醍醐",
+  "text": "あの野郎・・・？",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S16_3-0009",
+  "kind": "dialog",
+  "first": 34,
+  "last": 34,
+  "speaker": "醍醐",
+  "text": "一体、何をいってるんだ？",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S16_3-0010",
+  "kind": "dialog",
+  "first": 37,
+  "last": 38,
+  "speaker": "帯脇",
+  "text": "さやか・・・、\nさ・・・や・・・か・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S16_3-0011",
+  "kind": "dialog",
+  "first": 41,
+  "last": 41,
+  "speaker": "舞園",
+  "text": "あッ・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S16_3-0012",
+  "kind": "dialog",
+  "first": 42,
+  "last": 43,
+  "speaker": "小蒔",
+  "text": "さやかちゃん、\n――――――下がって！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S16_3-0013",
+  "kind": "dialog",
+  "first": 44,
+  "last": 45,
+  "speaker": "京一",
+  "text": "帯脇ッ！！\n¦往生際«おうし゛ょうき゛わ»がわりィぞッ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S16_3-0014",
+  "kind": "dialog",
+  "first": 48,
+  "last": 49,
+  "speaker": "帯脇",
+  "text": "テメェら・・・、\nあんまりいい気になんなよッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S16_3-0015",
+  "kind": "dialog",
+  "first": 50,
+  "last": 50,
+  "speaker": "帯脇",
+  "text": "獣になりたがってるのは―――、",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S16_3-0016",
+  "kind": "dialog",
+  "first": 51,
+  "last": 51,
+  "speaker": "帯脇",
+  "text": "俺様だけじゃねェ・・・、",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S16_3-0017",
+  "kind": "dialog",
+  "first": 55,
+  "last": 56,
+  "speaker": "小蒔",
+  "text": "まさか・・・、\n飛び降りる気じゃ・・・！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S16_3-0018",
+  "kind": "dialog",
+  "first": 58,
+  "last": 58,
+  "speaker": "帯脇",
+  "text": "ククク・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S16_3-0019",
+  "kind": "dialog",
+  "first": 59,
+  "last": 60,
+  "speaker": "帯脇",
+  "text": "ケケケッ、忘れるなよ、\n全ては―――これからさァ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S16_3-0020",
+  "kind": "dialog",
+  "first": 61,
+  "last": 61,
+  "speaker": "美里",
+  "text": "あッ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S16_3-0021",
+  "kind": "dialog",
+  "first": 67,
+  "last": 67,
+  "speaker": "舞園",
+  "text": "帯脇くん――――――！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S16_3-0022",
+  "kind": "dialog",
+  "first": 69,
+  "last": 70,
+  "speaker": "帯脇",
+  "text": "ケケケッ・・・。\nハーッハッハッハッ・・・！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S16_3-0023",
+  "kind": "dialog",
+  "first": 79,
+  "last": 80,
+  "speaker": "醍醐",
+  "text": "結局、奴が落ちた\n跡はなかったな。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S16_3-0024",
+  "kind": "dialog",
+  "first": 83,
+  "last": 84,
+  "speaker": "小蒔",
+  "text": "うん・・・。\n一体、どこに行ったんだろう。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S16_3-0025",
+  "kind": "dialog",
+  "first": 85,
+  "last": 86,
+  "speaker": "小蒔",
+  "text": "何だか、\n謎だけが残っちゃったね。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S16_3-0026",
+  "kind": "dialog",
+  "first": 88,
+  "last": 89,
+  "speaker": "小蒔",
+  "text": "獣になりたいのは\n自分だけじゃない・・・って、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S16_3-0027",
+  "kind": "dialog",
+  "first": 90,
+  "last": 91,
+  "speaker": "小蒔",
+  "text": "どういう\n意味なんだろう・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S16_3-0028",
+  "kind": "dialog",
+  "first": 94,
+  "last": 94,
+  "speaker": "京一",
+  "text": "さァな。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S16_3-0029",
+  "kind": "dialog",
+  "first": 95,
+  "last": 96,
+  "speaker": "京一",
+  "text": "それより、さやかちゃんが\n無事でよかったぜ。",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S16_3-0030",
+  "kind": "dialog",
+  "first": 100,
+  "last": 101,
+  "speaker": "舞園",
+  "text": "みなさん・・・、本当に\nありがとうございました。",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S16_3-0031",
+  "kind": "dialog",
+  "first": 104,
+  "last": 104,
+  "speaker": "舞園",
+  "text": "{pr18}・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S16_3-0032",
+  "kind": "dialog",
+  "first": 105,
+  "last": 106,
+  "speaker": "舞園",
+  "text": "そんなッ、\n私・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S16_3-0033",
+  "kind": "dialog",
+  "first": 109,
+  "last": 110,
+  "speaker": "京一",
+  "text": "こらッ、{pr00}！！\n調子に乗るんじゃねェッ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S16_3-0034",
+  "kind": "dialog",
+  "first": 111,
+  "last": 112,
+  "speaker": "京一",
+  "text": "今日一番活躍したのは、\nこの俺だからなッ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S16_3-0035",
+  "kind": "dialog",
+  "first": 115,
+  "last": 115,
+  "speaker": "小蒔",
+  "text": "何いってんだよ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S16_3-0036",
+  "kind": "dialog",
+  "first": 116,
+  "last": 117,
+  "speaker": "小蒔",
+  "text": "みんなで協力したから、\n解決できたんだよッ！！",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S16_3-0037",
+  "kind": "dialog",
+  "first": 120,
+  "last": 120,
+  "speaker": "舞園",
+  "text": "{pr18}・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S16_3-0038",
+  "kind": "dialog",
+  "first": 121,
+  "last": 122,
+  "speaker": "舞園",
+  "text": "{pr18}やみなさんが\n来てくれた時・・・、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S16_3-0039",
+  "kind": "dialog",
+  "first": 123,
+  "last": 123,
+  "speaker": "舞園",
+  "text": "私、本当に嬉しかったです。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S16_3-0040",
+  "kind": "dialog",
+  "first": 124,
+  "last": 125,
+  "speaker": "舞園",
+  "text": "何もかも・・・、\n皆さんのおかげですッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S16_3-0041",
+  "kind": "dialog",
+  "first": 128,
+  "last": 129,
+  "speaker": "小蒔",
+  "text": "えへへッ。\nホント、無事でよかったね。",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S16_3-0042",
+  "kind": "dialog",
+  "first": 132,
+  "last": 132,
+  "speaker": "舞園",
+  "text": "はいッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S16_3-0043",
+  "kind": "dialog",
+  "first": 133,
+  "last": 134,
+  "speaker": "舞園",
+  "text": "何もかも・・・、\n皆さんのおかげですッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S16_3-0044",
+  "kind": "dialog",
+  "first": 137,
+  "last": 138,
+  "speaker": "小蒔",
+  "text": "えへへッ。\nホント、無事でよかったね。",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S16_3-0045",
+  "kind": "dialog",
+  "first": 141,
+  "last": 142,
+  "speaker": "舞園",
+  "text": "あの、\n{pr18}・・・？",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S16_3-0046",
+  "kind": "dialog",
+  "first": 145,
+  "last": 146,
+  "speaker": "京一",
+  "text": "ッたく、\n素直じゃねェな、{pr00}は。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S16_3-0047",
+  "kind": "dialog",
+  "first": 147,
+  "last": 148,
+  "speaker": "京一",
+  "text": "さやかちゃんが無事だったんだ。\nもうちょっと嬉しそうな顔しろよ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S16_3-0048",
+  "kind": "dialog",
+  "first": 151,
+  "last": 152,
+  "speaker": "小蒔",
+  "text": "ホント、\n京一のいう通りだよッ！！",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S16_3-0049",
+  "kind": "dialog",
+  "first": 155,
+  "last": 155,
+  "speaker": "舞園",
+  "text": "{pr18}・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S16_3-0050",
+  "kind": "dialog",
+  "first": 156,
+  "last": 157,
+  "speaker": "舞園",
+  "text": "本当に、ご迷惑をおかけして\n申し訳ありませんでした・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S16_3-0051",
+  "kind": "dialog",
+  "first": 160,
+  "last": 161,
+  "speaker": "京一",
+  "text": "{pr00}！！\nお前、そりゃねェだろッ！？",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S16_3-0052",
+  "kind": "dialog",
+  "first": 162,
+  "last": 163,
+  "speaker": "京一",
+  "text": "さやかちゃんが無事だったんだ。\nもうちょっと嬉しそうな顔しろよ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S16_3-0053",
+  "kind": "dialog",
+  "first": 166,
+  "last": 167,
+  "speaker": "小蒔",
+  "text": "ホント、\n京一のいう通りだよッ！！",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S16_3-0054",
+  "kind": "dialog",
+  "first": 170,
+  "last": 171,
+  "speaker": "小蒔",
+  "text": "あ、でもさやかチャン。\nお礼なんていいからさ、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S16_3-0055",
+  "kind": "dialog",
+  "first": 172,
+  "last": 173,
+  "speaker": "小蒔",
+  "text": "自分の力に自信持って、\nこれからも、がんばって・・・、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S16_3-0056",
+  "kind": "dialog",
+  "first": 174,
+  "last": 175,
+  "speaker": "小蒔",
+  "text": "さやかちゃんを待ってるみんなの\nために、歌い続けてよねッ。",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S16_3-0057",
+  "kind": "dialog",
+  "first": 178,
+  "last": 178,
+  "speaker": "舞園",
+  "text": "桜井さん・・・。",
+  "end": "_",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S16_3-0058",
+  "kind": "dialog",
+  "first": 180,
+  "last": 181,
+  "speaker": "舞園",
+  "text": "本当に・・・、\nありがとうございました。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S16_3-0059",
+  "kind": "dialog",
+  "first": 182,
+  "last": 183,
+  "speaker": "舞園",
+  "text": "皆さんも、お気をつけて・・・。\nこれからもがんばってくださいね。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S16_3-0060",
+  "kind": "dialog",
+  "first": 185,
+  "last": 186,
+  "speaker": "舞園",
+  "text": "私、どこにいても、\nきっと、応援してますから。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S16_3-0061",
+  "kind": "dialog",
+  "first": 189,
+  "last": 190,
+  "speaker": "美里",
+  "text": "ありがとう、\nさやかちゃん。",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S16_3-0062",
+  "kind": "dialog",
+  "first": 192,
+  "last": 193,
+  "speaker": "舞園",
+  "text": "私・・・、これからも、\n皆さんのお役にたちたいです。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S16_3-0063",
+  "kind": "dialog",
+  "first": 194,
+  "last": 195,
+  "speaker": "舞園",
+  "text": "私の《力》を当たり前のように\n受け入れてくれたのは、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S16_3-0064",
+  "kind": "dialog",
+  "first": 196,
+  "last": 197,
+  "speaker": "舞園",
+  "text": "他でもない、\n皆さんですもの・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S16_3-0065",
+  "kind": "dialog",
+  "first": 199,
+  "last": 200,
+  "speaker": "舞園",
+  "text": "私の《力》が必要な時は、\nいつでも呼んでくださいね。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S16_3-0066",
+  "kind": "dialog",
+  "first": 203,
+  "last": 204,
+  "speaker": "京一",
+  "text": "本当かよ、\nさやかちゃん！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S16_3-0067",
+  "kind": "dialog",
+  "first": 205,
+  "last": 206,
+  "speaker": "京一",
+  "text": "俺、明日にでも\n必要かも・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S16_3-0068",
+  "kind": "dialog",
+  "first": 209,
+  "last": 210,
+  "speaker": "小蒔",
+  "text": "こらッ！！\n調子に乗るなッ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S16_3-0069",
+  "kind": "dialog",
+  "first": 213,
+  "last": 213,
+  "speaker": "美里",
+  "text": "うふふ。",
+  "end": "_",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S16_3-0070",
+  "kind": "dialog",
+  "first": 215,
+  "last": 216,
+  "speaker": "美里",
+  "text": "それじゃあ、みんな\nそろそろ帰りましょう。",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S16_3-0071",
+  "kind": "dialog",
+  "first": 220,
+  "last": 221,
+  "speaker": "京一",
+  "text": "あァ、\n桜ヶ丘に寄って、な？",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S16_3-0072",
+  "kind": "dialog",
+  "first": 224,
+  "last": 224,
+  "speaker": "舞園",
+  "text": "はいッ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S16_3-0073",
+  "kind": "dialog",
+  "first": 225,
+  "last": 225,
+  "speaker": "京一",
+  "text": "そうそう。その笑顔―――。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S16_3-0074",
+  "kind": "dialog",
+  "first": 228,
+  "last": 228,
+  "speaker": "京一",
+  "text": "¦霧島«アイツ»が見たら、きっと喜ぶぜ。",
+  "end": "_",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S16_3-0075",
+  "kind": "dialog",
+  "first": 230,
+  "last": 230,
+  "speaker": "美里",
+  "text": "霧島くんも――――――、",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S16_3-0076",
+  "kind": "dialog",
+  "first": 231,
+  "last": 232,
+  "speaker": "霧島",
+  "text": "あッ、\nはい・・・・・・、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S16_3-0077",
+  "kind": "dialog",
+  "first": 233,
+  "last": 233,
+  "speaker": "霧島",
+  "text": "うッ―――。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S16_3-0078",
+  "kind": "dialog",
+  "first": 235,
+  "last": 235,
+  "speaker": "美里",
+  "text": "霧島くん！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S16_3-0079",
+  "kind": "dialog",
+  "first": 241,
+  "last": 242,
+  "speaker": "舞園",
+  "text": "霧島くん！！\n大丈夫・・・？",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S16_3-0080",
+  "kind": "dialog",
+  "first": 243,
+  "last": 243,
+  "speaker": "霧島",
+  "text": "うん・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S16_3-0081",
+  "kind": "dialog",
+  "first": 244,
+  "last": 245,
+  "speaker": "霧島",
+  "text": "なんかホッとしたら、\n体の力が・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S16_3-0082",
+  "kind": "dialog",
+  "first": 247,
+  "last": 248,
+  "speaker": "醍醐",
+  "text": "出血してるな・・・。\n傷が開いたんじゃないのか？",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S16_3-0083",
+  "kind": "dialog",
+  "first": 249,
+  "last": 250,
+  "speaker": "醍醐",
+  "text": "それに・・・もともと、動ける\nような体じゃなかったはずだぞ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S16_3-0084",
+  "kind": "dialog",
+  "first": 253,
+  "last": 254,
+  "speaker": "舞園",
+  "text": "霧島くん・・・、\nこんなにひどい怪我なのに、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S16_3-0085",
+  "kind": "dialog",
+  "first": 255,
+  "last": 256,
+  "speaker": "舞園",
+  "text": "私のために・・・・・・、\n本当に、ありがとう。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S16_3-0086",
+  "kind": "dialog",
+  "first": 257,
+  "last": 257,
+  "speaker": "霧島",
+  "text": "さやかちゃん・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S16_3-0087",
+  "kind": "dialog",
+  "first": 260,
+  "last": 261,
+  "speaker": "京一",
+  "text": "まったく、\nしょうがねェなあ・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S16_3-0088",
+  "kind": "dialog",
+  "first": 262,
+  "last": 263,
+  "speaker": "京一",
+  "text": "ほら、手ェ貸してやるから。\n・・・立てるか？",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S16_3-0089",
+  "kind": "dialog",
+  "first": 265,
+  "last": 266,
+  "speaker": "霧島",
+  "text": "は、はい・・・。\nすいません、京一先輩。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S16_3-0090",
+  "kind": "dialog",
+  "first": 267,
+  "last": 267,
+  "speaker": "霧島",
+  "text": "僕・・・、カッコ悪いですよね？",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S16_3-0091",
+  "kind": "dialog",
+  "first": 268,
+  "last": 268,
+  "speaker": "京一",
+  "text": "何いってんだ、バカ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S16_3-0092",
+  "kind": "dialog",
+  "first": 269,
+  "last": 270,
+  "speaker": "京一",
+  "text": "今日、一番カッコよかったのは、\n誰が見ても、お前だぜ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S16_3-0093",
+  "kind": "dialog",
+  "first": 271,
+  "last": 271,
+  "speaker": "小蒔",
+  "text": "そうそう。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S16_3-0094",
+  "kind": "dialog",
+  "first": 272,
+  "last": 273,
+  "speaker": "小蒔",
+  "text": "さやかちゃん、助けに来た時\nなんて、サイコーだったよ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S16_3-0095",
+  "kind": "dialog",
+  "first": 275,
+  "last": 276,
+  "speaker": "京一",
+  "text": "まッ、\n次は譲らねェけどなッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S16_3-0096",
+  "kind": "dialog",
+  "first": 277,
+  "last": 278,
+  "speaker": "京一",
+  "text": "マジで\nカッコよかったぜ、諸羽。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S16_3-0097",
+  "kind": "dialog",
+  "first": 281,
+  "last": 281,
+  "speaker": "霧島",
+  "text": "京一先輩・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S16_3-0098",
+  "kind": "dialog",
+  "first": 282,
+  "last": 283,
+  "speaker": "京一",
+  "text": "さァて、帰るかッ。\nって、いっても―――、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S16_3-0099",
+  "kind": "dialog",
+  "first": 284,
+  "last": 285,
+  "speaker": "京一",
+  "text": "行き先は、\n桜ヶ丘だけどな。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S16_3-0100",
+  "kind": "dialog",
+  "first": 287,
+  "last": 288,
+  "speaker": "霧島",
+  "text": "えェッ！？僕、また、\nあそこに戻るんですかァ！？",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S16_3-0101",
+  "kind": "dialog",
+  "first": 291,
+  "last": 291,
+  "speaker": "醍醐",
+  "text": "気持ちはわかるが、",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S16_3-0102",
+  "kind": "dialog",
+  "first": 292,
+  "last": 293,
+  "speaker": "醍醐",
+  "text": "¦大方«おおかた»、黙って\n抜け出して来たんだろう？",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S16_3-0103",
+  "kind": "dialog",
+  "first": 294,
+  "last": 295,
+  "speaker": "醍醐",
+  "text": "早く戻らないと、\n院長先生に可愛がられるぞ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S16_3-0104",
+  "kind": "dialog",
+  "first": 296,
+  "last": 297,
+  "speaker": "小蒔",
+  "text": "それは、どっちにしろ、\n逃れられないとおもうけど・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S16_3-0105",
+  "kind": "dialog",
+  "first": 300,
+  "last": 300,
+  "speaker": "霧島",
+  "text": "はい・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S16_3-0106",
+  "kind": "dialog",
+  "first": 301,
+  "last": 301,
+  "speaker": "京一",
+  "text": "・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S16_3-0107",
+  "kind": "dialog",
+  "first": 302,
+  "last": 303,
+  "speaker": "京一",
+  "text": "諸羽―――、\nもっと強くなれよ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S16_3-0108",
+  "kind": "dialog",
+  "first": 304,
+  "last": 305,
+  "speaker": "京一",
+  "text": "さやかちゃんを護れるのは、\nお前だけだからな。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S16_3-0109",
+  "kind": "dialog",
+  "first": 307,
+  "last": 308,
+  "speaker": "霧島",
+  "text": "は、はいッ、京一先輩！！\n僕―――頑張りますッ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S16_3-0110",
+  "kind": "dialog",
+  "first": 311,
+  "last": 311,
+  "speaker": "京一",
+  "text": "よっしゃ―――、",
+  "end": "_",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S16_3-0111",
+  "kind": "dialog",
+  "first": 314,
+  "last": 315,
+  "speaker": "京一",
+  "text": "さッ、帰ろうぜ。\n{pr00}――――――。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S16_3-0112",
+  "kind": "dialog",
+  "first": 322,
+  "last": 322,
+  "speaker": "帯脇",
+  "text": "ククク・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S16_3-0113",
+  "kind": "dialog",
+  "first": 328,
+  "last": 329,
+  "speaker": "帯脇",
+  "text": "ケケケッ、忘れるなよ、\n全ては―――これからさァ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S16_3-0114",
+  "kind": "dialog",
+  "first": 335,
+  "last": 336,
+  "speaker": "帯脇",
+  "text": "クククッ・・・。\nハーッハッハッハッ・・・！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ }
+]

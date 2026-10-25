@@ -1,0 +1,1396 @@
+[
+ {
+  "id": "S25_2-0001",
+  "kind": "dialog",
+  "first": 2,
+  "last": 2,
+  "speaker": "帯脇",
+  "text": "ＳＨＵＵＵＵ―――．",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S25_2-0002",
+  "kind": "dialog",
+  "first": 5,
+  "last": 5,
+  "speaker": "犬神",
+  "text": "さらばだ・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S25_2-0003",
+  "kind": "dialog",
+  "first": 6,
+  "last": 7,
+  "speaker": "犬神",
+  "text": "帰るがいい。\nお前が¦棲«す»む世界へ―――。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S25_2-0004",
+  "kind": "dialog",
+  "first": 15,
+  "last": 15,
+  "speaker": "帯脇",
+  "text": "ＲＹＥＥＥＥＥＥ．",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S25_2-0005",
+  "kind": "dialog",
+  "first": 30,
+  "last": 30,
+  "speaker": "帯脇",
+  "text": "ＧＹＡＡＡＡＡＡＡＨ．",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S25_2-0006",
+  "kind": "dialog",
+  "first": 44,
+  "last": 44,
+  "speaker": "犬神",
+  "text": "・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S25_2-0007",
+  "kind": "dialog",
+  "first": 46,
+  "last": 46,
+  "speaker": "天野",
+  "text": "犬神さん・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S25_2-0008",
+  "kind": "dialog",
+  "first": 49,
+  "last": 49,
+  "speaker": "天野",
+  "text": "・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S25_2-0009",
+  "kind": "dialog",
+  "first": 50,
+  "last": 50,
+  "speaker": "犬神",
+  "text": "・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S25_2-0010",
+  "kind": "dialog",
+  "first": 51,
+  "last": 51,
+  "speaker": "天野",
+  "text": "あなた、やっぱり―――。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S25_2-0011",
+  "kind": "narration",
+  "first": 52,
+  "last": 53,
+  "speaker": null,
+  "text": "　　俺は、何もいわず、コートに着いた\n泥を２・３回払った。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   5
+  ],
+  "code": ""
+ },
+ {
+  "id": "S25_2-0012",
+  "kind": "dialog",
+  "first": 54,
+  "last": 54,
+  "speaker": "天野",
+  "text": "・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S25_2-0013",
+  "kind": "dialog",
+  "first": 55,
+  "last": 56,
+  "speaker": "犬神",
+  "text": "俺は、あの¦真神学園«か゛っこう»を\n護るために、この¦新宿«ま　ち»にいる。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S25_2-0014",
+  "kind": "dialog",
+  "first": 57,
+  "last": 57,
+  "speaker": "犬神",
+  "text": "それ以外の目的はない。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S25_2-0015",
+  "kind": "dialog",
+  "first": 59,
+  "last": 59,
+  "speaker": "天野",
+  "text": "なぜ、真神学園を・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S25_2-0016",
+  "kind": "dialog",
+  "first": 60,
+  "last": 60,
+  "speaker": "犬神",
+  "text": "・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S25_2-0017",
+  "kind": "dialog",
+  "first": 61,
+  "last": 62,
+  "speaker": "犬神",
+  "text": "あそこの地下に何が眠って\nいるか、知っているか？",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S25_2-0018",
+  "kind": "dialog",
+  "first": 64,
+  "last": 64,
+  "speaker": "天野",
+  "text": "いいえ・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S25_2-0019",
+  "kind": "dialog",
+  "first": 65,
+  "last": 66,
+  "speaker": "犬神",
+  "text": "この東京を流れる龍脈の《力》は\n常に、流動している。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S25_2-0020",
+  "kind": "dialog",
+  "first": 67,
+  "last": 68,
+  "speaker": "犬神",
+  "text": "そのために、その《力》の\n方向は一定ではない。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S25_2-0021",
+  "kind": "dialog",
+  "first": 69,
+  "last": 70,
+  "speaker": "犬神",
+  "text": "川の流れの様に、激しく\nゆるやかに、流れている。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S25_2-0022",
+  "kind": "dialog",
+  "first": 71,
+  "last": 71,
+  "speaker": "犬神",
+  "text": "だが―――、",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S25_2-0023",
+  "kind": "dialog",
+  "first": 72,
+  "last": 73,
+  "speaker": "犬神",
+  "text": "もし、その《力》の流れを\n¦詠«よ»む事ができたら・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S25_2-0024",
+  "kind": "dialog",
+  "first": 74,
+  "last": 74,
+  "speaker": "天野",
+  "text": "・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S25_2-0025",
+  "kind": "dialog",
+  "first": 75,
+  "last": 75,
+  "speaker": "犬神",
+  "text": "・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S25_2-0026",
+  "kind": "dialog",
+  "first": 76,
+  "last": 77,
+  "speaker": "天野",
+  "text": "その¦何«・»¦か«・»が、\n真神にあるっているの？",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S25_2-0027",
+  "kind": "dialog",
+  "first": 78,
+  "last": 78,
+  "speaker": "犬神",
+  "text": "そうだ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S25_2-0028",
+  "kind": "dialog",
+  "first": 79,
+  "last": 79,
+  "speaker": "天野",
+  "text": "・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S25_2-0029",
+  "kind": "narration",
+  "first": 80,
+  "last": 81,
+  "speaker": null,
+  "text": "　　　なぜ、俺は、こんな話を、\nこの女に、しているのだろう・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   1
+  ],
+  "code": ""
+ },
+ {
+  "id": "S25_2-0030",
+  "kind": "narration",
+  "first": 82,
+  "last": 83,
+  "speaker": null,
+  "text": "　　　知れば、彼女も、俺の敵に\nなるかもしれないというのに。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   2
+  ],
+  "code": ""
+ },
+ {
+  "id": "S25_2-0031",
+  "kind": "narration",
+  "first": 84,
+  "last": 84,
+  "speaker": null,
+  "text": "　　月の魔力がそうさせたのか・・・、",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S25_2-0032",
+  "kind": "narration",
+  "first": 85,
+  "last": 85,
+  "speaker": null,
+  "text": "　　　　それとも――――――。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S25_2-0033",
+  "kind": "dialog",
+  "first": 86,
+  "last": 87,
+  "speaker": "犬神",
+  "text": "記事にでもするか？\nこの事を・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S25_2-0034",
+  "kind": "narration",
+  "first": 88,
+  "last": 89,
+  "speaker": null,
+  "text": "　　俺は、彼女の答えに淡い期待を\n抱きながら、そういった。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   3
+  ],
+  "code": ""
+ },
+ {
+  "id": "S25_2-0035",
+  "kind": "dialog",
+  "first": 91,
+  "last": 91,
+  "speaker": "天野",
+  "text": "・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S25_2-0036",
+  "kind": "narration",
+  "first": 92,
+  "last": 93,
+  "speaker": null,
+  "text": "　　　　¦所詮«しょせん»、人間か―――。\n欲望には、勝てなかったか。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   3
+  ],
+  "code": ""
+ },
+ {
+  "id": "S25_2-0037",
+  "kind": "dialog",
+  "first": 94,
+  "last": 95,
+  "speaker": "犬神",
+  "text": "書きたいなら書けばいいさ。\n誰も信じやしない。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S25_2-0038",
+  "kind": "dialog",
+  "first": 96,
+  "last": 96,
+  "speaker": "犬神",
+  "text": "じゃあな。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S25_2-0039",
+  "kind": "dialog",
+  "first": 97,
+  "last": 98,
+  "speaker": "犬神",
+  "text": "君とは、もう、会う事も\nないだろうが。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S25_2-0040",
+  "kind": "narration",
+  "first": 102,
+  "last": 103,
+  "speaker": null,
+  "text": "　　　　　俺は、そういうと、\n戦闘で消えた煙草に火を¦点«つ»けた。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   2
+  ],
+  "code": ""
+ },
+ {
+  "id": "S25_2-0041",
+  "kind": "narration",
+  "first": 104,
+  "last": 104,
+  "speaker": null,
+  "text": "　　　　　これでいい―――。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S25_2-0042",
+  "kind": "narration",
+  "first": 105,
+  "last": 106,
+  "speaker": null,
+  "text": "　　　俺と関わり合いになると、\nいずれ、不幸になる。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S25_2-0043",
+  "kind": "narration",
+  "first": 107,
+  "last": 107,
+  "speaker": null,
+  "text": "　　　　　君も――――――、",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S25_2-0044",
+  "kind": "narration",
+  "first": 108,
+  "last": 108,
+  "speaker": null,
+  "text": "　　　　　俺も――――――。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S25_2-0045",
+  "kind": "dialog",
+  "first": 109,
+  "last": 109,
+  "speaker": "天野",
+  "text": "待ってッ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S25_2-0046",
+  "kind": "dialog",
+  "first": 112,
+  "last": 112,
+  "speaker": "天野",
+  "text": "待って・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S25_2-0047",
+  "kind": "dialog",
+  "first": 114,
+  "last": 114,
+  "speaker": "犬神",
+  "text": "・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S25_2-0048",
+  "kind": "dialog",
+  "first": 116,
+  "last": 117,
+  "speaker": "天野",
+  "text": "その・・・助けてくれて\nありがとう。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S25_2-0049",
+  "kind": "dialog",
+  "first": 118,
+  "last": 118,
+  "speaker": "犬神",
+  "text": "・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S25_2-0050",
+  "kind": "dialog",
+  "first": 120,
+  "last": 121,
+  "speaker": "天野",
+  "text": "・・・記事には、\n書かないから。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S25_2-0051",
+  "kind": "narration",
+  "first": 122,
+  "last": 122,
+  "speaker": null,
+  "text": "　　彼女は、うつむきながら、いった。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S25_2-0052",
+  "kind": "narration",
+  "first": 123,
+  "last": 123,
+  "speaker": null,
+  "text": "　　記事にしないとは、どういう事だ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S25_2-0053",
+  "kind": "dialog",
+  "first": 125,
+  "last": 126,
+  "speaker": "天野",
+  "text": "それに、誰にも\n話さないから・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S25_2-0054",
+  "kind": "dialog",
+  "first": 127,
+  "last": 127,
+  "speaker": "犬神",
+  "text": "・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S25_2-0055",
+  "kind": "dialog",
+  "first": 129,
+  "last": 130,
+  "speaker": "天野",
+  "text": "だから―――、\nだから、お願いッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S25_2-0056",
+  "kind": "dialog",
+  "first": 131,
+  "last": 132,
+  "speaker": "天野",
+  "text": "あなたのその《力》で\n助けてあげて―――。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S25_2-0057",
+  "kind": "dialog",
+  "first": 133,
+  "last": 133,
+  "speaker": "天野",
+  "text": "あなたの生徒たちを。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S25_2-0058",
+  "kind": "dialog",
+  "first": 135,
+  "last": 136,
+  "speaker": "天野",
+  "text": "彼らも、人知れず\n闘っているの。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S25_2-0059",
+  "kind": "dialog",
+  "first": 137,
+  "last": 138,
+  "speaker": "天野",
+  "text": "あなたに、危険を\n犯してとはいわない。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S25_2-0060",
+  "kind": "dialog",
+  "first": 139,
+  "last": 139,
+  "speaker": "天野",
+  "text": "¦陰«かけ゛»ながらで、いいの。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S25_2-0061",
+  "kind": "dialog",
+  "first": 140,
+  "last": 141,
+  "speaker": "天野",
+  "text": "彼らに―――{pr34}たちに\n力を貸してあげて・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S25_2-0062",
+  "kind": "dialog",
+  "first": 142,
+  "last": 143,
+  "speaker": "天野",
+  "text": "お願い。\nお願い・・・します。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S25_2-0063",
+  "kind": "dialog",
+  "first": 144,
+  "last": 144,
+  "speaker": "犬神",
+  "text": "・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S25_2-0064",
+  "kind": "dialog",
+  "first": 145,
+  "last": 145,
+  "speaker": "犬神",
+  "text": "なぜ、君がそんな事をいう・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S25_2-0065",
+  "kind": "dialog",
+  "first": 147,
+  "last": 147,
+  "speaker": "天野",
+  "text": "え・・・？",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S25_2-0066",
+  "kind": "dialog",
+  "first": 148,
+  "last": 149,
+  "speaker": "犬神",
+  "text": "君が心配する事じゃないだろう。\n他人の事だ、放っておけばいい。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S25_2-0067",
+  "kind": "dialog",
+  "first": 150,
+  "last": 150,
+  "speaker": "天野",
+  "text": "・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S25_2-0068",
+  "kind": "dialog",
+  "first": 151,
+  "last": 152,
+  "speaker": "犬神",
+  "text": "なぜ、自分を犠牲にしてまで\nそんな事をいうんだ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S25_2-0069",
+  "kind": "dialog",
+  "first": 154,
+  "last": 154,
+  "speaker": "天野",
+  "text": "だって・・・、",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S25_2-0070",
+  "kind": "dialog",
+  "first": 155,
+  "last": 155,
+  "speaker": "天野",
+  "text": "だって、助けてあげたいから。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S25_2-0071",
+  "kind": "dialog",
+  "first": 156,
+  "last": 157,
+  "speaker": "天野",
+  "text": "彼らの苦しみを少しでも\n軽くしてあげたいから。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S25_2-0072",
+  "kind": "dialog",
+  "first": 158,
+  "last": 159,
+  "speaker": "天野",
+  "text": "私は、《力》なんて、\nもってない・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S25_2-0073",
+  "kind": "dialog",
+  "first": 160,
+  "last": 161,
+  "speaker": "天野",
+  "text": "でも、この東京を護りたいという\n気持ちは変わらないから・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S25_2-0074",
+  "kind": "dialog",
+  "first": 162,
+  "last": 162,
+  "speaker": "天野",
+  "text": "だから――――――ッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S25_2-0075",
+  "kind": "dialog",
+  "first": 163,
+  "last": 163,
+  "speaker": "犬神",
+  "text": "・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S25_2-0076",
+  "kind": "narration",
+  "first": 164,
+  "last": 164,
+  "speaker": null,
+  "text": "確か、昔にもこんな事があった・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S25_2-0077",
+  "kind": "narration",
+  "first": 165,
+  "last": 166,
+  "speaker": null,
+  "text": "　その時も、こんな¦真«ま»っ¦直«す»ぐな¦瞳«め»が\n俺を見ていた。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   5
+  ],
+  "code": ""
+ },
+ {
+  "id": "S25_2-0078",
+  "kind": "narration",
+  "first": 167,
+  "last": 167,
+  "speaker": null,
+  "text": "　　　　あの¦女«ひと»の瞳が―――。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S25_2-0079",
+  "kind": "dialog",
+  "first": 168,
+  "last": 168,
+  "speaker": "犬神",
+  "text": "はははッ・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S25_2-0080",
+  "kind": "dialog",
+  "first": 170,
+  "last": 170,
+  "speaker": "天野",
+  "text": "・・・・・・？",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S25_2-0081",
+  "kind": "dialog",
+  "first": 171,
+  "last": 171,
+  "speaker": "犬神",
+  "text": "ははははッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S25_2-0082",
+  "kind": "dialog",
+  "first": 173,
+  "last": 173,
+  "speaker": "天野",
+  "text": "なッ、何がおかしいのッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S25_2-0083",
+  "kind": "dialog",
+  "first": 174,
+  "last": 174,
+  "speaker": "犬神",
+  "text": "いや・・・、悪かった。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S25_2-0084",
+  "kind": "dialog",
+  "first": 175,
+  "last": 175,
+  "speaker": "犬神",
+  "text": "・・・くくくッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S25_2-0085",
+  "kind": "dialog",
+  "first": 177,
+  "last": 177,
+  "speaker": "天野",
+  "text": "・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S25_2-0086",
+  "kind": "narration",
+  "first": 178,
+  "last": 178,
+  "speaker": null,
+  "text": "　　　　人間は、変わっている。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S25_2-0087",
+  "kind": "narration",
+  "first": 179,
+  "last": 180,
+  "speaker": null,
+  "text": "　欲深く、自己中心的で、¦無益«むえき»な闘いを\n繰り返して歴史を築いて来た。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   3
+  ],
+  "code": ""
+ },
+ {
+  "id": "S25_2-0088",
+  "kind": "narration",
+  "first": 181,
+  "last": 182,
+  "speaker": null,
+  "text": "　　　　¦獣«けもの»たちより、その心は¦脆«もろ»く、\n壊れ¦易«やす»い―――。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   6
+  ],
+  "code": ""
+ },
+ {
+  "id": "S25_2-0089",
+  "kind": "narration",
+  "first": 183,
+  "last": 183,
+  "speaker": null,
+  "text": "　　　　　だが――――――、",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S25_2-0090",
+  "kind": "narration",
+  "first": 184,
+  "last": 185,
+  "speaker": null,
+  "text": "　　他のどの動物よりも、やさしく、\n勇敢な面を、もっている。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   3
+  ],
+  "code": ""
+ },
+ {
+  "id": "S25_2-0091",
+  "kind": "narration",
+  "first": 186,
+  "last": 187,
+  "speaker": null,
+  "text": "　　だから、俺は、あの学園を―――\n人間を護るために、この¦東京«ま　ち»にいる。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   2
+  ],
+  "code": ""
+ },
+ {
+  "id": "S25_2-0092",
+  "kind": "narration",
+  "first": 188,
+  "last": 188,
+  "speaker": null,
+  "text": "　　　あの¦女«ひと»との約束を護るために。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S25_2-0093",
+  "kind": "dialog",
+  "first": 191,
+  "last": 192,
+  "speaker": "犬神",
+  "text": "そういえば、この間の約束、\nまだだったな・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S25_2-0094",
+  "kind": "dialog",
+  "first": 195,
+  "last": 195,
+  "speaker": "天野",
+  "text": "え・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S25_2-0095",
+  "kind": "dialog",
+  "first": 196,
+  "last": 196,
+  "speaker": "犬神",
+  "text": "飯を¦奢«おこ゛»ってくれるって約束さ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S25_2-0096",
+  "kind": "dialog",
+  "first": 197,
+  "last": 197,
+  "speaker": "犬神",
+  "text": "どこか、いい店を知ってるか？",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S25_2-0097",
+  "kind": "dialog",
+  "first": 198,
+  "last": 198,
+  "speaker": "天野",
+  "text": "え・・・えェ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S25_2-0098",
+  "kind": "dialog",
+  "first": 199,
+  "last": 200,
+  "speaker": "犬神",
+  "text": "夕飯には、ちょっと早いが\n話をするには悪くない。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S25_2-0099",
+  "kind": "dialog",
+  "first": 201,
+  "last": 201,
+  "speaker": "天野",
+  "text": "・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S25_2-0100",
+  "kind": "dialog",
+  "first": 203,
+  "last": 203,
+  "speaker": "天野",
+  "text": "・・・うふふッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S25_2-0101",
+  "kind": "dialog",
+  "first": 204,
+  "last": 204,
+  "speaker": "犬神",
+  "text": "どうだ？",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S25_2-0102",
+  "kind": "dialog",
+  "first": 205,
+  "last": 205,
+  "speaker": "天野",
+  "text": "いいわ、行きましょッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S25_2-0103",
+  "kind": "narration",
+  "first": 207,
+  "last": 208,
+  "speaker": null,
+  "text": "　　そういうと、彼女は、俺の腕に\n手を回すと、引っ張った。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   3
+  ],
+  "code": ""
+ },
+ {
+  "id": "S25_2-0104",
+  "kind": "dialog",
+  "first": 209,
+  "last": 209,
+  "speaker": "天野",
+  "text": "うふふッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S25_2-0105",
+  "kind": "dialog",
+  "first": 210,
+  "last": 210,
+  "speaker": "天野",
+  "text": "（ありがとう・・・）",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S25_2-0106",
+  "kind": "narration",
+  "first": 211,
+  "last": 212,
+  "speaker": null,
+  "text": "　彼女の最後の言葉は、俺の耳でなければ\n聴き逃してしまったかもしれない。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   2
+  ],
+  "code": ""
+ },
+ {
+  "id": "S25_2-0107",
+  "kind": "narration",
+  "first": 213,
+  "last": 214,
+  "speaker": null,
+  "text": "　　　少し、頬を赤らめながら、\n彼女は、もう一度、小さく笑った。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   1
+  ],
+  "code": ""
+ },
+ {
+  "id": "S25_2-0108",
+  "kind": "narration",
+  "first": 217,
+  "last": 217,
+  "speaker": null,
+  "text": "　　　頭上には、月が輝いていた。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S25_2-0109",
+  "kind": "narration",
+  "first": 218,
+  "last": 219,
+  "speaker": null,
+  "text": "　　　　まるで、この東京を\n見護るかの様に―――。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   3
+  ],
+  "code": ""
+ }
+]

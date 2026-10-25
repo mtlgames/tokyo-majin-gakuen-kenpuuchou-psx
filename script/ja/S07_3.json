@@ -1,0 +1,1932 @@
+[
+ {
+  "id": "S07_3-0001",
+  "kind": "dialog",
+  "first": 1,
+  "last": 1,
+  "speaker": "死蝋",
+  "text": "うゥ・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S07_3-0002",
+  "kind": "dialog",
+  "first": 2,
+  "last": 2,
+  "speaker": "美里",
+  "text": "{pr01}―――。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S07_3-0003",
+  "kind": "dialog",
+  "first": 3,
+  "last": 3,
+  "speaker": "小蒔",
+  "text": "大丈夫？{pr03}ッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S07_3-0004",
+  "kind": "dialog",
+  "first": 4,
+  "last": 4,
+  "speaker": "醍醐",
+  "text": "・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S07_3-0005",
+  "kind": "dialog",
+  "first": 7,
+  "last": 8,
+  "speaker": "醍醐",
+  "text": "事情はよくわからんが、こいつが\n{pr02}を¦攫«さら»った犯人か。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S07_3-0006",
+  "kind": "dialog",
+  "first": 11,
+  "last": 11,
+  "speaker": "京一",
+  "text": "―――のようだな。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S07_3-0007",
+  "kind": "dialog",
+  "first": 13,
+  "last": 14,
+  "speaker": "京一",
+  "text": "しっかし、この化け物は、\nいったい、なんなんだよ？",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S07_3-0008",
+  "kind": "dialog",
+  "first": 15,
+  "last": 15,
+  "speaker": "醍醐",
+  "text": "ふむ・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S07_3-0009",
+  "kind": "dialog",
+  "first": 16,
+  "last": 17,
+  "speaker": "京一",
+  "text": "おッ、そうだ。\n紗夜ちゃんは―――、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S07_3-0010",
+  "kind": "dialog",
+  "first": 23,
+  "last": 23,
+  "speaker": "比良坂",
+  "text": "{pr24}・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S07_3-0011",
+  "kind": "dialog",
+  "first": 25,
+  "last": 25,
+  "speaker": "比良坂",
+  "text": "・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S07_3-0012",
+  "kind": "dialog",
+  "first": 27,
+  "last": 28,
+  "speaker": "比良坂",
+  "text": "わたしと兄は、１２年前・・・、\n父の仕事の関係で、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   5
+  ],
+  "code": ""
+ },
+ {
+  "id": "S07_3-0013",
+  "kind": "dialog",
+  "first": 29,
+  "last": 30,
+  "speaker": "比良坂",
+  "text": "家族と一緒にインドへ\n向かっていました・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   5
+  ],
+  "code": ""
+ },
+ {
+  "id": "S07_3-0014",
+  "kind": "dialog",
+  "first": 31,
+  "last": 31,
+  "speaker": "比良坂",
+  "text": "・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S07_3-0015",
+  "kind": "dialog",
+  "first": 32,
+  "last": 33,
+  "speaker": "比良坂",
+  "text": "でも、途中・・・、\nその飛行機が墜落して・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   5
+  ],
+  "code": ""
+ },
+ {
+  "id": "S07_3-0016",
+  "kind": "dialog",
+  "first": 34,
+  "last": 34,
+  "speaker": "比良坂",
+  "text": "・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S07_3-0017",
+  "kind": "dialog",
+  "first": 35,
+  "last": 36,
+  "speaker": "比良坂",
+  "text": "わたしと・・・兄は、\n無事・・・でした。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   5
+  ],
+  "code": ""
+ },
+ {
+  "id": "S07_3-0018",
+  "kind": "dialog",
+  "first": 37,
+  "last": 38,
+  "speaker": "比良坂",
+  "text": "墜落する時、父と母が・・・、\n身を¦呈«てい»して¦護«まも»ってくれたんです。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   5
+  ],
+  "code": ""
+ },
+ {
+  "id": "S07_3-0019",
+  "kind": "dialog",
+  "first": 44,
+  "last": 44,
+  "speaker": "少女",
+  "text": "ひっく、ひっく。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S07_3-0020",
+  "kind": "dialog",
+  "first": 45,
+  "last": 45,
+  "speaker": "少女",
+  "text": "パパァ・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S07_3-0021",
+  "kind": "dialog",
+  "first": 46,
+  "last": 46,
+  "speaker": "少女",
+  "text": "ママァ・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S07_3-0022",
+  "kind": "dialog",
+  "first": 47,
+  "last": 47,
+  "speaker": "男の声",
+  "text": "紗夜・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S07_3-0023",
+  "kind": "dialog",
+  "first": 48,
+  "last": 49,
+  "speaker": "男の声",
+  "text": "ここは、危ない・・・\n早く・・・逃げるんだ・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   5
+  ],
+  "code": ""
+ },
+ {
+  "id": "S07_3-0024",
+  "kind": "dialog",
+  "first": 50,
+  "last": 50,
+  "speaker": "少女",
+  "text": "いやだ・・・いやだァ・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S07_3-0025",
+  "kind": "dialog",
+  "first": 51,
+  "last": 51,
+  "speaker": "女の声",
+  "text": "紗夜・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S07_3-0026",
+  "kind": "dialog",
+  "first": 52,
+  "last": 53,
+  "speaker": "女の声",
+  "text": "パパとママも・・・、後から\n行くから―――ね？",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   5
+  ],
+  "code": ""
+ },
+ {
+  "id": "S07_3-0027",
+  "kind": "dialog",
+  "first": 54,
+  "last": 54,
+  "speaker": "少女",
+  "text": "ひっく。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S07_3-0028",
+  "kind": "dialog",
+  "first": 55,
+  "last": 55,
+  "speaker": "女の声",
+  "text": "紗夜・・・、いい子ね・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S07_3-0029",
+  "kind": "dialog",
+  "first": 56,
+  "last": 56,
+  "speaker": "少女",
+  "text": "ひっく、ひっく。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S07_3-0030",
+  "kind": "dialog",
+  "first": 57,
+  "last": 58,
+  "speaker": "男の声",
+  "text": "¦英«・»¦司«・»・・・。\n紗夜を連れて・・・行け。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   5
+  ],
+  "code": ""
+ },
+ {
+  "id": "S07_3-0031",
+  "kind": "dialog",
+  "first": 59,
+  "last": 60,
+  "speaker": "少年",
+  "text": "いやだよォ・・・。\nパパとママも一緒に行こうよ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S07_3-0032",
+  "kind": "dialog",
+  "first": 61,
+  "last": 61,
+  "speaker": "女の声",
+  "text": "¦英司«えいし゛»・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S07_3-0033",
+  "kind": "dialog",
+  "first": 62,
+  "last": 63,
+  "speaker": "少年",
+  "text": "パパとママが来ないなら、\n僕たちもここにいる・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S07_3-0034",
+  "kind": "dialog",
+  "first": 64,
+  "last": 64,
+  "speaker": "男の声",
+  "text": "英司ッ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S07_3-0035",
+  "kind": "dialog",
+  "first": 65,
+  "last": 65,
+  "speaker": "少年",
+  "text": "・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S07_3-0036",
+  "kind": "dialog",
+  "first": 66,
+  "last": 67,
+  "speaker": "男の声",
+  "text": "お前は・・・、紗夜の\nお兄ちゃんだろ・・・？",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   5
+  ],
+  "code": ""
+ },
+ {
+  "id": "S07_3-0037",
+  "kind": "dialog",
+  "first": 68,
+  "last": 68,
+  "speaker": "男の声",
+  "text": "紗夜を護ってやれ・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S07_3-0038",
+  "kind": "dialog",
+  "first": 69,
+  "last": 69,
+  "speaker": "少年",
+  "text": "・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S07_3-0039",
+  "kind": "dialog",
+  "first": 70,
+  "last": 70,
+  "speaker": "男の声",
+  "text": "わかったな・・・英司。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S07_3-0040",
+  "kind": "dialog",
+  "first": 71,
+  "last": 71,
+  "speaker": "少年",
+  "text": "うん・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S07_3-0041",
+  "kind": "dialog",
+  "first": 72,
+  "last": 73,
+  "speaker": "女の声",
+  "text": "英司・・・、紗夜を\nよろしくね・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   5
+  ],
+  "code": ""
+ },
+ {
+  "id": "S07_3-0042",
+  "kind": "dialog",
+  "first": 74,
+  "last": 74,
+  "speaker": "少年",
+  "text": "パパッ、ママッ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S07_3-0043",
+  "kind": "dialog",
+  "first": 75,
+  "last": 75,
+  "speaker": "少女",
+  "text": "いやァーッ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S07_3-0044",
+  "kind": "dialog",
+  "first": 82,
+  "last": 83,
+  "speaker": "比良坂",
+  "text": "それから、わたしたちは別々の\n親戚に預けられました―――。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   5
+  ],
+  "code": ""
+ },
+ {
+  "id": "S07_3-0045",
+  "kind": "dialog",
+  "first": 84,
+  "last": 84,
+  "speaker": "比良坂",
+  "text": "でも・・・、",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S07_3-0046",
+  "kind": "dialog",
+  "first": 85,
+  "last": 86,
+  "speaker": "比良坂",
+  "text": "親戚たちの対応は冷たく、\n生活は悲惨なものでした・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   5
+  ],
+  "code": ""
+ },
+ {
+  "id": "S07_3-0047",
+  "kind": "dialog",
+  "first": 87,
+  "last": 87,
+  "speaker": "比良坂",
+  "text": "・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S07_3-0048",
+  "kind": "dialog",
+  "first": 88,
+  "last": 89,
+  "speaker": "比良坂",
+  "text": "兄が、高校を卒業するのと\n同時に―――、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   5
+  ],
+  "code": ""
+ },
+ {
+  "id": "S07_3-0049",
+  "kind": "dialog",
+  "first": 90,
+  "last": 91,
+  "speaker": "比良坂",
+  "text": "わたしたちは、それぞれの\n家を出ました・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   5
+  ],
+  "code": ""
+ },
+ {
+  "id": "S07_3-0050",
+  "kind": "dialog",
+  "first": 92,
+  "last": 93,
+  "speaker": "比良坂",
+  "text": "そして、ふたりで、\n暮らし始めたんです・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   5
+  ],
+  "code": ""
+ },
+ {
+  "id": "S07_3-0051",
+  "kind": "dialog",
+  "first": 94,
+  "last": 94,
+  "speaker": "比良坂",
+  "text": "{pr24}・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S07_3-0052",
+  "kind": "dialog",
+  "first": 95,
+  "last": 96,
+  "speaker": "比良坂",
+  "text": "人は、何を護るために\n生きているんでしょう。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   5
+  ],
+  "code": ""
+ },
+ {
+  "id": "S07_3-0053",
+  "kind": "dialog",
+  "first": 97,
+  "last": 98,
+  "speaker": "比良坂",
+  "text": "わたし・・・、ずっと\n考えていたんです。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   5
+  ],
+  "code": ""
+ },
+ {
+  "id": "S07_3-0054",
+  "kind": "dialog",
+  "first": 99,
+  "last": 100,
+  "speaker": "比良坂",
+  "text": "あの事故の時から、\nずっと・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   5
+  ],
+  "code": ""
+ },
+ {
+  "id": "S07_3-0055",
+  "kind": "dialog",
+  "first": 101,
+  "last": 102,
+  "speaker": "比良坂",
+  "text": "でも、{pr24}に会って、\nわかったんです。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   5
+  ],
+  "code": ""
+ },
+ {
+  "id": "S07_3-0056",
+  "kind": "dialog",
+  "first": 103,
+  "last": 103,
+  "speaker": "比良坂",
+  "text": "護る事の大切さを・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S07_3-0057",
+  "kind": "dialog",
+  "first": 104,
+  "last": 104,
+  "speaker": "比良坂",
+  "text": "・・・・・・。",
+  "end": "_",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S07_3-0058",
+  "kind": "dialog",
+  "first": 105,
+  "last": 106,
+  "speaker": "比良坂",
+  "text": "わたし・・・、{pr24}に\n会えてよかった・・・。",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   5
+  ],
+  "code": ""
+ },
+ {
+  "id": "S07_3-0059",
+  "kind": "dialog",
+  "first": 107,
+  "last": 107,
+  "speaker": "比良坂",
+  "text": "ありがとう・・・。",
+  "end": "_",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S07_3-0060",
+  "kind": "dialog",
+  "first": 108,
+  "last": 109,
+  "speaker": "比良坂",
+  "text": "そうだ・・・、今度、\nどこか行きませんか・・・。",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   5
+  ],
+  "code": ""
+ },
+ {
+  "id": "S07_3-0061",
+  "kind": "dialog",
+  "first": 110,
+  "last": 110,
+  "speaker": "比良坂",
+  "text": "えへへ・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S07_3-0062",
+  "kind": "dialog",
+  "first": 111,
+  "last": 111,
+  "speaker": "比良坂",
+  "text": "楽しみだなァ・・・。",
+  "end": "_",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S07_3-0063",
+  "kind": "dialog",
+  "first": 112,
+  "last": 112,
+  "speaker": "比良坂",
+  "text": "そうですか・・・。",
+  "end": "_",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S07_3-0064",
+  "kind": "dialog",
+  "first": 113,
+  "last": 113,
+  "speaker": "比良坂",
+  "text": "えへへ・・・。",
+  "end": "_",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S07_3-0065",
+  "kind": "dialog",
+  "first": 114,
+  "last": 114,
+  "speaker": "比良坂",
+  "text": "えへへ・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S07_3-0066",
+  "kind": "dialog",
+  "first": 115,
+  "last": 115,
+  "speaker": "比良坂",
+  "text": "うれしい・・・。",
+  "end": "_",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S07_3-0067",
+  "kind": "dialog",
+  "first": 116,
+  "last": 117,
+  "speaker": "比良坂",
+  "text": "わたしは、そう・・・\nおもってます・・・。",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   5
+  ],
+  "code": ""
+ },
+ {
+  "id": "S07_3-0068",
+  "kind": "dialog",
+  "first": 118,
+  "last": 119,
+  "speaker": "比良坂",
+  "text": "何で、そんな顔\nするんですか？",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   5
+  ],
+  "code": ""
+ },
+ {
+  "id": "S07_3-0069",
+  "kind": "dialog",
+  "first": 120,
+  "last": 120,
+  "speaker": "比良坂",
+  "text": "変な{pr24}・・・。",
+  "end": "_",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S07_3-0070",
+  "kind": "dialog",
+  "first": 121,
+  "last": 121,
+  "speaker": "比良坂",
+  "text": "・・・・・・。",
+  "end": "_",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S07_3-0071",
+  "kind": "dialog",
+  "first": 122,
+  "last": 122,
+  "speaker": "比良坂",
+  "text": "・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S07_3-0072",
+  "kind": "dialog",
+  "first": 124,
+  "last": 125,
+  "speaker": "比良坂",
+  "text": "何だか・・・、ちょっと\n眠くなってきちゃった・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   5
+  ],
+  "code": ""
+ },
+ {
+  "id": "S07_3-0073",
+  "kind": "dialog",
+  "first": 126,
+  "last": 126,
+  "speaker": "京一",
+  "text": "紗夜ちゃんッ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S07_3-0074",
+  "kind": "dialog",
+  "first": 127,
+  "last": 127,
+  "speaker": "小蒔",
+  "text": "比良坂さんッ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S07_3-0075",
+  "kind": "dialog",
+  "first": 128,
+  "last": 128,
+  "speaker": "比良坂",
+  "text": "・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S07_3-0076",
+  "kind": "dialog",
+  "first": 131,
+  "last": 132,
+  "speaker": "比良坂",
+  "text": "{pr24}の腕の中って\n暖かい・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   5
+  ],
+  "code": ""
+ },
+ {
+  "id": "S07_3-0077",
+  "kind": "dialog",
+  "first": 135,
+  "last": 135,
+  "speaker": "死蝋",
+  "text": "紗夜ォ・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S07_3-0078",
+  "kind": "dialog",
+  "first": 136,
+  "last": 137,
+  "speaker": "死蝋",
+  "text": "僕をひとりに\nしないでくれよォ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S07_3-0079",
+  "kind": "dialog",
+  "first": 138,
+  "last": 138,
+  "speaker": "醍醐",
+  "text": "・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S07_3-0080",
+  "kind": "dialog",
+  "first": 139,
+  "last": 139,
+  "speaker": "死蝋",
+  "text": "ククク・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S07_3-0081",
+  "kind": "dialog",
+  "first": 140,
+  "last": 140,
+  "speaker": "美里",
+  "text": "・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S07_3-0082",
+  "kind": "dialog",
+  "first": 142,
+  "last": 142,
+  "speaker": "死蝋",
+  "text": "クククク・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S07_3-0083",
+  "kind": "dialog",
+  "first": 143,
+  "last": 144,
+  "speaker": "京一",
+  "text": "てめェッ、なにが\nおかしいんだよッ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S07_3-0084",
+  "kind": "dialog",
+  "first": 146,
+  "last": 146,
+  "speaker": "死蝋",
+  "text": "心配ないよ、紗夜・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S07_3-0085",
+  "kind": "dialog",
+  "first": 147,
+  "last": 148,
+  "speaker": "死蝋",
+  "text": "僕が、今すぐ生き返らせて\nあげるからねェ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S07_3-0086",
+  "kind": "dialog",
+  "first": 150,
+  "last": 150,
+  "speaker": "死蝋",
+  "text": "えへッ、えへッ・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S07_3-0087",
+  "kind": "dialog",
+  "first": 152,
+  "last": 152,
+  "speaker": "醍醐",
+  "text": "・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S07_3-0088",
+  "kind": "dialog",
+  "first": 155,
+  "last": 156,
+  "speaker": "男の声",
+  "text": "ちッ、役に立たねえ\n奴らだぜ―――。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   5
+  ],
+  "code": ""
+ },
+ {
+  "id": "S07_3-0089",
+  "kind": "dialog",
+  "first": 157,
+  "last": 157,
+  "speaker": "醍醐",
+  "text": "――――――ッ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S07_3-0090",
+  "kind": "dialog",
+  "first": 158,
+  "last": 159,
+  "speaker": "男の声",
+  "text": "せっかく、いろいろ手を貸して\nやったってのによ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   5
+  ],
+  "code": ""
+ },
+ {
+  "id": "S07_3-0091",
+  "kind": "dialog",
+  "first": 160,
+  "last": 160,
+  "speaker": "醍醐",
+  "text": "誰だッ、出て来いッ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S07_3-0092",
+  "kind": "dialog",
+  "first": 161,
+  "last": 161,
+  "speaker": "男の声",
+  "text": "くくくッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S07_3-0093",
+  "kind": "dialog",
+  "first": 165,
+  "last": 166,
+  "speaker": "小蒔",
+  "text": "うわッ！！\n火が――――――。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S07_3-0094",
+  "kind": "dialog",
+  "first": 167,
+  "last": 167,
+  "speaker": "美里",
+  "text": "きゃッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S07_3-0095",
+  "kind": "dialog",
+  "first": 168,
+  "last": 168,
+  "speaker": "醍醐",
+  "text": "くッ―――。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S07_3-0096",
+  "kind": "dialog",
+  "first": 171,
+  "last": 171,
+  "speaker": "鬼面の男",
+  "text": "くくくッ・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S07_3-0097",
+  "kind": "dialog",
+  "first": 172,
+  "last": 172,
+  "speaker": "京一",
+  "text": "てめェは、いったい―――。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S07_3-0098",
+  "kind": "dialog",
+  "first": 173,
+  "last": 173,
+  "speaker": "鬼面の男",
+  "text": "鬼道五人衆がひとり―――、",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S07_3-0099",
+  "kind": "dialog",
+  "first": 175,
+  "last": 175,
+  "speaker": "鬼面の男",
+  "text": "我が名は、¦炎角«えんかく»。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S07_3-0100",
+  "kind": "dialog",
+  "first": 176,
+  "last": 176,
+  "speaker": "京一",
+  "text": "炎角だと・・・？",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S07_3-0101",
+  "kind": "dialog",
+  "first": 177,
+  "last": 177,
+  "speaker": "醍醐",
+  "text": "まさか、貴様ら・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S07_3-0102",
+  "kind": "dialog",
+  "first": 178,
+  "last": 178,
+  "speaker": "炎角",
+  "text": "・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S07_3-0103",
+  "kind": "dialog",
+  "first": 179,
+  "last": 179,
+  "speaker": "炎角",
+  "text": "そうか・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S07_3-0104",
+  "kind": "dialog",
+  "first": 180,
+  "last": 181,
+  "speaker": "炎角",
+  "text": "¦風角«ふうかく»がいっていた小僧ってのは\nお前たちか・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S07_3-0105",
+  "kind": "dialog",
+  "first": 182,
+  "last": 182,
+  "speaker": "炎角",
+  "text": "くくく、面白え。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S07_3-0106",
+  "kind": "dialog",
+  "first": 183,
+  "last": 183,
+  "speaker": "炎角",
+  "text": "こいつも、¦縁«えにし»って奴か。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S07_3-0107",
+  "kind": "dialog",
+  "first": 184,
+  "last": 184,
+  "speaker": "醍醐",
+  "text": "貴様ら、いったい―――。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S07_3-0108",
+  "kind": "dialog",
+  "first": 185,
+  "last": 185,
+  "speaker": "炎角",
+  "text": "俺たちの名は、¦鬼道衆«きと゛うしゅう»―――。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S07_3-0109",
+  "kind": "dialog",
+  "first": 186,
+  "last": 187,
+  "speaker": "炎角",
+  "text": "この¦東京«ま　ち»は、もうすぐ\n俺たちの手に落ちる。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S07_3-0110",
+  "kind": "dialog",
+  "first": 188,
+  "last": 189,
+  "speaker": "炎角",
+  "text": "そうなりゃ、ここは¦阿鼻叫喚«あひ゛きょうかん»の\n地獄絵図と化すだろうよ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S07_3-0111",
+  "kind": "dialog",
+  "first": 190,
+  "last": 190,
+  "speaker": "炎角",
+  "text": "はははははッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S07_3-0112",
+  "kind": "dialog",
+  "first": 191,
+  "last": 191,
+  "speaker": "醍醐",
+  "text": "何だと・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S07_3-0113",
+  "kind": "dialog",
+  "first": 192,
+  "last": 193,
+  "speaker": "炎角",
+  "text": "今日の¦縁«えにし»が¦真«まこと»なら、また再び\n相まみえる事もあるだろう。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S07_3-0114",
+  "kind": "dialog",
+  "first": 194,
+  "last": 195,
+  "speaker": "炎角",
+  "text": "それまで、せいぜい、\n長生きするんだな―――。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S07_3-0115",
+  "kind": "dialog",
+  "first": 196,
+  "last": 196,
+  "speaker": "京一",
+  "text": "てめェ、逃げんのかッ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S07_3-0116",
+  "kind": "dialog",
+  "first": 197,
+  "last": 197,
+  "speaker": "炎角",
+  "text": "くくくッ・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S07_3-0117",
+  "kind": "dialog",
+  "first": 200,
+  "last": 200,
+  "speaker": "炎角",
+  "text": "くくくッ――――――。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S07_3-0118",
+  "kind": "dialog",
+  "first": 201,
+  "last": 201,
+  "speaker": "京一",
+  "text": "待ちやがれッ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S07_3-0119",
+  "kind": "dialog",
+  "first": 205,
+  "last": 205,
+  "speaker": "小蒔",
+  "text": "危ないッ、京一ッ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S07_3-0120",
+  "kind": "dialog",
+  "first": 206,
+  "last": 206,
+  "speaker": "京一",
+  "text": "あちッ―――、くそッ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S07_3-0121",
+  "kind": "dialog",
+  "first": 209,
+  "last": 210,
+  "speaker": "醍醐",
+  "text": "火が回ってる。\n早く、外へ逃げるぞッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S07_3-0122",
+  "kind": "dialog",
+  "first": 211,
+  "last": 211,
+  "speaker": "小蒔",
+  "text": "うッ、うんッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S07_3-0123",
+  "kind": "dialog",
+  "first": 212,
+  "last": 212,
+  "speaker": "小蒔",
+  "text": "あれ？比良坂さんは・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S07_3-0124",
+  "kind": "dialog",
+  "first": 213,
+  "last": 213,
+  "speaker": "美里",
+  "text": "あ、あそこに―――。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S07_3-0125",
+  "kind": "dialog",
+  "first": 218,
+  "last": 218,
+  "speaker": "京一",
+  "text": "紗夜ちゃんッ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S07_3-0126",
+  "kind": "dialog",
+  "first": 219,
+  "last": 219,
+  "speaker": "小蒔",
+  "text": "早く、こっちに―――。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S07_3-0127",
+  "kind": "dialog",
+  "first": 223,
+  "last": 223,
+  "speaker": "比良坂",
+  "text": "・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S07_3-0128",
+  "kind": "dialog",
+  "first": 224,
+  "last": 225,
+  "speaker": "比良坂",
+  "text": "わたしたちが¦犯«おか»した罪は\nこんな事で",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   5
+  ],
+  "code": ""
+ },
+ {
+  "id": "S07_3-0129",
+  "kind": "dialog",
+  "first": 226,
+  "last": 227,
+  "speaker": "比良坂",
+  "text": "¦贖«あか゛な»えるものじゃないのは\nわかってます・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   5
+  ],
+  "code": ""
+ },
+ {
+  "id": "S07_3-0130",
+  "kind": "dialog",
+  "first": 228,
+  "last": 229,
+  "speaker": "比良坂",
+  "text": "みなさん、\nありがとうございました、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   5
+  ],
+  "code": ""
+ },
+ {
+  "id": "S07_3-0131",
+  "kind": "dialog",
+  "first": 230,
+  "last": 230,
+  "speaker": "比良坂",
+  "text": "{pr24}・・・、",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S07_3-0132",
+  "kind": "dialog",
+  "first": 231,
+  "last": 232,
+  "speaker": "比良坂",
+  "text": "わたし、もっと早く\nあなたに会いたかった・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   5
+  ],
+  "code": ""
+ },
+ {
+  "id": "S07_3-0133",
+  "kind": "dialog",
+  "first": 238,
+  "last": 238,
+  "speaker": "比良坂",
+  "text": "・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S07_3-0134",
+  "kind": "dialog",
+  "first": 239,
+  "last": 239,
+  "speaker": "比良坂",
+  "text": "ごめんね・・・兄さん。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S07_3-0135",
+  "kind": "dialog",
+  "first": 240,
+  "last": 241,
+  "speaker": "比良坂",
+  "text": "でも、これからは、\nずっと、いっしょだから。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   5
+  ],
+  "code": ""
+ },
+ {
+  "id": "S07_3-0136",
+  "kind": "dialog",
+  "first": 242,
+  "last": 242,
+  "speaker": "比良坂",
+  "text": "ずっと・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S07_3-0137",
+  "kind": "dialog",
+  "first": 248,
+  "last": 248,
+  "speaker": "京一",
+  "text": "紗夜ちゃんッ―――！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S07_3-0138",
+  "kind": "dialog",
+  "first": 254,
+  "last": 254,
+  "speaker": "醍醐",
+  "text": "・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S07_3-0139",
+  "kind": "dialog",
+  "first": 255,
+  "last": 255,
+  "speaker": "小蒔",
+  "text": "比良坂さん・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S07_3-0140",
+  "kind": "dialog",
+  "first": 256,
+  "last": 256,
+  "speaker": "京一",
+  "text": "・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S07_3-0141",
+  "kind": "dialog",
+  "first": 257,
+  "last": 258,
+  "speaker": "醍醐",
+  "text": "¦凶津«まか゛つ»のいっていた事は\n本当だったのか・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S07_3-0142",
+  "kind": "dialog",
+  "first": 259,
+  "last": 259,
+  "speaker": "京一",
+  "text": "あァ・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S07_3-0143",
+  "kind": "dialog",
+  "first": 260,
+  "last": 261,
+  "speaker": "京一",
+  "text": "だけど、これも、¦鬼道衆«や　つ　ら»が仕組んだ\nコトだっていうのかよ・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S07_3-0144",
+  "kind": "dialog",
+  "first": 262,
+  "last": 262,
+  "speaker": "醍醐",
+  "text": "・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S07_3-0145",
+  "kind": "dialog",
+  "first": 263,
+  "last": 264,
+  "speaker": "京一",
+  "text": "紗夜ちゃんは、なんにも\n関係ねェじゃねェかッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S07_3-0146",
+  "kind": "dialog",
+  "first": 265,
+  "last": 266,
+  "speaker": "醍醐",
+  "text": "ああ。たぶん、ふたりとも、\n利用されたんだろうな。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S07_3-0147",
+  "kind": "dialog",
+  "first": 267,
+  "last": 267,
+  "speaker": "小蒔",
+  "text": "そんな・・・ヒドイよ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S07_3-0148",
+  "kind": "dialog",
+  "first": 268,
+  "last": 268,
+  "speaker": "醍醐",
+  "text": "・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S07_3-0149",
+  "kind": "dialog",
+  "first": 269,
+  "last": 269,
+  "speaker": "醍醐",
+  "text": "¦鬼道衆«きと゛うしゅう»とかいってたな―――。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S07_3-0150",
+  "kind": "dialog",
+  "first": 270,
+  "last": 271,
+  "speaker": "醍醐",
+  "text": "人の心の弱みにつけこんで、\n何をしようというんだ・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S07_3-0151",
+  "kind": "dialog",
+  "first": 273,
+  "last": 273,
+  "speaker": "美里",
+  "text": "・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S07_3-0152",
+  "kind": "dialog",
+  "first": 274,
+  "last": 275,
+  "speaker": "醍醐",
+  "text": "いったい、奴らは、\nこの¦東京«ま　ち»で―――。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ }
+]

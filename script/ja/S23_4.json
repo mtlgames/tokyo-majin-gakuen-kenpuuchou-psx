@@ -1,0 +1,484 @@
+[
+ {
+  "id": "S23_4-0001",
+  "kind": "dialog",
+  "first": 3,
+  "last": 3,
+  "speaker": "渦王須",
+  "text": "ウオォォォォォッ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S23_4-0002",
+  "kind": "dialog",
+  "first": 9,
+  "last": 9,
+  "speaker": "渦王須",
+  "text": "ウオォォウオオォォーッ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S23_4-0003",
+  "kind": "dialog",
+  "first": 15,
+  "last": 16,
+  "speaker": "醍醐",
+  "text": "見ろッ、¦黄龍«こうりゅう»が\n消えていく―――ッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S23_4-0004",
+  "kind": "dialog",
+  "first": 27,
+  "last": 27,
+  "speaker": "渦王須",
+  "text": "――――――ッ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S23_4-0005",
+  "kind": "dialog",
+  "first": 129,
+  "last": 129,
+  "speaker": "美里",
+  "text": "¦陽«ひ»が・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S23_4-0006",
+  "kind": "dialog",
+  "first": 130,
+  "last": 131,
+  "speaker": "醍醐",
+  "text": "いつの間にか、\n朝になってたんだな。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S23_4-0007",
+  "kind": "dialog",
+  "first": 132,
+  "last": 132,
+  "speaker": "美里",
+  "text": "・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S23_4-0008",
+  "kind": "dialog",
+  "first": 133,
+  "last": 133,
+  "speaker": "美里",
+  "text": "終わったのね・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S23_4-0009",
+  "kind": "dialog",
+  "first": 135,
+  "last": 135,
+  "speaker": "醍醐",
+  "text": "ああ・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S23_4-0010",
+  "kind": "dialog",
+  "first": 136,
+  "last": 137,
+  "speaker": "醍醐",
+  "text": "もう、¦黄龍«や　つ»の《力》を\n感じない。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S23_4-0011",
+  "kind": "dialog",
+  "first": 138,
+  "last": 139,
+  "speaker": "京一",
+  "text": "ほんとに、やっちまったんだな。\n俺たちが・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S23_4-0012",
+  "kind": "dialog",
+  "first": 140,
+  "last": 140,
+  "speaker": "小蒔",
+  "text": "うん・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S23_4-0013",
+  "kind": "dialog",
+  "first": 141,
+  "last": 141,
+  "speaker": "美里",
+  "text": "・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S23_4-0014",
+  "kind": "dialog",
+  "first": 142,
+  "last": 143,
+  "speaker": "美里",
+  "text": "これからも、こういった事が\n起こっていくのかしら・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S23_4-0015",
+  "kind": "dialog",
+  "first": 144,
+  "last": 144,
+  "speaker": "醍醐",
+  "text": "・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S23_4-0016",
+  "kind": "dialog",
+  "first": 145,
+  "last": 145,
+  "speaker": "醍醐",
+  "text": "人の欲望が¦尽«つ»きない限り―――、",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S23_4-0017",
+  "kind": "dialog",
+  "first": 146,
+  "last": 146,
+  "speaker": "醍醐",
+  "text": "心の奥底に¦陰«かけ゛»がある限り―――、",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S23_4-0018",
+  "kind": "dialog",
+  "first": 147,
+  "last": 148,
+  "speaker": "醍醐",
+  "text": "これからも、¦柳生«やつら»の様な者たちは\n現れるだろう。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S23_4-0019",
+  "kind": "dialog",
+  "first": 150,
+  "last": 150,
+  "speaker": "美里",
+  "text": "・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S23_4-0020",
+  "kind": "dialog",
+  "first": 154,
+  "last": 155,
+  "speaker": "醍醐",
+  "text": "だが、俺たちがそうであったように\n人の心には、¦陽«ひかり»がある。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S23_4-0021",
+  "kind": "dialog",
+  "first": 156,
+  "last": 156,
+  "speaker": "小蒔",
+  "text": "うん・・・、そうだよ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S23_4-0022",
+  "kind": "dialog",
+  "first": 157,
+  "last": 158,
+  "speaker": "小蒔",
+  "text": "人には、誰かを護りたいと\n思う心がある―――。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S23_4-0023",
+  "kind": "dialog",
+  "first": 159,
+  "last": 159,
+  "speaker": "京一",
+  "text": "あァ・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S23_4-0024",
+  "kind": "dialog",
+  "first": 160,
+  "last": 160,
+  "speaker": "京一",
+  "text": "希望のために闘う心がある―――。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S23_4-0025",
+  "kind": "dialog",
+  "first": 161,
+  "last": 162,
+  "speaker": "美里",
+  "text": "それに、人を愛する\n心がある―――。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S23_4-0026",
+  "kind": "dialog",
+  "first": 163,
+  "last": 163,
+  "speaker": "醍醐",
+  "text": "ああ。そうだ―――。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S23_4-0027",
+  "kind": "dialog",
+  "first": 165,
+  "last": 166,
+  "speaker": "醍醐",
+  "text": "その心がある限り、\n何度でも闘ってやるさ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S23_4-0028",
+  "kind": "dialog",
+  "first": 168,
+  "last": 169,
+  "speaker": "醍醐",
+  "text": "たとえ、¦陽«ひかり»と¦陰«かけ゛»の闘いに\n終わりはないとしても。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S23_4-0029",
+  "kind": "dialog",
+  "first": 171,
+  "last": 171,
+  "speaker": "美里",
+  "text": "えェ・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S23_4-0030",
+  "kind": "dialog",
+  "first": 173,
+  "last": 174,
+  "speaker": "美里",
+  "text": "この心があれば、\nきっと、乗り越えて行ける。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S23_4-0031",
+  "kind": "dialog",
+  "first": 175,
+  "last": 175,
+  "speaker": "美里",
+  "text": "何度だって・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S23_4-0032",
+  "kind": "dialog",
+  "first": 176,
+  "last": 176,
+  "speaker": "美里",
+  "text": "きっと・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S23_4-0033",
+  "kind": "dialog",
+  "first": 177,
+  "last": 177,
+  "speaker": "美里",
+  "text": "きっと――――――。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S23_4-0034",
+  "kind": "dialog",
+  "first": 185,
+  "last": 185,
+  "speaker": "小蒔",
+  "text": "あッ、そうだッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S23_4-0035",
+  "kind": "dialog",
+  "first": 188,
+  "last": 189,
+  "speaker": "小蒔",
+  "text": "出がけにアン子から、\nこれ、預かってたの忘れてた。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S23_4-0036",
+  "kind": "dialog",
+  "first": 190,
+  "last": 190,
+  "speaker": "小蒔",
+  "text": "{pr03}にだってッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S23_4-0037",
+  "kind": "dialog",
+  "first": 192,
+  "last": 192,
+  "speaker": "小蒔",
+  "text": "えへへッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S23_4-0038",
+  "kind": "dialog",
+  "first": 193,
+  "last": 193,
+  "speaker": "小蒔",
+  "text": "それじゃ、帰ろう―――。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ }
+]

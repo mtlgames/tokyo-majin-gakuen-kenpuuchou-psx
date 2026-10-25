@@ -1,0 +1,67 @@
+"""Warp to a scenario part from a cold boot (no save, no playthrough): New Game loads SCENE instead of 01_1.
+
+    python -X utf8 tools/debug/warp.py 08_1 [--frames 12000] [--cue BUILD.cue] [--state-out] [--every 600]
+    python -X utf8 tools/debug/warp.py all [-j 4]       # every scene, shots + sheet each (regenerates work/states)
+    python -X utf8 tools/debug/warp.py --list
+-> work/qa/warp/<scene>/sheet.png (+ work/states/<scene>.sstate with --state-out, taken at the last frame).
+Scenes 14_x-23_x boot disc 2. Dialogue advances with R1 (mashed). Chapter cards play: the warp enters at the part's
+first line, the way the game does.
+"""
+import argparse
+import subprocess
+import sys
+from concurrent.futures import ThreadPoolExecutor
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[2]
+sys.path.insert(0, str(ROOT / 'tools'))
+from skill import SKILL
+
+# file-name table at 0x800FA904 (index = PART)
+SCENES = ('01_1 01_2 02_1 02_2 02_3 03_1 03_2 04_1 04_2 04_3 05_1 05_2 06_1 06_2 06_3 07_1 07_2 07_3 08_1 08_2 '
+          '08_3 09_1 09_2 09_3 10_1 10_2 11_1 11_2 11_3 12_1 12_2 12_3 13_1 13_2 13_3 13_4 14_1 14_2 14_3 15_1 15_2 '
+          '15_3 16_1 16_2 16_3 17_1 17_2 17_3 18_1 18_2 18_3 19_1 19_2 19_3 20_1 20_2 20_3 21_1 21_2 21_3 22_1 22_2 '
+          '23_1 23_2 23_3 23_4 24_1 24_2 25_1 25_2 26_1 26_2').split()
+DISC = {1: 'rom/Tokyo Majin Gakuen - Kenpuuchou (Japan) (Disc 1) (You).cue',
+        2: 'rom/Tokyo Majin Gakuen - Kenpuuchou (Japan) (Disc 2) (In).cue'}
+
+
+def disc(scene):
+    return 2 if 14 <= int(scene[:2]) <= 23 else 1
+
+
+def run(scene, frames=12000, cue=None, state_out=False, every=600):
+    out = ROOT / 'work/qa/warp' / scene
+    cmd = [sys.executable, '-X', 'utf8', f'{SKILL}/scripts/emu.py', cue or DISC[disc(scene)], '--out', str(out),
+           '--route', 'tools/routes/boot.txt', '--script', 'tools/debug/warp.lua',
+           '--var', f'CHAPTER={int(scene[:2]) - 1}', '--var', f'PART={SCENES.index(scene)}',
+           '--mash', '60', '--mash-key', 'r1', '--frames', str(frames), '--shot-every', str(every),
+           '--sheet', '--timeout', '1800']
+    if state_out:
+        (ROOT / 'work/states').mkdir(parents=True, exist_ok=True)
+        cmd += ['--state-out', str(ROOT / 'work/states' / f'{scene}.sstate')]
+    r = subprocess.run(cmd, cwd=ROOT, capture_output=True, text=True)
+    ok = r.returncode == 0 and 'warp:' in (out / 'log.txt').read_text(encoding='utf-8', errors='replace')
+    return scene, ok, (r.stdout + r.stderr).strip().splitlines()[-1:]
+
+
+if __name__ == '__main__':
+    ap = argparse.ArgumentParser()
+    ap.add_argument('scene', nargs='?')
+    ap.add_argument('--list', action='store_true')
+    ap.add_argument('--frames', type=int, default=12000)
+    ap.add_argument('--every', type=int, default=600)
+    ap.add_argument('--cue', help='a built disc instead of the original (must be the right disc for the scene)')
+    ap.add_argument('--state-out', action='store_true')
+    ap.add_argument('-j', type=int, default=4)
+    a = ap.parse_args()
+    if a.list or not a.scene:
+        print(' '.join(SCENES)); sys.exit()
+    todo = SCENES if a.scene == 'all' else [a.scene]
+    assert all(s in SCENES for s in todo), f'unknown scene {a.scene}'
+    with ThreadPoolExecutor(a.j) as ex:
+        res = list(ex.map(lambda s: run(s, a.frames, a.cue, a.state_out or a.scene == 'all', a.every), todo))
+    bad = [r for r in res if not r[1]]
+    for s, ok, tail in res:
+        print(s, 'ok' if ok else 'FAIL', *tail)
+    sys.exit(1 if bad else 0)

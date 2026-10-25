@@ -1,0 +1,1040 @@
+[
+ {
+  "id": "S04_3-0001",
+  "kind": "dialog",
+  "first": 6,
+  "last": 7,
+  "speaker": "小蒔",
+  "text": "見て・・・。\nカラスがみんな飛んでく・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S04_3-0002",
+  "kind": "dialog",
+  "first": 9,
+  "last": 9,
+  "speaker": "醍醐",
+  "text": "・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S04_3-0003",
+  "kind": "dialog",
+  "first": 10,
+  "last": 11,
+  "speaker": "唐栖",
+  "text": "うッ・・・。\nううッ・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S04_3-0004",
+  "kind": "dialog",
+  "first": 12,
+  "last": 12,
+  "speaker": "雨紋",
+  "text": "唐栖・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S04_3-0005",
+  "kind": "dialog",
+  "first": 13,
+  "last": 14,
+  "speaker": "醍醐",
+  "text": "さっきまでの、¦邪気«し゛ゃき»が\n嘘のようだな・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S04_3-0006",
+  "kind": "dialog",
+  "first": 15,
+  "last": 15,
+  "speaker": "雨紋",
+  "text": "あァ・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S04_3-0007",
+  "kind": "dialog",
+  "first": 16,
+  "last": 17,
+  "speaker": "雨紋",
+  "text": "もう、あの《力》を使う事も\nできねェだろうさ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S04_3-0008",
+  "kind": "dialog",
+  "first": 18,
+  "last": 18,
+  "speaker": "醍醐",
+  "text": "そうだな・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S04_3-0009",
+  "kind": "dialog",
+  "first": 22,
+  "last": 22,
+  "speaker": "雨紋",
+  "text": "唐栖よ―――。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S04_3-0010",
+  "kind": "dialog",
+  "first": 24,
+  "last": 24,
+  "speaker": "雨紋",
+  "text": "人間もカラスも同じさ・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S04_3-0011",
+  "kind": "dialog",
+  "first": 25,
+  "last": 25,
+  "speaker": "唐栖",
+  "text": "・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S04_3-0012",
+  "kind": "dialog",
+  "first": 26,
+  "last": 27,
+  "speaker": "雨紋",
+  "text": "薄汚れて、¦堕«お»ちて生きていく\nのは簡単だ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S04_3-0013",
+  "kind": "dialog",
+  "first": 28,
+  "last": 28,
+  "speaker": "雨紋",
+  "text": "だがな―――、",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S04_3-0014",
+  "kind": "dialog",
+  "first": 29,
+  "last": 29,
+  "speaker": "雨紋",
+  "text": "心まで、堕ちなきゃ、",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S04_3-0015",
+  "kind": "dialog",
+  "first": 30,
+  "last": 31,
+  "speaker": "雨紋",
+  "text": "希望ってヤツに飛んでいける\n翼をもっている。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S04_3-0016",
+  "kind": "dialog",
+  "first": 32,
+  "last": 32,
+  "speaker": "唐栖",
+  "text": "・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S04_3-0017",
+  "kind": "dialog",
+  "first": 34,
+  "last": 35,
+  "speaker": "雨紋",
+  "text": "だから、オレ様は、\n人を信じている・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S04_3-0018",
+  "kind": "dialog",
+  "first": 36,
+  "last": 36,
+  "speaker": "雨紋",
+  "text": "人のもつ心を―――、",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S04_3-0019",
+  "kind": "dialog",
+  "first": 37,
+  "last": 37,
+  "speaker": "雨紋",
+  "text": "そして、この街を・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S04_3-0020",
+  "kind": "dialog",
+  "first": 43,
+  "last": 43,
+  "speaker": "醍醐",
+  "text": "他にも―――、",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S04_3-0021",
+  "kind": "dialog",
+  "first": 44,
+  "last": 44,
+  "speaker": "雨紋",
+  "text": "・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S04_3-0022",
+  "kind": "dialog",
+  "first": 45,
+  "last": 46,
+  "speaker": "醍醐",
+  "text": "他にも、¦唐栖«こいつ»や俺たちのような\n人間がいるんだろうか。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S04_3-0023",
+  "kind": "dialog",
+  "first": 47,
+  "last": 48,
+  "speaker": "醍醐",
+  "text": "異質な《力》を\nもった人間が・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S04_3-0024",
+  "kind": "dialog",
+  "first": 49,
+  "last": 49,
+  "speaker": "雨紋",
+  "text": "・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S04_3-0025",
+  "kind": "dialog",
+  "first": 52,
+  "last": 52,
+  "speaker": "雨紋",
+  "text": "さあね・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S04_3-0026",
+  "kind": "dialog",
+  "first": 53,
+  "last": 54,
+  "speaker": "雨紋",
+  "text": "だが、なにが原因か知らねェが、\nそういった人間が、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S04_3-0027",
+  "kind": "dialog",
+  "first": 55,
+  "last": 56,
+  "speaker": "雨紋",
+  "text": "オレ様たちだけだとは、\nおもわねェ方がイイだろうな。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S04_3-0028",
+  "kind": "dialog",
+  "first": 57,
+  "last": 57,
+  "speaker": "醍醐",
+  "text": "そうだな・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S04_3-0029",
+  "kind": "dialog",
+  "first": 60,
+  "last": 60,
+  "speaker": "雨紋",
+  "text": "そういうこった。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S04_3-0030",
+  "kind": "dialog",
+  "first": 62,
+  "last": 63,
+  "speaker": "雨紋",
+  "text": "それじゃオレ様も\n帰るとするかな。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S04_3-0031",
+  "kind": "dialog",
+  "first": 64,
+  "last": 64,
+  "speaker": "小蒔",
+  "text": "もう・・・行っちゃうの？",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S04_3-0032",
+  "kind": "dialog",
+  "first": 65,
+  "last": 66,
+  "speaker": "雨紋",
+  "text": "あァ、¦唐栖«こいつ»の後始末も\nつけねェとならねェしな。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S04_3-0033",
+  "kind": "dialog",
+  "first": 67,
+  "last": 67,
+  "speaker": "小蒔",
+  "text": "そっか・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S04_3-0034",
+  "kind": "dialog",
+  "first": 68,
+  "last": 68,
+  "speaker": "雨紋",
+  "text": "ン？どうしたンだよ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S04_3-0035",
+  "kind": "dialog",
+  "first": 71,
+  "last": 72,
+  "speaker": "小蒔",
+  "text": "だって、ボクたち一緒に\n力合わせて戦ったのに、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S04_3-0036",
+  "kind": "dialog",
+  "first": 74,
+  "last": 75,
+  "speaker": "小蒔",
+  "text": "このままさよなら、なんて\nなんか寂しいじゃないか。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S04_3-0037",
+  "kind": "dialog",
+  "first": 76,
+  "last": 76,
+  "speaker": "雨紋",
+  "text": "・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S04_3-0038",
+  "kind": "dialog",
+  "first": 79,
+  "last": 80,
+  "speaker": "雨紋",
+  "text": "オレ様もあンたたちも、\n今回は利害の一致で協力した。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S04_3-0039",
+  "kind": "dialog",
+  "first": 82,
+  "last": 82,
+  "speaker": "雨紋",
+  "text": "ただ・・・それだけだろう？",
+  "end": "_",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S04_3-0040",
+  "kind": "dialog",
+  "first": 83,
+  "last": 83,
+  "speaker": "美里",
+  "text": "{pr01}・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S04_3-0041",
+  "kind": "dialog",
+  "first": 84,
+  "last": 84,
+  "speaker": "美里",
+  "text": "・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S04_3-0042",
+  "kind": "dialog",
+  "first": 86,
+  "last": 86,
+  "speaker": "雨紋",
+  "text": "いいってことよ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S04_3-0043",
+  "kind": "dialog",
+  "first": 87,
+  "last": 88,
+  "speaker": "雨紋",
+  "text": "オレ様のことは、\n気にしないでくれ。",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S04_3-0044",
+  "kind": "dialog",
+  "first": 90,
+  "last": 91,
+  "speaker": "雨紋",
+  "text": "・・・そンな風に\nおもってくれてたとはね。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S04_3-0045",
+  "kind": "dialog",
+  "first": 93,
+  "last": 93,
+  "speaker": "雨紋",
+  "text": "なんか、照れるけどな。",
+  "end": "_",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S04_3-0046",
+  "kind": "dialog",
+  "first": 95,
+  "last": 95,
+  "speaker": "雨紋",
+  "text": "・・・そうか。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S04_3-0047",
+  "kind": "dialog",
+  "first": 96,
+  "last": 97,
+  "speaker": "雨紋",
+  "text": "そンな風におもってて\nくれたとはね。",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S04_3-0048",
+  "kind": "dialog",
+  "first": 98,
+  "last": 98,
+  "speaker": "雨紋",
+  "text": "・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S04_3-0049",
+  "kind": "dialog",
+  "first": 100,
+  "last": 101,
+  "speaker": "雨紋",
+  "text": "アンタにとっちゃ、\nそうじゃなかった、ってことか。",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S04_3-0050",
+  "kind": "dialog",
+  "first": 102,
+  "last": 103,
+  "speaker": "醍醐",
+  "text": "雨紋、\nお前、これからどうする気だ？",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S04_3-0051",
+  "kind": "dialog",
+  "first": 105,
+  "last": 105,
+  "speaker": "雨紋",
+  "text": "そうだな・・・。",
+  "end": "_",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S04_3-0052",
+  "kind": "dialog",
+  "first": 106,
+  "last": 106,
+  "speaker": "雨紋",
+  "text": "特に考えちゃいないけど、",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S04_3-0053",
+  "kind": "dialog",
+  "first": 107,
+  "last": 108,
+  "speaker": "雨紋",
+  "text": "アンタらとつるむのも\n・・・悪かないかもな。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S04_3-0054",
+  "kind": "dialog",
+  "first": 109,
+  "last": 109,
+  "speaker": "美里",
+  "text": "雨紋クン・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S04_3-0055",
+  "kind": "dialog",
+  "first": 112,
+  "last": 112,
+  "speaker": "醍醐",
+  "text": "それじゃ、決まりだな。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S04_3-0056",
+  "kind": "dialog",
+  "first": 115,
+  "last": 115,
+  "speaker": "雨紋",
+  "text": "あァ、よろしく頼むぜ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S04_3-0057",
+  "kind": "dialog",
+  "first": 118,
+  "last": 119,
+  "speaker": "京一",
+  "text": "俺たちの足でまといに\nなるなよ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S04_3-0058",
+  "kind": "dialog",
+  "first": 122,
+  "last": 122,
+  "speaker": "雨紋",
+  "text": "フンッ―――。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S04_3-0059",
+  "kind": "dialog",
+  "first": 123,
+  "last": 124,
+  "speaker": "雨紋",
+  "text": "助けて欲しかったら、いつでも\nオレ様を呼んでもイイぜ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S04_3-0060",
+  "kind": "dialog",
+  "first": 126,
+  "last": 127,
+  "speaker": "雨紋",
+  "text": "よろしくな、\nせ・ん・ぱ・い―――。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S04_3-0061",
+  "kind": "dialog",
+  "first": 128,
+  "last": 129,
+  "speaker": "醍醐",
+  "text": "やれやれ・・・。\n先がおもいやられるな。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S04_3-0062",
+  "kind": "dialog",
+  "first": 136,
+  "last": 137,
+  "speaker": "雨紋",
+  "text": "これからは、普通に\n高校生活を送るさ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S04_3-0063",
+  "kind": "dialog",
+  "first": 138,
+  "last": 139,
+  "speaker": "醍醐",
+  "text": "そうか・・・。\nそれも、ひとつの選択だな。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S04_3-0064",
+  "kind": "dialog",
+  "first": 140,
+  "last": 140,
+  "speaker": "雨紋",
+  "text": "そういうこと。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S04_3-0065",
+  "kind": "dialog",
+  "first": 141,
+  "last": 142,
+  "speaker": "雨紋",
+  "text": "それじゃ、もう会うコトも\nないだろうが。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S04_3-0066",
+  "kind": "dialog",
+  "first": 144,
+  "last": 144,
+  "speaker": "美里",
+  "text": "さようなら・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S04_3-0067",
+  "kind": "dialog",
+  "first": 145,
+  "last": 145,
+  "speaker": "小蒔",
+  "text": "じゃあね・・・、雨紋クン。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S04_3-0068",
+  "kind": "dialog",
+  "first": 147,
+  "last": 147,
+  "speaker": "京一",
+  "text": "さてっと―――、",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S04_3-0069",
+  "kind": "dialog",
+  "first": 149,
+  "last": 149,
+  "speaker": "京一",
+  "text": "そろそろ俺たちも帰ろうぜ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S04_3-0070",
+  "kind": "dialog",
+  "first": 150,
+  "last": 151,
+  "speaker": "京一",
+  "text": "アン子が、首長くして\n待ってるからな。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S04_3-0071",
+  "kind": "dialog",
+  "first": 154,
+  "last": 155,
+  "speaker": "美里",
+  "text": "そうね・・・。\nいろいろ話す事もあるし。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S04_3-0072",
+  "kind": "dialog",
+  "first": 158,
+  "last": 159,
+  "speaker": "醍醐",
+  "text": "いったい、この東京で何が\n起こりはじめているのか。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S04_3-0073",
+  "kind": "dialog",
+  "first": 160,
+  "last": 161,
+  "speaker": "醍醐",
+  "text": "それを、確かめる必要が\nありそうだ・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S04_3-0074",
+  "kind": "dialog",
+  "first": 168,
+  "last": 169,
+  "speaker": "杏子",
+  "text": "こうして渋谷における連続殺人事件\nは無事、¦終結«しゅうけつ»した。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S04_3-0075",
+  "kind": "dialog",
+  "first": 170,
+  "last": 171,
+  "speaker": "杏子",
+  "text": "警察の発表によると、\n代々木公園からは、数多くの",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S04_3-0076",
+  "kind": "dialog",
+  "first": 172,
+  "last": 173,
+  "speaker": "杏子",
+  "text": "白骨化した死体が\n発見されたという。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S04_3-0077",
+  "kind": "dialog",
+  "first": 174,
+  "last": 175,
+  "speaker": "杏子",
+  "text": "現在もこの件は連続猟奇殺人事件\nとして捜査が進められているが、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S04_3-0078",
+  "kind": "dialog",
+  "first": 176,
+  "last": 177,
+  "speaker": "杏子",
+  "text": "この事件の真実を知るのは\n¦最早«もはや»カラスのみとなってしまった。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S04_3-0079",
+  "kind": "dialog",
+  "first": 178,
+  "last": 179,
+  "speaker": "杏子",
+  "text": "これからもこのような事件が\n起こっていくのだろうか。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S04_3-0080",
+  "kind": "dialog",
+  "first": 180,
+  "last": 180,
+  "speaker": "杏子",
+  "text": "これからも・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ }
+]

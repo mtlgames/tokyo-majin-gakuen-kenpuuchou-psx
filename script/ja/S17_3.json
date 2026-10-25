@@ -1,0 +1,1430 @@
+[
+ {
+  "id": "S17_3-0001",
+  "kind": "caption",
+  "first": 4,
+  "last": 4,
+  "speaker": null,
+  "text": "サンシャイン通り",
+  "end": "",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S17_3-0002",
+  "kind": "dialog",
+  "first": 6,
+  "last": 7,
+  "speaker": "醍醐",
+  "text": "これで、\nようやくカタがついたな。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S17_3-0003",
+  "kind": "dialog",
+  "first": 8,
+  "last": 9,
+  "speaker": "京一",
+  "text": "あァ。まったく\nろくでもねェ事件だったぜ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S17_3-0004",
+  "kind": "dialog",
+  "first": 13,
+  "last": 14,
+  "speaker": "美里",
+  "text": "でも、あの人が倒れた後、\nあの人の背後や、人々の中から、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S17_3-0005",
+  "kind": "dialog",
+  "first": 15,
+  "last": 16,
+  "speaker": "美里",
+  "text": "解放されて飛び去る\n動物たちが見えたわ・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S17_3-0006",
+  "kind": "dialog",
+  "first": 17,
+  "last": 17,
+  "speaker": "美里",
+  "text": "本当はみんな・・・、",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S17_3-0007",
+  "kind": "dialog",
+  "first": 18,
+  "last": 19,
+  "speaker": "美里",
+  "text": "ただ、¦寂«さひ゛»しかった\nだけなのかもしれない・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S17_3-0008",
+  "kind": "dialog",
+  "first": 20,
+  "last": 20,
+  "speaker": "小蒔",
+  "text": "うん・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S17_3-0009",
+  "kind": "dialog",
+  "first": 21,
+  "last": 22,
+  "speaker": "小蒔",
+  "text": "ついさっき、目と鼻の先で\nあんなことがあったってのに、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S17_3-0010",
+  "kind": "dialog",
+  "first": 23,
+  "last": 24,
+  "speaker": "小蒔",
+  "text": "この街を歩く人は、\n誰ひとり気付かないんだよね。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S17_3-0011",
+  "kind": "dialog",
+  "first": 25,
+  "last": 25,
+  "speaker": "劉",
+  "text": "そうやな・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S17_3-0012",
+  "kind": "dialog",
+  "first": 28,
+  "last": 29,
+  "speaker": "劉",
+  "text": "ここは、\nわいが生まれ育った村なんかより、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   3
+  ],
+  "code": ""
+ },
+ {
+  "id": "S17_3-0013",
+  "kind": "dialog",
+  "first": 30,
+  "last": 31,
+  "speaker": "劉",
+  "text": "ずっとおっきくて、便利で、キレイで\n人もぎょうさんおって・・・・・・、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   3
+  ],
+  "code": ""
+ },
+ {
+  "id": "S17_3-0014",
+  "kind": "dialog",
+  "first": 32,
+  "last": 33,
+  "speaker": "劉",
+  "text": "せやけど、なんや¦足«た»らんもんが\nあるような気ィするんや。",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   3
+  ],
+  "code": ""
+ },
+ {
+  "id": "S17_3-0015",
+  "kind": "dialog",
+  "first": 35,
+  "last": 36,
+  "speaker": "劉",
+  "text": "なんや、無性に寂しい気分に\nなったりせェへんか？",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   3
+  ],
+  "code": ""
+ },
+ {
+  "id": "S17_3-0016",
+  "kind": "dialog",
+  "first": 39,
+  "last": 40,
+  "speaker": "劉",
+  "text": "{pr19}・・・。\nお前、ほんまにええやっちゃな。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   3
+  ],
+  "code": ""
+ },
+ {
+  "id": "S17_3-0017",
+  "kind": "dialog",
+  "first": 41,
+  "last": 41,
+  "speaker": "劉",
+  "text": "お前なら・・・・・・、",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S17_3-0018",
+  "kind": "dialog",
+  "first": 42,
+  "last": 42,
+  "speaker": "劉",
+  "text": "きっと、大丈夫や。",
+  "end": "_",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S17_3-0019",
+  "kind": "dialog",
+  "first": 44,
+  "last": 44,
+  "speaker": "劉",
+  "text": "・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S17_3-0020",
+  "kind": "dialog",
+  "first": 45,
+  "last": 46,
+  "speaker": "劉",
+  "text": "わいな、この事件の中で\nひとつおもったことがあるんや。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   3
+  ],
+  "code": ""
+ },
+ {
+  "id": "S17_3-0021",
+  "kind": "dialog",
+  "first": 47,
+  "last": 48,
+  "speaker": "劉",
+  "text": "あの¦火怒呂«ほと゛ろ»っちゅう奴が¦使役«しえき»しとった\n霊はみな、強い意志を持っとった。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   3
+  ],
+  "code": ""
+ },
+ {
+  "id": "S17_3-0022",
+  "kind": "dialog",
+  "first": 49,
+  "last": 50,
+  "speaker": "劉",
+  "text": "生きたい、喰いたい、\n恨みを晴らしたい―――ちゅうてな。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   3
+  ],
+  "code": ""
+ },
+ {
+  "id": "S17_3-0023",
+  "kind": "dialog",
+  "first": 51,
+  "last": 52,
+  "speaker": "劉",
+  "text": "せやのに、こうしてちゃんと\n生きとる人間の方が、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   3
+  ],
+  "code": ""
+ },
+ {
+  "id": "S17_3-0024",
+  "kind": "dialog",
+  "first": 53,
+  "last": 54,
+  "speaker": "劉",
+  "text": "なんや、\n魂のない抜け¦殻«か゛ら»っちゅうか・・・、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   3
+  ],
+  "code": ""
+ },
+ {
+  "id": "S17_3-0025",
+  "kind": "dialog",
+  "first": 56,
+  "last": 57,
+  "speaker": "劉",
+  "text": "ハハハッ、まァ、なんや、\n理不尽な感じがしてな。",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   3
+  ],
+  "code": ""
+ },
+ {
+  "id": "S17_3-0026",
+  "kind": "dialog",
+  "first": 59,
+  "last": 59,
+  "speaker": "劉",
+  "text": "そうやな。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S17_3-0027",
+  "kind": "dialog",
+  "first": 60,
+  "last": 61,
+  "speaker": "劉",
+  "text": "あんたには、ええ仲間が\nこんなにおるんや。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   3
+  ],
+  "code": ""
+ },
+ {
+  "id": "S17_3-0028",
+  "kind": "dialog",
+  "first": 62,
+  "last": 63,
+  "speaker": "劉",
+  "text": "寂しいなんてこと、\nあらへんわなッ。",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   3
+  ],
+  "code": ""
+ },
+ {
+  "id": "S17_3-0029",
+  "kind": "dialog",
+  "first": 66,
+  "last": 67,
+  "speaker": "劉",
+  "text": "なッ、なんやッ！！\nわいは別に・・・・・・、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   3
+  ],
+  "code": ""
+ },
+ {
+  "id": "S17_3-0030",
+  "kind": "dialog",
+  "first": 68,
+  "last": 69,
+  "speaker": "劉",
+  "text": "もうなんも、\n寂しいことなんてないんや。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   3
+  ],
+  "code": ""
+ },
+ {
+  "id": "S17_3-0031",
+  "kind": "dialog",
+  "first": 71,
+  "last": 71,
+  "speaker": "劉",
+  "text": "わいは・・・、",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S17_3-0032",
+  "kind": "dialog",
+  "first": 72,
+  "last": 73,
+  "speaker": "劉",
+  "text": "わいは・・・もうとうの昔に、\n¦天涯孤独«てんか゛いこと゛く»の身の上なんやからな。",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   3
+  ],
+  "code": ""
+ },
+ {
+  "id": "S17_3-0033",
+  "kind": "dialog",
+  "first": 77,
+  "last": 78,
+  "speaker": "劉",
+  "text": "さってと、\n一件落着したことやし、",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   3
+  ],
+  "code": ""
+ },
+ {
+  "id": "S17_3-0034",
+  "kind": "dialog",
+  "first": 80,
+  "last": 80,
+  "speaker": "劉",
+  "text": "わい、そろそろ帰るわッ。",
+  "end": "_",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S17_3-0035",
+  "kind": "dialog",
+  "first": 83,
+  "last": 84,
+  "speaker": "美里",
+  "text": "劉くん・・・、\n行ってしまうの？",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S17_3-0036",
+  "kind": "dialog",
+  "first": 85,
+  "last": 86,
+  "speaker": "小蒔",
+  "text": "まさか、\nもう、会えないとか・・・。",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S17_3-0037",
+  "kind": "dialog",
+  "first": 90,
+  "last": 90,
+  "speaker": "霧島",
+  "text": "そんな・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S17_3-0038",
+  "kind": "dialog",
+  "first": 91,
+  "last": 91,
+  "speaker": "霧島",
+  "text": "もう、会えないんですか？",
+  "end": "_",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S17_3-0039",
+  "kind": "dialog",
+  "first": 93,
+  "last": 93,
+  "speaker": "劉",
+  "text": "・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S17_3-0040",
+  "kind": "dialog",
+  "first": 96,
+  "last": 97,
+  "speaker": "劉",
+  "text": "あんたらには、これからまだ\nやらなあかんコトがあるはずや。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   3
+  ],
+  "code": ""
+ },
+ {
+  "id": "S17_3-0041",
+  "kind": "dialog",
+  "first": 98,
+  "last": 98,
+  "speaker": "劉",
+  "text": "そして、それはわいも同じや。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S17_3-0042",
+  "kind": "dialog",
+  "first": 99,
+  "last": 100,
+  "speaker": "劉",
+  "text": "わいは・・・そのために\nこの日本に来たんやからな。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   3
+  ],
+  "code": ""
+ },
+ {
+  "id": "S17_3-0043",
+  "kind": "dialog",
+  "first": 101,
+  "last": 101,
+  "speaker": "美里",
+  "text": "劉くん・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S17_3-0044",
+  "kind": "dialog",
+  "first": 103,
+  "last": 104,
+  "speaker": "劉",
+  "text": "はははッ、わいのコトなんて\n気にせんでえェで。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   3
+  ],
+  "code": ""
+ },
+ {
+  "id": "S17_3-0045",
+  "kind": "dialog",
+  "first": 105,
+  "last": 106,
+  "speaker": "劉",
+  "text": "まァ、そういうこっちゃから、\nあんたらもがんばりやッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   3
+  ],
+  "code": ""
+ },
+ {
+  "id": "S17_3-0046",
+  "kind": "dialog",
+  "first": 107,
+  "last": 107,
+  "speaker": "劉",
+  "text": "ほな・・・元気でなッ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S17_3-0047",
+  "kind": "dialog",
+  "first": 110,
+  "last": 110,
+  "speaker": "京一",
+  "text": "ちょっと待て！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S17_3-0048",
+  "kind": "dialog",
+  "first": 112,
+  "last": 113,
+  "speaker": "京一",
+  "text": "お前さっき、\n妙なこといってたよな？",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S17_3-0049",
+  "kind": "dialog",
+  "first": 114,
+  "last": 114,
+  "speaker": "美里",
+  "text": "そういえば・・・、",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S17_3-0050",
+  "kind": "dialog",
+  "first": 115,
+  "last": 116,
+  "speaker": "美里",
+  "text": "さっき、\nあの火怒呂って人に――――――、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S17_3-0051",
+  "kind": "dialog",
+  "first": 119,
+  "last": 120,
+  "speaker": "劉",
+  "text": "あァ？\nわい、何やいうたかいな？",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   3
+  ],
+  "code": ""
+ },
+ {
+  "id": "S17_3-0052",
+  "kind": "dialog",
+  "first": 121,
+  "last": 122,
+  "speaker": "劉",
+  "text": "ううッ、\n全ッ然おもいだせへん・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   3
+  ],
+  "code": ""
+ },
+ {
+  "id": "S17_3-0053",
+  "kind": "dialog",
+  "first": 124,
+  "last": 125,
+  "speaker": "劉",
+  "text": "ひょっとして、わいにもなんや、\nおかしなもんが憑いとったのかもな。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   3
+  ],
+  "code": ""
+ },
+ {
+  "id": "S17_3-0054",
+  "kind": "dialog",
+  "first": 126,
+  "last": 127,
+  "speaker": "劉",
+  "text": "ちゅうわけで、\nほな、さいならッ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   3
+  ],
+  "code": ""
+ },
+ {
+  "id": "S17_3-0055",
+  "kind": "dialog",
+  "first": 129,
+  "last": 129,
+  "speaker": "京一",
+  "text": "あッ、てめェ―――！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S17_3-0056",
+  "kind": "dialog",
+  "first": 131,
+  "last": 131,
+  "speaker": "醍醐",
+  "text": "あいつ・・・何か知っているな。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S17_3-0057",
+  "kind": "dialog",
+  "first": 132,
+  "last": 132,
+  "speaker": "醍醐",
+  "text": "一体、何者なんだ・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S17_3-0058",
+  "kind": "dialog",
+  "first": 135,
+  "last": 135,
+  "speaker": "小蒔",
+  "text": "うん・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S17_3-0059",
+  "kind": "dialog",
+  "first": 136,
+  "last": 137,
+  "speaker": "小蒔",
+  "text": "劉クンの、やらなきゃいけないコト\nって、何なんだろう・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S17_3-0060",
+  "kind": "dialog",
+  "first": 138,
+  "last": 138,
+  "speaker": "京一",
+  "text": "さァな。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S17_3-0061",
+  "kind": "dialog",
+  "first": 139,
+  "last": 140,
+  "speaker": "京一",
+  "text": "けど、本人に話す気がねェんだ。\n¦詮索«せんさく»したってしょうがねェだろ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S17_3-0062",
+  "kind": "dialog",
+  "first": 143,
+  "last": 143,
+  "speaker": "美里",
+  "text": "そうね・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S17_3-0063",
+  "kind": "dialog",
+  "first": 144,
+  "last": 145,
+  "speaker": "美里",
+  "text": "それじゃあ、私たちも\nそろそろ帰りましょう。",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S17_3-0064",
+  "kind": "dialog",
+  "first": 147,
+  "last": 147,
+  "speaker": "劉",
+  "text": "・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S17_3-0065",
+  "kind": "dialog",
+  "first": 149,
+  "last": 149,
+  "speaker": "劉",
+  "text": "なんや、腹が減ってもうたなァ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S17_3-0066",
+  "kind": "dialog",
+  "first": 150,
+  "last": 151,
+  "speaker": "小蒔",
+  "text": "あッ、\nボクもボクもッ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S17_3-0067",
+  "kind": "dialog",
+  "first": 152,
+  "last": 153,
+  "speaker": "小蒔",
+  "text": "もう、さっきから、\nお腹が鳴りっぱなしッ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S17_3-0068",
+  "kind": "dialog",
+  "first": 155,
+  "last": 156,
+  "speaker": "劉",
+  "text": "おッ、なんや\n小蒔はんとは気があうなァ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   3
+  ],
+  "code": ""
+ },
+ {
+  "id": "S17_3-0069",
+  "kind": "dialog",
+  "first": 157,
+  "last": 158,
+  "speaker": "劉",
+  "text": "それやったら、これからみんなで\nラーメンでも食いに行こか？",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   3
+  ],
+  "code": ""
+ },
+ {
+  "id": "S17_3-0070",
+  "kind": "dialog",
+  "first": 159,
+  "last": 160,
+  "speaker": "劉",
+  "text": "わい、池袋やったら、\nええとこ知ってんねん！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   3
+  ],
+  "code": ""
+ },
+ {
+  "id": "S17_3-0071",
+  "kind": "dialog",
+  "first": 163,
+  "last": 163,
+  "speaker": "醍醐",
+  "text": "結局こうなるんだな。",
+  "end": "_",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S17_3-0072",
+  "kind": "dialog",
+  "first": 165,
+  "last": 166,
+  "speaker": "醍醐",
+  "text": "まァ、たまには違う所で\n食うのも悪くないがな。",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S17_3-0073",
+  "kind": "dialog",
+  "first": 170,
+  "last": 170,
+  "speaker": "霧島",
+  "text": "僕も賛成ですッ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S17_3-0074",
+  "kind": "dialog",
+  "first": 171,
+  "last": 172,
+  "speaker": "霧島",
+  "text": "やっぱりラーメンは、大勢で\n食べるのが最高ですよねッ！！",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S17_3-0075",
+  "kind": "dialog",
+  "first": 176,
+  "last": 177,
+  "speaker": "美里",
+  "text": "うふふ。\nそれもそうね。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S17_3-0076",
+  "kind": "dialog",
+  "first": 178,
+  "last": 179,
+  "speaker": "美里",
+  "text": "それじゃあ、劉くんに\n案内してもらおうかしら。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S17_3-0077",
+  "kind": "dialog",
+  "first": 182,
+  "last": 183,
+  "speaker": "京一",
+  "text": "その前に、劉。\nききたことがあんだけどよ、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S17_3-0078",
+  "kind": "dialog",
+  "first": 184,
+  "last": 185,
+  "speaker": "京一",
+  "text": "お前さっき、\n妙なコトいってたよな？",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S17_3-0079",
+  "kind": "dialog",
+  "first": 188,
+  "last": 188,
+  "speaker": "小蒔",
+  "text": "そういえば・・・、",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S17_3-0080",
+  "kind": "dialog",
+  "first": 189,
+  "last": 190,
+  "speaker": "小蒔",
+  "text": "火怒呂ってヤツに\n会った時――――――、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S17_3-0081",
+  "kind": "dialog",
+  "first": 191,
+  "last": 192,
+  "speaker": "小蒔",
+  "text": "劉クン・・・なんかすごく\nコワイ顔してたよね。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S17_3-0082",
+  "kind": "dialog",
+  "first": 193,
+  "last": 194,
+  "speaker": "劉",
+  "text": "あァ？\nわいの顔が怖いやてッ！？",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   3
+  ],
+  "code": ""
+ },
+ {
+  "id": "S17_3-0083",
+  "kind": "dialog",
+  "first": 197,
+  "last": 198,
+  "speaker": "劉",
+  "text": "ううッ、小蒔はん、\nそらヒドイわァ～。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   3
+  ],
+  "code": ""
+ },
+ {
+  "id": "S17_3-0084",
+  "kind": "dialog",
+  "first": 199,
+  "last": 200,
+  "speaker": "劉",
+  "text": "わいかて、好きでこないな細目に\n生まれてきたわけやないで？",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   3
+  ],
+  "code": ""
+ },
+ {
+  "id": "S17_3-0085",
+  "kind": "dialog",
+  "first": 201,
+  "last": 202,
+  "speaker": "劉",
+  "text": "この傷かて、なんも好きこのんで\nつけてるわけやあらへんのにィ～。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   3
+  ],
+  "code": ""
+ },
+ {
+  "id": "S17_3-0086",
+  "kind": "dialog",
+  "first": 203,
+  "last": 204,
+  "speaker": "劉",
+  "text": "こんなお茶目なわいを、\n恐いやなんてェ～ッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   3
+  ],
+  "code": ""
+ },
+ {
+  "id": "S17_3-0087",
+  "kind": "dialog",
+  "first": 205,
+  "last": 206,
+  "speaker": "小蒔",
+  "text": "えッ！？\nゴメン、ボク・・・、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S17_3-0088",
+  "kind": "dialog",
+  "first": 207,
+  "last": 207,
+  "speaker": "小蒔",
+  "text": "そんなつもりじゃ・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S17_3-0089",
+  "kind": "dialog",
+  "first": 210,
+  "last": 211,
+  "speaker": "劉",
+  "text": "ちゅうわけで、\nまッ、気のせいやで気のせいッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   3
+  ],
+  "code": ""
+ },
+ {
+  "id": "S17_3-0090",
+  "kind": "dialog",
+  "first": 212,
+  "last": 212,
+  "speaker": "劉",
+  "text": "ほな、行こ行こッ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S17_3-0091",
+  "kind": "dialog",
+  "first": 213,
+  "last": 214,
+  "speaker": "劉",
+  "text": "はようせんと、\n店閉まってまうでーッ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   3
+  ],
+  "code": ""
+ },
+ {
+  "id": "S17_3-0092",
+  "kind": "dialog",
+  "first": 216,
+  "last": 216,
+  "speaker": "小蒔",
+  "text": "あッ、ウソ泣きしたなッ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S17_3-0093",
+  "kind": "dialog",
+  "first": 217,
+  "last": 218,
+  "speaker": "京一",
+  "text": "この―――、\n待ちやがれ、劉ッ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S17_3-0094",
+  "kind": "dialog",
+  "first": 220,
+  "last": 220,
+  "speaker": "醍醐",
+  "text": "あいつ・・・何か知っているな。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S17_3-0095",
+  "kind": "dialog",
+  "first": 221,
+  "last": 221,
+  "speaker": "醍醐",
+  "text": "一体、何者なんだ・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S17_3-0096",
+  "kind": "dialog",
+  "first": 224,
+  "last": 225,
+  "speaker": "美里",
+  "text": "えェ・・・でも、\n今はもう、私たちの仲間だもの。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S17_3-0097",
+  "kind": "dialog",
+  "first": 226,
+  "last": 226,
+  "speaker": "美里",
+  "text": "いつかきっと・・・、",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S17_3-0098",
+  "kind": "dialog",
+  "first": 227,
+  "last": 227,
+  "speaker": "美里",
+  "text": "話してくれるわ・・・・・。",
+  "end": "_",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S17_3-0099",
+  "kind": "dialog",
+  "first": 235,
+  "last": 236,
+  "speaker": "火怒呂",
+  "text": "ううッ・・・。\nあいつら・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   5
+  ],
+  "code": ""
+ },
+ {
+  "id": "S17_3-0100",
+  "kind": "dialog",
+  "first": 237,
+  "last": 238,
+  "speaker": "火怒呂",
+  "text": "うぐッ・・・。\n許さねェ・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   5
+  ],
+  "code": ""
+ },
+ {
+  "id": "S17_3-0101",
+  "kind": "dialog",
+  "first": 240,
+  "last": 240,
+  "speaker": "火怒呂",
+  "text": "―――！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S17_3-0102",
+  "kind": "dialog",
+  "first": 243,
+  "last": 243,
+  "speaker": "火怒呂",
+  "text": "あんたは・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S17_3-0103",
+  "kind": "dialog",
+  "first": 244,
+  "last": 245,
+  "speaker": "火怒呂",
+  "text": "あんたが・・・あんたが、\nやれっていうから、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   5
+  ],
+  "code": ""
+ },
+ {
+  "id": "S17_3-0104",
+  "kind": "dialog",
+  "first": 246,
+  "last": 246,
+  "speaker": "火怒呂",
+  "text": "俺は・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S17_3-0105",
+  "kind": "dialog",
+  "first": 249,
+  "last": 249,
+  "speaker": "火怒呂",
+  "text": "―――！？",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S17_3-0106",
+  "kind": "dialog",
+  "first": 250,
+  "last": 251,
+  "speaker": "火怒呂",
+  "text": "なッ・・・何すんだよ・・・。\n待て・・・待ってくれ・・・！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   5
+  ],
+  "code": ""
+ },
+ {
+  "id": "S17_3-0107",
+  "kind": "dialog",
+  "first": 254,
+  "last": 254,
+  "speaker": "火怒呂",
+  "text": "助けて――――――、",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S17_3-0108",
+  "kind": "dialog",
+  "first": 261,
+  "last": 261,
+  "speaker": "火怒呂",
+  "text": "ぎゃああああああああああッ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ }
+]

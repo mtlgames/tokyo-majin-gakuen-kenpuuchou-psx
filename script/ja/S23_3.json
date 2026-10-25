@@ -1,0 +1,160 @@
+[
+ {
+  "id": "S23_3-0001",
+  "kind": "dialog",
+  "first": 4,
+  "last": 4,
+  "speaker": "渦王須",
+  "text": "・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S23_3-0002",
+  "kind": "dialog",
+  "first": 6,
+  "last": 6,
+  "speaker": "小蒔",
+  "text": "振動が・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S23_3-0003",
+  "kind": "dialog",
+  "first": 11,
+  "last": 11,
+  "speaker": "渦王須",
+  "text": "・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S23_3-0004",
+  "kind": "dialog",
+  "first": 12,
+  "last": 12,
+  "speaker": "京一",
+  "text": "間に合ったようだな。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S23_3-0005",
+  "kind": "dialog",
+  "first": 13,
+  "last": 13,
+  "speaker": "醍醐",
+  "text": "あァ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S23_3-0006",
+  "kind": "dialog",
+  "first": 21,
+  "last": 21,
+  "speaker": "醍醐",
+  "text": "――――――ッ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S23_3-0007",
+  "kind": "dialog",
+  "first": 29,
+  "last": 29,
+  "speaker": "小蒔",
+  "text": "うッ・・・頭が・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S23_3-0008",
+  "kind": "dialog",
+  "first": 36,
+  "last": 37,
+  "speaker": "京一",
+  "text": "おッ、おいッ。\n¦渦王須«こ　い　つ»の氣が―――ッ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S23_3-0009",
+  "kind": "dialog",
+  "first": 38,
+  "last": 38,
+  "speaker": "渦王須",
+  "text": "う・・・うぅ・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S23_3-0010",
+  "kind": "dialog",
+  "first": 39,
+  "last": 39,
+  "speaker": "美里",
+  "text": "そ・・・そんな・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S23_3-0011",
+  "kind": "dialog",
+  "first": 42,
+  "last": 42,
+  "speaker": "渦王須",
+  "text": "うぅ・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S23_3-0012",
+  "kind": "dialog",
+  "first": 46,
+  "last": 46,
+  "speaker": "醍醐",
+  "text": "なッ、なんて氣だッ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S23_3-0013",
+  "kind": "dialog",
+  "first": 50,
+  "last": 50,
+  "speaker": "醍醐",
+  "text": "みんな―――、逃げろッ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ }
+]

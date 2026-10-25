@@ -1,0 +1,1494 @@
+[
+ {
+  "id": "S14_3-0001",
+  "kind": "dialog",
+  "first": 3,
+  "last": 3,
+  "speaker": "組員Ａ",
+  "text": "――――――くッ、くそッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S14_3-0002",
+  "kind": "dialog",
+  "first": 4,
+  "last": 4,
+  "speaker": "組員Ｂ",
+  "text": "なんてェガキ共だ・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S14_3-0003",
+  "kind": "dialog",
+  "first": 6,
+  "last": 6,
+  "speaker": "若頭",
+  "text": "・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S14_3-0004",
+  "kind": "dialog",
+  "first": 7,
+  "last": 7,
+  "speaker": "若頭",
+  "text": "――――――それで？",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S14_3-0005",
+  "kind": "dialog",
+  "first": 8,
+  "last": 8,
+  "speaker": "若頭",
+  "text": "お前ら、これからどうする気だ？",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S14_3-0006",
+  "kind": "dialog",
+  "first": 11,
+  "last": 12,
+  "speaker": "醍醐",
+  "text": "悪いが機械は\n壊させてもらう。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S14_3-0007",
+  "kind": "dialog",
+  "first": 13,
+  "last": 14,
+  "speaker": "醍醐",
+  "text": "そうすれば少しの間だが、\nこれ以上の開発は防げる。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S14_3-0008",
+  "kind": "dialog",
+  "first": 15,
+  "last": 15,
+  "speaker": "若頭",
+  "text": "無駄なことを・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S14_3-0009",
+  "kind": "dialog",
+  "first": 18,
+  "last": 19,
+  "speaker": "隆",
+  "text": "無駄かどうか・・・、\nやってみなきゃわからねえ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   3
+  ],
+  "code": ""
+ },
+ {
+  "id": "S14_3-0010",
+  "kind": "dialog",
+  "first": 20,
+  "last": 21,
+  "speaker": "隆",
+  "text": "たとえ無駄でも、黙って見てる\nなんて俺にはできないんだよ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   3
+  ],
+  "code": ""
+ },
+ {
+  "id": "S14_3-0011",
+  "kind": "dialog",
+  "first": 22,
+  "last": 23,
+  "speaker": "隆",
+  "text": "この山の自然は、俺たちや、\nたくさんの生き物たちを、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   3
+  ],
+  "code": ""
+ },
+ {
+  "id": "S14_3-0012",
+  "kind": "dialog",
+  "first": 24,
+  "last": 25,
+  "speaker": "隆",
+  "text": "ずっと昔から、¦護«まも»り、\n¦育«はく゛く»んできてくれた。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   3
+  ],
+  "code": ""
+ },
+ {
+  "id": "S14_3-0013",
+  "kind": "dialog",
+  "first": 26,
+  "last": 27,
+  "speaker": "隆",
+  "text": "今度は・・・、\n俺たちが恩返しをする番だ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   3
+  ],
+  "code": ""
+ },
+ {
+  "id": "S14_3-0014",
+  "kind": "dialog",
+  "first": 30,
+  "last": 31,
+  "speaker": "朋子",
+  "text": "この山の木も、花も・・・、\n鳥や虫や獣だって、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S14_3-0015",
+  "kind": "dialog",
+  "first": 32,
+  "last": 32,
+  "speaker": "朋子",
+  "text": "ここに生きる権利があるはずよ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S14_3-0016",
+  "kind": "dialog",
+  "first": 33,
+  "last": 33,
+  "speaker": "朋子",
+  "text": "それに・・・、",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S14_3-0017",
+  "kind": "dialog",
+  "first": 34,
+  "last": 35,
+  "speaker": "朋子",
+  "text": "あなたにだって、\n¦故郷«ふるさと»があるでしょう？",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S14_3-0018",
+  "kind": "dialog",
+  "first": 36,
+  "last": 37,
+  "speaker": "朋子",
+  "text": "壊されたくない・・・、\n大切な想い出があるでしょう？",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S14_3-0019",
+  "kind": "dialog",
+  "first": 38,
+  "last": 39,
+  "speaker": "朋子",
+  "text": "絶対に¦護«まも»りたい、\n何かがあるでしょう・・・？",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S14_3-0020",
+  "kind": "dialog",
+  "first": 42,
+  "last": 43,
+  "speaker": "若頭",
+  "text": "フッ・・・。\n¦護«まも»りたい何か・・・か・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S14_3-0021",
+  "kind": "dialog",
+  "first": 44,
+  "last": 44,
+  "speaker": "若頭",
+  "text": "・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S14_3-0022",
+  "kind": "dialog",
+  "first": 45,
+  "last": 46,
+  "speaker": "若頭",
+  "text": "ガキの感傷には\n付き合ってられねえな。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S14_3-0023",
+  "kind": "dialog",
+  "first": 47,
+  "last": 47,
+  "speaker": "若頭",
+  "text": "――――――帰るぞ・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S14_3-0024",
+  "kind": "dialog",
+  "first": 48,
+  "last": 48,
+  "speaker": "組員Ａ",
+  "text": "えッ・・・？",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S14_3-0025",
+  "kind": "dialog",
+  "first": 49,
+  "last": 49,
+  "speaker": "組員Ｂ",
+  "text": "兄貴・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S14_3-0026",
+  "kind": "dialog",
+  "first": 50,
+  "last": 50,
+  "speaker": "京一",
+  "text": "なんだ、逃げんのかよッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S14_3-0027",
+  "kind": "dialog",
+  "first": 51,
+  "last": 52,
+  "speaker": "若頭",
+  "text": "おい、ガキ共。\nそんなに工事を止めさせてえなら、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S14_3-0028",
+  "kind": "dialog",
+  "first": 53,
+  "last": 53,
+  "speaker": "若頭",
+  "text": "もっといい方法があるぜ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S14_3-0029",
+  "kind": "dialog",
+  "first": 54,
+  "last": 54,
+  "speaker": "隆",
+  "text": "えッ！？",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S14_3-0030",
+  "kind": "dialog",
+  "first": 55,
+  "last": 56,
+  "speaker": "若頭",
+  "text": "ここの開発会社は、裏でヤクザと\n¦癒着«ゆちゃく»してます、って広めてやんな。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S14_3-0031",
+  "kind": "dialog",
+  "first": 57,
+  "last": 58,
+  "speaker": "若頭",
+  "text": "なに、うちの組は\n痛くも¦痒«かゆ»くもねえ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S14_3-0032",
+  "kind": "dialog",
+  "first": 59,
+  "last": 60,
+  "speaker": "若頭",
+  "text": "もともと、¦組長«おやし゛»もこの話しにゃ\n乗り気じゃなかったんだ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S14_3-0033",
+  "kind": "dialog",
+  "first": 61,
+  "last": 62,
+  "speaker": "若頭",
+  "text": "それに、\nこの山にゃ――――――、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S14_3-0034",
+  "kind": "dialog",
+  "first": 63,
+  "last": 64,
+  "speaker": "若頭",
+  "text": "本物の天狗が\nいるかもしれねえしな・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S14_3-0035",
+  "kind": "dialog",
+  "first": 67,
+  "last": 67,
+  "speaker": "朋子",
+  "text": "あッ――――――。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S14_3-0036",
+  "kind": "dialog",
+  "first": 69,
+  "last": 69,
+  "speaker": "朋子",
+  "text": "・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S14_3-0037",
+  "kind": "dialog",
+  "first": 70,
+  "last": 70,
+  "speaker": "朋子",
+  "text": "ありがとう・・・・・・。",
+  "end": "_",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S14_3-0038",
+  "kind": "dialog",
+  "first": 75,
+  "last": 76,
+  "speaker": "小蒔",
+  "text": "エヘヘッ、\nカッコつけちゃって。",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S14_3-0039",
+  "kind": "dialog",
+  "first": 79,
+  "last": 79,
+  "speaker": "小蒔",
+  "text": "あれッ？",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S14_3-0040",
+  "kind": "dialog",
+  "first": 80,
+  "last": 81,
+  "speaker": "小蒔",
+  "text": "あそこに、\nなんかある・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S14_3-0041",
+  "kind": "dialog",
+  "first": 84,
+  "last": 85,
+  "speaker": "醍醐",
+  "text": "ああ、この下に\n埋まっていたもののようだな。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S14_3-0042",
+  "kind": "dialog",
+  "first": 86,
+  "last": 87,
+  "speaker": "醍醐",
+  "text": "地盤が弛んで、\n出てきたんだろうか・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S14_3-0043",
+  "kind": "dialog",
+  "first": 89,
+  "last": 90,
+  "speaker": "小蒔",
+  "text": "エヘヘ。\nなんか、得した気分だねッ。",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S14_3-0044",
+  "kind": "dialog",
+  "first": 92,
+  "last": 93,
+  "speaker": "小蒔",
+  "text": "でも、ふたりとも、\nホントによかったね。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S14_3-0045",
+  "kind": "dialog",
+  "first": 96,
+  "last": 97,
+  "speaker": "隆",
+  "text": "ああ。明日、\n村長にこのことを報告するよ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   3
+  ],
+  "code": ""
+ },
+ {
+  "id": "S14_3-0046",
+  "kind": "dialog",
+  "first": 99,
+  "last": 100,
+  "speaker": "隆",
+  "text": "青年団でももう一度話し合って、\n村ぐるみで反対運動を起こすんだ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   3
+  ],
+  "code": ""
+ },
+ {
+  "id": "S14_3-0047",
+  "kind": "dialog",
+  "first": 101,
+  "last": 102,
+  "speaker": "隆",
+  "text": "きっと・・・、\nこの山を¦護«まも»ってみせる。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   3
+  ],
+  "code": ""
+ },
+ {
+  "id": "S14_3-0048",
+  "kind": "dialog",
+  "first": 105,
+  "last": 105,
+  "speaker": "美里",
+  "text": "本当によかったわ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S14_3-0049",
+  "kind": "dialog",
+  "first": 106,
+  "last": 106,
+  "speaker": "美里",
+  "text": "これから、がんばってね。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S14_3-0050",
+  "kind": "dialog",
+  "first": 107,
+  "last": 108,
+  "speaker": "朋子",
+  "text": "ええ・・・。\n本当に、ありがとう。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S14_3-0051",
+  "kind": "dialog",
+  "first": 111,
+  "last": 111,
+  "speaker": "京一",
+  "text": "なに、いいってことよ。",
+  "end": "_",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S14_3-0052",
+  "kind": "dialog",
+  "first": 113,
+  "last": 114,
+  "speaker": "京一",
+  "text": "それに・・・たまには\nこういうのも悪くねェよな？",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S14_3-0053",
+  "kind": "dialog",
+  "first": 116,
+  "last": 116,
+  "speaker": "京一",
+  "text": "ああ・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S14_3-0054",
+  "kind": "dialog",
+  "first": 117,
+  "last": 118,
+  "speaker": "京一",
+  "text": "大切なものを¦護«まも»たいって想いは、\nなにより強い力だからな。",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S14_3-0055",
+  "kind": "dialog",
+  "first": 120,
+  "last": 120,
+  "speaker": "京一",
+  "text": "ああ、そうだな・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S14_3-0056",
+  "kind": "dialog",
+  "first": 123,
+  "last": 124,
+  "speaker": "小蒔",
+  "text": "ボクたちも、この山の自然を¦護«まも»る\n手伝いができたんだもん。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S14_3-0057",
+  "kind": "dialog",
+  "first": 125,
+  "last": 126,
+  "speaker": "小蒔",
+  "text": "なんかさ、\n嬉しくなっちゃうよねッ。",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S14_3-0058",
+  "kind": "dialog",
+  "first": 128,
+  "last": 128,
+  "speaker": "京一",
+  "text": "ああ、そうだな。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S14_3-0059",
+  "kind": "dialog",
+  "first": 131,
+  "last": 132,
+  "speaker": "美里",
+  "text": "一度失われた自然は\nそう簡単には戻らないけど、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S14_3-0060",
+  "kind": "dialog",
+  "first": 133,
+  "last": 134,
+  "speaker": "美里",
+  "text": "でも、隆くんや朋子ちゃんの\nような人がいる限り、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S14_3-0061",
+  "kind": "dialog",
+  "first": 135,
+  "last": 135,
+  "speaker": "美里",
+  "text": "この山は・・・大丈夫ね。",
+  "end": "_",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S14_3-0062",
+  "kind": "dialog",
+  "first": 136,
+  "last": 136,
+  "speaker": "京一",
+  "text": "なんだよ、照れてんのか？",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S14_3-0063",
+  "kind": "dialog",
+  "first": 137,
+  "last": 138,
+  "speaker": "京一",
+  "text": "これでもう、村の人だって\n立ち退かなくて済むんだ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S14_3-0064",
+  "kind": "dialog",
+  "first": 139,
+  "last": 140,
+  "speaker": "京一",
+  "text": "ばあちゃんだって、\nきっと喜ぶぜ。",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S14_3-0065",
+  "kind": "dialog",
+  "first": 143,
+  "last": 144,
+  "speaker": "京一",
+  "text": "なんだよ、\n心の¦荒«すさ»んだ奴だな。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S14_3-0066",
+  "kind": "dialog",
+  "first": 145,
+  "last": 146,
+  "speaker": "京一",
+  "text": "貴重な日本の自然が¦護«まも»られたんだ。\nちっとは嬉しそうな顔しろよな。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S14_3-0067",
+  "kind": "dialog",
+  "first": 149,
+  "last": 150,
+  "speaker": "小蒔",
+  "text": "へえェ、京一もたまには\n殊勝なコトをいうんだねえ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S14_3-0068",
+  "kind": "dialog",
+  "first": 151,
+  "last": 152,
+  "speaker": "小蒔",
+  "text": "まあ、そこまで\n大げさじゃなくてもいいけど、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S14_3-0069",
+  "kind": "dialog",
+  "first": 153,
+  "last": 154,
+  "speaker": "小蒔",
+  "text": "これできっと\nおばあちゃんも喜ぶよッ。",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S14_3-0070",
+  "kind": "dialog",
+  "first": 158,
+  "last": 159,
+  "speaker": "醍醐",
+  "text": "さて・・・、\n俺たちも帰るとするか。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S14_3-0071",
+  "kind": "dialog",
+  "first": 160,
+  "last": 161,
+  "speaker": "醍醐",
+  "text": "どうやら、消灯時間も\n迫ってきてるようだしな。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S14_3-0072",
+  "kind": "dialog",
+  "first": 164,
+  "last": 165,
+  "speaker": "小蒔",
+  "text": "ホントだ！！\n急がなくっちゃ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S14_3-0073",
+  "kind": "dialog",
+  "first": 167,
+  "last": 167,
+  "speaker": "小蒔",
+  "text": "じゃあ、ボクたちここで・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S14_3-0074",
+  "kind": "dialog",
+  "first": 168,
+  "last": 169,
+  "speaker": "京一",
+  "text": "その天狗の面、\n大切にしろよ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S14_3-0075",
+  "kind": "dialog",
+  "first": 173,
+  "last": 173,
+  "speaker": "隆",
+  "text": "ああ、ありがとう。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S14_3-0076",
+  "kind": "dialog",
+  "first": 174,
+  "last": 174,
+  "speaker": "醍醐",
+  "text": "またいつか、会おうな。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S14_3-0077",
+  "kind": "dialog",
+  "first": 175,
+  "last": 175,
+  "speaker": "美里",
+  "text": "さようなら・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S14_3-0078",
+  "kind": "dialog",
+  "first": 179,
+  "last": 179,
+  "speaker": "朋子",
+  "text": "ありがとうございました・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S14_3-0079",
+  "kind": "dialog",
+  "first": 180,
+  "last": 180,
+  "speaker": "朋子",
+  "text": "さようなら・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S14_3-0080",
+  "kind": "caption",
+  "first": 187,
+  "last": 187,
+  "speaker": null,
+  "text": "宿内｜｜｜ロビ｜",
+  "end": "",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S14_3-0081",
+  "kind": "dialog",
+  "first": 189,
+  "last": 189,
+  "speaker": "マリア",
+  "text": "――――――まったく！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S14_3-0082",
+  "kind": "dialog",
+  "first": 190,
+  "last": 191,
+  "speaker": "マリア",
+  "text": "こんな時間まで、\n一体、どこへ行っていたの！？",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   5
+  ],
+  "code": ""
+ },
+ {
+  "id": "S14_3-0083",
+  "kind": "dialog",
+  "first": 194,
+  "last": 194,
+  "speaker": "京一",
+  "text": "い、いや、だからセンセー、",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S14_3-0084",
+  "kind": "dialog",
+  "first": 195,
+  "last": 196,
+  "speaker": "京一",
+  "text": "醍醐の奴が生徒手帳落としたって\nいうから、捜しに――――――、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S14_3-0085",
+  "kind": "dialog",
+  "first": 199,
+  "last": 199,
+  "speaker": "マリア",
+  "text": "ウソおっしゃい！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S14_3-0086",
+  "kind": "dialog",
+  "first": 200,
+  "last": 201,
+  "speaker": "マリア",
+  "text": "ともかく、３人とも、\n朝までここで正座ですッ！",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   5
+  ],
+  "code": ""
+ },
+ {
+  "id": "S14_3-0087",
+  "kind": "dialog",
+  "first": 202,
+  "last": 202,
+  "speaker": "醍醐",
+  "text": "あッ、朝までですか・・・？",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S14_3-0088",
+  "kind": "dialog",
+  "first": 203,
+  "last": 204,
+  "speaker": "マリア",
+  "text": "それは、あなたたちの\n態度にもよります。でも、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   5
+  ],
+  "code": ""
+ },
+ {
+  "id": "S14_3-0089",
+  "kind": "dialog",
+  "first": 206,
+  "last": 207,
+  "speaker": "マリア",
+  "text": "一体、ワタシがどれだけ\n心配したか・・・・・・、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   5
+  ],
+  "code": ""
+ },
+ {
+  "id": "S14_3-0090",
+  "kind": "dialog",
+  "first": 208,
+  "last": 209,
+  "speaker": "京一",
+  "text": "センセー、違うんだ！！\n実は俺が木刀を落として・・・、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S14_3-0091",
+  "kind": "dialog",
+  "first": 211,
+  "last": 212,
+  "speaker": "マリア",
+  "text": "¦Ｓｈｕｔ　Ｕｐ«お　た゛　ま　り　な　さ　い»！！\nいい訳してもダメですッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   5
+  ],
+  "code": ""
+ },
+ {
+  "id": "S14_3-0092",
+  "kind": "dialog",
+  "first": 213,
+  "last": 214,
+  "speaker": "マリア",
+  "text": "じっくり、\n反省してもらいますからね！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   5
+  ],
+  "code": ""
+ },
+ {
+  "id": "S14_3-0093",
+  "kind": "dialog",
+  "first": 218,
+  "last": 219,
+  "speaker": "杏子",
+  "text": "あらあら、\n３人とも、どうしたのォ？",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S14_3-0094",
+  "kind": "dialog",
+  "first": 220,
+  "last": 220,
+  "speaker": "杏子",
+  "text": "正座なんかさせられて・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S14_3-0095",
+  "kind": "dialog",
+  "first": 221,
+  "last": 221,
+  "speaker": "京一",
+  "text": "てめェ、アン子！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S14_3-0096",
+  "kind": "dialog",
+  "first": 222,
+  "last": 223,
+  "speaker": "京一",
+  "text": "なんで、小蒔と美里が無罪放免で\n俺たちだけ、正座なんだよッ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S14_3-0097",
+  "kind": "dialog",
+  "first": 225,
+  "last": 225,
+  "speaker": "杏子",
+  "text": "あらァ、なんのことォ？",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S14_3-0098",
+  "kind": "dialog",
+  "first": 226,
+  "last": 226,
+  "speaker": "杏子",
+  "text": "美里ちゃんと桜井ちゃんが、",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S14_3-0099",
+  "kind": "dialog",
+  "first": 227,
+  "last": 228,
+  "speaker": "杏子",
+  "text": "落とした財布を探しに行ったのは\n知ってるけど、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S14_3-0100",
+  "kind": "dialog",
+  "first": 230,
+  "last": 230,
+  "speaker": "杏子",
+  "text": "あんたたちの事まではねえ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S14_3-0101",
+  "kind": "dialog",
+  "first": 231,
+  "last": 231,
+  "speaker": "醍醐",
+  "text": "な、なに・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S14_3-0102",
+  "kind": "dialog",
+  "first": 232,
+  "last": 233,
+  "speaker": "京一",
+  "text": "そうか・・・。\n財布にするべきだったか・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S14_3-0103",
+  "kind": "dialog",
+  "first": 234,
+  "last": 234,
+  "speaker": "マリア",
+  "text": "蓬莱寺クン！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S14_3-0104",
+  "kind": "dialog",
+  "first": 235,
+  "last": 236,
+  "speaker": "マリア",
+  "text": "遠野サンも、\n早くお部屋に戻りなさい。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   5
+  ],
+  "code": ""
+ },
+ {
+  "id": "S14_3-0105",
+  "kind": "dialog",
+  "first": 238,
+  "last": 238,
+  "speaker": "杏子",
+  "text": "は～いッ・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S14_3-0106",
+  "kind": "dialog",
+  "first": 241,
+  "last": 241,
+  "speaker": "京一",
+  "text": "ちくしょーッ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S14_3-0107",
+  "kind": "dialog",
+  "first": 242,
+  "last": 242,
+  "speaker": "京一",
+  "text": "こんなんアリかよォ～ッ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S14_3-0108",
+  "kind": "dialog",
+  "first": 243,
+  "last": 243,
+  "speaker": "京一",
+  "text": "こっそり、抜け出して―――、",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S14_3-0109",
+  "kind": "dialog",
+  "first": 244,
+  "last": 244,
+  "speaker": "京一",
+  "text": "京都のオネーチャン達を―――、",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S14_3-0110",
+  "kind": "dialog",
+  "first": 245,
+  "last": 246,
+  "speaker": "京一",
+  "text": "ナンパしまくる\n俺の大計画がァ―――ッ！",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S14_3-0111",
+  "kind": "dialog",
+  "first": 248,
+  "last": 249,
+  "speaker": "京一",
+  "text": "半年も前から\n計画してたのにィ～ッ！",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S14_3-0112",
+  "kind": "dialog",
+  "first": 250,
+  "last": 251,
+  "speaker": "京一",
+  "text": "クソ―――ッ、\n誰か俺と代わってくれ―――ッ！",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S14_3-0113",
+  "kind": "dialog",
+  "first": 252,
+  "last": 252,
+  "speaker": "京一",
+  "text": "天狗様ァ――――――ッ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S14_3-0114",
+  "kind": "dialog",
+  "first": 253,
+  "last": 253,
+  "speaker": "マリア",
+  "text": "蓬・莱・寺・クンッ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ }
+]

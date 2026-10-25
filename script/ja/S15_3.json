@@ -1,0 +1,1450 @@
+[
+ {
+  "id": "S15_3-0001",
+  "kind": "dialog",
+  "first": 3,
+  "last": 3,
+  "speaker": "九角",
+  "text": "月――――――。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S15_3-0002",
+  "kind": "dialog",
+  "first": 4,
+  "last": 5,
+  "speaker": "九角",
+  "text": "綺麗な、\n満月じゃねェか・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S15_3-0003",
+  "kind": "dialog",
+  "first": 6,
+  "last": 7,
+  "speaker": "九角",
+  "text": "あァ・・・、\nだが、もう・・・、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S15_3-0004",
+  "kind": "dialog",
+  "first": 9,
+  "last": 10,
+  "speaker": "九角",
+  "text": "よく、\n見えやしねェ・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S15_3-0005",
+  "kind": "dialog",
+  "first": 11,
+  "last": 11,
+  "speaker": "美里",
+  "text": "あッ・・・・・・、",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S15_3-0006",
+  "kind": "dialog",
+  "first": 12,
+  "last": 12,
+  "speaker": "小蒔",
+  "text": "葵・・・？",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S15_3-0007",
+  "kind": "dialog",
+  "first": 13,
+  "last": 13,
+  "speaker": "美里",
+  "text": "九角さん―――！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S15_3-0008",
+  "kind": "dialog",
+  "first": 14,
+  "last": 14,
+  "speaker": "醍醐",
+  "text": "美里―――！？",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S15_3-0009",
+  "kind": "dialog",
+  "first": 19,
+  "last": 19,
+  "speaker": "九角",
+  "text": "来るんじゃねェッ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S15_3-0010",
+  "kind": "dialog",
+  "first": 20,
+  "last": 20,
+  "speaker": "美里",
+  "text": "えッ・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S15_3-0011",
+  "kind": "dialog",
+  "first": 21,
+  "last": 22,
+  "speaker": "九角",
+  "text": "俺に・・・、\n近寄るんじゃねェ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S15_3-0012",
+  "kind": "dialog",
+  "first": 23,
+  "last": 24,
+  "speaker": "美里",
+  "text": "でも、\nこのままでは、あなたは・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S15_3-0013",
+  "kind": "dialog",
+  "first": 26,
+  "last": 27,
+  "speaker": "九角",
+  "text": "どんなに華やかな祭も、\nいつかは終わる―――。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S15_3-0014",
+  "kind": "dialog",
+  "first": 28,
+  "last": 29,
+  "speaker": "九角",
+  "text": "人の命も、それと同じだ。\nそれよりも――――――、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S15_3-0015",
+  "kind": "dialog",
+  "first": 30,
+  "last": 31,
+  "speaker": "九角",
+  "text": "いいか、てめェら。\n忘れるんじゃねェぜ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S15_3-0016",
+  "kind": "dialog",
+  "first": 32,
+  "last": 33,
+  "speaker": "九角",
+  "text": "なぜ、\n俺がこうして、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S15_3-0017",
+  "kind": "dialog",
+  "first": 34,
+  "last": 35,
+  "speaker": "九角",
+  "text": "再び《力》を得ることが\nできたのかを―――。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S15_3-0018",
+  "kind": "dialog",
+  "first": 36,
+  "last": 36,
+  "speaker": "醍醐",
+  "text": "《力》を・・・？",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S15_3-0019",
+  "kind": "dialog",
+  "first": 37,
+  "last": 37,
+  "speaker": "京一",
+  "text": "どういうことだ？",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S15_3-0020",
+  "kind": "dialog",
+  "first": 38,
+  "last": 39,
+  "speaker": "九角",
+  "text": "¦て«・»¦め«・»¦え«・»¦ら«・»¦は«・»、\n知ってるはずだ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S15_3-0021",
+  "kind": "dialog",
+  "first": 47,
+  "last": 48,
+  "speaker": "九角",
+  "text": "¦陽«ひかり»と¦陰«かけ゛»の間に巣くう、\n底無き欲望の¦渦«うす゛»を―――。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S15_3-0022",
+  "kind": "dialog",
+  "first": 50,
+  "last": 50,
+  "speaker": "九角",
+  "text": "そして、おもいだせ―――。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S15_3-0023",
+  "kind": "dialog",
+  "first": 61,
+  "last": 61,
+  "speaker": "九角",
+  "text": "¦前世«むかし»も¦現世«いま»も、",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S15_3-0024",
+  "kind": "dialog",
+  "first": 62,
+  "last": 63,
+  "speaker": "九角",
+  "text": "¦陽«ひかり»と¦陰«かけ゛»は、同じ場所から\n生まれたということを―――。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S15_3-0025",
+  "kind": "dialog",
+  "first": 73,
+  "last": 74,
+  "speaker": "九角",
+  "text": "真の恐怖は、\nこれから始まる・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S15_3-0026",
+  "kind": "dialog",
+  "first": 75,
+  "last": 75,
+  "speaker": "醍醐",
+  "text": "真の―――恐怖だと？",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S15_3-0027",
+  "kind": "dialog",
+  "first": 76,
+  "last": 76,
+  "speaker": "九角",
+  "text": "あァ、そうさ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S15_3-0028",
+  "kind": "dialog",
+  "first": 80,
+  "last": 81,
+  "speaker": "九角",
+  "text": "この先もう、てめェらに\n安息の時はねェ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S15_3-0029",
+  "kind": "dialog",
+  "first": 82,
+  "last": 82,
+  "speaker": "九角",
+  "text": "まァ、せいぜい―――、",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S15_3-0030",
+  "kind": "dialog",
+  "first": 83,
+  "last": 84,
+  "speaker": "九角",
+  "text": "てめェらのいう、\n大切なもんとやらを、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S15_3-0031",
+  "kind": "dialog",
+  "first": 85,
+  "last": 85,
+  "speaker": "九角",
+  "text": "護ってみせるがいい・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S15_3-0032",
+  "kind": "dialog",
+  "first": 100,
+  "last": 101,
+  "speaker": "美里",
+  "text": "九角さん！！\n体が・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S15_3-0033",
+  "kind": "dialog",
+  "first": 102,
+  "last": 102,
+  "speaker": "九角",
+  "text": "フッ・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S15_3-0034",
+  "kind": "dialog",
+  "first": 103,
+  "last": 103,
+  "speaker": "九角",
+  "text": "とことん、お人好しな女だな。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S15_3-0035",
+  "kind": "dialog",
+  "first": 104,
+  "last": 104,
+  "speaker": "九角",
+  "text": "ううッ・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S15_3-0036",
+  "kind": "dialog",
+  "first": 113,
+  "last": 114,
+  "speaker": "九角",
+  "text": "どうやら俺も、\nここまでのようだな・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S15_3-0037",
+  "kind": "dialog",
+  "first": 115,
+  "last": 115,
+  "speaker": "九角",
+  "text": "・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S15_3-0038",
+  "kind": "dialog",
+  "first": 116,
+  "last": 117,
+  "speaker": "九角",
+  "text": "俺は、\n遠い昔に何か―――、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S15_3-0039",
+  "kind": "dialog",
+  "first": 118,
+  "last": 119,
+  "speaker": "九角",
+  "text": "大事なもんを、置き忘れて\nきちまったのか・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S15_3-0040",
+  "kind": "dialog",
+  "first": 120,
+  "last": 120,
+  "speaker": "九角",
+  "text": "・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S15_3-0041",
+  "kind": "dialog",
+  "first": 128,
+  "last": 128,
+  "speaker": "九角",
+  "text": "{pm}―――。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S15_3-0042",
+  "kind": "dialog",
+  "first": 129,
+  "last": 129,
+  "speaker": "九角",
+  "text": "この女を、護ってやれ。",
+  "end": "_",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S15_3-0043",
+  "kind": "dialog",
+  "first": 130,
+  "last": 131,
+  "speaker": "九角",
+  "text": "こいつを護れるのは、\n¦て«・»¦め«・»¦ェ«・»しかいねェんだからな。",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S15_3-0044",
+  "kind": "dialog",
+  "first": 133,
+  "last": 134,
+  "speaker": "九角",
+  "text": "ククッ、どうやらてめェも\nよっぽどのお人好しだな。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S15_3-0045",
+  "kind": "dialog",
+  "first": 136,
+  "last": 136,
+  "speaker": "九角",
+  "text": "・・・頼んだぜ、{pm}。",
+  "end": "_",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S15_3-0046",
+  "kind": "dialog",
+  "first": 137,
+  "last": 137,
+  "speaker": "九角",
+  "text": "・・・ああ、それでいい。",
+  "end": "_",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S15_3-0047",
+  "kind": "dialog",
+  "first": 138,
+  "last": 138,
+  "speaker": "九角",
+  "text": "シケたツラしてんじゃねェよ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S15_3-0048",
+  "kind": "dialog",
+  "first": 139,
+  "last": 140,
+  "speaker": "九角",
+  "text": "そいつのこと・・・、\n頼んだぜ、{pm}。",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S15_3-0049",
+  "kind": "dialog",
+  "first": 142,
+  "last": 143,
+  "speaker": "九角",
+  "text": "ククッ。\n強情な野郎だな。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S15_3-0050",
+  "kind": "dialog",
+  "first": 145,
+  "last": 146,
+  "speaker": "九角",
+  "text": "・・・まあいい。\nいずれ、わかるさ。",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S15_3-0051",
+  "kind": "dialog",
+  "first": 147,
+  "last": 148,
+  "speaker": "九角",
+  "text": "・・・まあいい。\nいずれ、わかるさ。",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S15_3-0052",
+  "kind": "dialog",
+  "first": 149,
+  "last": 149,
+  "speaker": "九角",
+  "text": "・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S15_3-0053",
+  "kind": "dialog",
+  "first": 150,
+  "last": 151,
+  "speaker": "九角",
+  "text": "¦餞別«せんへ゛つ»代わりに\nこいつをくれてやる。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S15_3-0054",
+  "kind": "narration",
+  "first": 152,
+  "last": 152,
+  "speaker": null,
+  "text": "（）",
+  "end": "_",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S15_3-0055",
+  "kind": "dialog",
+  "first": 153,
+  "last": 154,
+  "speaker": "京一",
+  "text": "九角・・・、\nてめェ、何を―――、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S15_3-0056",
+  "kind": "dialog",
+  "first": 155,
+  "last": 155,
+  "speaker": "九角",
+  "text": "さァて―――、",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S15_3-0057",
+  "kind": "dialog",
+  "first": 162,
+  "last": 163,
+  "speaker": "九角",
+  "text": "俺は一足先に、\n¦逝«い»かせてもらうとするか・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S15_3-0058",
+  "kind": "dialog",
+  "first": 177,
+  "last": 178,
+  "speaker": "九角",
+  "text": "¦黄泉路«よみし゛»の果てで、\n待ってるぜ―――。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S15_3-0059",
+  "kind": "dialog",
+  "first": 185,
+  "last": 185,
+  "speaker": "九角",
+  "text": "あばよ――――――。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S15_3-0060",
+  "kind": "dialog",
+  "first": 193,
+  "last": 193,
+  "speaker": "京一",
+  "text": "―――ッ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S15_3-0061",
+  "kind": "dialog",
+  "first": 196,
+  "last": 196,
+  "speaker": "醍醐",
+  "text": "九角・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S15_3-0062",
+  "kind": "dialog",
+  "first": 197,
+  "last": 197,
+  "speaker": "小蒔",
+  "text": "消えちゃった・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S15_3-0063",
+  "kind": "dialog",
+  "first": 201,
+  "last": 202,
+  "speaker": "京一",
+  "text": "あいつ、まさか\n始めから―――、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S15_3-0064",
+  "kind": "dialog",
+  "first": 203,
+  "last": 204,
+  "speaker": "京一",
+  "text": "このことを、俺たちに\n伝えるために―――？",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S15_3-0065",
+  "kind": "dialog",
+  "first": 205,
+  "last": 205,
+  "speaker": "小蒔",
+  "text": "そんな・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S15_3-0066",
+  "kind": "dialog",
+  "first": 208,
+  "last": 209,
+  "speaker": "小蒔",
+  "text": "だって、アイツは\n悪いヤツだったじゃないかッ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S15_3-0067",
+  "kind": "dialog",
+  "first": 210,
+  "last": 211,
+  "speaker": "小蒔",
+  "text": "アイツのせいで、たくさんの人が\n犠牲になって・・・、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S15_3-0068",
+  "kind": "dialog",
+  "first": 212,
+  "last": 212,
+  "speaker": "小蒔",
+  "text": "それなのに、何で―――！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S15_3-0069",
+  "kind": "dialog",
+  "first": 213,
+  "last": 214,
+  "speaker": "美里",
+  "text": "あの人だけが\n悪いわけじゃないわ・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S15_3-0070",
+  "kind": "dialog",
+  "first": 216,
+  "last": 216,
+  "speaker": "小蒔",
+  "text": "葵・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S15_3-0071",
+  "kind": "dialog",
+  "first": 223,
+  "last": 224,
+  "speaker": "美里",
+  "text": "何か・・・¦抗«あらか゛»いがたい\n大きな力に、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S15_3-0072",
+  "kind": "dialog",
+  "first": 225,
+  "last": 226,
+  "speaker": "美里",
+  "text": "あの人は\n飲み込まれてしまっただけ・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S15_3-0073",
+  "kind": "dialog",
+  "first": 227,
+  "last": 227,
+  "speaker": "美里",
+  "text": "もしも―――、",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S15_3-0074",
+  "kind": "dialog",
+  "first": 228,
+  "last": 229,
+  "speaker": "美里",
+  "text": "もしも、\n¦刻«とき»が違えば―――、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S15_3-0075",
+  "kind": "dialog",
+  "first": 230,
+  "last": 231,
+  "speaker": "美里",
+  "text": "私たちは、もっと違う\n出会い方ができたはず。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S15_3-0076",
+  "kind": "dialog",
+  "first": 232,
+  "last": 232,
+  "speaker": "美里",
+  "text": "あの人も・・・、",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S15_3-0077",
+  "kind": "dialog",
+  "first": 233,
+  "last": 234,
+  "speaker": "美里",
+  "text": "人としての安息を\n求めることができたはず・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S15_3-0078",
+  "kind": "dialog",
+  "first": 235,
+  "last": 236,
+  "speaker": "美里",
+  "text": "こんなかたちで命を落とすことなど\nなかったはずなのに・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S15_3-0079",
+  "kind": "dialog",
+  "first": 237,
+  "last": 237,
+  "speaker": "小蒔",
+  "text": "葵・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S15_3-0080",
+  "kind": "dialog",
+  "first": 239,
+  "last": 239,
+  "speaker": "龍山",
+  "text": "・・・嬢ちゃんよ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S15_3-0081",
+  "kind": "dialog",
+  "first": 246,
+  "last": 247,
+  "speaker": "龍山",
+  "text": "あやつはここへ、\n死に場所を求めて来たのじゃよ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S15_3-0082",
+  "kind": "dialog",
+  "first": 248,
+  "last": 249,
+  "speaker": "龍山",
+  "text": "鬼と成り果てた身に、\nわずかに残った人の心で―――、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S15_3-0083",
+  "kind": "dialog",
+  "first": 250,
+  "last": 251,
+  "speaker": "龍山",
+  "text": "最後にもう一度、ぬしらと闘うのが\n奴の望みだったのじゃろう。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S15_3-0084",
+  "kind": "dialog",
+  "first": 252,
+  "last": 253,
+  "speaker": "龍山",
+  "text": "その闘いの果てに散ったのならば\n奴も、本望じゃろうて・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S15_3-0085",
+  "kind": "dialog",
+  "first": 255,
+  "last": 255,
+  "speaker": "美里",
+  "text": "・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S15_3-0086",
+  "kind": "dialog",
+  "first": 258,
+  "last": 258,
+  "speaker": "小蒔",
+  "text": "葵・・・・・・、",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S15_3-0087",
+  "kind": "dialog",
+  "first": 259,
+  "last": 259,
+  "speaker": "小蒔",
+  "text": "大丈夫？",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S15_3-0088",
+  "kind": "dialog",
+  "first": 260,
+  "last": 261,
+  "speaker": "美里",
+  "text": "えェ・・・。\nありがとう、小蒔。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S15_3-0089",
+  "kind": "dialog",
+  "first": 262,
+  "last": 262,
+  "speaker": "小蒔",
+  "text": "うん・・・。ねェ、",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S15_3-0090",
+  "kind": "dialog",
+  "first": 264,
+  "last": 265,
+  "speaker": "小蒔",
+  "text": "何で、あの人は\nあんなこといったのかな。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S15_3-0091",
+  "kind": "dialog",
+  "first": 266,
+  "last": 267,
+  "speaker": "小蒔",
+  "text": "まるで、ボクたちを\n助けるみたいなコト・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S15_3-0092",
+  "kind": "dialog",
+  "first": 270,
+  "last": 270,
+  "speaker": "京一",
+  "text": "わからねェ。けど、",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S15_3-0093",
+  "kind": "dialog",
+  "first": 271,
+  "last": 272,
+  "speaker": "京一",
+  "text": "あいつの得た《力》ってのは、\n一体、何だったんだ・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S15_3-0094",
+  "kind": "dialog",
+  "first": 275,
+  "last": 275,
+  "speaker": "美里",
+  "text": "もしかして・・・、",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S15_3-0095",
+  "kind": "dialog",
+  "first": 276,
+  "last": 277,
+  "speaker": "美里",
+  "text": "¦誰«・»¦か«・»が、あの人を\n鬼の姿に・・・・・・？",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S15_3-0096",
+  "kind": "dialog",
+  "first": 278,
+  "last": 278,
+  "speaker": "京一",
+  "text": "・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S15_3-0097",
+  "kind": "dialog",
+  "first": 281,
+  "last": 282,
+  "speaker": "京一",
+  "text": "けど、これでひとつだけ\nはっきりしたぜ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S15_3-0098",
+  "kind": "dialog",
+  "first": 283,
+  "last": 284,
+  "speaker": "京一",
+  "text": "まだ、何も\n終わっちゃいねェってことがな。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S15_3-0099",
+  "kind": "dialog",
+  "first": 287,
+  "last": 287,
+  "speaker": "醍醐",
+  "text": "先生・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S15_3-0100",
+  "kind": "dialog",
+  "first": 288,
+  "last": 288,
+  "speaker": "醍醐",
+  "text": "先生は、ご存じなんですか？",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S15_3-0101",
+  "kind": "dialog",
+  "first": 289,
+  "last": 290,
+  "speaker": "醍醐",
+  "text": "一体、これから何が\n起ころうとしているのか・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S15_3-0102",
+  "kind": "dialog",
+  "first": 291,
+  "last": 291,
+  "speaker": "龍山",
+  "text": "・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S15_3-0103",
+  "kind": "dialog",
+  "first": 294,
+  "last": 295,
+  "speaker": "龍山",
+  "text": "今のわしにいえるのは、\nひとつだけじゃ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S15_3-0104",
+  "kind": "dialog",
+  "first": 296,
+  "last": 296,
+  "speaker": "龍山",
+  "text": "刻が―――迫っておる。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S15_3-0105",
+  "kind": "dialog",
+  "first": 300,
+  "last": 301,
+  "speaker": "龍山",
+  "text": "この東京に眠る大いなる\n《力》が解き放たれる刻が。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S15_3-0106",
+  "kind": "dialog",
+  "first": 303,
+  "last": 303,
+  "speaker": "龍山",
+  "text": "そして―――、",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S15_3-0107",
+  "kind": "dialog",
+  "first": 308,
+  "last": 309,
+  "speaker": "龍山",
+  "text": "それを手に入れる為だけに\n存在しているものの影が、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S15_3-0108",
+  "kind": "dialog",
+  "first": 310,
+  "last": 311,
+  "speaker": "龍山",
+  "text": "この東京を\n¦被«おお»い尽くす刻が―――。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S15_3-0109",
+  "kind": "dialog",
+  "first": 318,
+  "last": 318,
+  "speaker": "龍山",
+  "text": "ついに―――、",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S15_3-0110",
+  "kind": "dialog",
+  "first": 319,
+  "last": 319,
+  "speaker": "龍山",
+  "text": "始まってしまったのじゃな。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S15_3-0111",
+  "kind": "dialog",
+  "first": 321,
+  "last": 322,
+  "speaker": "龍山",
+  "text": "この地の未来を賭けた\n本当の闘いが――――――。",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ }
+]

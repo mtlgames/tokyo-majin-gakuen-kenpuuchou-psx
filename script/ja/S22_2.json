@@ -1,0 +1,4106 @@
+[
+ {
+  "id": "S22_2-0001",
+  "kind": "dialog",
+  "first": 15,
+  "last": 15,
+  "speaker": "マリア",
+  "text": "{pr27}―――、",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S22_2-0002",
+  "kind": "dialog",
+  "first": 16,
+  "last": 16,
+  "speaker": "マリア",
+  "text": "ごらんなさい・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S22_2-0003",
+  "kind": "dialog",
+  "first": 22,
+  "last": 22,
+  "speaker": "マリア",
+  "text": "¦永«なか゛»き¦刻«とき»を越えて―――、",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S22_2-0004",
+  "kind": "dialog",
+  "first": 23,
+  "last": 24,
+  "speaker": "マリア",
+  "text": "《¦龍命«りゅうめい»の塔》が、今\n¦産声«うふ゛こ゛え»をあげるわ―――。",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   5
+  ],
+  "code": ""
+ },
+ {
+  "id": "S22_2-0005",
+  "kind": "dialog",
+  "first": 89,
+  "last": 90,
+  "speaker": "マリア",
+  "text": "¦天龍院«てんりゅういん»高校と\nこの真神学園――――――。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   5
+  ],
+  "code": ""
+ },
+ {
+  "id": "S22_2-0006",
+  "kind": "dialog",
+  "first": 91,
+  "last": 92,
+  "speaker": "マリア",
+  "text": "ふたつはこの東京の¦主龍«しゅりゅう»を支える\n重要な¦氣穴«きけつ»でもあるわ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   5
+  ],
+  "code": ""
+ },
+ {
+  "id": "S22_2-0007",
+  "kind": "dialog",
+  "first": 94,
+  "last": 95,
+  "speaker": "マリア",
+  "text": "ふたつの塔、ふたつの高校、\n¦陽«ひかり»と¦陰«かけ゛»のふたつの《器》。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   5
+  ],
+  "code": ""
+ },
+ {
+  "id": "S22_2-0008",
+  "kind": "dialog",
+  "first": 96,
+  "last": 97,
+  "speaker": "マリア",
+  "text": "そして、¦混沌«カオス»の力と、\nその¦混沌«カオス»こそを望む者。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   5
+  ],
+  "code": ""
+ },
+ {
+  "id": "S22_2-0009",
+  "kind": "dialog",
+  "first": 99,
+  "last": 99,
+  "speaker": "マリア",
+  "text": "・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S22_2-0010",
+  "kind": "dialog",
+  "first": 100,
+  "last": 101,
+  "speaker": "マリア",
+  "text": "全ては、初めから運命づけられて\nいたのかもしれないわね・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   5
+  ],
+  "code": ""
+ },
+ {
+  "id": "S22_2-0011",
+  "kind": "dialog",
+  "first": 102,
+  "last": 102,
+  "speaker": "マリア",
+  "text": "はじめから・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S22_2-0012",
+  "kind": "dialog",
+  "first": 103,
+  "last": 103,
+  "speaker": "マリア",
+  "text": "・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S22_2-0013",
+  "kind": "dialog",
+  "first": 106,
+  "last": 107,
+  "speaker": "マリア",
+  "text": "ワタシは・・・、¦あの男«ひと»の\nようにはなれない・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   5
+  ],
+  "code": ""
+ },
+ {
+  "id": "S22_2-0014",
+  "kind": "dialog",
+  "first": 108,
+  "last": 109,
+  "speaker": "マリア",
+  "text": "ワタシの中を流れる、\n誇り高い血が、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   5
+  ],
+  "code": ""
+ },
+ {
+  "id": "S22_2-0015",
+  "kind": "dialog",
+  "first": 110,
+  "last": 111,
+  "speaker": "マリア",
+  "text": "決してそれを\n許してくれはしない・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   5
+  ],
+  "code": ""
+ },
+ {
+  "id": "S22_2-0016",
+  "kind": "dialog",
+  "first": 112,
+  "last": 112,
+  "speaker": "マリア",
+  "text": "・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S22_2-0017",
+  "kind": "dialog",
+  "first": 115,
+  "last": 115,
+  "speaker": "マリア",
+  "text": "アナタにこれをあげるわ・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S22_2-0018",
+  "kind": "dialog",
+  "first": 117,
+  "last": 118,
+  "speaker": "マリア",
+  "text": "ワタシにはもう、\n必要のない物・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   5
+  ],
+  "code": ""
+ },
+ {
+  "id": "S22_2-0019",
+  "kind": "dialog",
+  "first": 120,
+  "last": 121,
+  "speaker": "マリア",
+  "text": "さァ・・・、\nお行きなさい、{pr27}。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   5
+  ],
+  "code": ""
+ },
+ {
+  "id": "S22_2-0020",
+  "kind": "dialog",
+  "first": 122,
+  "last": 123,
+  "speaker": "マリア",
+  "text": "もう一度、強い揺れがくれば、\nいずれここも崩れるわ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   5
+  ],
+  "code": ""
+ },
+ {
+  "id": "S22_2-0021",
+  "kind": "dialog",
+  "first": 124,
+  "last": 125,
+  "speaker": "マリア",
+  "text": "アナタにはまだ、やらなければ\nならないコトがあるでしょ？",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   5
+  ],
+  "code": ""
+ },
+ {
+  "id": "S22_2-0022",
+  "kind": "dialog",
+  "first": 127,
+  "last": 128,
+  "speaker": "マリア",
+  "text": "ミンナが、アナタを\n待っているわ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   5
+  ],
+  "code": ""
+ },
+ {
+  "id": "S22_2-0023",
+  "kind": "dialog",
+  "first": 137,
+  "last": 137,
+  "speaker": "マリア",
+  "text": "お行きなさい、¦寛永寺«かんえいし゛»へ・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S22_2-0024",
+  "kind": "dialog",
+  "first": 145,
+  "last": 146,
+  "speaker": "マリア",
+  "text": "アナタには、¦陽«ひかり»に満ちた場所が\n待っているのだから・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   5
+  ],
+  "code": ""
+ },
+ {
+  "id": "S22_2-0025",
+  "kind": "dialog",
+  "first": 155,
+  "last": 156,
+  "speaker": "マリア",
+  "text": "ワタシも―――、\nそろそろ¦逝«い»くわ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   5
+  ],
+  "code": ""
+ },
+ {
+  "id": "S22_2-0026",
+  "kind": "dialog",
+  "first": 157,
+  "last": 157,
+  "speaker": "マリア",
+  "text": "この校舎と一緒に・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S22_2-0027",
+  "kind": "dialog",
+  "first": 162,
+  "last": 162,
+  "speaker": "マリア",
+  "text": "{pr27}―――、",
+  "end": "_",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S22_2-0028",
+  "kind": "dialog",
+  "first": 168,
+  "last": 168,
+  "speaker": "マリア",
+  "text": "さようなら――――――。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S22_2-0029",
+  "kind": "dialog",
+  "first": 184,
+  "last": 184,
+  "speaker": "マリア",
+  "text": "{pr27}―――！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S22_2-0030",
+  "kind": "dialog",
+  "first": 187,
+  "last": 187,
+  "speaker": "マリア",
+  "text": "{pr27}・・・。",
+  "end": "_",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S22_2-0031",
+  "kind": "dialog",
+  "first": 191,
+  "last": 192,
+  "speaker": "マリア",
+  "text": "どうして・・・。\nどうしてワタシのコトを・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   5
+  ],
+  "code": ""
+ },
+ {
+  "id": "S22_2-0032",
+  "kind": "dialog",
+  "first": 193,
+  "last": 193,
+  "speaker": "マリア",
+  "text": "・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S22_2-0033",
+  "kind": "dialog",
+  "first": 194,
+  "last": 195,
+  "speaker": "マリア",
+  "text": "ワタシを・・・、\n¦憐«あわ»れんでいるの？",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   5
+  ],
+  "code": ""
+ },
+ {
+  "id": "S22_2-0034",
+  "kind": "dialog",
+  "first": 197,
+  "last": 197,
+  "speaker": "マリア",
+  "text": "・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S22_2-0035",
+  "kind": "dialog",
+  "first": 198,
+  "last": 198,
+  "speaker": "マリア",
+  "text": "だけど、ワタシはワタシ・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S22_2-0036",
+  "kind": "dialog",
+  "first": 199,
+  "last": 200,
+  "speaker": "マリア",
+  "text": "今更、自分を変えるには、\n¦永«なか゛»く生きすぎたわ・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   5
+  ],
+  "code": ""
+ },
+ {
+  "id": "S22_2-0037",
+  "kind": "dialog",
+  "first": 201,
+  "last": 202,
+  "speaker": "マリア",
+  "text": "アナタを受け入れるには、\nもう遅すぎる・・・。",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   5
+  ],
+  "code": ""
+ },
+ {
+  "id": "S22_2-0038",
+  "kind": "dialog",
+  "first": 204,
+  "last": 204,
+  "speaker": "マリア",
+  "text": "{pr27}・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S22_2-0039",
+  "kind": "dialog",
+  "first": 205,
+  "last": 206,
+  "speaker": "マリア",
+  "text": "ワタシ、\n本当はわかっていたのよ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   5
+  ],
+  "code": ""
+ },
+ {
+  "id": "S22_2-0040",
+  "kind": "dialog",
+  "first": 207,
+  "last": 208,
+  "speaker": "マリア",
+  "text": "ワタシはとうの昔に、\n全てを――――――、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   5
+  ],
+  "code": ""
+ },
+ {
+  "id": "S22_2-0041",
+  "kind": "dialog",
+  "first": 209,
+  "last": 209,
+  "speaker": "マリア",
+  "text": "許していたんだ・・・って。",
+  "end": "_",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S22_2-0042",
+  "kind": "dialog",
+  "first": 211,
+  "last": 212,
+  "speaker": "マリア",
+  "text": "今のワタシに\n残っているのは、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   5
+  ],
+  "code": ""
+ },
+ {
+  "id": "S22_2-0043",
+  "kind": "dialog",
+  "first": 213,
+  "last": 214,
+  "speaker": "マリア",
+  "text": "ただ、己の望みのためにだけ\n生きてきたという、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   5
+  ],
+  "code": ""
+ },
+ {
+  "id": "S22_2-0044",
+  "kind": "dialog",
+  "first": 215,
+  "last": 215,
+  "speaker": "マリア",
+  "text": "この、誇りだけ・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S22_2-0045",
+  "kind": "dialog",
+  "first": 219,
+  "last": 220,
+  "speaker": "マリア",
+  "text": "全てを失ったワタシを\nアナタは憐れむのね・・・。",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   5
+  ],
+  "code": ""
+ },
+ {
+  "id": "S22_2-0046",
+  "kind": "dialog",
+  "first": 222,
+  "last": 223,
+  "speaker": "マリア",
+  "text": "フフフ。\n無理することはないわ。",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   5
+  ],
+  "code": ""
+ },
+ {
+  "id": "S22_2-0047",
+  "kind": "dialog",
+  "first": 225,
+  "last": 225,
+  "speaker": "マリア",
+  "text": "いったでしょう？",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S22_2-0048",
+  "kind": "dialog",
+  "first": 226,
+  "last": 227,
+  "speaker": "マリア",
+  "text": "ワタシはワタシの望みのため\nだけに生きてきた。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   5
+  ],
+  "code": ""
+ },
+ {
+  "id": "S22_2-0049",
+  "kind": "dialog",
+  "first": 228,
+  "last": 229,
+  "speaker": "マリア",
+  "text": "その誇りだけは、\n誰も汚すことはできない・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   5
+  ],
+  "code": ""
+ },
+ {
+  "id": "S22_2-0050",
+  "kind": "dialog",
+  "first": 235,
+  "last": 235,
+  "speaker": "マリア",
+  "text": "最後くらい・・・、",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S22_2-0051",
+  "kind": "dialog",
+  "first": 236,
+  "last": 237,
+  "speaker": "マリア",
+  "text": "先生のいうことは、\nちゃんときいてちょうだい。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   5
+  ],
+  "code": ""
+ },
+ {
+  "id": "S22_2-0052",
+  "kind": "dialog",
+  "first": 238,
+  "last": 239,
+  "speaker": "マリア",
+  "text": "フフフ。本当の教師に\nなったような気がして、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   5
+  ],
+  "code": ""
+ },
+ {
+  "id": "S22_2-0053",
+  "kind": "dialog",
+  "first": 240,
+  "last": 240,
+  "speaker": "マリア",
+  "text": "本当に・・・楽しかったわ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S22_2-0054",
+  "kind": "dialog",
+  "first": 241,
+  "last": 242,
+  "speaker": "マリア",
+  "text": "この学園で、\nアナタたちに会えて、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   5
+  ],
+  "code": ""
+ },
+ {
+  "id": "S22_2-0055",
+  "kind": "dialog",
+  "first": 243,
+  "last": 243,
+  "speaker": "マリア",
+  "text": "本当によかった・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S22_2-0056",
+  "kind": "dialog",
+  "first": 244,
+  "last": 244,
+  "speaker": "マリア",
+  "text": "ありがとう・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S22_2-0057",
+  "kind": "dialog",
+  "first": 249,
+  "last": 249,
+  "speaker": "マリア",
+  "text": "そう・・・それでいいわ。",
+  "end": "_",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S22_2-0058",
+  "kind": "dialog",
+  "first": 251,
+  "last": 251,
+  "speaker": "マリア",
+  "text": "・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S22_2-0059",
+  "kind": "dialog",
+  "first": 253,
+  "last": 254,
+  "speaker": "マリア",
+  "text": "最後に・・・\nひとつだけ聞かせて―――。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   5
+  ],
+  "code": ""
+ },
+ {
+  "id": "S22_2-0060",
+  "kind": "dialog",
+  "first": 255,
+  "last": 255,
+  "speaker": "マリア",
+  "text": "・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S22_2-0061",
+  "kind": "dialog",
+  "first": 256,
+  "last": 257,
+  "speaker": "マリア",
+  "text": "ワタシ・・・、\n良い先生だったかしら？",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   5
+  ],
+  "code": ""
+ },
+ {
+  "id": "S22_2-0062",
+  "kind": "dialog",
+  "first": 259,
+  "last": 260,
+  "speaker": "マリア",
+  "text": "フフ、\nありがとう、{pr27}。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   5
+  ],
+  "code": ""
+ },
+ {
+  "id": "S22_2-0063",
+  "kind": "dialog",
+  "first": 261,
+  "last": 262,
+  "speaker": "マリア",
+  "text": "ワタシもアナタたちが\nとても愛おしかったわ・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   5
+  ],
+  "code": ""
+ },
+ {
+  "id": "S22_2-0064",
+  "kind": "dialog",
+  "first": 263,
+  "last": 264,
+  "speaker": "マリア",
+  "text": "ワタシの\n可愛い教え子たち・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   5
+  ],
+  "code": ""
+ },
+ {
+  "id": "S22_2-0065",
+  "kind": "dialog",
+  "first": 265,
+  "last": 266,
+  "speaker": "マリア",
+  "text": "なんだか、本当に\n教師になったような気がしたわ。",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   5
+  ],
+  "code": ""
+ },
+ {
+  "id": "S22_2-0066",
+  "kind": "dialog",
+  "first": 268,
+  "last": 268,
+  "speaker": "マリア",
+  "text": "フフフ・・・、ありがとう。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S22_2-0067",
+  "kind": "dialog",
+  "first": 269,
+  "last": 270,
+  "speaker": "マリア",
+  "text": "ワタシもね、なんだか本当に\n教師になったような気がしたわ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   5
+  ],
+  "code": ""
+ },
+ {
+  "id": "S22_2-0068",
+  "kind": "dialog",
+  "first": 271,
+  "last": 272,
+  "speaker": "マリア",
+  "text": "本当に・・・、\n楽しかった・・・。",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   5
+  ],
+  "code": ""
+ },
+ {
+  "id": "S22_2-0069",
+  "kind": "dialog",
+  "first": 274,
+  "last": 274,
+  "speaker": "マリア",
+  "text": "{pr27}・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S22_2-0070",
+  "kind": "dialog",
+  "first": 275,
+  "last": 276,
+  "speaker": "マリア",
+  "text": "フフフ・・・、\nワタシはとても楽しかったわ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   5
+  ],
+  "code": ""
+ },
+ {
+  "id": "S22_2-0071",
+  "kind": "dialog",
+  "first": 277,
+  "last": 278,
+  "speaker": "マリア",
+  "text": "アナタたちと、\nこの学園で過ごせて・・・。",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   5
+  ],
+  "code": ""
+ },
+ {
+  "id": "S22_2-0072",
+  "kind": "dialog",
+  "first": 280,
+  "last": 280,
+  "speaker": "マリア",
+  "text": "フフフ・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S22_2-0073",
+  "kind": "dialog",
+  "first": 281,
+  "last": 282,
+  "speaker": "マリア",
+  "text": "{pr27}はワタシのこと\n嫌いだったのね。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   5
+  ],
+  "code": ""
+ },
+ {
+  "id": "S22_2-0074",
+  "kind": "dialog",
+  "first": 283,
+  "last": 284,
+  "speaker": "マリア",
+  "text": "それでもワタシは\nとても楽しかったわ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   5
+  ],
+  "code": ""
+ },
+ {
+  "id": "S22_2-0075",
+  "kind": "dialog",
+  "first": 285,
+  "last": 286,
+  "speaker": "マリア",
+  "text": "アナタたちと、\nこの学園で過ごせて・・・。",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   5
+  ],
+  "code": ""
+ },
+ {
+  "id": "S22_2-0076",
+  "kind": "dialog",
+  "first": 288,
+  "last": 288,
+  "speaker": "マリア",
+  "text": "{pr27}・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S22_2-0077",
+  "kind": "dialog",
+  "first": 289,
+  "last": 289,
+  "speaker": "マリア",
+  "text": "アナタは生き残りなさい。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S22_2-0078",
+  "kind": "dialog",
+  "first": 290,
+  "last": 291,
+  "speaker": "マリア",
+  "text": "必ず勝つのよ。\nアナタの――――――、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   5
+  ],
+  "code": ""
+ },
+ {
+  "id": "S22_2-0079",
+  "kind": "dialog",
+  "first": 292,
+  "last": 292,
+  "speaker": "マリア",
+  "text": "望みを叶えるために・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S22_2-0080",
+  "kind": "dialog",
+  "first": 298,
+  "last": 298,
+  "speaker": "マリア",
+  "text": "さよなら――――――、",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S22_2-0081",
+  "kind": "dialog",
+  "first": 299,
+  "last": 299,
+  "speaker": "マリア",
+  "text": "{pr27}――――――。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S22_2-0082",
+  "kind": "dialog",
+  "first": 307,
+  "last": 307,
+  "speaker": "マリア",
+  "text": "さよなら――――――、",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S22_2-0083",
+  "kind": "dialog",
+  "first": 308,
+  "last": 308,
+  "speaker": "マリア",
+  "text": "{pr27}――――――。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S22_2-0084",
+  "kind": "dialog",
+  "first": 340,
+  "last": 340,
+  "speaker": "男の声",
+  "text": "{pr29}―――ッ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S22_2-0085",
+  "kind": "dialog",
+  "first": 341,
+  "last": 341,
+  "speaker": "男の声",
+  "text": "早く、こっちだッ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S22_2-0086",
+  "kind": "dialog",
+  "first": 372,
+  "last": 372,
+  "speaker": "男の声",
+  "text": "{pr29}・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S22_2-0087",
+  "kind": "dialog",
+  "first": 374,
+  "last": 374,
+  "speaker": "男の声",
+  "text": "お前たちと出会って、",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S22_2-0088",
+  "kind": "dialog",
+  "first": 375,
+  "last": 376,
+  "speaker": "男の声",
+  "text": "彼女の凍てついた心は\n多少なりとも¦癒«いや»されたはずだ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   5
+  ],
+  "code": ""
+ },
+ {
+  "id": "S22_2-0089",
+  "kind": "dialog",
+  "first": 377,
+  "last": 378,
+  "speaker": "男の声",
+  "text": "彼女の長い長い生の中で\nこれほどに充実した時代は、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   5
+  ],
+  "code": ""
+ },
+ {
+  "id": "S22_2-0090",
+  "kind": "dialog",
+  "first": 379,
+  "last": 379,
+  "speaker": "男の声",
+  "text": "恐らく、そうはなかっただろう。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S22_2-0091",
+  "kind": "dialog",
+  "first": 380,
+  "last": 381,
+  "speaker": "男の声",
+  "text": "たとえその結果が\nこれだとしても・・・な。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   5
+  ],
+  "code": ""
+ },
+ {
+  "id": "S22_2-0092",
+  "kind": "dialog",
+  "first": 382,
+  "last": 382,
+  "speaker": "男の声",
+  "text": "・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S22_2-0093",
+  "kind": "dialog",
+  "first": 385,
+  "last": 386,
+  "speaker": "男の声",
+  "text": "無事に、\n戻ってこいよ――――――。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   5
+  ],
+  "code": ""
+ },
+ {
+  "id": "S22_2-0094",
+  "kind": "dialog",
+  "first": 387,
+  "last": 387,
+  "speaker": "男の声",
+  "text": "じゃあな、{pr29}―――。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S22_2-0095",
+  "kind": "dialog",
+  "first": 398,
+  "last": 398,
+  "speaker": "男の声",
+  "text": "{pr29}・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S22_2-0096",
+  "kind": "dialog",
+  "first": 403,
+  "last": 403,
+  "speaker": "犬神",
+  "text": "間一髪、だったな。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S22_2-0097",
+  "kind": "dialog",
+  "first": 404,
+  "last": 405,
+  "speaker": "犬神",
+  "text": "校舎は見事に半壊だが・・・、\nこっち側は被害も薄い。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S22_2-0098",
+  "kind": "dialog",
+  "first": 406,
+  "last": 406,
+  "speaker": "犬神",
+  "text": "・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S22_2-0099",
+  "kind": "dialog",
+  "first": 409,
+  "last": 410,
+  "speaker": "犬神",
+  "text": "人の《想いの力》が、\nまさかこれほどまでとはな。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S22_2-0100",
+  "kind": "dialog",
+  "first": 411,
+  "last": 411,
+  "speaker": "犬神",
+  "text": "正直・・・、俺も驚いてるよ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S22_2-0101",
+  "kind": "dialog",
+  "first": 412,
+  "last": 412,
+  "speaker": "犬神",
+  "text": "・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S22_2-0102",
+  "kind": "dialog",
+  "first": 414,
+  "last": 415,
+  "speaker": "犬神",
+  "text": "彼女は、\nあまりにも高貴で、そして、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S22_2-0103",
+  "kind": "dialog",
+  "first": 416,
+  "last": 417,
+  "speaker": "犬神",
+  "text": "あまりにも己の運命に\n忠実すぎた・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S22_2-0104",
+  "kind": "dialog",
+  "first": 418,
+  "last": 419,
+  "speaker": "犬神",
+  "text": "人間と同化して生きていくことは\n誇りを捨てることとは違う。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S22_2-0105",
+  "kind": "dialog",
+  "first": 420,
+  "last": 421,
+  "speaker": "犬神",
+  "text": "ただ、\n月明かりの下ではなく―――、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S22_2-0106",
+  "kind": "dialog",
+  "first": 422,
+  "last": 423,
+  "speaker": "犬神",
+  "text": "太陽の照らす道を選ぶ。\nただ・・・それだけのことだ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S22_2-0107",
+  "kind": "dialog",
+  "first": 424,
+  "last": 425,
+  "speaker": "犬神",
+  "text": "お前たちと過ごしたこの数ヶ月が\n彼女を変えてしまった。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S22_2-0108",
+  "kind": "dialog",
+  "first": 426,
+  "last": 426,
+  "speaker": "犬神",
+  "text": "良くも・・・悪くも、な。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S22_2-0109",
+  "kind": "dialog",
+  "first": 427,
+  "last": 428,
+  "speaker": "犬神",
+  "text": "だが、人の想いはそれほどまでに\n強い力なのだという事を、",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S22_2-0110",
+  "kind": "dialog",
+  "first": 430,
+  "last": 431,
+  "speaker": "犬神",
+  "text": "忘れるなよ、\n{pr29}。",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S22_2-0111",
+  "kind": "dialog",
+  "first": 433,
+  "last": 433,
+  "speaker": "犬神",
+  "text": "そうだ。よく覚えておけ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S22_2-0112",
+  "kind": "dialog",
+  "first": 434,
+  "last": 435,
+  "speaker": "犬神",
+  "text": "何かを強く想うこと、\n何かを¦切«せつ»に願うことは、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S22_2-0113",
+  "kind": "dialog",
+  "first": 436,
+  "last": 437,
+  "speaker": "犬神",
+  "text": "それを叶えるための\n重要な力となる。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S22_2-0114",
+  "kind": "dialog",
+  "first": 438,
+  "last": 439,
+  "speaker": "犬神",
+  "text": "特別な力などなくとも、\n人は――――――、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S22_2-0115",
+  "kind": "dialog",
+  "first": 440,
+  "last": 440,
+  "speaker": "犬神",
+  "text": "限りなく強くなれる。",
+  "end": "_",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S22_2-0116",
+  "kind": "dialog",
+  "first": 442,
+  "last": 442,
+  "speaker": "犬神",
+  "text": "それでいい。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S22_2-0117",
+  "kind": "dialog",
+  "first": 443,
+  "last": 444,
+  "speaker": "犬神",
+  "text": "信じることと願うこと・・・、\nこのふたつの想いは、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S22_2-0118",
+  "kind": "dialog",
+  "first": 445,
+  "last": 446,
+  "speaker": "犬神",
+  "text": "人間が持つ、最も強い\n不思議な力だと、俺はおもう。",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S22_2-0119",
+  "kind": "dialog",
+  "first": 448,
+  "last": 448,
+  "speaker": "犬神",
+  "text": "{pr29}・・・、",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S22_2-0120",
+  "kind": "dialog",
+  "first": 449,
+  "last": 450,
+  "speaker": "犬神",
+  "text": "お前は、彼女が\n命がけでお前に伝えたことを、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S22_2-0121",
+  "kind": "dialog",
+  "first": 451,
+  "last": 451,
+  "speaker": "犬神",
+  "text": "無にするつもりか・・・？",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S22_2-0122",
+  "kind": "dialog",
+  "first": 452,
+  "last": 453,
+  "speaker": "犬神",
+  "text": "彼女の強い望みを打ち破ったのは\nそれを上回る、お前の強い想いだ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S22_2-0123",
+  "kind": "dialog",
+  "first": 454,
+  "last": 455,
+  "speaker": "犬神",
+  "text": "特別な力などなくとも、\n人は、強くなれる。",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S22_2-0124",
+  "kind": "dialog",
+  "first": 457,
+  "last": 458,
+  "speaker": "犬神",
+  "text": "{pr29}・・・。\n俺も彼女と・・・いや、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S22_2-0125",
+  "kind": "dialog",
+  "first": 459,
+  "last": 460,
+  "speaker": "犬神",
+  "text": "マリア¦先«・»¦生«・»と同様に、お前たちを\n可愛い教え子だとおもってきたよ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S22_2-0126",
+  "kind": "dialog",
+  "first": 461,
+  "last": 462,
+  "speaker": "犬神",
+  "text": "分からず屋で、出来が悪くて、\n授業をサボることばかり考えてる。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S22_2-0127",
+  "kind": "dialog",
+  "first": 463,
+  "last": 464,
+  "speaker": "犬神",
+  "text": "どうしようもないくらいに、\n・・・どうしようもない奴らだ。",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S22_2-0128",
+  "kind": "dialog",
+  "first": 466,
+  "last": 467,
+  "speaker": "犬神",
+  "text": "そして、そんな人という\n奇妙な生き物を、俺は―――、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S22_2-0129",
+  "kind": "dialog",
+  "first": 468,
+  "last": 468,
+  "speaker": "犬神",
+  "text": "・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S22_2-0130",
+  "kind": "dialog",
+  "first": 471,
+  "last": 472,
+  "speaker": "犬神",
+  "text": "それでも¦所詮«しょせん»、\n闇の者は闇の者。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S22_2-0131",
+  "kind": "dialog",
+  "first": 473,
+  "last": 474,
+  "speaker": "犬神",
+  "text": "俺とて、¦未«いま»だに血が騒ぐ夜もある。\nたとえば――――――、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S22_2-0132",
+  "kind": "dialog",
+  "first": 481,
+  "last": 481,
+  "speaker": "犬神",
+  "text": "こんな¦紅«あか»い月の夜には・・・な。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S22_2-0133",
+  "kind": "dialog",
+  "first": 487,
+  "last": 488,
+  "speaker": "犬神",
+  "text": "{pr29}。\n寛永寺へ行け―――。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S22_2-0134",
+  "kind": "dialog",
+  "first": 489,
+  "last": 489,
+  "speaker": "犬神",
+  "text": "運命は変えられるんだ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S22_2-0135",
+  "kind": "dialog",
+  "first": 490,
+  "last": 491,
+  "speaker": "犬神",
+  "text": "人の想いの\n強さがあれば――――――。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S22_2-0136",
+  "kind": "dialog",
+  "first": 497,
+  "last": 498,
+  "speaker": "犬神",
+  "text": "お前¦た«・»¦ち«・»の帰る場所は\n俺が護ってやる。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S22_2-0137",
+  "kind": "dialog",
+  "first": 499,
+  "last": 500,
+  "speaker": "犬神",
+  "text": "だから、\n必ず¦真神学園«こ　　　こ»へ戻ってこい。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S22_2-0138",
+  "kind": "dialog",
+  "first": 502,
+  "last": 502,
+  "speaker": "犬神",
+  "text": "{pr29}・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S22_2-0139",
+  "kind": "dialog",
+  "first": 503,
+  "last": 503,
+  "speaker": "犬神",
+  "text": "気を付けてな―――。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S22_2-0140",
+  "kind": "dialog",
+  "first": 512,
+  "last": 512,
+  "speaker": "京一",
+  "text": "{pr00}―――！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S22_2-0141",
+  "kind": "dialog",
+  "first": 516,
+  "last": 516,
+  "speaker": "京一",
+  "text": "お前、無事だったんだな。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S22_2-0142",
+  "kind": "dialog",
+  "first": 517,
+  "last": 518,
+  "speaker": "京一",
+  "text": "あの塔が現れた場所・・・、\nちょうど、ガッコの辺りだろ？",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S22_2-0143",
+  "kind": "dialog",
+  "first": 519,
+  "last": 519,
+  "speaker": "京一",
+  "text": "いったい、何が・・・、",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S22_2-0144",
+  "kind": "dialog",
+  "first": 520,
+  "last": 520,
+  "speaker": "京一",
+  "text": "・・・・・・？",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S22_2-0145",
+  "kind": "dialog",
+  "first": 523,
+  "last": 524,
+  "speaker": "京一",
+  "text": "どうした？\nなんかあったのか？",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S22_2-0146",
+  "kind": "dialog",
+  "first": 525,
+  "last": 525,
+  "speaker": "京一",
+  "text": "・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S22_2-0147",
+  "kind": "dialog",
+  "first": 527,
+  "last": 528,
+  "speaker": "京一",
+  "text": "わかった、後でちゃんと\n聞いてやるよ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S22_2-0148",
+  "kind": "dialog",
+  "first": 529,
+  "last": 530,
+  "speaker": "京一",
+  "text": "全部終わってから、\nゆっくり・・・なッ？",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S22_2-0149",
+  "kind": "dialog",
+  "first": 532,
+  "last": 533,
+  "speaker": "京一",
+  "text": "なんかいいことでも\nあったのか？",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S22_2-0150",
+  "kind": "dialog",
+  "first": 534,
+  "last": 534,
+  "speaker": "京一",
+  "text": "・・・まッ、いいけどよ。",
+  "end": "_",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S22_2-0151",
+  "kind": "dialog",
+  "first": 535,
+  "last": 535,
+  "speaker": "京一",
+  "text": "そっか・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S22_2-0152",
+  "kind": "dialog",
+  "first": 537,
+  "last": 537,
+  "speaker": "京一",
+  "text": "まァ、後で聞いてやるよ。",
+  "end": "_",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S22_2-0153",
+  "kind": "dialog",
+  "first": 538,
+  "last": 538,
+  "speaker": "京一",
+  "text": "・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S22_2-0154",
+  "kind": "dialog",
+  "first": 540,
+  "last": 541,
+  "speaker": "京一",
+  "text": "まッ、話したくねェなら\nそれでいいさ。",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S22_2-0155",
+  "kind": "dialog",
+  "first": 542,
+  "last": 543,
+  "speaker": "京一",
+  "text": "それより今は、\nこの事態をどうにかしねェとな。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S22_2-0156",
+  "kind": "dialog",
+  "first": 544,
+  "last": 544,
+  "speaker": "京一",
+  "text": "・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S22_2-0157",
+  "kind": "dialog",
+  "first": 547,
+  "last": 547,
+  "speaker": "京一",
+  "text": "{pr00}―――。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S22_2-0158",
+  "kind": "dialog",
+  "first": 548,
+  "last": 549,
+  "speaker": "京一",
+  "text": "ここまで、\nホント、色々あったよな。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S22_2-0159",
+  "kind": "dialog",
+  "first": 550,
+  "last": 551,
+  "speaker": "京一",
+  "text": "お前が俺たちのトコに\n来てからよ・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S22_2-0160",
+  "kind": "dialog",
+  "first": 559,
+  "last": 560,
+  "speaker": "京一",
+  "text": "けど、もうわかってんだろ？\nお前は―――、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S22_2-0161",
+  "kind": "dialog",
+  "first": 585,
+  "last": 585,
+  "speaker": "京一",
+  "text": "お前は・・・、",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S22_2-0162",
+  "kind": "dialog",
+  "first": 592,
+  "last": 592,
+  "speaker": "京一",
+  "text": "ひとりじゃねェんだぜ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S22_2-0163",
+  "kind": "dialog",
+  "first": 596,
+  "last": 597,
+  "speaker": "京一",
+  "text": "それに、お前にゃ\nこの俺がついてるんだ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S22_2-0164",
+  "kind": "dialog",
+  "first": 598,
+  "last": 598,
+  "speaker": "京一",
+  "text": "何も・・・心配するこたねェよ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S22_2-0165",
+  "kind": "dialog",
+  "first": 600,
+  "last": 600,
+  "speaker": "京一",
+  "text": "{pr00}・・・、",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S22_2-0166",
+  "kind": "dialog",
+  "first": 605,
+  "last": 605,
+  "speaker": "京一",
+  "text": "おわッ―――。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S22_2-0167",
+  "kind": "dialog",
+  "first": 606,
+  "last": 607,
+  "speaker": "京一",
+  "text": "ちッ、\nまた揺れてきやがったか・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S22_2-0168",
+  "kind": "dialog",
+  "first": 609,
+  "last": 609,
+  "speaker": "美里",
+  "text": "{pr01}―――！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S22_2-0169",
+  "kind": "dialog",
+  "first": 613,
+  "last": 614,
+  "speaker": "美里",
+  "text": "よかった・・・、\n無事だったのね。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S22_2-0170",
+  "kind": "dialog",
+  "first": 618,
+  "last": 618,
+  "speaker": "小蒔",
+  "text": "いったい何の話してたの？",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S22_2-0171",
+  "kind": "dialog",
+  "first": 619,
+  "last": 620,
+  "speaker": "小蒔",
+  "text": "こんな時に、\n内緒話なんてナシだぞッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S22_2-0172",
+  "kind": "dialog",
+  "first": 621,
+  "last": 622,
+  "speaker": "京一",
+  "text": "へへへ、なに、そんな大した\n話じゃねェさ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S22_2-0173",
+  "kind": "dialog",
+  "first": 626,
+  "last": 627,
+  "speaker": "醍醐",
+  "text": "それじゃあ、全員揃ったことだし、\nそろそろ行くとしよう。",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S22_2-0174",
+  "kind": "dialog",
+  "first": 630,
+  "last": 630,
+  "speaker": "美里",
+  "text": "{pr01}―――！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S22_2-0175",
+  "kind": "dialog",
+  "first": 633,
+  "last": 634,
+  "speaker": "美里",
+  "text": "よかった、\n無事だったのね・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S22_2-0176",
+  "kind": "dialog",
+  "first": 635,
+  "last": 636,
+  "speaker": "美里",
+  "text": "あの塔が現れた場所・・・、\nちょうど、学校の辺りでしょう？",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S22_2-0177",
+  "kind": "dialog",
+  "first": 637,
+  "last": 638,
+  "speaker": "美里",
+  "text": "{pr01}の事が心配だったから\n迎えにきたのだけれど、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S22_2-0178",
+  "kind": "dialog",
+  "first": 639,
+  "last": 639,
+  "speaker": "美里",
+  "text": "・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S22_2-0179",
+  "kind": "dialog",
+  "first": 641,
+  "last": 642,
+  "speaker": "美里",
+  "text": "どうしたの？\n何か・・・あったの？",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S22_2-0180",
+  "kind": "dialog",
+  "first": 643,
+  "last": 643,
+  "speaker": "美里",
+  "text": "{pr01}・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S22_2-0181",
+  "kind": "dialog",
+  "first": 644,
+  "last": 645,
+  "speaker": "美里",
+  "text": "その話は・・・、\nあとでゆっくりしましょう。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S22_2-0182",
+  "kind": "dialog",
+  "first": 646,
+  "last": 647,
+  "speaker": "美里",
+  "text": "学校のことも、\nマリア先生のことも・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S22_2-0183",
+  "kind": "dialog",
+  "first": 648,
+  "last": 649,
+  "speaker": "美里",
+  "text": "すべてが\n終わったら・・・・・・。",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S22_2-0184",
+  "kind": "dialog",
+  "first": 650,
+  "last": 651,
+  "speaker": "美里",
+  "text": "何か・・・、\nいいことでもあったの？",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S22_2-0185",
+  "kind": "dialog",
+  "first": 652,
+  "last": 652,
+  "speaker": "美里",
+  "text": "・・・・・・。",
+  "end": "_",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S22_2-0186",
+  "kind": "dialog",
+  "first": 653,
+  "last": 653,
+  "speaker": "美里",
+  "text": "そう・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S22_2-0187",
+  "kind": "dialog",
+  "first": 654,
+  "last": 655,
+  "speaker": "美里",
+  "text": "よかったら、\n後で、聞かせてね。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S22_2-0188",
+  "kind": "dialog",
+  "first": 656,
+  "last": 657,
+  "speaker": "美里",
+  "text": "すべてが\n終わったら・・・。",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S22_2-0189",
+  "kind": "dialog",
+  "first": 658,
+  "last": 658,
+  "speaker": "美里",
+  "text": "そう・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S22_2-0190",
+  "kind": "dialog",
+  "first": 659,
+  "last": 660,
+  "speaker": "美里",
+  "text": "話したくないのなら、\nそれでいいの・・・。",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S22_2-0191",
+  "kind": "dialog",
+  "first": 661,
+  "last": 662,
+  "speaker": "美里",
+  "text": "それより今は、\n上野へ向かわなくては。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S22_2-0192",
+  "kind": "dialog",
+  "first": 663,
+  "last": 663,
+  "speaker": "美里",
+  "text": "・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S22_2-0193",
+  "kind": "dialog",
+  "first": 665,
+  "last": 665,
+  "speaker": "美里",
+  "text": "{pr01}―――。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S22_2-0194",
+  "kind": "dialog",
+  "first": 667,
+  "last": 668,
+  "speaker": "美里",
+  "text": "ここまで、本当に、\nいろんなことがあったわね。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S22_2-0195",
+  "kind": "dialog",
+  "first": 669,
+  "last": 670,
+  "speaker": "美里",
+  "text": "あの日から、\nいろんなことが・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S22_2-0196",
+  "kind": "dialog",
+  "first": 678,
+  "last": 679,
+  "speaker": "美里",
+  "text": "でも、あなたはもう\n知っているはず。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S22_2-0197",
+  "kind": "dialog",
+  "first": 680,
+  "last": 680,
+  "speaker": "美里",
+  "text": "あなたは―――、",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S22_2-0198",
+  "kind": "dialog",
+  "first": 705,
+  "last": 705,
+  "speaker": "美里",
+  "text": "あなたは・・・、",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S22_2-0199",
+  "kind": "dialog",
+  "first": 712,
+  "last": 712,
+  "speaker": "美里",
+  "text": "ひとりじゃない・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S22_2-0200",
+  "kind": "dialog",
+  "first": 716,
+  "last": 717,
+  "speaker": "美里",
+  "text": "私たちは、\n最後まで一緒よ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S22_2-0201",
+  "kind": "dialog",
+  "first": 718,
+  "last": 718,
+  "speaker": "美里",
+  "text": "{pr01}・・・、",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S22_2-0202",
+  "kind": "dialog",
+  "first": 723,
+  "last": 723,
+  "speaker": "美里",
+  "text": "きゃッ―――。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S22_2-0203",
+  "kind": "dialog",
+  "first": 724,
+  "last": 724,
+  "speaker": "美里",
+  "text": "また揺れが・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S22_2-0204",
+  "kind": "dialog",
+  "first": 726,
+  "last": 726,
+  "speaker": "京一",
+  "text": "{pr00}―――！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S22_2-0205",
+  "kind": "dialog",
+  "first": 730,
+  "last": 731,
+  "speaker": "京一",
+  "text": "美里も・・・、\nこんなトコで何やってんだよッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S22_2-0206",
+  "kind": "dialog",
+  "first": 735,
+  "last": 736,
+  "speaker": "小蒔",
+  "text": "こんな時に、\n内緒話なんてナシだぞッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S22_2-0207",
+  "kind": "dialog",
+  "first": 737,
+  "last": 738,
+  "speaker": "美里",
+  "text": "うふふ、小蒔ったら。\nそんなんじゃないわよ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S22_2-0208",
+  "kind": "dialog",
+  "first": 742,
+  "last": 743,
+  "speaker": "醍醐",
+  "text": "それじゃあ、全員揃ったことだし、\nそろそろ行くとしよう。",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S22_2-0209",
+  "kind": "dialog",
+  "first": 746,
+  "last": 746,
+  "speaker": "小蒔",
+  "text": "{pr03}―――！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S22_2-0210",
+  "kind": "dialog",
+  "first": 749,
+  "last": 750,
+  "speaker": "小蒔",
+  "text": "よかった、\n無事だったんだねッ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S22_2-0211",
+  "kind": "dialog",
+  "first": 751,
+  "last": 752,
+  "speaker": "小蒔",
+  "text": "あの塔が現れた場所って、\nちょうど、学校の辺りだろ？",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S22_2-0212",
+  "kind": "dialog",
+  "first": 753,
+  "last": 754,
+  "speaker": "小蒔",
+  "text": "ボク、{pr03}のコト\n心配だったから・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S22_2-0213",
+  "kind": "dialog",
+  "first": 755,
+  "last": 755,
+  "speaker": "小蒔",
+  "text": "迎えにきたんだよッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S22_2-0214",
+  "kind": "dialog",
+  "first": 756,
+  "last": 756,
+  "speaker": "小蒔",
+  "text": "・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S22_2-0215",
+  "kind": "dialog",
+  "first": 759,
+  "last": 760,
+  "speaker": "小蒔",
+  "text": "どしたの？\n何か・・・あったの？",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S22_2-0216",
+  "kind": "dialog",
+  "first": 762,
+  "last": 762,
+  "speaker": "小蒔",
+  "text": "{pr03}・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S22_2-0217",
+  "kind": "dialog",
+  "first": 763,
+  "last": 764,
+  "speaker": "小蒔",
+  "text": "ねェ、何もかも・・・、\nぜ～んぶ終わったらさ、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S22_2-0218",
+  "kind": "dialog",
+  "first": 765,
+  "last": 765,
+  "speaker": "小蒔",
+  "text": "ふたりでどっか行こうよ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S22_2-0219",
+  "kind": "dialog",
+  "first": 767,
+  "last": 768,
+  "speaker": "小蒔",
+  "text": "今の話はその時に、\nゆっくり聞かせてね・・・。",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S22_2-0220",
+  "kind": "dialog",
+  "first": 770,
+  "last": 771,
+  "speaker": "小蒔",
+  "text": "何か・・・、\nいいコトでもあったの？",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S22_2-0221",
+  "kind": "dialog",
+  "first": 772,
+  "last": 772,
+  "speaker": "小蒔",
+  "text": "・・・・・・。",
+  "end": "_",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S22_2-0222",
+  "kind": "dialog",
+  "first": 774,
+  "last": 774,
+  "speaker": "小蒔",
+  "text": "そう・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S22_2-0223",
+  "kind": "dialog",
+  "first": 775,
+  "last": 776,
+  "speaker": "小蒔",
+  "text": "よかったら、\n後で、聞かせてよ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S22_2-0224",
+  "kind": "dialog",
+  "first": 777,
+  "last": 778,
+  "speaker": "小蒔",
+  "text": "すべてが・・・、\n終わったらさッ。",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S22_2-0225",
+  "kind": "dialog",
+  "first": 780,
+  "last": 780,
+  "speaker": "小蒔",
+  "text": "そっか・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S22_2-0226",
+  "kind": "dialog",
+  "first": 781,
+  "last": 782,
+  "speaker": "小蒔",
+  "text": "話したくないのなら、\nそれでいいよ。",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S22_2-0227",
+  "kind": "dialog",
+  "first": 783,
+  "last": 784,
+  "speaker": "小蒔",
+  "text": "それより今は、\n上野へ向かわなくちゃね。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S22_2-0228",
+  "kind": "dialog",
+  "first": 785,
+  "last": 785,
+  "speaker": "小蒔",
+  "text": "・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S22_2-0229",
+  "kind": "dialog",
+  "first": 788,
+  "last": 788,
+  "speaker": "小蒔",
+  "text": "{pr03}―――。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S22_2-0230",
+  "kind": "dialog",
+  "first": 789,
+  "last": 790,
+  "speaker": "小蒔",
+  "text": "ここまで、本当に、\nいろんなことがあったね。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S22_2-0231",
+  "kind": "dialog",
+  "first": 791,
+  "last": 792,
+  "speaker": "小蒔",
+  "text": "あの日から、\nいろんなことが・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S22_2-0232",
+  "kind": "dialog",
+  "first": 800,
+  "last": 801,
+  "speaker": "小蒔",
+  "text": "でも、{pr03}。\nキミはもう知っているはずだよ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S22_2-0233",
+  "kind": "dialog",
+  "first": 802,
+  "last": 802,
+  "speaker": "小蒔",
+  "text": "キミは―――、",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S22_2-0234",
+  "kind": "dialog",
+  "first": 827,
+  "last": 827,
+  "speaker": "小蒔",
+  "text": "キミは・・・、",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S22_2-0235",
+  "kind": "dialog",
+  "first": 834,
+  "last": 834,
+  "speaker": "小蒔",
+  "text": "ひとりじゃない・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S22_2-0236",
+  "kind": "dialog",
+  "first": 838,
+  "last": 839,
+  "speaker": "小蒔",
+  "text": "エヘヘ・・・。ボクたちは、\n最後まで一緒だよッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S22_2-0237",
+  "kind": "dialog",
+  "first": 840,
+  "last": 840,
+  "speaker": "小蒔",
+  "text": "{pr03}・・・、",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S22_2-0238",
+  "kind": "dialog",
+  "first": 845,
+  "last": 845,
+  "speaker": "小蒔",
+  "text": "わッ―――。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S22_2-0239",
+  "kind": "dialog",
+  "first": 846,
+  "last": 846,
+  "speaker": "小蒔",
+  "text": "また揺れが・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S22_2-0240",
+  "kind": "dialog",
+  "first": 848,
+  "last": 848,
+  "speaker": "京一",
+  "text": "{pr00}―――！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S22_2-0241",
+  "kind": "dialog",
+  "first": 852,
+  "last": 853,
+  "speaker": "京一",
+  "text": "小蒔も・・・、\nこんなトコで何やってんだよッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S22_2-0242",
+  "kind": "dialog",
+  "first": 854,
+  "last": 855,
+  "speaker": "小蒔",
+  "text": "エヘヘ・・・。\nナイショだよッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S22_2-0243",
+  "kind": "dialog",
+  "first": 859,
+  "last": 860,
+  "speaker": "美里",
+  "text": "うふふ・・・。\n小蒔ったら。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S22_2-0244",
+  "kind": "dialog",
+  "first": 861,
+  "last": 862,
+  "speaker": "美里",
+  "text": "でも、{pr01}が\n無事でよかったわ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S22_2-0245",
+  "kind": "dialog",
+  "first": 866,
+  "last": 867,
+  "speaker": "醍醐",
+  "text": "それじゃあ、全員揃ったことだし、\nそろそろ行くとしよう。",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S22_2-0246",
+  "kind": "dialog",
+  "first": 870,
+  "last": 870,
+  "speaker": "醍醐",
+  "text": "{pr02}―――！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S22_2-0247",
+  "kind": "dialog",
+  "first": 874,
+  "last": 874,
+  "speaker": "醍醐",
+  "text": "無事だったんだな、{pr02}。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S22_2-0248",
+  "kind": "dialog",
+  "first": 875,
+  "last": 876,
+  "speaker": "醍醐",
+  "text": "あの塔が現れた場所は、\nちょうど、学校ある辺りだろう？",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S22_2-0249",
+  "kind": "dialog",
+  "first": 877,
+  "last": 878,
+  "speaker": "醍醐",
+  "text": "お前が心配だったんで、\n来てみたんだが・・・、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S22_2-0250",
+  "kind": "dialog",
+  "first": 880,
+  "last": 880,
+  "speaker": "醍醐",
+  "text": "・・・・・・？",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S22_2-0251",
+  "kind": "dialog",
+  "first": 882,
+  "last": 883,
+  "speaker": "醍醐",
+  "text": "どうした？\n何かあったのか？",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S22_2-0252",
+  "kind": "dialog",
+  "first": 884,
+  "last": 884,
+  "speaker": "醍醐",
+  "text": "{pr02}・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S22_2-0253",
+  "kind": "dialog",
+  "first": 886,
+  "last": 887,
+  "speaker": "醍醐",
+  "text": "何があったのか、\n今は詳しくは聞かない。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S22_2-0254",
+  "kind": "dialog",
+  "first": 888,
+  "last": 889,
+  "speaker": "醍醐",
+  "text": "その代わり、すべて終わったら\n少し俺に付き合わないか？",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S22_2-0255",
+  "kind": "dialog",
+  "first": 890,
+  "last": 891,
+  "speaker": "醍醐",
+  "text": "お前とはもう少し、\n話をしたいとおもっていたんだ。",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S22_2-0256",
+  "kind": "dialog",
+  "first": 892,
+  "last": 893,
+  "speaker": "醍醐",
+  "text": "何かいいことでも\nあったのか？",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S22_2-0257",
+  "kind": "dialog",
+  "first": 895,
+  "last": 895,
+  "speaker": "醍醐",
+  "text": "・・・・・・。",
+  "end": "_",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S22_2-0258",
+  "kind": "dialog",
+  "first": 896,
+  "last": 896,
+  "speaker": "醍醐",
+  "text": "そうか・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S22_2-0259",
+  "kind": "dialog",
+  "first": 898,
+  "last": 899,
+  "speaker": "醍醐",
+  "text": "それなら後で\n聞かせてくれないか？",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S22_2-0260",
+  "kind": "dialog",
+  "first": 900,
+  "last": 900,
+  "speaker": "醍醐",
+  "text": "すべて終わったら・・・な。",
+  "end": "_",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S22_2-0261",
+  "kind": "dialog",
+  "first": 901,
+  "last": 901,
+  "speaker": "醍醐",
+  "text": "そうか・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S22_2-0262",
+  "kind": "dialog",
+  "first": 903,
+  "last": 904,
+  "speaker": "醍醐",
+  "text": "話したくないのなら、\n無理にいうことはないさ。",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S22_2-0263",
+  "kind": "dialog",
+  "first": 905,
+  "last": 906,
+  "speaker": "醍醐",
+  "text": "ともかく今は、\nこの事態をどうにかしないとな。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S22_2-0264",
+  "kind": "dialog",
+  "first": 907,
+  "last": 907,
+  "speaker": "醍醐",
+  "text": "・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S22_2-0265",
+  "kind": "dialog",
+  "first": 909,
+  "last": 909,
+  "speaker": "醍醐",
+  "text": "{pr02}―――。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S22_2-0266",
+  "kind": "dialog",
+  "first": 910,
+  "last": 911,
+  "speaker": "醍醐",
+  "text": "ここまで、本当に、\n色々な事があったな。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S22_2-0267",
+  "kind": "dialog",
+  "first": 912,
+  "last": 913,
+  "speaker": "醍醐",
+  "text": "お前がこの新宿に来た、\nあの日から・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S22_2-0268",
+  "kind": "dialog",
+  "first": 921,
+  "last": 922,
+  "speaker": "醍醐",
+  "text": "だが、もうわかっているだろう？\nお前は―――、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S22_2-0269",
+  "kind": "dialog",
+  "first": 947,
+  "last": 947,
+  "speaker": "醍醐",
+  "text": "お前は・・・、",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S22_2-0270",
+  "kind": "dialog",
+  "first": 954,
+  "last": 954,
+  "speaker": "醍醐",
+  "text": "ひとりじゃないんだ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S22_2-0271",
+  "kind": "dialog",
+  "first": 958,
+  "last": 959,
+  "speaker": "醍醐",
+  "text": "お前ひとりが何もかもを\n背負い込む必要はないんだぞ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S22_2-0272",
+  "kind": "dialog",
+  "first": 960,
+  "last": 961,
+  "speaker": "醍醐",
+  "text": "お前には俺たちが―――、\n俺がついているからな。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S22_2-0273",
+  "kind": "dialog",
+  "first": 963,
+  "last": 963,
+  "speaker": "醍醐",
+  "text": "{pr02}・・・、",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S22_2-0274",
+  "kind": "dialog",
+  "first": 968,
+  "last": 968,
+  "speaker": "醍醐",
+  "text": "うッ―――。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S22_2-0275",
+  "kind": "dialog",
+  "first": 969,
+  "last": 969,
+  "speaker": "醍醐",
+  "text": "また揺れてきたな・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S22_2-0276",
+  "kind": "dialog",
+  "first": 971,
+  "last": 971,
+  "speaker": "美里",
+  "text": "{pr01}―――！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S22_2-0277",
+  "kind": "dialog",
+  "first": 975,
+  "last": 976,
+  "speaker": "美里",
+  "text": "よかった・・・、\n無事だったのね。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S22_2-0278",
+  "kind": "dialog",
+  "first": 980,
+  "last": 980,
+  "speaker": "小蒔",
+  "text": "いったい何の話してたの？",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S22_2-0279",
+  "kind": "dialog",
+  "first": 981,
+  "last": 982,
+  "speaker": "小蒔",
+  "text": "こんな時に、\n内緒話なんてナシだぞッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S22_2-0280",
+  "kind": "dialog",
+  "first": 983,
+  "last": 984,
+  "speaker": "醍醐",
+  "text": "はは、なに、そんな大した\n話じゃないさ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S22_2-0281",
+  "kind": "dialog",
+  "first": 988,
+  "last": 989,
+  "speaker": "京一",
+  "text": "ッたく、こんな時に\nかてェ話、してんじゃねェよ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S22_2-0282",
+  "kind": "dialog",
+  "first": 990,
+  "last": 991,
+  "speaker": "京一",
+  "text": "まッ、{pr00}も\n無事だったみてェだし、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S22_2-0283",
+  "kind": "dialog",
+  "first": 992,
+  "last": 992,
+  "speaker": "京一",
+  "text": "そろそろ・・・行くか。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S22_2-0284",
+  "kind": "dialog",
+  "first": 995,
+  "last": 995,
+  "speaker": "醍醐",
+  "text": "あァ、そうだな。",
+  "end": "_",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S22_2-0285",
+  "kind": "dialog",
+  "first": 998,
+  "last": 998,
+  "speaker": "美里",
+  "text": "{pr01}―――！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S22_2-0286",
+  "kind": "dialog",
+  "first": 1001,
+  "last": 1002,
+  "speaker": "美里",
+  "text": "よかった、\n無事だったのね・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S22_2-0287",
+  "kind": "dialog",
+  "first": 1005,
+  "last": 1006,
+  "speaker": "小蒔",
+  "text": "あの塔が出てきたトコって\nちょうど学校の辺りだろ？",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S22_2-0288",
+  "kind": "dialog",
+  "first": 1007,
+  "last": 1008,
+  "speaker": "小蒔",
+  "text": "心配だったから\n迎えにきたんだよッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S22_2-0289",
+  "kind": "dialog",
+  "first": 1011,
+  "last": 1012,
+  "speaker": "京一",
+  "text": "まッ、{pr00}も\nなんともねェみてェだし、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S22_2-0290",
+  "kind": "dialog",
+  "first": 1013,
+  "last": 1014,
+  "speaker": "京一",
+  "text": "そろそろ急がねェと、\nやべェかもな・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S22_2-0291",
+  "kind": "dialog",
+  "first": 1017,
+  "last": 1017,
+  "speaker": "醍醐",
+  "text": "あァ、そうだな・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S22_2-0292",
+  "kind": "dialog",
+  "first": 1019,
+  "last": 1020,
+  "speaker": "醍醐",
+  "text": "ここまで色々あったが、\n本当に・・・これが最後だな。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S22_2-0293",
+  "kind": "dialog",
+  "first": 1023,
+  "last": 1024,
+  "speaker": "美里",
+  "text": "えェ・・・。\n本当に、色々あったわね。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S22_2-0294",
+  "kind": "dialog",
+  "first": 1025,
+  "last": 1026,
+  "speaker": "美里",
+  "text": "あの日から、\nいろんなことが・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S22_2-0295",
+  "kind": "dialog",
+  "first": 1034,
+  "last": 1035,
+  "speaker": "小蒔",
+  "text": "でも、{pr03}はもう\n知っているはずだよッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S22_2-0296",
+  "kind": "dialog",
+  "first": 1036,
+  "last": 1036,
+  "speaker": "小蒔",
+  "text": "キミは―――、",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S22_2-0297",
+  "kind": "dialog",
+  "first": 1060,
+  "last": 1060,
+  "speaker": "小蒔",
+  "text": "ひとりじゃないんだよ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S22_2-0298",
+  "kind": "dialog",
+  "first": 1064,
+  "last": 1065,
+  "speaker": "小蒔",
+  "text": "えへへ・・・、\nボクたちは最後まで一緒だよッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S22_2-0299",
+  "kind": "dialog",
+  "first": 1068,
+  "last": 1069,
+  "speaker": "京一",
+  "text": "へへッ、\nまァ、そういうこった。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S22_2-0300",
+  "kind": "dialog",
+  "first": 1070,
+  "last": 1071,
+  "speaker": "京一",
+  "text": "それじゃあ、\nそろそろ――――――、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S22_2-0301",
+  "kind": "dialog",
+  "first": 1076,
+  "last": 1076,
+  "speaker": "京一",
+  "text": "おわッ―――。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S22_2-0302",
+  "kind": "dialog",
+  "first": 1077,
+  "last": 1078,
+  "speaker": "京一",
+  "text": "ちッ、\nまた揺れてきやがったか・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S22_2-0303",
+  "kind": "dialog",
+  "first": 1079,
+  "last": 1080,
+  "speaker": "小蒔",
+  "text": "ホントにそろそろ\n急いだ方がいいねッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S22_2-0304",
+  "kind": "dialog",
+  "first": 1082,
+  "last": 1082,
+  "speaker": "醍醐",
+  "text": "そうだな―――。",
+  "end": "_",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S22_2-0305",
+  "kind": "dialog",
+  "first": 1083,
+  "last": 1083,
+  "speaker": "醍醐",
+  "text": "みんな・・・、用意はいいな？",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S22_2-0306",
+  "kind": "dialog",
+  "first": 1085,
+  "last": 1085,
+  "speaker": "京一",
+  "text": "おうッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S22_2-0307",
+  "kind": "dialog",
+  "first": 1086,
+  "last": 1086,
+  "speaker": "小蒔",
+  "text": "もっちろんッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S22_2-0308",
+  "kind": "dialog",
+  "first": 1087,
+  "last": 1087,
+  "speaker": "美里",
+  "text": "えェ・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S22_2-0309",
+  "kind": "dialog",
+  "first": 1088,
+  "last": 1088,
+  "speaker": "醍醐",
+  "text": "よし―――出発するぞ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S22_2-0310",
+  "kind": "dialog",
+  "first": 1093,
+  "last": 1093,
+  "speaker": "京一",
+  "text": "よっしゃッ―――！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S22_2-0311",
+  "kind": "dialog",
+  "first": 1098,
+  "last": 1098,
+  "speaker": "京一",
+  "text": "行くぜ、寛永寺へッ―――！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S22_2-0312",
+  "kind": "dialog",
+  "first": 1122,
+  "last": 1122,
+  "speaker": "マリア",
+  "text": "{pr27}――――――。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S22_2-0313",
+  "kind": "dialog",
+  "first": 1126,
+  "last": 1126,
+  "speaker": "マリア",
+  "text": "アナタを―――、",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S22_2-0314",
+  "kind": "dialog",
+  "first": 1127,
+  "last": 1127,
+  "speaker": "マリア",
+  "text": "愛していたわ・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ }
+]

@@ -1,0 +1,2954 @@
+[
+ {
+  "id": "S20_3-0001",
+  "kind": "dialog",
+  "first": 4,
+  "last": 5,
+  "speaker": "京一",
+  "text": "一体、\n何がどうなってんだッ！？",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_3-0002",
+  "kind": "dialog",
+  "first": 6,
+  "last": 7,
+  "speaker": "京一",
+  "text": "今更、鬼なんて・・・、\nタチが悪すぎるぜッ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_3-0003",
+  "kind": "dialog",
+  "first": 10,
+  "last": 10,
+  "speaker": "小蒔",
+  "text": "もしかして・・・、",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S20_3-0004",
+  "kind": "dialog",
+  "first": 11,
+  "last": 11,
+  "speaker": "小蒔",
+  "text": "まだ、鬼道衆が・・・？",
+  "end": "_",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S20_3-0005",
+  "kind": "dialog",
+  "first": 15,
+  "last": 16,
+  "speaker": "劉",
+  "text": "せやけど・・・今のわいは\n¦私　怨　で«し゛ふ゛んのために»闘うてるだけや。",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   3
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_3-0006",
+  "kind": "dialog",
+  "first": 18,
+  "last": 18,
+  "speaker": "劉",
+  "text": "せやけど・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S20_3-0007",
+  "kind": "dialog",
+  "first": 19,
+  "last": 19,
+  "speaker": "劉",
+  "text": "{pr19}、",
+  "end": "_",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S20_3-0008",
+  "kind": "dialog",
+  "first": 21,
+  "last": 22,
+  "speaker": "劉",
+  "text": "わいの話・・・、\n聞いてくれるか？",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   3
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_3-0009",
+  "kind": "dialog",
+  "first": 25,
+  "last": 25,
+  "speaker": "劉",
+  "text": "{pr19}・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S20_3-0010",
+  "kind": "dialog",
+  "first": 26,
+  "last": 27,
+  "speaker": "劉",
+  "text": "なんや、わい、\nほんまに泣けてきたわ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   3
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_3-0011",
+  "kind": "dialog",
+  "first": 28,
+  "last": 29,
+  "speaker": "劉",
+  "text": "あの人も・・・、\nきっとええ人やったんやろな。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   3
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_3-0012",
+  "kind": "dialog",
+  "first": 30,
+  "last": 30,
+  "speaker": "劉",
+  "text": "弦麻殿も・・・・・・。",
+  "end": "_",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S20_3-0013",
+  "kind": "dialog",
+  "first": 33,
+  "last": 33,
+  "speaker": "劉",
+  "text": "{pr19}・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S20_3-0014",
+  "kind": "dialog",
+  "first": 34,
+  "last": 35,
+  "speaker": "劉",
+  "text": "アンタ・・・、\nほんまにええやっちゃな。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   3
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_3-0015",
+  "kind": "dialog",
+  "first": 36,
+  "last": 37,
+  "speaker": "劉",
+  "text": "弦麻殿の息子がこんなええ奴で、\nわい・・・むっちゃ嬉しいわ。",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   3
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_3-0016",
+  "kind": "dialog",
+  "first": 42,
+  "last": 42,
+  "speaker": "美里",
+  "text": "劉くん・・・、",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S20_3-0017",
+  "kind": "dialog",
+  "first": 43,
+  "last": 44,
+  "speaker": "美里",
+  "text": "どうして{pr01}の\nお父さんの事を・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_3-0018",
+  "kind": "dialog",
+  "first": 45,
+  "last": 45,
+  "speaker": "劉",
+  "text": "・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S20_3-0019",
+  "kind": "dialog",
+  "first": 50,
+  "last": 50,
+  "speaker": "劉",
+  "text": "なァ、{pr19}。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S20_3-0020",
+  "kind": "dialog",
+  "first": 51,
+  "last": 52,
+  "speaker": "劉",
+  "text": "わいとあんたは、ずーっと昔に\n一度、¦会«お»うてるんやで？",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   3
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_3-0021",
+  "kind": "dialog",
+  "first": 53,
+  "last": 53,
+  "speaker": "劉",
+  "text": "１７年前――――――、",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S20_3-0022",
+  "kind": "dialog",
+  "first": 54,
+  "last": 54,
+  "speaker": "劉",
+  "text": "¦客家«はっか»の村で――――――。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S20_3-0023",
+  "kind": "dialog",
+  "first": 55,
+  "last": 55,
+  "speaker": "醍醐",
+  "text": "客家・・・？",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S20_3-0024",
+  "kind": "dialog",
+  "first": 56,
+  "last": 57,
+  "speaker": "醍醐",
+  "text": "あの、{pr02}の\n親父さんたちが最後に闘った所か？",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_3-0025",
+  "kind": "dialog",
+  "first": 59,
+  "last": 60,
+  "speaker": "劉",
+  "text": "そうや。\n客家は中国の小数民族のひとつで、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   3
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_3-0026",
+  "kind": "dialog",
+  "first": 61,
+  "last": 62,
+  "speaker": "劉",
+  "text": "¦幾多«いくた»の戦乱を¦潜«くく゛»り抜けてきた、\n¦剛健弘毅«こ゛うけんこうき»で、誇り高い民族や。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   3
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_3-0027",
+  "kind": "dialog",
+  "first": 63,
+  "last": 64,
+  "speaker": "劉",
+  "text": "そして、\n１７年前――――――、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   3
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_3-0028",
+  "kind": "dialog",
+  "first": 65,
+  "last": 66,
+  "speaker": "劉",
+  "text": "龍山老師や道心のじいちゃんらと\n同じく、わいのじいちゃんもまた、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   3
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_3-0029",
+  "kind": "dialog",
+  "first": 67,
+  "last": 68,
+  "speaker": "劉",
+  "text": "弦麻殿と共に、\n¦奴«・»と闘ったひとりや。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   3
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_3-0030",
+  "kind": "dialog",
+  "first": 72,
+  "last": 73,
+  "speaker": "劉",
+  "text": "わいの村は地図にもよう¦載«の»らんような\n山間の小さな村や。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   3
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_3-0031",
+  "kind": "dialog",
+  "first": 74,
+  "last": 75,
+  "speaker": "劉",
+  "text": "せやけど、そこは中国にとって\n重大な意味を持つ場所なんや。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   3
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_3-0032",
+  "kind": "dialog",
+  "first": 76,
+  "last": 77,
+  "speaker": "劉",
+  "text": "大陸を支配する\n《黄龍の穴》を護るという、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   3
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_3-0033",
+  "kind": "dialog",
+  "first": 78,
+  "last": 78,
+  "speaker": "劉",
+  "text": "重大な意味と使命がな―――。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S20_3-0034",
+  "kind": "dialog",
+  "first": 79,
+  "last": 79,
+  "speaker": "小蒔",
+  "text": "黄龍の穴・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S20_3-0035",
+  "kind": "dialog",
+  "first": 80,
+  "last": 81,
+  "speaker": "小蒔",
+  "text": "つまり、この日本でいう、\n上野・・・ってことなんだね。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_3-0036",
+  "kind": "dialog",
+  "first": 82,
+  "last": 82,
+  "speaker": "劉",
+  "text": "その通りや。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S20_3-0037",
+  "kind": "dialog",
+  "first": 83,
+  "last": 84,
+  "speaker": "劉",
+  "text": "客家は小さな村やけど、\nその地相を始め、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   3
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_3-0038",
+  "kind": "dialog",
+  "first": 85,
+  "last": 86,
+  "speaker": "劉",
+  "text": "¦祭壇«さいた゛ん»を取り巻くように建てられた、\n¦八卦碑«はっけひ»を¦象«かたと゛»った集合住宅、¦円楼«ユアンロウ»、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   3
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_3-0039",
+  "kind": "dialog",
+  "first": 87,
+  "last": 88,
+  "speaker": "劉",
+  "text": "その入り口の数や方向、守護神の¦祭壇«さいた゛ん»\n村の至る所にあるすべてが、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   3
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_3-0040",
+  "kind": "dialog",
+  "first": 89,
+  "last": 90,
+  "speaker": "劉",
+  "text": "風水に基づき、龍穴の護りを\n¦堅固«けんこ»にするための呪法なんや。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   3
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_3-0041",
+  "kind": "dialog",
+  "first": 91,
+  "last": 92,
+  "speaker": "劉",
+  "text": "この村に生を受けたものは皆、\n黄龍の眠りを護るために生き―――、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   3
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_3-0042",
+  "kind": "dialog",
+  "first": 93,
+  "last": 94,
+  "speaker": "劉",
+  "text": "そして、\nその目的の為だけに死ぬ―――。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   3
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_3-0043",
+  "kind": "dialog",
+  "first": 95,
+  "last": 96,
+  "speaker": "劉",
+  "text": "それがわいら、\n客家¦封龍«フォンロン»の一族の定めや。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   3
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_3-0044",
+  "kind": "dialog",
+  "first": 97,
+  "last": 97,
+  "speaker": "劉",
+  "text": "そうはいっても、もう―――、",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S20_3-0045",
+  "kind": "dialog",
+  "first": 99,
+  "last": 100,
+  "speaker": "劉",
+  "text": "わいが\n最後のひとりやけどな・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   3
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_3-0046",
+  "kind": "dialog",
+  "first": 101,
+  "last": 102,
+  "speaker": "京一",
+  "text": "最後のひとりって・・・、\nどういうコトだよ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_3-0047",
+  "kind": "dialog",
+  "first": 103,
+  "last": 103,
+  "speaker": "京一",
+  "text": "まさか―――？",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S20_3-0048",
+  "kind": "dialog",
+  "first": 105,
+  "last": 105,
+  "speaker": "劉",
+  "text": "一瞬やった・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S20_3-0049",
+  "kind": "dialog",
+  "first": 107,
+  "last": 108,
+  "speaker": "劉",
+  "text": "¦蚩尤旗«しゆうき»の出現を予兆する、¦紅«あか»い¦彗星«すいせい»が\n空を渡った、あの夜――――――。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   3
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_3-0050",
+  "kind": "dialog",
+  "first": 113,
+  "last": 114,
+  "speaker": "劉",
+  "text": "弦麻殿とじいちゃんらが命懸けで\n封じたあの岩戸が開き―――、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   3
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_3-0051",
+  "kind": "dialog",
+  "first": 115,
+  "last": 116,
+  "speaker": "劉",
+  "text": "中から出てきたのは、\nほんまもんの剣鬼やった・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   3
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_3-0052",
+  "kind": "dialog",
+  "first": 122,
+  "last": 123,
+  "speaker": "劉",
+  "text": "奴の刀の一振りで、文字通り、\n村は¦塵«ちり»と化したんや。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   3
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_3-0053",
+  "kind": "dialog",
+  "first": 124,
+  "last": 124,
+  "speaker": "劉",
+  "text": "わいを・・・ひとり、残してな。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S20_3-0054",
+  "kind": "dialog",
+  "first": 125,
+  "last": 125,
+  "speaker": "劉",
+  "text": "・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S20_3-0055",
+  "kind": "dialog",
+  "first": 127,
+  "last": 128,
+  "speaker": "劉",
+  "text": "自由を取り戻した奴が、目指すのは\n次に龍脈の活性化を迎える、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   3
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_3-0056",
+  "kind": "dialog",
+  "first": 129,
+  "last": 130,
+  "speaker": "劉",
+  "text": "この日本やいうことを知ったわいは、\n迷わずこの地を踏んだ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   3
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_3-0057",
+  "kind": "dialog",
+  "first": 131,
+  "last": 131,
+  "speaker": "劉",
+  "text": "ただ・・・¦復讐«ふくしゅう»のためだけに。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S20_3-0058",
+  "kind": "dialog",
+  "first": 133,
+  "last": 133,
+  "speaker": "劉",
+  "text": "・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S20_3-0059",
+  "kind": "dialog",
+  "first": 138,
+  "last": 139,
+  "speaker": "劉",
+  "text": "アンタらと出¦会«お»うて、\nほんまに楽しかった。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   3
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_3-0060",
+  "kind": "dialog",
+  "first": 140,
+  "last": 141,
+  "speaker": "劉",
+  "text": "せやけどわい、こっからはもう、\nひとりで行くことに決めたんや。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   3
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_3-0061",
+  "kind": "dialog",
+  "first": 142,
+  "last": 143,
+  "speaker": "劉",
+  "text": "わいの私怨に、\nあんたらは巻き込めん。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   3
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_3-0062",
+  "kind": "dialog",
+  "first": 144,
+  "last": 144,
+  "speaker": "小蒔",
+  "text": "そんな・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S20_3-0063",
+  "kind": "dialog",
+  "first": 147,
+  "last": 148,
+  "speaker": "小蒔",
+  "text": "たとえ・・・、\n劉クンの目的が復讐でも、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_3-0064",
+  "kind": "dialog",
+  "first": 149,
+  "last": 150,
+  "speaker": "小蒔",
+  "text": "ボクたちが、やろうとしている\nことは一緒だよッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_3-0065",
+  "kind": "dialog",
+  "first": 153,
+  "last": 153,
+  "speaker": "京一",
+  "text": "あァ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S20_3-0066",
+  "kind": "dialog",
+  "first": 154,
+  "last": 155,
+  "speaker": "京一",
+  "text": "どっちにしろ、そいつを¦斃«たお»さなきゃ\nならねェことには変わりねェ。",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_3-0067",
+  "kind": "dialog",
+  "first": 157,
+  "last": 158,
+  "speaker": "京一",
+  "text": "一緒にやっていけねェって理由は\nねェよな、{pr00}？",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_3-0068",
+  "kind": "dialog",
+  "first": 159,
+  "last": 160,
+  "speaker": "京一",
+  "text": "くくッ、\nよせよ、{pr00}。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_3-0069",
+  "kind": "dialog",
+  "first": 161,
+  "last": 162,
+  "speaker": "京一",
+  "text": "そんなコトいうと、\n劉のヤツ、本気で泣くぜ？",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_3-0070",
+  "kind": "dialog",
+  "first": 165,
+  "last": 166,
+  "speaker": "醍醐",
+  "text": "ははは、\nどうやら―――、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_3-0071",
+  "kind": "dialog",
+  "first": 167,
+  "last": 168,
+  "speaker": "醍醐",
+  "text": "もうとっくに\n手遅れみたいだがな。",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_3-0072",
+  "kind": "dialog",
+  "first": 170,
+  "last": 171,
+  "speaker": "京一",
+  "text": "へェ、お前、随分と\n劉のコトかってるんだな。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_3-0073",
+  "kind": "dialog",
+  "first": 174,
+  "last": 175,
+  "speaker": "醍醐",
+  "text": "俺も、劉は頼りになる\n奴だとおもうぞ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_3-0074",
+  "kind": "dialog",
+  "first": 176,
+  "last": 177,
+  "speaker": "醍醐",
+  "text": "それに・・・仲間は多い方が\nいいだろう？なァ、劉。",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_3-0075",
+  "kind": "dialog",
+  "first": 179,
+  "last": 179,
+  "speaker": "京一",
+  "text": "あァ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S20_3-0076",
+  "kind": "dialog",
+  "first": 180,
+  "last": 181,
+  "speaker": "京一",
+  "text": "今更、水くせえェこと\nいうなッてんだよな。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_3-0077",
+  "kind": "dialog",
+  "first": 184,
+  "last": 184,
+  "speaker": "醍醐",
+  "text": "あァ、その通りだ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S20_3-0078",
+  "kind": "dialog",
+  "first": 185,
+  "last": 186,
+  "speaker": "醍醐",
+  "text": "俺たちはもうとっくに、共に闘う\n約束をしたとおもっていたぞ。",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_3-0079",
+  "kind": "dialog",
+  "first": 188,
+  "last": 188,
+  "speaker": "京一",
+  "text": "あァ、その通りだぜッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S20_3-0080",
+  "kind": "dialog",
+  "first": 191,
+  "last": 192,
+  "speaker": "醍醐",
+  "text": "劉も、\n今更、意地を張ることはない。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_3-0081",
+  "kind": "dialog",
+  "first": 193,
+  "last": 194,
+  "speaker": "醍醐",
+  "text": "俺たちはもうとっくに\n仲間なんだからな。",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_3-0082",
+  "kind": "dialog",
+  "first": 196,
+  "last": 197,
+  "speaker": "劉",
+  "text": "{pr19}・・・、\nアンタら・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   3
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_3-0083",
+  "kind": "dialog",
+  "first": 200,
+  "last": 201,
+  "speaker": "劉",
+  "text": "わい、わい・・・、\nほんまに嬉しいわ・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   3
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_3-0084",
+  "kind": "dialog",
+  "first": 202,
+  "last": 203,
+  "speaker": "劉",
+  "text": "あァ、もうッ、\nなんていうていいかわからへんッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   3
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_3-0085",
+  "kind": "dialog",
+  "first": 204,
+  "last": 205,
+  "speaker": "劉",
+  "text": "まだまだ、不便やな、\nわいの日本語は・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   3
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_3-0086",
+  "kind": "dialog",
+  "first": 207,
+  "last": 207,
+  "speaker": "劉",
+  "text": "おおきに、{pr19}・・・。",
+  "end": "_",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S20_3-0087",
+  "kind": "dialog",
+  "first": 209,
+  "last": 210,
+  "speaker": "劉",
+  "text": "¦謝謝«シェシェ»・・・、\nほんまに・・・ありがとな。",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   3
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_3-0088",
+  "kind": "dialog",
+  "first": 212,
+  "last": 213,
+  "speaker": "劉",
+  "text": "じいちゃんがいうとったことは\nやっぱ間違いやなかったんやな。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   3
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_3-0089",
+  "kind": "dialog",
+  "first": 214,
+  "last": 215,
+  "speaker": "劉",
+  "text": "わいと{pr19}は、\n共に闘うために出会う・・・て。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   3
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_3-0090",
+  "kind": "dialog",
+  "first": 216,
+  "last": 217,
+  "speaker": "劉",
+  "text": "わいの名前・・・弦月の弦は、\n弦麻殿の一字をもろうたものや。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   3
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_3-0091",
+  "kind": "dialog",
+  "first": 218,
+  "last": 219,
+  "speaker": "劉",
+  "text": "そして月は、その影となり\n共にあることの意―――。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   3
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_3-0092",
+  "kind": "dialog",
+  "first": 220,
+  "last": 220,
+  "speaker": "劉",
+  "text": "この名前はわいの誇りや。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S20_3-0093",
+  "kind": "dialog",
+  "first": 222,
+  "last": 223,
+  "speaker": "劉",
+  "text": "せやけど、わいが今ともに¦在«あ»るんは\n親父殿やのうて、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   3
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_3-0094",
+  "kind": "dialog",
+  "first": 224,
+  "last": 224,
+  "speaker": "劉",
+  "text": "{pr19}―――、",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S20_3-0095",
+  "kind": "dialog",
+  "first": 225,
+  "last": 226,
+  "speaker": "劉",
+  "text": "アンタやからなッ。\nこれ・・・もっといてや。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   3
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_3-0096",
+  "kind": "dialog",
+  "first": 228,
+  "last": 229,
+  "speaker": "劉",
+  "text": "それから、あんたらには\nこれやるわッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   3
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_3-0097",
+  "kind": "dialog",
+  "first": 233,
+  "last": 233,
+  "speaker": "小蒔",
+  "text": "わッ、美味しそう・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S20_3-0098",
+  "kind": "dialog",
+  "first": 237,
+  "last": 238,
+  "speaker": "醍醐",
+  "text": "ほう、\n劉の故郷の肉饅なのか。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_3-0099",
+  "kind": "dialog",
+  "first": 242,
+  "last": 243,
+  "speaker": "美里",
+  "text": "うふふ・・・。\nありがとう、劉くん。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_3-0100",
+  "kind": "dialog",
+  "first": 246,
+  "last": 246,
+  "speaker": "京一",
+  "text": "・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S20_3-0101",
+  "kind": "dialog",
+  "first": 248,
+  "last": 249,
+  "speaker": "京一",
+  "text": "おいッ、まさか俺のだけ\nねェなんていわねェだろうなッ！？",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_3-0102",
+  "kind": "dialog",
+  "first": 250,
+  "last": 251,
+  "speaker": "劉",
+  "text": "ちょっと待ってな。\n確か、あと一個くらい・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   3
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_3-0103",
+  "kind": "dialog",
+  "first": 252,
+  "last": 252,
+  "speaker": "劉",
+  "text": "あッ―――、",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S20_3-0104",
+  "kind": "dialog",
+  "first": 257,
+  "last": 257,
+  "speaker": "劉",
+  "text": "あかん、もう打ち止めや。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S20_3-0105",
+  "kind": "dialog",
+  "first": 258,
+  "last": 258,
+  "speaker": "京一",
+  "text": "何ィッ！？",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S20_3-0106",
+  "kind": "dialog",
+  "first": 260,
+  "last": 261,
+  "speaker": "劉",
+  "text": "ちゅーのは、軽～い¦冗談«シ゛ョーク»や。\nほいッ、あんさんの分。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   3
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_3-0107",
+  "kind": "dialog",
+  "first": 265,
+  "last": 266,
+  "speaker": "京一",
+  "text": "くそッ、\n人をおちょくりやがって・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_3-0108",
+  "kind": "dialog",
+  "first": 267,
+  "last": 268,
+  "speaker": "京一",
+  "text": "けど、お前、いつもこんなに肉饅\n持ち歩いてんのかよ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_3-0109",
+  "kind": "dialog",
+  "first": 269,
+  "last": 270,
+  "speaker": "劉",
+  "text": "当たり前やろ？\nわいの主食やさかいなッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   3
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_3-0110",
+  "kind": "dialog",
+  "first": 271,
+  "last": 271,
+  "speaker": "京一",
+  "text": "・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S20_3-0111",
+  "kind": "dialog",
+  "first": 274,
+  "last": 275,
+  "speaker": "劉",
+  "text": "ちゅうわけで、\nこれは、{pr19}の分なッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   3
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_3-0112",
+  "kind": "dialog",
+  "first": 277,
+  "last": 278,
+  "speaker": "劉",
+  "text": "あらためて・・・、\nこれからもよろしゅう頼むでッ！！",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   3
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_3-0113",
+  "kind": "dialog",
+  "first": 280,
+  "last": 281,
+  "speaker": "美里",
+  "text": "うふふ。\nよかったわね、劉くん。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_3-0114",
+  "kind": "dialog",
+  "first": 282,
+  "last": 283,
+  "speaker": "小蒔",
+  "text": "ホ～ント、\n泣き上戸だな、劉クンはッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_3-0115",
+  "kind": "dialog",
+  "first": 286,
+  "last": 287,
+  "speaker": "京一",
+  "text": "まァ、一件落着ってトコでよ、\n話の続きをしてくれよ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_3-0116",
+  "kind": "dialog",
+  "first": 288,
+  "last": 289,
+  "speaker": "京一",
+  "text": "鬼道衆じゃないってんなら、\nあの鬼共は、一体なんだ？",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_3-0117",
+  "kind": "dialog",
+  "first": 293,
+  "last": 293,
+  "speaker": "劉",
+  "text": "そうやった。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S20_3-0118",
+  "kind": "dialog",
+  "first": 294,
+  "last": 294,
+  "speaker": "劉",
+  "text": "話の本題がまだやったな。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S20_3-0119",
+  "kind": "dialog",
+  "first": 299,
+  "last": 299,
+  "speaker": "京一",
+  "text": "おい、{pr00}―――、",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S20_3-0120",
+  "kind": "dialog",
+  "first": 300,
+  "last": 300,
+  "speaker": "劉",
+  "text": "ええんや、京一。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S20_3-0121",
+  "kind": "dialog",
+  "first": 303,
+  "last": 304,
+  "speaker": "劉",
+  "text": "{pr19}がそういうんなら、\nしゃあないやんか。それに―――、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   3
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_3-0122",
+  "kind": "dialog",
+  "first": 305,
+  "last": 305,
+  "speaker": "劉",
+  "text": "これはわいが自分で決めたことや。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S20_3-0123",
+  "kind": "dialog",
+  "first": 306,
+  "last": 306,
+  "speaker": "美里",
+  "text": "そんな、劉くん・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S20_3-0124",
+  "kind": "dialog",
+  "first": 307,
+  "last": 308,
+  "speaker": "小蒔",
+  "text": "{pr03}、\nヒドイよ・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_3-0125",
+  "kind": "dialog",
+  "first": 309,
+  "last": 309,
+  "speaker": "劉",
+  "text": "もう・・・気にせんといてや。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S20_3-0126",
+  "kind": "dialog",
+  "first": 310,
+  "last": 311,
+  "speaker": "劉",
+  "text": "わいにはもう何もあらへん。\nひとりが・・・お似合いや。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   3
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_3-0127",
+  "kind": "dialog",
+  "first": 312,
+  "last": 313,
+  "speaker": "劉",
+  "text": "せやけど、せめてアンタらに、最低限\n必要なことだけ教えといたる。",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   3
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_3-0128",
+  "kind": "dialog",
+  "first": 315,
+  "last": 315,
+  "speaker": "劉",
+  "text": "そォか。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S20_3-0129",
+  "kind": "dialog",
+  "first": 316,
+  "last": 317,
+  "speaker": "劉",
+  "text": "それやったら、\n・・・しゃあないな。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   3
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_3-0130",
+  "kind": "dialog",
+  "first": 318,
+  "last": 319,
+  "speaker": "劉",
+  "text": "やっぱアンタらとは、\n一緒に行けんちゅうことやな。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   3
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_3-0131",
+  "kind": "dialog",
+  "first": 320,
+  "last": 320,
+  "speaker": "美里",
+  "text": "そんな、劉くん・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S20_3-0132",
+  "kind": "dialog",
+  "first": 321,
+  "last": 321,
+  "speaker": "小蒔",
+  "text": "ヒドイよ、{pr03}・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S20_3-0133",
+  "kind": "dialog",
+  "first": 322,
+  "last": 323,
+  "speaker": "劉",
+  "text": "ええんや。\nわいの話なんて、聞かんでええ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   3
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_3-0134",
+  "kind": "dialog",
+  "first": 324,
+  "last": 325,
+  "speaker": "劉",
+  "text": "せやけど、せめてあんたらに、最低限\n必要なことだけ教えといたる。",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   3
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_3-0135",
+  "kind": "dialog",
+  "first": 327,
+  "last": 328,
+  "speaker": "劉",
+  "text": "せやけど、ここでまた¦会«お»うたのも\n何かの縁やろ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   3
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_3-0136",
+  "kind": "dialog",
+  "first": 329,
+  "last": 330,
+  "speaker": "劉",
+  "text": "アンタらの役に立つこと、\n教えたる。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   3
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_3-0137",
+  "kind": "dialog",
+  "first": 333,
+  "last": 334,
+  "speaker": "美里",
+  "text": "私たちの・・・、\n役に立つこと？",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_3-0138",
+  "kind": "dialog",
+  "first": 335,
+  "last": 336,
+  "speaker": "美里",
+  "text": "劉くん、\nあなたは、一体・・・・・・？",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_3-0139",
+  "kind": "dialog",
+  "first": 339,
+  "last": 340,
+  "speaker": "劉",
+  "text": "わいのことは・・・、\n気にせんでええ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   3
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_3-0140",
+  "kind": "dialog",
+  "first": 341,
+  "last": 342,
+  "speaker": "劉",
+  "text": "それよりも、\nよう聞いとくんやで。",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   3
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_3-0141",
+  "kind": "dialog",
+  "first": 350,
+  "last": 351,
+  "speaker": "劉",
+  "text": "わいらが今¦闘«たたこ»うたんは、\n鬼道なんてもんとは次元が¦違«ちゃ»う。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   3
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_3-0142",
+  "kind": "dialog",
+  "first": 352,
+  "last": 353,
+  "speaker": "劉",
+  "text": "もっと本質的な\n《力》の働き・・・、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   3
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_3-0143",
+  "kind": "dialog",
+  "first": 354,
+  "last": 355,
+  "speaker": "劉",
+  "text": "¦魂魄«こんは゜く»を分離させることなく、\nその全てを――――――、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   3
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_3-0144",
+  "kind": "dialog",
+  "first": 356,
+  "last": 356,
+  "speaker": "劉",
+  "text": "陰そのものに塗り替える・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S20_3-0145",
+  "kind": "dialog",
+  "first": 357,
+  "last": 358,
+  "speaker": "劉",
+  "text": "そう、これこそがまさに、\n龍脈の乱れが産んだ鬼なんや。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   3
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_3-0146",
+  "kind": "dialog",
+  "first": 359,
+  "last": 359,
+  "speaker": "小蒔",
+  "text": "えッ・・・？",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S20_3-0147",
+  "kind": "dialog",
+  "first": 362,
+  "last": 363,
+  "speaker": "小蒔",
+  "text": "それって、ボクたちが\n今まで闘ってきた、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_3-0148",
+  "kind": "dialog",
+  "first": 364,
+  "last": 365,
+  "speaker": "小蒔",
+  "text": "《力》を持った敵のコトじゃ\nなかったのッ！？",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_3-0149",
+  "kind": "dialog",
+  "first": 366,
+  "last": 367,
+  "speaker": "劉",
+  "text": "強大すぎる\n能力を持った者を、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   3
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_3-0150",
+  "kind": "dialog",
+  "first": 368,
+  "last": 369,
+  "speaker": "劉",
+  "text": "欲望という名の下に\n支配するのは容易いことや。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   3
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_3-0151",
+  "kind": "dialog",
+  "first": 372,
+  "last": 373,
+  "speaker": "劉",
+  "text": "全ては、騒乱の下に更なる龍脈の\n活性化を¦促«うなか゛»すのが目的・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   3
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_3-0152",
+  "kind": "dialog",
+  "first": 374,
+  "last": 375,
+  "speaker": "劉",
+  "text": "そして、その全ての裏にいるのは\nたったひとりの男や。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   3
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_3-0153",
+  "kind": "dialog",
+  "first": 376,
+  "last": 376,
+  "speaker": "小蒔",
+  "text": "そいつが・・・・・・、",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S20_3-0154",
+  "kind": "dialog",
+  "first": 377,
+  "last": 377,
+  "speaker": "京一",
+  "text": "凶星の者ってわけか・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S20_3-0155",
+  "kind": "dialog",
+  "first": 378,
+  "last": 378,
+  "speaker": "劉",
+  "text": "あァ、そうや。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S20_3-0156",
+  "kind": "dialog",
+  "first": 383,
+  "last": 383,
+  "speaker": "劉",
+  "text": "そいつの名は――――――、",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S20_3-0157",
+  "kind": "dialog",
+  "first": 384,
+  "last": 384,
+  "speaker": "劉",
+  "text": "¦柳生«やき゛ゅう»――――――、",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S20_3-0158",
+  "kind": "dialog",
+  "first": 385,
+  "last": 385,
+  "speaker": "劉",
+  "text": "柳生　¦宗崇«むねたか»――――――。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S20_3-0159",
+  "kind": "dialog",
+  "first": 394,
+  "last": 394,
+  "speaker": "劉",
+  "text": "―――ッ！！",
+  "end": "_",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S20_3-0160",
+  "kind": "dialog",
+  "first": 398,
+  "last": 398,
+  "speaker": "小蒔",
+  "text": "何、この霧・・・！？",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S20_3-0161",
+  "kind": "dialog",
+  "first": 412,
+  "last": 412,
+  "speaker": "美里",
+  "text": "きゃッ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S20_3-0162",
+  "kind": "dialog",
+  "first": 413,
+  "last": 414,
+  "speaker": "醍醐",
+  "text": "くッ、\n一体、何が・・・！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_3-0163",
+  "kind": "dialog",
+  "first": 425,
+  "last": 426,
+  "speaker": "京一",
+  "text": "ちくしょォッ！！\n―――{pr00}！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_3-0164",
+  "kind": "dialog",
+  "first": 429,
+  "last": 429,
+  "speaker": "美里",
+  "text": "{pr01}――――――！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S20_3-0165",
+  "kind": "dialog",
+  "first": 438,
+  "last": 438,
+  "speaker": "男の声",
+  "text": "ついに―――、",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S20_3-0166",
+  "kind": "dialog",
+  "first": 439,
+  "last": 439,
+  "speaker": "男の声",
+  "text": "真実へとたどり着いたか。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S20_3-0167",
+  "kind": "dialog",
+  "first": 440,
+  "last": 440,
+  "speaker": "男の声",
+  "text": "{pm}{pn}よ―――。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S20_3-0168",
+  "kind": "dialog",
+  "first": 447,
+  "last": 447,
+  "speaker": "学生服の男",
+  "text": "ふっふっふっ・・・、",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S20_3-0169",
+  "kind": "dialog",
+  "first": 448,
+  "last": 449,
+  "speaker": "学生服の男",
+  "text": "お前は、この世界の\n新たな時代を¦担«にな»う者。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   7
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_3-0170",
+  "kind": "dialog",
+  "first": 450,
+  "last": 450,
+  "speaker": "学生服の男",
+  "text": "だが、もう遅いのだ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S20_3-0171",
+  "kind": "dialog",
+  "first": 451,
+  "last": 451,
+  "speaker": "学生服の男",
+  "text": "何もかも―――な。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S20_3-0172",
+  "kind": "dialog",
+  "first": 454,
+  "last": 455,
+  "speaker": "学生服の男",
+  "text": "お前の\n役目は終わったのだ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   7
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_3-0173",
+  "kind": "dialog",
+  "first": 456,
+  "last": 456,
+  "speaker": "学生服の男",
+  "text": "安心して、眠るがよい。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S20_3-0174",
+  "kind": "dialog",
+  "first": 457,
+  "last": 458,
+  "speaker": "学生服の男",
+  "text": "¦黄泉«よ　み»の国にて待つ、\n両親の元でな―――。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   7
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_3-0175",
+  "kind": "dialog",
+  "first": 462,
+  "last": 462,
+  "speaker": "学生服の男",
+  "text": "さらばだ――――――。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S20_3-0176",
+  "kind": "dialog",
+  "first": 470,
+  "last": 470,
+  "speaker": "学生服の男",
+  "text": "ふっふっふっ・・・、",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S20_3-0177",
+  "kind": "dialog",
+  "first": 474,
+  "last": 474,
+  "speaker": "学生服の男",
+  "text": "アーッハッハッハッ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S20_3-0178",
+  "kind": "dialog",
+  "first": 478,
+  "last": 479,
+  "speaker": "劉",
+  "text": "いや、\nそれはないで。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   3
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_3-0179",
+  "kind": "dialog",
+  "first": 482,
+  "last": 482,
+  "speaker": "醍醐",
+  "text": "劉・・・？",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S20_3-0180",
+  "kind": "dialog",
+  "first": 483,
+  "last": 484,
+  "speaker": "醍醐",
+  "text": "お前、\n何か知ってるのか？",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_3-0181",
+  "kind": "dialog",
+  "first": 487,
+  "last": 488,
+  "speaker": "劉",
+  "text": "あんたらが¦斃«たお»した、\nあの鬼道衆ってえ奴らは、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   3
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_3-0182",
+  "kind": "dialog",
+  "first": 489,
+  "last": 490,
+  "speaker": "劉",
+  "text": "鬼道ちゅう呪法をつこうて、\n人間を鬼に変えおった。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   3
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_3-0183",
+  "kind": "dialog",
+  "first": 491,
+  "last": 492,
+  "speaker": "劉",
+  "text": "人間には、陽の象徴である¦魂«こん»と\n陰の象徴である¦魄«は゜く»のふたつが、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   3
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_3-0184",
+  "kind": "dialog",
+  "first": 493,
+  "last": 494,
+  "speaker": "劉",
+  "text": "均等のバランスを保って\n肉体の中に宿ってるんや。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   3
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_3-0185",
+  "kind": "dialog",
+  "first": 495,
+  "last": 496,
+  "speaker": "劉",
+  "text": "鬼道っちゅうんは、\nこの魄の部分を肥大化させ、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   3
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_3-0186",
+  "kind": "dialog",
+  "first": 497,
+  "last": 498,
+  "speaker": "劉",
+  "text": "魂の部分―――つまり、\n人間の人間らしい部分を追いだし、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   3
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_3-0187",
+  "kind": "dialog",
+  "first": 499,
+  "last": 500,
+  "speaker": "劉",
+  "text": "代わりに怨念の固まりの如き悪霊を\nこの部分に植え付ける呪法や。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   3
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_3-0188",
+  "kind": "dialog",
+  "first": 501,
+  "last": 502,
+  "speaker": "劉",
+  "text": "怨念の固まりと化したそれは、\n最早人間の姿を留めてはおれんのや。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   3
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_3-0189",
+  "kind": "dialog",
+  "first": 503,
+  "last": 503,
+  "speaker": "美里",
+  "text": "それが・・・、",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S20_3-0190",
+  "kind": "dialog",
+  "first": 504,
+  "last": 505,
+  "speaker": "美里",
+  "text": "今まで私たちが\n闘ってきた鬼の正体なのね。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_3-0191",
+  "kind": "dialog",
+  "first": 507,
+  "last": 508,
+  "speaker": "劉",
+  "text": "そうや。\nせやけど、アンタら―――、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   3
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_3-0192",
+  "kind": "dialog",
+  "first": 509,
+  "last": 509,
+  "speaker": "劉",
+  "text": "五色不動を封印しおったやろ？",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S20_3-0193",
+  "kind": "dialog",
+  "first": 510,
+  "last": 511,
+  "speaker": "劉",
+  "text": "五色の鬼の護りによって、\n鬼道の材料となる怨霊共は、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   3
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_3-0194",
+  "kind": "dialog",
+  "first": 512,
+  "last": 513,
+  "speaker": "劉",
+  "text": "もうこの地には\n入ってこれんはずなんや。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   3
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_3-0195",
+  "kind": "dialog",
+  "first": 514,
+  "last": 514,
+  "speaker": "京一",
+  "text": "劉、お前――――――、",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S20_3-0196",
+  "kind": "dialog",
+  "first": 517,
+  "last": 517,
+  "speaker": "京一",
+  "text": "どうしてそこまで知ってる？",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S20_3-0197",
+  "kind": "dialog",
+  "first": 518,
+  "last": 518,
+  "speaker": "京一",
+  "text": "お前一体・・・何者なんだよッ！？",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S20_3-0198",
+  "kind": "dialog",
+  "first": 519,
+  "last": 520,
+  "speaker": "劉",
+  "text": "黙っとったことは・・・、\nすまんとおもうとる。",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   3
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_3-0199",
+  "kind": "dialog",
+  "first": 521,
+  "last": 521,
+  "speaker": "道心",
+  "text": "いや・・・それはねェな。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S20_3-0200",
+  "kind": "dialog",
+  "first": 523,
+  "last": 523,
+  "speaker": "醍醐",
+  "text": "道心先生！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S20_3-0201",
+  "kind": "dialog",
+  "first": 526,
+  "last": 527,
+  "speaker": "道心",
+  "text": "おめェら、\n五色不動を¦封印«ふういん»したろうが。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_3-0202",
+  "kind": "dialog",
+  "first": 528,
+  "last": 529,
+  "speaker": "道心",
+  "text": "その、五色の鬼の護りによって、\n鬼道の材料となる怨霊共は、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_3-0203",
+  "kind": "dialog",
+  "first": 530,
+  "last": 531,
+  "speaker": "道心",
+  "text": "もうこの地には\n入ってこれねェはずだ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_3-0204",
+  "kind": "dialog",
+  "first": 532,
+  "last": 533,
+  "speaker": "美里",
+  "text": "それじゃあ、\n一体、誰がこんな事を・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_3-0205",
+  "kind": "dialog",
+  "first": 534,
+  "last": 535,
+  "speaker": "道心",
+  "text": "この鬼共は、鬼道によって\n生み出されたもんじゃねェ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_3-0206",
+  "kind": "dialog",
+  "first": 536,
+  "last": 537,
+  "speaker": "道心",
+  "text": "もっと本質的な\n《力》の働き・・・、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_3-0207",
+  "kind": "dialog",
+  "first": 538,
+  "last": 539,
+  "speaker": "道心",
+  "text": "人間の¦魂魄«こんは゜く»を分離させることなく、\nその全てを――――――、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_3-0208",
+  "kind": "dialog",
+  "first": 540,
+  "last": 540,
+  "speaker": "道心",
+  "text": "陰そのものに塗り替える・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S20_3-0209",
+  "kind": "dialog",
+  "first": 541,
+  "last": 542,
+  "speaker": "道心",
+  "text": "これこそがまさに、\n龍脈の乱れが産んだ鬼―――。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_3-0210",
+  "kind": "dialog",
+  "first": 543,
+  "last": 543,
+  "speaker": "小蒔",
+  "text": "えッ・・・？",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S20_3-0211",
+  "kind": "dialog",
+  "first": 546,
+  "last": 547,
+  "speaker": "小蒔",
+  "text": "それって、ボクたちが\n今まで闘ってきた、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_3-0212",
+  "kind": "dialog",
+  "first": 548,
+  "last": 549,
+  "speaker": "小蒔",
+  "text": "《力》を持った敵のコトじゃ\nなかったのッ！？",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_3-0213",
+  "kind": "dialog",
+  "first": 550,
+  "last": 551,
+  "speaker": "道心",
+  "text": "強大すぎる\n能力を持った者を、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_3-0214",
+  "kind": "dialog",
+  "first": 552,
+  "last": 553,
+  "speaker": "道心",
+  "text": "欲望という名の下に\n支配するのは¦容易«たやす»い事だ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_3-0215",
+  "kind": "dialog",
+  "first": 556,
+  "last": 557,
+  "speaker": "道心",
+  "text": "全ては、騒乱の下に更なる龍脈の\n活性化を¦促«うなか゛»すのが目的・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_3-0216",
+  "kind": "dialog",
+  "first": 558,
+  "last": 559,
+  "speaker": "道心",
+  "text": "そして、その全ての裏にいるのは\nたったひとりの男だ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_3-0217",
+  "kind": "dialog",
+  "first": 560,
+  "last": 560,
+  "speaker": "小蒔",
+  "text": "そいつが・・・、",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S20_3-0218",
+  "kind": "dialog",
+  "first": 561,
+  "last": 561,
+  "speaker": "京一",
+  "text": "凶星の者ってわけか・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S20_3-0219",
+  "kind": "dialog",
+  "first": 562,
+  "last": 562,
+  "speaker": "道心",
+  "text": "あァ、そうだ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S20_3-0220",
+  "kind": "dialog",
+  "first": 566,
+  "last": 567,
+  "speaker": "道心",
+  "text": "そして、\nそいつの名は――――――、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_3-0221",
+  "kind": "dialog",
+  "first": 568,
+  "last": 568,
+  "speaker": "道心",
+  "text": "¦柳生«やき゛ゅう»――――――、",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S20_3-0222",
+  "kind": "dialog",
+  "first": 569,
+  "last": 569,
+  "speaker": "道心",
+  "text": "柳生　¦宗崇«むねたか»――――――。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S20_3-0223",
+  "kind": "dialog",
+  "first": 578,
+  "last": 578,
+  "speaker": "道心",
+  "text": "―――！！",
+  "end": "_",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ }
+]

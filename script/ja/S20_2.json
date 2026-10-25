@@ -1,0 +1,7592 @@
+[
+ {
+  "id": "S20_2-0001",
+  "kind": "dialog",
+  "first": 5,
+  "last": 6,
+  "speaker": "京一",
+  "text": "どうやら\n片づいたようだな。",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0002",
+  "kind": "dialog",
+  "first": 8,
+  "last": 9,
+  "speaker": "京一",
+  "text": "あんな¦胡散«うさん»くせェジジイ、\n・・・信用できんのか？",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0003",
+  "kind": "dialog",
+  "first": 12,
+  "last": 13,
+  "speaker": "京一",
+  "text": "なんだァ？\nそんなに気に入ったのかよ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0004",
+  "kind": "dialog",
+  "first": 14,
+  "last": 14,
+  "speaker": "京一",
+  "text": "わかんねェヤツだな。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0005",
+  "kind": "dialog",
+  "first": 17,
+  "last": 18,
+  "speaker": "小蒔",
+  "text": "そういう京一だって、女の子なら\n見境なく信用するだろッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0006",
+  "kind": "dialog",
+  "first": 19,
+  "last": 20,
+  "speaker": "小蒔",
+  "text": "それに比べたら、\nよっぽどマシだねッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0007",
+  "kind": "dialog",
+  "first": 21,
+  "last": 22,
+  "speaker": "京一",
+  "text": "何が\nいいてェんだよッ。",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0008",
+  "kind": "dialog",
+  "first": 25,
+  "last": 25,
+  "speaker": "京一",
+  "text": "そっか。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0009",
+  "kind": "dialog",
+  "first": 26,
+  "last": 27,
+  "speaker": "京一",
+  "text": "まァ確かに、ただのジジイじゃ\nなさそうだけどな。",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0010",
+  "kind": "dialog",
+  "first": 29,
+  "last": 30,
+  "speaker": "京一",
+  "text": "あのジジイ、どう見ても\nただの酔っぱらいだぜ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0011",
+  "kind": "dialog",
+  "first": 31,
+  "last": 32,
+  "speaker": "小蒔",
+  "text": "でも、ボクたちが来るコト、\nわかってたみたいだったよ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0012",
+  "kind": "dialog",
+  "first": 33,
+  "last": 34,
+  "speaker": "小蒔",
+  "text": "信じてみても\nいいんじゃないのかなァ。",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0013",
+  "kind": "dialog",
+  "first": 36,
+  "last": 36,
+  "speaker": "京一",
+  "text": "だろ？",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0014",
+  "kind": "dialog",
+  "first": 37,
+  "last": 38,
+  "speaker": "京一",
+  "text": "どうみたって、\nただの酔っぱらいだぜ？",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0015",
+  "kind": "dialog",
+  "first": 39,
+  "last": 40,
+  "speaker": "小蒔",
+  "text": "でも、ボクたちが来るコト、\nわかってたみたいだったよ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0016",
+  "kind": "dialog",
+  "first": 41,
+  "last": 42,
+  "speaker": "小蒔",
+  "text": "信じてみても\nいいんじゃないのかなァ。",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0017",
+  "kind": "dialog",
+  "first": 46,
+  "last": 46,
+  "speaker": "醍醐",
+  "text": "おい―――、",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0018",
+  "kind": "dialog",
+  "first": 47,
+  "last": 48,
+  "speaker": "醍醐",
+  "text": "ぐずぐずしている間に、\nもう遠くまで行ってしまったぞ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0019",
+  "kind": "dialog",
+  "first": 51,
+  "last": 52,
+  "speaker": "美里",
+  "text": "急いで後を追わないと、\nこの霧だもの、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0020",
+  "kind": "dialog",
+  "first": 53,
+  "last": 53,
+  "speaker": "美里",
+  "text": "見失ってしまうわ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0021",
+  "kind": "dialog",
+  "first": 56,
+  "last": 56,
+  "speaker": "京一",
+  "text": "しょうがねェ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0022",
+  "kind": "dialog",
+  "first": 57,
+  "last": 58,
+  "speaker": "京一",
+  "text": "ここは大人しく、\nついていくしかねェか。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0023",
+  "kind": "dialog",
+  "first": 59,
+  "last": 59,
+  "speaker": "京一",
+  "text": "行こうぜ、{pr00}。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0024",
+  "kind": "dialog",
+  "first": 66,
+  "last": 67,
+  "speaker": "佐久間",
+  "text": "お前、\n俺のことが大嫌いだったろ？",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   5
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0025",
+  "kind": "dialog",
+  "first": 74,
+  "last": 75,
+  "speaker": "佐久間",
+  "text": "くくくッ、\n正直な野郎だぜ。",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   5
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0026",
+  "kind": "dialog",
+  "first": 83,
+  "last": 83,
+  "speaker": "佐久間",
+  "text": "・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0027",
+  "kind": "dialog",
+  "first": 84,
+  "last": 84,
+  "speaker": "佐久間",
+  "text": "誤魔化すこたァねェよ。",
+  "end": "_",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0028",
+  "kind": "dialog",
+  "first": 86,
+  "last": 87,
+  "speaker": "佐久間",
+  "text": "・・・てめえは最後まで\n嫌な野郎だったぜ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   5
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0029",
+  "kind": "dialog",
+  "first": 88,
+  "last": 88,
+  "speaker": "佐久間",
+  "text": "・・・ほらよ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0030",
+  "kind": "dialog",
+  "first": 90,
+  "last": 90,
+  "speaker": "佐久間",
+  "text": "¦餞別«せんへ゛つ»代わりにくれてやらあ。",
+  "end": "_",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0031",
+  "kind": "dialog",
+  "first": 98,
+  "last": 98,
+  "speaker": "佐久間",
+  "text": "・・・くくッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0032",
+  "kind": "dialog",
+  "first": 99,
+  "last": 100,
+  "speaker": "佐久間",
+  "text": "やっぱり、\nおかしな野郎だぜ。",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   5
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0033",
+  "kind": "dialog",
+  "first": 108,
+  "last": 108,
+  "speaker": "佐久間",
+  "text": "・・・けッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0034",
+  "kind": "dialog",
+  "first": 109,
+  "last": 109,
+  "speaker": "佐久間",
+  "text": "嘘の下手な野郎だぜ。",
+  "end": "_",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0035",
+  "kind": "dialog",
+  "first": 113,
+  "last": 114,
+  "speaker": "小蒔",
+  "text": "おじいちゃん・・・、\n本当にここに住んでるの？",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0036",
+  "kind": "dialog",
+  "first": 115,
+  "last": 115,
+  "speaker": "道心",
+  "text": "あァ、そうよ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0037",
+  "kind": "dialog",
+  "first": 117,
+  "last": 118,
+  "speaker": "道心",
+  "text": "家や仕事なんて、¦新宿«こ　こ»じゃあ\nさして重要なもんでもねェ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0038",
+  "kind": "dialog",
+  "first": 119,
+  "last": 120,
+  "speaker": "道心",
+  "text": "この街には、ありとあらゆるもんが\nあふれてやがるからな。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0039",
+  "kind": "dialog",
+  "first": 121,
+  "last": 122,
+  "speaker": "道心",
+  "text": "おまけにこの街の人間は\nものを捨てるのが大好きだ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0040",
+  "kind": "dialog",
+  "first": 123,
+  "last": 124,
+  "speaker": "道心",
+  "text": "まだ使えるもんを捨て、\nまだ食えるもんを捨て、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0041",
+  "kind": "dialog",
+  "first": 126,
+  "last": 127,
+  "speaker": "道心",
+  "text": "おかげでこっちは\n大助かりだがな。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0042",
+  "kind": "dialog",
+  "first": 128,
+  "last": 128,
+  "speaker": "道心",
+  "text": "・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0043",
+  "kind": "dialog",
+  "first": 130,
+  "last": 130,
+  "speaker": "道心",
+  "text": "こんなもんが・・・、",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0044",
+  "kind": "dialog",
+  "first": 131,
+  "last": 132,
+  "speaker": "道心",
+  "text": "あいつが命を¦賭«と»しても\n護りたかったもんなのかね・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0045",
+  "kind": "dialog",
+  "first": 133,
+  "last": 133,
+  "speaker": "美里",
+  "text": "・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0046",
+  "kind": "dialog",
+  "first": 134,
+  "last": 135,
+  "speaker": "道心",
+  "text": "まァ、\nそんなこたァ、どうでもいい。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0047",
+  "kind": "dialog",
+  "first": 136,
+  "last": 137,
+  "speaker": "道心",
+  "text": "それよりおめェら、揃いも揃って\n全員、真神かよ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0048",
+  "kind": "dialog",
+  "first": 140,
+  "last": 140,
+  "speaker": "美里",
+  "text": "はい・・・あッ、",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0049",
+  "kind": "dialog",
+  "first": 142,
+  "last": 143,
+  "speaker": "美里",
+  "text": "あの、\n私は美里葵といいます。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0050",
+  "kind": "dialog",
+  "first": 144,
+  "last": 144,
+  "speaker": "道心",
+  "text": "あァ、知っとるよ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0051",
+  "kind": "dialog",
+  "first": 147,
+  "last": 148,
+  "speaker": "道心",
+  "text": "そっちの嬢ちゃんは\n桜井小蒔。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0052",
+  "kind": "dialog",
+  "first": 149,
+  "last": 150,
+  "speaker": "道心",
+  "text": "野郎共が、蓬莱寺京一に\n龍山とこの醍醐雄矢―――。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0053",
+  "kind": "dialog",
+  "first": 151,
+  "last": 152,
+  "speaker": "道心",
+  "text": "それから、\n{pm}{pn}――――――。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0054",
+  "kind": "dialog",
+  "first": 153,
+  "last": 153,
+  "speaker": "道心",
+  "text": "大きく・・・なったな。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0055",
+  "kind": "dialog",
+  "first": 154,
+  "last": 154,
+  "speaker": "道心",
+  "text": "・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0056",
+  "kind": "dialog",
+  "first": 155,
+  "last": 156,
+  "speaker": "道心",
+  "text": "それにしても、\n{pr37}―――。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0057",
+  "kind": "dialog",
+  "first": 157,
+  "last": 158,
+  "speaker": "道心",
+  "text": "まさか、おめェまで\n¦真«・»¦神«・»¦に«・»いるとはな。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0058",
+  "kind": "dialog",
+  "first": 159,
+  "last": 160,
+  "speaker": "道心",
+  "text": "星の巡りとは、つくづく恐ろしい\nもんだと、時折実感させられる。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0059",
+  "kind": "dialog",
+  "first": 163,
+  "last": 163,
+  "speaker": "小蒔",
+  "text": "それ、どういうコト？",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0060",
+  "kind": "dialog",
+  "first": 164,
+  "last": 165,
+  "speaker": "小蒔",
+  "text": "真神には・・・、\n何かあるっていうコトなの？",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0061",
+  "kind": "dialog",
+  "first": 166,
+  "last": 166,
+  "speaker": "道心",
+  "text": "そいつはいずれわかるさ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0062",
+  "kind": "dialog",
+  "first": 169,
+  "last": 170,
+  "speaker": "道心",
+  "text": "それより、龍山の爺いがおれを\n訪ねろといったのかよ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0063",
+  "kind": "dialog",
+  "first": 171,
+  "last": 171,
+  "speaker": "醍醐",
+  "text": "はい。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0064",
+  "kind": "dialog",
+  "first": 172,
+  "last": 172,
+  "speaker": "道心",
+  "text": "おれに助けてもらえってか？",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0065",
+  "kind": "dialog",
+  "first": 173,
+  "last": 173,
+  "speaker": "醍醐",
+  "text": "・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0066",
+  "kind": "dialog",
+  "first": 175,
+  "last": 176,
+  "speaker": "道心",
+  "text": "ハ－ッハッハッハッ。\nこいつは気分がいいな。",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0067",
+  "kind": "dialog",
+  "first": 178,
+  "last": 178,
+  "speaker": "道心",
+  "text": "助けて欲しいか？",
+  "end": "_",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0068",
+  "kind": "dialog",
+  "first": 180,
+  "last": 181,
+  "speaker": "道心",
+  "text": "くくく・・・。\nおれを¦煽«おた゛»てようって腹か？",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0069",
+  "kind": "dialog",
+  "first": 183,
+  "last": 184,
+  "speaker": "道心",
+  "text": "おめェは親父殿とは違って\n随分と、¦策略家«さくりゃくか»のようだな。",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0070",
+  "kind": "dialog",
+  "first": 186,
+  "last": 187,
+  "speaker": "道心",
+  "text": "くくく、\n素直な餓鬼だな。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0071",
+  "kind": "dialog",
+  "first": 189,
+  "last": 190,
+  "speaker": "道心",
+  "text": "おめェの親父殿とは違って、\n真っ直ぐ育ったようだな。",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0072",
+  "kind": "dialog",
+  "first": 192,
+  "last": 193,
+  "speaker": "道心",
+  "text": "どうした？\n助けんでもいいのか？",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0073",
+  "kind": "dialog",
+  "first": 195,
+  "last": 196,
+  "speaker": "道心",
+  "text": "くくく、そういうところは\n親父殿にそっくりだな。",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0074",
+  "kind": "dialog",
+  "first": 199,
+  "last": 200,
+  "speaker": "道心",
+  "text": "けッ、\n情けねェ¦面«つら»見せんじゃねェよ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0075",
+  "kind": "dialog",
+  "first": 201,
+  "last": 201,
+  "speaker": "道心",
+  "text": "まったく近頃の餓鬼は根性がねェ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0076",
+  "kind": "dialog",
+  "first": 202,
+  "last": 203,
+  "speaker": "道心",
+  "text": "そんなことで、\nよくここまで生き残れたな。",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0077",
+  "kind": "dialog",
+  "first": 205,
+  "last": 205,
+  "speaker": "道心",
+  "text": "まァ、いいさ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0078",
+  "kind": "dialog",
+  "first": 206,
+  "last": 207,
+  "speaker": "道心",
+  "text": "ところで、もしもおれが、\n協力せんといったらどうする。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0079",
+  "kind": "dialog",
+  "first": 210,
+  "last": 210,
+  "speaker": "醍醐",
+  "text": "困ります。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0080",
+  "kind": "dialog",
+  "first": 211,
+  "last": 212,
+  "speaker": "道心",
+  "text": "ハーッハッハッハッ。\nこいつは¦愉快«ゆかい»だな。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0081",
+  "kind": "dialog",
+  "first": 215,
+  "last": 216,
+  "speaker": "京一",
+  "text": "なんだと、\nこのクソジジイッ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0082",
+  "kind": "dialog",
+  "first": 217,
+  "last": 217,
+  "speaker": "美里",
+  "text": "京一くん、落ち着いて・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0083",
+  "kind": "dialog",
+  "first": 220,
+  "last": 221,
+  "speaker": "小蒔",
+  "text": "どうして？\nどうして、意地悪するのさッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0084",
+  "kind": "dialog",
+  "first": 222,
+  "last": 223,
+  "speaker": "小蒔",
+  "text": "ボクたち、おじいちゃんを\n頼りにしてきたのに・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0085",
+  "kind": "dialog",
+  "first": 226,
+  "last": 227,
+  "speaker": "道心",
+  "text": "おいおい、\nそいつは¦勘違«かんちか゛»いだぜ、嬢ちゃん。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0086",
+  "kind": "dialog",
+  "first": 228,
+  "last": 229,
+  "speaker": "道心",
+  "text": "おれが、愉快だといったのは、\nおれに困るといったのが、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0087",
+  "kind": "dialog",
+  "first": 230,
+  "last": 231,
+  "speaker": "道心",
+  "text": "こいつで、\n二人目だからよ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0088",
+  "kind": "dialog",
+  "first": 232,
+  "last": 233,
+  "speaker": "美里",
+  "text": "醍醐くんが、\n二人目・・・？",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0089",
+  "kind": "dialog",
+  "first": 234,
+  "last": 235,
+  "speaker": "醍醐",
+  "text": "俺たちの他にも、\n誰かここへ来たんですか！？",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0090",
+  "kind": "dialog",
+  "first": 237,
+  "last": 238,
+  "speaker": "道心",
+  "text": "あァ、るぽないたあ、とか\nいってたが・・・、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0091",
+  "kind": "dialog",
+  "first": 239,
+  "last": 239,
+  "speaker": "道心",
+  "text": "ありゃイイ女だったな。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0092",
+  "kind": "dialog",
+  "first": 240,
+  "last": 241,
+  "speaker": "醍醐",
+  "text": "それはもしかして、\nルポライターのことですか、先生。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0093",
+  "kind": "dialog",
+  "first": 242,
+  "last": 242,
+  "speaker": "道心",
+  "text": "どっちでもいいわい。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0094",
+  "kind": "dialog",
+  "first": 245,
+  "last": 245,
+  "speaker": "京一",
+  "text": "それってもしかして―――、",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0095",
+  "kind": "dialog",
+  "first": 246,
+  "last": 246,
+  "speaker": "京一",
+  "text": "エリちゃんか！？",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0096",
+  "kind": "dialog",
+  "first": 249,
+  "last": 250,
+  "speaker": "小蒔",
+  "text": "うんッ、\nきっとそうだよッ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0097",
+  "kind": "dialog",
+  "first": 251,
+  "last": 252,
+  "speaker": "小蒔",
+  "text": "その人、天野絵莉サンって\n名前でしょ、おじいちゃん！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0098",
+  "kind": "dialog",
+  "first": 255,
+  "last": 256,
+  "speaker": "道心",
+  "text": "あァ・・・、\n確かそんな名だったなァ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0099",
+  "kind": "dialog",
+  "first": 257,
+  "last": 257,
+  "speaker": "道心",
+  "text": "ともかく、２、３日前のことだ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0100",
+  "kind": "dialog",
+  "first": 261,
+  "last": 262,
+  "speaker": "道心",
+  "text": "おれがちょいと\n夜の散歩に出掛けたら、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0101",
+  "kind": "dialog",
+  "first": 264,
+  "last": 265,
+  "speaker": "道心",
+  "text": "深夜をまわったってのに、\n若い女がひとり・・・、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0102",
+  "kind": "dialog",
+  "first": 266,
+  "last": 267,
+  "speaker": "道心",
+  "text": "そこの¦木陰«こかけ゛»に、\n突っ立っていたもんだから、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0103",
+  "kind": "dialog",
+  "first": 268,
+  "last": 269,
+  "speaker": "道心",
+  "text": "こっちから\n声をかけてやったのよ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0104",
+  "kind": "dialog",
+  "first": 271,
+  "last": 272,
+  "speaker": "道心",
+  "text": "そうしたらその女、どこで何を\n聞きつけてきたのか知らねェが、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0105",
+  "kind": "dialog",
+  "first": 274,
+  "last": 275,
+  "speaker": "道心",
+  "text": "おれを見るなり\nこういいやがったのさ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0106",
+  "kind": "dialog",
+  "first": 277,
+  "last": 278,
+  "speaker": "道心",
+  "text": "東京を・・・\n護っているのは何ですか？",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0107",
+  "kind": "dialog",
+  "first": 279,
+  "last": 279,
+  "speaker": "道心",
+  "text": "ッて、な。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0108",
+  "kind": "dialog",
+  "first": 280,
+  "last": 280,
+  "speaker": "醍醐",
+  "text": "東京を・・・・・・、",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0109",
+  "kind": "dialog",
+  "first": 281,
+  "last": 281,
+  "speaker": "小蒔",
+  "text": "護っているモノ・・・？",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0110",
+  "kind": "dialog",
+  "first": 282,
+  "last": 283,
+  "speaker": "道心",
+  "text": "そうよ―――、\nそして、こうもいった。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0111",
+  "kind": "dialog",
+  "first": 286,
+  "last": 287,
+  "speaker": "道心",
+  "text": "江戸時代から続いている、\n東京を守護する《力》は、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0112",
+  "kind": "dialog",
+  "first": 288,
+  "last": 289,
+  "speaker": "道心",
+  "text": "今もその効力を保っているの\nですか？・・・ッてな。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0113",
+  "kind": "dialog",
+  "first": 293,
+  "last": 294,
+  "speaker": "道心",
+  "text": "どうよ？おめェらが\nおれに聞きにきた事と、",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0114",
+  "kind": "dialog",
+  "first": 296,
+  "last": 296,
+  "speaker": "道心",
+  "text": "同じだろうがよ？",
+  "end": "_",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0115",
+  "kind": "dialog",
+  "first": 298,
+  "last": 299,
+  "speaker": "道心",
+  "text": "ふふん、\nちっとは驚いたかよ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0116",
+  "kind": "dialog",
+  "first": 300,
+  "last": 301,
+  "speaker": "道心",
+  "text": "おれにはわからねェ\nことなどねェのさ。",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0117",
+  "kind": "dialog",
+  "first": 303,
+  "last": 304,
+  "speaker": "道心",
+  "text": "ふん、\n素直に認めやがって。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0118",
+  "kind": "dialog",
+  "first": 305,
+  "last": 305,
+  "speaker": "道心",
+  "text": "からかいがいのねェ餓鬼よ。",
+  "end": "_",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0119",
+  "kind": "dialog",
+  "first": 307,
+  "last": 308,
+  "speaker": "道心",
+  "text": "ちッ、\n素直じゃねェな。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0120",
+  "kind": "dialog",
+  "first": 309,
+  "last": 310,
+  "speaker": "道心",
+  "text": "これだから、\n餓鬼ってのは嫌いなんだ。",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0121",
+  "kind": "dialog",
+  "first": 312,
+  "last": 313,
+  "speaker": "道心",
+  "text": "なんだい、てめェが何を\nしに来たのかもわからねェのか。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0122",
+  "kind": "dialog",
+  "first": 314,
+  "last": 315,
+  "speaker": "道心",
+  "text": "まったく、\nどうしようもねェ餓鬼だな。",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0123",
+  "kind": "dialog",
+  "first": 317,
+  "last": 318,
+  "speaker": "道心",
+  "text": "まァ、おめェらにゃ\n信じられねェかもしれねェが、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0124",
+  "kind": "dialog",
+  "first": 319,
+  "last": 320,
+  "speaker": "道心",
+  "text": "長い間、東京が超自然的に\n守護されてきたのは事実さ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0125",
+  "kind": "dialog",
+  "first": 321,
+  "last": 322,
+  "speaker": "道心",
+  "text": "そして、この東京を護っている\nものの正体――――――、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0126",
+  "kind": "dialog",
+  "first": 323,
+  "last": 323,
+  "speaker": "道心",
+  "text": "そいつは《¦言霊«ことた゛ま»》よ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0127",
+  "kind": "dialog",
+  "first": 324,
+  "last": 324,
+  "speaker": "醍醐",
+  "text": "¦言霊«ことた゛ま»・・・？",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0128",
+  "kind": "dialog",
+  "first": 325,
+  "last": 326,
+  "speaker": "道心",
+  "text": "なんだ、おめェら\n¦言霊«ことた゛ま»も知らねェのか？",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0129",
+  "kind": "dialog",
+  "first": 328,
+  "last": 329,
+  "speaker": "道心",
+  "text": "少しは\n頭に入ってるんだろうな？",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0130",
+  "kind": "dialog",
+  "first": 331,
+  "last": 332,
+  "speaker": "道心",
+  "text": "なんだ、そんなに今のが\nおもしろかったかよ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0131",
+  "kind": "dialog",
+  "first": 333,
+  "last": 334,
+  "speaker": "道心",
+  "text": "なんなら、もう一度\nやってみせてやろうか？",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0132",
+  "kind": "dialog",
+  "first": 335,
+  "last": 335,
+  "speaker": "京一",
+  "text": "ふッ、ふざけんなジジイ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0133",
+  "kind": "dialog",
+  "first": 336,
+  "last": 337,
+  "speaker": "京一",
+  "text": "てめェ、\n俺を殺す気かッ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0134",
+  "kind": "dialog",
+  "first": 338,
+  "last": 339,
+  "speaker": "道心",
+  "text": "くくくッ、\nなァに、ほんの冗談さ。",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0135",
+  "kind": "dialog",
+  "first": 341,
+  "last": 341,
+  "speaker": "道心",
+  "text": "そうか。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0136",
+  "kind": "dialog",
+  "first": 342,
+  "last": 343,
+  "speaker": "道心",
+  "text": "見掛けによらず、\n物わかりがいいな。",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0137",
+  "kind": "dialog",
+  "first": 345,
+  "last": 345,
+  "speaker": "道心",
+  "text": "なんだと？",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0138",
+  "kind": "dialog",
+  "first": 346,
+  "last": 347,
+  "speaker": "道心",
+  "text": "これだけやってみせても\nまだわからねェたァ、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0139",
+  "kind": "dialog",
+  "first": 348,
+  "last": 349,
+  "speaker": "道心",
+  "text": "こいつは、\n救いがたい¦阿呆«あほう»だな。",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0140",
+  "kind": "dialog",
+  "first": 351,
+  "last": 351,
+  "speaker": "道心",
+  "text": "まったく。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0141",
+  "kind": "dialog",
+  "first": 352,
+  "last": 353,
+  "speaker": "道心",
+  "text": "おめェって野郎は、\n本当にどうしようもねェな。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0142",
+  "kind": "dialog",
+  "first": 354,
+  "last": 355,
+  "speaker": "道心",
+  "text": "まあいい。\n黙って聞いてろや。",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0143",
+  "kind": "dialog",
+  "first": 357,
+  "last": 358,
+  "speaker": "道心",
+  "text": "まァ、これでおめェらも\n気づいたとはおもうが、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0144",
+  "kind": "dialog",
+  "first": 359,
+  "last": 360,
+  "speaker": "道心",
+  "text": "おれがこの公園に張った方陣も\nそれを使ったものさ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0145",
+  "kind": "dialog",
+  "first": 361,
+  "last": 362,
+  "speaker": "道心",
+  "text": "龍山の爺いに\nいわれてきたんだろう？",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0146",
+  "kind": "dialog",
+  "first": 363,
+  "last": 364,
+  "speaker": "道心",
+  "text": "ここでは、\n名前をいうな、ってよ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0147",
+  "kind": "dialog",
+  "first": 365,
+  "last": 365,
+  "speaker": "醍醐",
+  "text": "¦言霊«ことた゛ま»を使った方陣・・・ですか。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0148",
+  "kind": "dialog",
+  "first": 366,
+  "last": 367,
+  "speaker": "道心",
+  "text": "そうよ。その名前の主に、\nちょいと¦呪«しゅ»をかけるのさ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0149",
+  "kind": "dialog",
+  "first": 368,
+  "last": 369,
+  "speaker": "道心",
+  "text": "本当の名前を\nいったが最後――――――、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0150",
+  "kind": "dialog",
+  "first": 370,
+  "last": 371,
+  "speaker": "道心",
+  "text": "二度と、この霧の中から\n出られなくなる・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0151",
+  "kind": "dialog",
+  "first": 372,
+  "last": 373,
+  "speaker": "京一",
+  "text": "なんでそんな、とんでもねェもん\n仕掛けてやがんだよッ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0152",
+  "kind": "dialog",
+  "first": 375,
+  "last": 376,
+  "speaker": "道心",
+  "text": "なに、最近おれの所にも\n¦物騒«ふ゛っそう»な¦客«・»が来るもんでな。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0153",
+  "kind": "dialog",
+  "first": 377,
+  "last": 378,
+  "speaker": "道心",
+  "text": "おめェらが来るのは知ってたが、\nまァ、こんな罠にかかって、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0154",
+  "kind": "dialog",
+  "first": 379,
+  "last": 380,
+  "speaker": "道心",
+  "text": "ここに巣くう悪霊共の¦餌食«えし゛き»に\nなっちまうようじゃあ、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0155",
+  "kind": "dialog",
+  "first": 381,
+  "last": 382,
+  "speaker": "道心",
+  "text": "おれが相手をしてやるまでも\nねェってことよ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0156",
+  "kind": "dialog",
+  "first": 383,
+  "last": 383,
+  "speaker": "京一",
+  "text": "なッ、何ィ～ッ！？",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0157",
+  "kind": "dialog",
+  "first": 384,
+  "last": 384,
+  "speaker": "醍醐",
+  "text": "先生も、人が悪い。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0158",
+  "kind": "dialog",
+  "first": 386,
+  "last": 387,
+  "speaker": "道心",
+  "text": "あァ、そうよ。どうせ、\n龍山の爺もそういってたろうが。",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0159",
+  "kind": "dialog",
+  "first": 389,
+  "last": 390,
+  "speaker": "道心",
+  "text": "おめェら、\n¦天海«てんかい»という名を知ってるか？",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0160",
+  "kind": "dialog",
+  "first": 391,
+  "last": 391,
+  "speaker": "美里",
+  "text": "確か・・・、",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0161",
+  "kind": "dialog",
+  "first": 392,
+  "last": 393,
+  "speaker": "美里",
+  "text": "江戸時代の初めに、徳川家に\n¦重宝«ちょうほう»されたお坊さんですよね。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0162",
+  "kind": "dialog",
+  "first": 394,
+  "last": 394,
+  "speaker": "道心",
+  "text": "あァ、そうさ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0163",
+  "kind": "dialog",
+  "first": 395,
+  "last": 396,
+  "speaker": "道心",
+  "text": "では、その天海が¦言霊«ことた゛ま»を使って\nこの地に何をしたか・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0164",
+  "kind": "dialog",
+  "first": 397,
+  "last": 397,
+  "speaker": "道心",
+  "text": "それを知っているか？",
+  "end": "_",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0165",
+  "kind": "dialog",
+  "first": 399,
+  "last": 400,
+  "speaker": "道心",
+  "text": "ほう・・・、\nこいつは驚いた。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0166",
+  "kind": "dialog",
+  "first": 401,
+  "last": 402,
+  "speaker": "道心",
+  "text": "¦博識«はくしき»なのは結構なこった。\n話す手間が減るからな。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0167",
+  "kind": "dialog",
+  "first": 404,
+  "last": 405,
+  "speaker": "道心",
+  "text": "¦比叡山«ひえいさ゛ん»¦天台宗«てんた゛いしゅう»の\n坊主だった天海――――――、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0168",
+  "kind": "dialog",
+  "first": 406,
+  "last": 407,
+  "speaker": "道心",
+  "text": "¦真言密教«しんこ゛んみっきょう»や¦神道«しんと゛う»に通じ、風水や\n様々な呪法にも¦詳«くわ»しかった天海は、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0169",
+  "kind": "dialog",
+  "first": 408,
+  "last": 409,
+  "speaker": "道心",
+  "text": "己の持つあらゆる知略と法力を\n¦駆使«くし»して、徳川家に仕えた。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0170",
+  "kind": "dialog",
+  "first": 410,
+  "last": 411,
+  "speaker": "道心",
+  "text": "そして、風水的に最悪の\n地相だった江戸の地を、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0171",
+  "kind": "dialog",
+  "first": 412,
+  "last": 413,
+  "speaker": "道心",
+  "text": "¦言霊«ことた゛ま»によって、京都さながらの\n強固な¦呪法都市«し゛ゅほうとし»に仕立て上げた。",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0172",
+  "kind": "dialog",
+  "first": 415,
+  "last": 416,
+  "speaker": "道心",
+  "text": "そうか、知らねェか・・・。\nまァ、それも仕方ねェ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0173",
+  "kind": "dialog",
+  "first": 417,
+  "last": 418,
+  "speaker": "道心",
+  "text": "少し長くなるが、\n大人しく聞いてるんだな。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0174",
+  "kind": "dialog",
+  "first": 421,
+  "last": 422,
+  "speaker": "道心",
+  "text": "天海¦僧正«そうし゛ょう»ってのは、江戸時代の\n人間で、¦比叡山«ひえいさ゛ん»¦天台宗«てんた゛いしゅう»の坊主だ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0175",
+  "kind": "dialog",
+  "first": 426,
+  "last": 427,
+  "speaker": "道心",
+  "text": "この天海こそ、江戸幕府¦草創期«そうそうき»の\n三代に渡る将軍に仕え、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0176",
+  "kind": "dialog",
+  "first": 428,
+  "last": 429,
+  "speaker": "道心",
+  "text": "徳川三百年の泰平の\n基礎たる部分を確立した男よ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0177",
+  "kind": "dialog",
+  "first": 430,
+  "last": 431,
+  "speaker": "道心",
+  "text": "埼玉の川越に寺がある。\n名を、星野山¦喜多院«きたいん»―――。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0178",
+  "kind": "dialog",
+  "first": 432,
+  "last": 433,
+  "speaker": "道心",
+  "text": "そこの¦住職«し゛ゅうしょく»だった天海は、\n¦比叡«ひえい»で学んだ¦天台密教«てんた゛いみっきょう»だけでなく、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0179",
+  "kind": "dialog",
+  "first": 434,
+  "last": 435,
+  "speaker": "道心",
+  "text": "高野の¦真言密教«しんこ゛んみっきょう»や¦神道«しんと゛う»に通じ、\n風水や様々な呪法にも¦詳«くわ»しかった。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0180",
+  "kind": "dialog",
+  "first": 437,
+  "last": 438,
+  "speaker": "道心",
+  "text": "後に徳川家康に重用される\nこととなった天海は、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0181",
+  "kind": "dialog",
+  "first": 439,
+  "last": 440,
+  "speaker": "道心",
+  "text": "己の持つあらゆる知略と法力を\n¦駆使«くし»して、徳川家を守護した。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0182",
+  "kind": "dialog",
+  "first": 441,
+  "last": 442,
+  "speaker": "道心",
+  "text": "そして、家康の¦拠点«きょてん»となる、\n江戸の都市造りにおいて、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0183",
+  "kind": "dialog",
+  "first": 444,
+  "last": 444,
+  "speaker": "道心",
+  "text": "天海は、京都に目を付けた。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0184",
+  "kind": "dialog",
+  "first": 445,
+  "last": 445,
+  "speaker": "醍醐",
+  "text": "京都・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0185",
+  "kind": "dialog",
+  "first": 446,
+  "last": 447,
+  "speaker": "醍醐",
+  "text": "この時代でいうと、天皇の御所、\n朝廷があった地ですね。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0186",
+  "kind": "dialog",
+  "first": 448,
+  "last": 449,
+  "speaker": "道心",
+  "text": "うむ。\nそれ¦故«ゆえ»に、京都には昔から、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0187",
+  "kind": "dialog",
+  "first": 450,
+  "last": 451,
+  "speaker": "道心",
+  "text": "陰陽師、風水師たちによる、\n霊的な護りが¦布«し»かれておるのよ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0188",
+  "kind": "dialog",
+  "first": 452,
+  "last": 453,
+  "speaker": "道心",
+  "text": "天海はそいつを東京・・・、\n江戸にももってきたかった。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0189",
+  "kind": "dialog",
+  "first": 455,
+  "last": 456,
+  "speaker": "道心",
+  "text": "だが、風水的に理想の地であった\n京都と違い、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0190",
+  "kind": "dialog",
+  "first": 457,
+  "last": 458,
+  "speaker": "道心",
+  "text": "江戸には水¦浸«ひ゛た»しの下町と\n小山程度の台地しかない。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0191",
+  "kind": "dialog",
+  "first": 459,
+  "last": 460,
+  "speaker": "道心",
+  "text": "つまり、風水の呪法を¦施«ほと゛こ»すには\n地形的に悪相だったのさ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0192",
+  "kind": "dialog",
+  "first": 461,
+  "last": 462,
+  "speaker": "道心",
+  "text": "だが、天海は諦めなかった。\nなければ、創るまでと考えた。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0193",
+  "kind": "dialog",
+  "first": 463,
+  "last": 464,
+  "speaker": "道心",
+  "text": "そこで用いたのが、\nこの、¦言霊«ことた゛ま»ってわけだ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0194",
+  "kind": "dialog",
+  "first": 470,
+  "last": 471,
+  "speaker": "道心",
+  "text": "では、天海が、\nそうまでして護ろうとしたもの。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0195",
+  "kind": "dialog",
+  "first": 472,
+  "last": 473,
+  "speaker": "道心",
+  "text": "それは、はたして\n何であったか・・・。",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0196",
+  "kind": "dialog",
+  "first": 475,
+  "last": 476,
+  "speaker": "道心",
+  "text": "{pr37}、おめェ、\nどっちだとおもうよ？",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0197",
+  "kind": "dialog",
+  "first": 478,
+  "last": 478,
+  "speaker": "道心",
+  "text": "そうだな。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0198",
+  "kind": "dialog",
+  "first": 479,
+  "last": 480,
+  "speaker": "道心",
+  "text": "そう考えるのが\nごく自然だろうよ。",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0199",
+  "kind": "dialog",
+  "first": 482,
+  "last": 483,
+  "speaker": "道心",
+  "text": "くくッ・・・やっぱりおめェは\n親父殿によく似てやがる。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0200",
+  "kind": "dialog",
+  "first": 484,
+  "last": 485,
+  "speaker": "道心",
+  "text": "どうしてそうも、\nお人好しかねェ。",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0201",
+  "kind": "dialog",
+  "first": 487,
+  "last": 488,
+  "speaker": "道心",
+  "text": "天海が¦言霊«ことた゛ま»をつかってこの地に\n布いた方陣は全て、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0202",
+  "kind": "dialog",
+  "first": 489,
+  "last": 490,
+  "speaker": "道心",
+  "text": "徳川の権威と繁栄を\n護るためのもんだ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0203",
+  "kind": "dialog",
+  "first": 491,
+  "last": 492,
+  "speaker": "道心",
+  "text": "だが、結果的には\nこの長きに¦時代«と　き»に渡って、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0204",
+  "kind": "dialog",
+  "first": 493,
+  "last": 494,
+  "speaker": "道心",
+  "text": "江戸、東京―――ひいては、\nこの日本という島国を、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0205",
+  "kind": "dialog",
+  "first": 495,
+  "last": 496,
+  "speaker": "道心",
+  "text": "護ることになったのも、\nまた事実さ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0206",
+  "kind": "dialog",
+  "first": 497,
+  "last": 498,
+  "speaker": "道心",
+  "text": "あるいは、そこまで計算していたの\nかもしれねェがな。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0207",
+  "kind": "dialog",
+  "first": 499,
+  "last": 499,
+  "speaker": "道心",
+  "text": "おい、そっちの―――。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0208",
+  "kind": "dialog",
+  "first": 500,
+  "last": 501,
+  "speaker": "道心",
+  "text": "ちゃんとおれの話に\nついてきてるんだろうな？",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0209",
+  "kind": "dialog",
+  "first": 504,
+  "last": 504,
+  "speaker": "小蒔",
+  "text": "えッ・・・、",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0210",
+  "kind": "dialog",
+  "first": 505,
+  "last": 505,
+  "speaker": "小蒔",
+  "text": "えェ～ッと・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0211",
+  "kind": "dialog",
+  "first": 507,
+  "last": 508,
+  "speaker": "小蒔",
+  "text": "ちょっと、京一！！\nキミはどうなのさッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0212",
+  "kind": "dialog",
+  "first": 511,
+  "last": 511,
+  "speaker": "京一",
+  "text": "・・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0213",
+  "kind": "dialog",
+  "first": 512,
+  "last": 513,
+  "speaker": "小蒔",
+  "text": "京一・・・、\n目、開けたまま寝てんの？",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0214",
+  "kind": "dialog",
+  "first": 514,
+  "last": 514,
+  "speaker": "京一",
+  "text": "そうかもしんねェ。",
+  "end": "_",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0215",
+  "kind": "dialog",
+  "first": 516,
+  "last": 517,
+  "speaker": "京一",
+  "text": "{pr00}・・・。\nお前ちゃんと理解してっか？",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0216",
+  "kind": "dialog",
+  "first": 520,
+  "last": 520,
+  "speaker": "京一",
+  "text": "¦本気«マシ゛»かよ！？",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0217",
+  "kind": "dialog",
+  "first": 523,
+  "last": 524,
+  "speaker": "小蒔",
+  "text": "{pr03}、\n目が輝いてる・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0218",
+  "kind": "dialog",
+  "first": 525,
+  "last": 526,
+  "speaker": "小蒔",
+  "text": "ボク・・・、後で{pr03}に\n説明してもらお。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0219",
+  "kind": "dialog",
+  "first": 527,
+  "last": 527,
+  "speaker": "京一",
+  "text": "俺も・・・。",
+  "end": "_",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0220",
+  "kind": "dialog",
+  "first": 530,
+  "last": 531,
+  "speaker": "京一",
+  "text": "俺、今回ばかりは\nお前のコト見直したぜ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0221",
+  "kind": "dialog",
+  "first": 533,
+  "last": 534,
+  "speaker": "京一",
+  "text": "だから―――、\n後で俺に説明してくれ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0222",
+  "kind": "dialog",
+  "first": 537,
+  "last": 537,
+  "speaker": "小蒔",
+  "text": "あッ、ずるいぞ京一！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0223",
+  "kind": "dialog",
+  "first": 538,
+  "last": 539,
+  "speaker": "小蒔",
+  "text": "{pm}ク～ン、ボクにも\n後で説明してよォ～。",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0224",
+  "kind": "dialog",
+  "first": 541,
+  "last": 541,
+  "speaker": "京一",
+  "text": "だよな。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0225",
+  "kind": "dialog",
+  "first": 542,
+  "last": 543,
+  "speaker": "京一",
+  "text": "俺の頭は、\nもう爆発寸前だぜ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0226",
+  "kind": "dialog",
+  "first": 546,
+  "last": 546,
+  "speaker": "小蒔",
+  "text": "ボクも・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0227",
+  "kind": "dialog",
+  "first": 547,
+  "last": 547,
+  "speaker": "小蒔",
+  "text": "ちょっと¦飽和«ほうわ»状態かも・・・。",
+  "end": "_",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0228",
+  "kind": "dialog",
+  "first": 549,
+  "last": 550,
+  "speaker": "京一",
+  "text": "なんだよ、\n俺にあたるなよッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0229",
+  "kind": "dialog",
+  "first": 551,
+  "last": 552,
+  "speaker": "京一",
+  "text": "くそォッ、無性に体が\n動かしたくなってきたぜッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0230",
+  "kind": "dialog",
+  "first": 555,
+  "last": 556,
+  "speaker": "小蒔",
+  "text": "京一の頭は、難しいコト\n考えるようにできてないもんね。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0231",
+  "kind": "dialog",
+  "first": 557,
+  "last": 558,
+  "speaker": "小蒔",
+  "text": "ボクもあんまり、\n人のコトはいえないけど・・・。",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0232",
+  "kind": "dialog",
+  "first": 562,
+  "last": 562,
+  "speaker": "道心",
+  "text": "やれやれ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0233",
+  "kind": "dialog",
+  "first": 563,
+  "last": 564,
+  "speaker": "道心",
+  "text": "本当に、どうしようもねェ\n餓鬼共だな。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0234",
+  "kind": "dialog",
+  "first": 565,
+  "last": 566,
+  "speaker": "道心",
+  "text": "もういい、おめェらはそこで\n大人しくしてろ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0235",
+  "kind": "dialog",
+  "first": 567,
+  "last": 568,
+  "speaker": "道心",
+  "text": "そうして、風水の力と\n¦言霊«ことた゛ま»の呪法によって、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0236",
+  "kind": "dialog",
+  "first": 569,
+  "last": 570,
+  "speaker": "道心",
+  "text": "江戸の地に¦荘厳«そうこ゛ん»な呪の¦曼陀羅«まんた゛ら»を\n築き上げた天海だったが、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0237",
+  "kind": "dialog",
+  "first": 571,
+  "last": 572,
+  "speaker": "道心",
+  "text": "その中でも特に、封じ込めるのに\n身を砕いた場所がある。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0238",
+  "kind": "dialog",
+  "first": 573,
+  "last": 573,
+  "speaker": "道心",
+  "text": "それこそが――――――、",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0239",
+  "kind": "dialog",
+  "first": 575,
+  "last": 575,
+  "speaker": "道心",
+  "text": "¦鬼門«きもん»―――。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0240",
+  "kind": "dialog",
+  "first": 577,
+  "last": 577,
+  "speaker": "美里",
+  "text": "鬼門・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0241",
+  "kind": "dialog",
+  "first": 580,
+  "last": 581,
+  "speaker": "道心",
+  "text": "そうよ。\nまさに、鬼の入る門と書く。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0242",
+  "kind": "dialog",
+  "first": 584,
+  "last": 585,
+  "speaker": "道心",
+  "text": "¦艮«うしとら»の方角、つまり北東のことを\n昔はこう呼んだのさ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0243",
+  "kind": "dialog",
+  "first": 586,
+  "last": 587,
+  "speaker": "道心",
+  "text": "この方角からは、邪気や災い、\n鬼や死霊が出入りすると信じられ、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0244",
+  "kind": "dialog",
+  "first": 588,
+  "last": 589,
+  "speaker": "道心",
+  "text": "遥か昔から、忌み嫌われ、\n封じられるべき方角だった。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0245",
+  "kind": "dialog",
+  "first": 590,
+  "last": 591,
+  "speaker": "道心",
+  "text": "かくいう天台宗の総本山、比叡山も\n京都の艮の方角――――――、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0246",
+  "kind": "dialog",
+  "first": 592,
+  "last": 593,
+  "speaker": "道心",
+  "text": "つまり、京都の鬼門封じとして\n建てられてるのさ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0247",
+  "kind": "dialog",
+  "first": 594,
+  "last": 595,
+  "speaker": "道心",
+  "text": "では天海は、この江戸の鬼門を\n何をもって封じたか・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0248",
+  "kind": "dialog",
+  "first": 596,
+  "last": 596,
+  "speaker": "美里",
+  "text": "・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0249",
+  "kind": "dialog",
+  "first": 600,
+  "last": 601,
+  "speaker": "道心",
+  "text": "まず鬼門たる場所には、\n東叡山という名が付けられた。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0250",
+  "kind": "dialog",
+  "first": 602,
+  "last": 603,
+  "speaker": "道心",
+  "text": "¦東叡山«とうえいさ゛ん»・・・、\nつまりは東の比叡山さ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0251",
+  "kind": "dialog",
+  "first": 604,
+  "last": 605,
+  "speaker": "醍醐",
+  "text": "まさか、\n¦言霊«ことた゛ま»・・・ですか？",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0252",
+  "kind": "dialog",
+  "first": 606,
+  "last": 607,
+  "speaker": "道心",
+  "text": "あァ、そうさ。\nそれまでただの小山だった場所が、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0253",
+  "kind": "dialog",
+  "first": 608,
+  "last": 609,
+  "speaker": "道心",
+  "text": "そう名付けられた¦途端«とたん»に、\n名の通りの《力》を持ち始める。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0254",
+  "kind": "dialog",
+  "first": 610,
+  "last": 610,
+  "speaker": "道心",
+  "text": "それだけじゃあねェ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0255",
+  "kind": "dialog",
+  "first": 611,
+  "last": 612,
+  "speaker": "道心",
+  "text": "¦弁財天«へ゛んさ゛いてん»の¦祀«まつ»られた\n平凡な池は、琵琶湖を―――、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0256",
+  "kind": "dialog",
+  "first": 613,
+  "last": 614,
+  "speaker": "道心",
+  "text": "桜の植えられた\n小山は、吉野山を―――、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0257",
+  "kind": "dialog",
+  "first": 615,
+  "last": 616,
+  "speaker": "道心",
+  "text": "そして¦輪王寺«りんのうし゛»って\n小寺は、京都御所を―――。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0258",
+  "kind": "dialog",
+  "first": 620,
+  "last": 621,
+  "speaker": "道心",
+  "text": "こうしてその地は、まるまる\n京都最強の方陣の再現となった。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0259",
+  "kind": "dialog",
+  "first": 622,
+  "last": 623,
+  "speaker": "道心",
+  "text": "その場所こそが、\n江戸の鬼門――――――、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0260",
+  "kind": "dialog",
+  "first": 629,
+  "last": 629,
+  "speaker": "道心",
+  "text": "¦上野寛永寺«うえのかんえいし゛»よ――――――。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0261",
+  "kind": "dialog",
+  "first": 630,
+  "last": 631,
+  "speaker": "醍醐",
+  "text": "上野、\n寛永寺・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0262",
+  "kind": "dialog",
+  "first": 632,
+  "last": 633,
+  "speaker": "醍醐",
+  "text": "寛永寺が、\n東京の鬼門・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0263",
+  "kind": "dialog",
+  "first": 638,
+  "last": 639,
+  "speaker": "美里",
+  "text": "道心さん、\n鬼門とは、そうまでしても、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0264",
+  "kind": "dialog",
+  "first": 640,
+  "last": 641,
+  "speaker": "美里",
+  "text": "¦堅固«けんこ»に封じなければ\nならないものなんですか・・・？",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0265",
+  "kind": "dialog",
+  "first": 644,
+  "last": 645,
+  "speaker": "道心",
+  "text": "そうさ・・・と、\nいいてェ所だが――――――、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0266",
+  "kind": "dialog",
+  "first": 646,
+  "last": 647,
+  "speaker": "道心",
+  "text": "実はこの話には\n恐るべき事実が隠されている。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0267",
+  "kind": "dialog",
+  "first": 648,
+  "last": 649,
+  "speaker": "道心",
+  "text": "ここからが・・・おれが語るべき\n最後の真実だ。",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0268",
+  "kind": "dialog",
+  "first": 651,
+  "last": 652,
+  "speaker": "道心",
+  "text": "{pr37}・・・。\n心して聞くんだぜ？",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0269",
+  "kind": "dialog",
+  "first": 654,
+  "last": 655,
+  "speaker": "道心",
+  "text": "ちッ、\n浮かれてる場合じゃねェだろ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0270",
+  "kind": "dialog",
+  "first": 656,
+  "last": 657,
+  "speaker": "道心",
+  "text": "おめェ、まったく自分の\n立場を理解してねェな。",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0271",
+  "kind": "dialog",
+  "first": 659,
+  "last": 659,
+  "speaker": "道心",
+  "text": "あァ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0272",
+  "kind": "dialog",
+  "first": 660,
+  "last": 661,
+  "speaker": "道心",
+  "text": "まさか、おれの口からおめェに\n事実を話すことになろうとは、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0273",
+  "kind": "dialog",
+  "first": 662,
+  "last": 663,
+  "speaker": "道心",
+  "text": "あの時にゃ・・・、\nおもいもしなかったぜ。",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0274",
+  "kind": "dialog",
+  "first": 665,
+  "last": 665,
+  "speaker": "道心",
+  "text": "どうした？小僧。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0275",
+  "kind": "dialog",
+  "first": 666,
+  "last": 667,
+  "speaker": "道心",
+  "text": "真実を知るのが\nそんなに恐いか？",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0276",
+  "kind": "dialog",
+  "first": 668,
+  "last": 669,
+  "speaker": "道心",
+  "text": "だが、おめェは\n知らなきゃならねェ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0277",
+  "kind": "dialog",
+  "first": 670,
+  "last": 670,
+  "speaker": "道心",
+  "text": "己自身の¦真実«こ　と»を、な。",
+  "end": "_",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0278",
+  "kind": "dialog",
+  "first": 672,
+  "last": 673,
+  "speaker": "道心",
+  "text": "ちッ。\nまったく世話の焼ける餓鬼だぜ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0279",
+  "kind": "dialog",
+  "first": 674,
+  "last": 675,
+  "speaker": "道心",
+  "text": "いい加減、腹を¦括«くく»って\n大人しく聞くんだな。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0280",
+  "kind": "dialog",
+  "first": 676,
+  "last": 676,
+  "speaker": "道心",
+  "text": "おめェ自身の¦真実«こ　と»を、よ。",
+  "end": "_",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0281",
+  "kind": "dialog",
+  "first": 678,
+  "last": 678,
+  "speaker": "道心",
+  "text": "いいか、おめェら。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0282",
+  "kind": "dialog",
+  "first": 679,
+  "last": 680,
+  "speaker": "道心",
+  "text": "恐らくこの事に気付いてるのは\nおれと龍山・・・それから、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0283",
+  "kind": "dialog",
+  "first": 681,
+  "last": 682,
+  "speaker": "道心",
+  "text": "関東一の陰陽師である、\n御門の若¦棟梁«とうりょう»くれェのもんだ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0284",
+  "kind": "dialog",
+  "first": 683,
+  "last": 684,
+  "speaker": "道心",
+  "text": "おれはさっき、\n上野は江戸の鬼門だといった。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0285",
+  "kind": "dialog",
+  "first": 685,
+  "last": 685,
+  "speaker": "道心",
+  "text": "だが――――――、",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0286",
+  "kind": "dialog",
+  "first": 686,
+  "last": 687,
+  "speaker": "道心",
+  "text": "当時の江戸城本丸から、正確に\n北東を測ると、おそらくそこは、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0287",
+  "kind": "dialog",
+  "first": 689,
+  "last": 689,
+  "speaker": "道心",
+  "text": "寛永寺じゃあねェんだ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0288",
+  "kind": "dialog",
+  "first": 690,
+  "last": 690,
+  "speaker": "美里",
+  "text": "えッ―――？",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0289",
+  "kind": "dialog",
+  "first": 691,
+  "last": 692,
+  "speaker": "小蒔",
+  "text": "それ・・・、\nどういうことなの！？",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0290",
+  "kind": "dialog",
+  "first": 693,
+  "last": 694,
+  "speaker": "道心",
+  "text": "正確にいえば、江戸の鬼門を\n影で護り、封じてきたのは、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0291",
+  "kind": "dialog",
+  "first": 695,
+  "last": 696,
+  "speaker": "道心",
+  "text": "浅草にある浅草寺。\nでは――――――、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0292",
+  "kind": "dialog",
+  "first": 697,
+  "last": 698,
+  "speaker": "道心",
+  "text": "そこまで徹底して造られた\n寛永寺は果たして、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0293",
+  "kind": "dialog",
+  "first": 699,
+  "last": 700,
+  "speaker": "道心",
+  "text": "何を封じるための\nものだったのか――――――。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0294",
+  "kind": "dialog",
+  "first": 705,
+  "last": 706,
+  "speaker": "道心",
+  "text": "それこそが、この江戸にあり\n日本で最大の《力》を持った、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0295",
+  "kind": "dialog",
+  "first": 707,
+  "last": 707,
+  "speaker": "道心",
+  "text": "最強の《¦龍穴«りゅうけつ»》――――――、",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0296",
+  "kind": "dialog",
+  "first": 708,
+  "last": 709,
+  "speaker": "道心",
+  "text": "真にこの島国の\n黄龍のおわす穴よ――――――。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0297",
+  "kind": "dialog",
+  "first": 710,
+  "last": 710,
+  "speaker": "小蒔",
+  "text": "黄龍の・・・穴・・・？",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0298",
+  "kind": "dialog",
+  "first": 711,
+  "last": 712,
+  "speaker": "道心",
+  "text": "この小さな島国を司る、\n大いなる主龍の流れの末に開く穴。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0299",
+  "kind": "dialog",
+  "first": 715,
+  "last": 716,
+  "speaker": "道心",
+  "text": "それこそが、黄龍の穴と呼ばれる\nその地で最強の龍穴さ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0300",
+  "kind": "dialog",
+  "first": 717,
+  "last": 718,
+  "speaker": "道心",
+  "text": "そして、この穴から吹き出す\n台地を¦統«す»べる大いなる《力》は、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0301",
+  "kind": "dialog",
+  "first": 719,
+  "last": 720,
+  "speaker": "道心",
+  "text": "いつの時代にも、\nたったひとりのためだけにある。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0302",
+  "kind": "dialog",
+  "first": 723,
+  "last": 724,
+  "speaker": "道心",
+  "text": "¦卓越«たくえつ»した《力》持つ者と、\n菩薩眼の天女の間に、",
+  "end": "w30c",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0303",
+  "kind": "dialog",
+  "first": 726,
+  "last": 726,
+  "speaker": "道心",
+  "text": "生を受けしその者を―――、",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0304",
+  "kind": "dialog",
+  "first": 727,
+  "last": 728,
+  "speaker": "道心",
+  "text": "《¦黄龍«こうりゅう»の¦器«うつわ»》と、\nそう呼ぶ・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0305",
+  "kind": "dialog",
+  "first": 732,
+  "last": 732,
+  "speaker": "道心",
+  "text": "{pr37}――――。",
+  "end": "_",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0306",
+  "kind": "dialog",
+  "first": 734,
+  "last": 735,
+  "speaker": "道心",
+  "text": "おれが何を\nいいてェのかわかるか？",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0307",
+  "kind": "dialog",
+  "first": 737,
+  "last": 737,
+  "speaker": "道心",
+  "text": "・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0308",
+  "kind": "dialog",
+  "first": 738,
+  "last": 738,
+  "speaker": "道心",
+  "text": "人間って奴はよ・・・、",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0309",
+  "kind": "dialog",
+  "first": 739,
+  "last": 740,
+  "speaker": "道心",
+  "text": "誰しもが必ず、何かを背負って\n生まれてくるもんだ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0310",
+  "kind": "dialog",
+  "first": 741,
+  "last": 742,
+  "speaker": "道心",
+  "text": "おめェのは・・・それがちィと\n重いってだけのこと。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0311",
+  "kind": "dialog",
+  "first": 743,
+  "last": 744,
+  "speaker": "道心",
+  "text": "恐れるな。\nおめェは――――――、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0312",
+  "kind": "dialog",
+  "first": 745,
+  "last": 745,
+  "speaker": "道心",
+  "text": "ひとりじゃねェんだからよ。",
+  "end": "_",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0313",
+  "kind": "dialog",
+  "first": 747,
+  "last": 747,
+  "speaker": "道心",
+  "text": "そうか・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0314",
+  "kind": "dialog",
+  "first": 748,
+  "last": 748,
+  "speaker": "道心",
+  "text": "賢い子だ・・・。",
+  "end": "_",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0315",
+  "kind": "dialog",
+  "first": 750,
+  "last": 751,
+  "speaker": "道心",
+  "text": "本当に、\nわからねェのか？",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0316",
+  "kind": "dialog",
+  "first": 752,
+  "last": 752,
+  "speaker": "道心",
+  "text": "それとも―――、",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0317",
+  "kind": "dialog",
+  "first": 753,
+  "last": 753,
+  "speaker": "道心",
+  "text": "認めたくねェのか・・・。",
+  "end": "_",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0318",
+  "kind": "dialog",
+  "first": 755,
+  "last": 756,
+  "speaker": "道心",
+  "text": "おめェって奴は、\nどこまでも間の抜けた野郎だな。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0319",
+  "kind": "dialog",
+  "first": 757,
+  "last": 758,
+  "speaker": "道心",
+  "text": "これがあの弦麻の息子とは・・・、\nとても信じられねェな。",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0320",
+  "kind": "dialog",
+  "first": 762,
+  "last": 762,
+  "speaker": "美里",
+  "text": "黄龍の・・・器・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0321",
+  "kind": "dialog",
+  "first": 767,
+  "last": 768,
+  "speaker": "美里",
+  "text": "それが{pr01}が\n背負っている宿星なのね・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0322",
+  "kind": "dialog",
+  "first": 770,
+  "last": 771,
+  "speaker": "小蒔",
+  "text": "葵！？\nどうしたのッ！？",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0323",
+  "kind": "dialog",
+  "first": 772,
+  "last": 773,
+  "speaker": "美里",
+  "text": "わからない・・・でも、\n体が熱い・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0324",
+  "kind": "dialog",
+  "first": 774,
+  "last": 775,
+  "speaker": "道心",
+  "text": "心配するな、嬢ちゃん。\n菩薩眼が、器に共鳴してるだけだ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0325",
+  "kind": "dialog",
+  "first": 776,
+  "last": 777,
+  "speaker": "醍醐",
+  "text": "菩薩眼が・・・、\n器に―――？",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0326",
+  "kind": "dialog",
+  "first": 778,
+  "last": 779,
+  "speaker": "道心",
+  "text": "あァ、そうさ。\n菩薩眼と黄龍の器・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0327",
+  "kind": "dialog",
+  "first": 780,
+  "last": 781,
+  "speaker": "道心",
+  "text": "この両者の間には、人の歴史と\n同じくらい、深い関わりがある。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0328",
+  "kind": "dialog",
+  "first": 782,
+  "last": 783,
+  "speaker": "道心",
+  "text": "おれたちなどには計り知れぬ\n太古の記憶が共鳴してるんだ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0329",
+  "kind": "dialog",
+  "first": 785,
+  "last": 786,
+  "speaker": "美里",
+  "text": "そう・・・。\nだから・・・なのね。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0330",
+  "kind": "dialog",
+  "first": 787,
+  "last": 788,
+  "speaker": "美里",
+  "text": "初めて{pr01}に会った時、\n不思議な懐かしさを覚えたの。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0331",
+  "kind": "dialog",
+  "first": 789,
+  "last": 790,
+  "speaker": "美里",
+  "text": "私と同じ、人には重すぎる《力》を\n持って生まれた人・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0332",
+  "kind": "dialog",
+  "first": 792,
+  "last": 792,
+  "speaker": "美里",
+  "text": "でも・・・だからなのね。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0333",
+  "kind": "dialog",
+  "first": 793,
+  "last": 794,
+  "speaker": "美里",
+  "text": "あなたの背が、時々\nとても大きく見えるのは・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0334",
+  "kind": "dialog",
+  "first": 795,
+  "last": 796,
+  "speaker": "美里",
+  "text": "私の中の《力》が、全てを賭しても\nあなたを護りたいと叫ぶのは、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0335",
+  "kind": "dialog",
+  "first": 797,
+  "last": 798,
+  "speaker": "美里",
+  "text": "あなたの背に、新たな時代が\n背負われているからなのね・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0336",
+  "kind": "dialog",
+  "first": 804,
+  "last": 804,
+  "speaker": "道心",
+  "text": "あァ・・・その通りだ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0337",
+  "kind": "dialog",
+  "first": 805,
+  "last": 806,
+  "speaker": "道心",
+  "text": "{pr37}こそが\n時代に選ばれし者―――。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0338",
+  "kind": "dialog",
+  "first": 807,
+  "last": 808,
+  "speaker": "道心",
+  "text": "龍脈の《力》を得、時代の¦覇者«はしゃ»と\nなり新しい歴史を¦拓«ひら»く存在―――、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0339",
+  "kind": "dialog",
+  "first": 809,
+  "last": 809,
+  "speaker": "道心",
+  "text": "その、はず¦だ«・»¦っ«・»¦た«・»。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0340",
+  "kind": "dialog",
+  "first": 812,
+  "last": 812,
+  "speaker": "京一",
+  "text": "はず¦だ«・»¦っ«・»¦た«・»ァ？",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0341",
+  "kind": "dialog",
+  "first": 813,
+  "last": 813,
+  "speaker": "京一",
+  "text": "そりゃ一体、どういうことだッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0342",
+  "kind": "dialog",
+  "first": 816,
+  "last": 817,
+  "speaker": "道心",
+  "text": "黄龍の器は、\nひとつの時代にひとり―――。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0343",
+  "kind": "dialog",
+  "first": 818,
+  "last": 819,
+  "speaker": "道心",
+  "text": "それが、この時代に限って\nふたり―――存在している。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0344",
+  "kind": "dialog",
+  "first": 820,
+  "last": 821,
+  "speaker": "道心",
+  "text": "¦喩«たと»えるなら、{pr37}、\nおめェは《¦陽«ひかり»の器》だ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0345",
+  "kind": "dialog",
+  "first": 822,
+  "last": 823,
+  "speaker": "道心",
+  "text": "そして、もうひとり、\n《¦陰«かけ゛»の器》は最早――――――、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0346",
+  "kind": "dialog",
+  "first": 824,
+  "last": 825,
+  "speaker": "道心",
+  "text": "黄龍を受け入れるために必要な\n¦覚醒«かくせい»の最終段階に入っている。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0347",
+  "kind": "dialog",
+  "first": 826,
+  "last": 827,
+  "speaker": "道心",
+  "text": "あの男の・・・、\n凶星の者の手によってな。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0348",
+  "kind": "dialog",
+  "first": 828,
+  "last": 829,
+  "speaker": "道心",
+  "text": "１７年前、中国は¦客家«はっか»にある\n黄龍の穴の活性化を、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0349",
+  "kind": "dialog",
+  "first": 830,
+  "last": 831,
+  "speaker": "道心",
+  "text": "いち早く¦察知«さっち»した奴は、\n《黄龍の器》たる者を探し出し、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0350",
+  "kind": "dialog",
+  "first": 832,
+  "last": 833,
+  "speaker": "道心",
+  "text": "己の¦傀儡«かいらい»として、大陸の\n龍脈の《力》を得ようとしていた。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0351",
+  "kind": "dialog",
+  "first": 834,
+  "last": 835,
+  "speaker": "道心",
+  "text": "だが、奴が¦施«ほと゛こ»した覚醒の法が\n未完成であった事と、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0352",
+  "kind": "dialog",
+  "first": 836,
+  "last": 837,
+  "speaker": "道心",
+  "text": "弦麻の¦犠牲«き゛せい»によって、すべては\n歴史の影に¦葬«ほうむ»られた。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0353",
+  "kind": "dialog",
+  "first": 838,
+  "last": 839,
+  "speaker": "道心",
+  "text": "天海が上野の地を忌地と偽ってまで\n厳重に封じたのも、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0354",
+  "kind": "dialog",
+  "first": 840,
+  "last": 841,
+  "speaker": "道心",
+  "text": "人間如きでは決して制することの\nできない強大な《力》と、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0355",
+  "kind": "dialog",
+  "first": 842,
+  "last": 843,
+  "speaker": "道心",
+  "text": "いつか現れる《力》の器によって、\n徳川の治世が乱されることを、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0356",
+  "kind": "dialog",
+  "first": 844,
+  "last": 844,
+  "speaker": "道心",
+  "text": "恐れてのことだったんだろうよ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0357",
+  "kind": "dialog",
+  "first": 847,
+  "last": 848,
+  "speaker": "醍醐",
+  "text": "けれどそのお陰で、この地は\n今まで無事だったんですね。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0358",
+  "kind": "dialog",
+  "first": 849,
+  "last": 850,
+  "speaker": "醍醐",
+  "text": "何者にも、\n支配されることなく・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0359",
+  "kind": "dialog",
+  "first": 853,
+  "last": 853,
+  "speaker": "道心",
+  "text": "あァ、そうよ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0360",
+  "kind": "dialog",
+  "first": 854,
+  "last": 854,
+  "speaker": "道心",
+  "text": "だが――――――、",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0361",
+  "kind": "dialog",
+  "first": 855,
+  "last": 856,
+  "speaker": "道心",
+  "text": "本物の器が現れた以上、\n穴はその者を¦拒«こは゛»みはしまい。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0362",
+  "kind": "dialog",
+  "first": 857,
+  "last": 858,
+  "speaker": "道心",
+  "text": "あの男・・・あの、¦修羅«しゅら»の¦瞳«め»をした\n男が望むものを、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0363",
+  "kind": "dialog",
+  "first": 859,
+  "last": 860,
+  "speaker": "道心",
+  "text": "知り得ることができたのは、\n弦麻の奴だけだった。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0364",
+  "kind": "dialog",
+  "first": 861,
+  "last": 862,
+  "speaker": "道心",
+  "text": "だが、たとえそれがなんであろうと\n止めなきゃならねェ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0365",
+  "kind": "dialog",
+  "first": 863,
+  "last": 864,
+  "speaker": "道心",
+  "text": "たったひとりが支配する世界に\n真の平穏などありはしねェからな。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0366",
+  "kind": "dialog",
+  "first": 865,
+  "last": 866,
+  "speaker": "道心",
+  "text": "{pr37}・・・、\nおめェにだってあるはずだろう？",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0367",
+  "kind": "dialog",
+  "first": 868,
+  "last": 869,
+  "speaker": "道心",
+  "text": "てめェの命に代えても、\n護りてェもんがよ・・・。",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0368",
+  "kind": "dialog",
+  "first": 871,
+  "last": 871,
+  "speaker": "道心",
+  "text": "あァ・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0369",
+  "kind": "dialog",
+  "first": 872,
+  "last": 873,
+  "speaker": "道心",
+  "text": "だったら、てめェの手で\n護るしかねェよな。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0370",
+  "kind": "dialog",
+  "first": 874,
+  "last": 875,
+  "speaker": "道心",
+  "text": "おめェには・・・、\nその《力》があるんだからよ。",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0371",
+  "kind": "dialog",
+  "first": 877,
+  "last": 877,
+  "speaker": "道心",
+  "text": "何を浮かれてやがる。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0372",
+  "kind": "dialog",
+  "first": 878,
+  "last": 879,
+  "speaker": "道心",
+  "text": "本当に、\n始末に¦負«お»えねェ¦糞«クソ»餓鬼だな。",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0373",
+  "kind": "dialog",
+  "first": 881,
+  "last": 881,
+  "speaker": "道心",
+  "text": "何がいいてェ？",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0374",
+  "kind": "dialog",
+  "first": 882,
+  "last": 883,
+  "speaker": "道心",
+  "text": "おめェは今まで、\nひとりで生きてきたわけでも、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0375",
+  "kind": "dialog",
+  "first": 884,
+  "last": 885,
+  "speaker": "道心",
+  "text": "ひとりで闘ってきたわけでも、\nねェだろうがッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0376",
+  "kind": "dialog",
+  "first": 886,
+  "last": 887,
+  "speaker": "道心",
+  "text": "もう少し・・・人の気持ちの\nわかる人間になれや。",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0377",
+  "kind": "dialog",
+  "first": 889,
+  "last": 889,
+  "speaker": "道心",
+  "text": "{pr37}・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0378",
+  "kind": "dialog",
+  "first": 890,
+  "last": 891,
+  "speaker": "道心",
+  "text": "おめェがその手で護らなけりゃ、\n何もかも失っちまうんだぜ？",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0379",
+  "kind": "dialog",
+  "first": 892,
+  "last": 892,
+  "speaker": "道心",
+  "text": "それだけは・・・忘れるな。",
+  "end": "_",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0380",
+  "kind": "dialog",
+  "first": 894,
+  "last": 895,
+  "speaker": "道心",
+  "text": "何もねェってんなら、\nそれでも構わねェ。だがな、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0381",
+  "kind": "dialog",
+  "first": 896,
+  "last": 897,
+  "speaker": "道心",
+  "text": "今のおめェは、\nひとりじゃねェんだ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0382",
+  "kind": "dialog",
+  "first": 898,
+  "last": 899,
+  "speaker": "道心",
+  "text": "ちったあ、他人の気持ちも\n考えるこったな。",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0383",
+  "kind": "dialog",
+  "first": 903,
+  "last": 903,
+  "speaker": "京一",
+  "text": "そうだぜ、{pr00}。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0384",
+  "kind": "dialog",
+  "first": 904,
+  "last": 905,
+  "speaker": "京一",
+  "text": "ここまで来たら、俺たちが\nやるべきコトは、たったひとつだ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0385",
+  "kind": "dialog",
+  "first": 908,
+  "last": 909,
+  "speaker": "醍醐",
+  "text": "本当の敵は、\n上野寛永寺にある――――――。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0386",
+  "kind": "dialog",
+  "first": 910,
+  "last": 911,
+  "speaker": "醍醐",
+  "text": "そう考えて、\n間違いはないんですね？",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0387",
+  "kind": "dialog",
+  "first": 915,
+  "last": 915,
+  "speaker": "道心",
+  "text": "あァ、間違いねェ。",
+  "end": "_",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0388",
+  "kind": "dialog",
+  "first": 917,
+  "last": 917,
+  "speaker": "道心",
+  "text": "こいつをおめェらにくれてやる。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0389",
+  "kind": "dialog",
+  "first": 923,
+  "last": 923,
+  "speaker": "道心",
+  "text": "それから、これもだ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0390",
+  "kind": "dialog",
+  "first": 926,
+  "last": 927,
+  "speaker": "道心",
+  "text": "おめェみてェなお人好しは、\nどうにも不安で仕方ねェからな。",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0391",
+  "kind": "dialog",
+  "first": 929,
+  "last": 930,
+  "speaker": "道心",
+  "text": "だが、決して・・・、\n無理はするんじゃねェぞ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0392",
+  "kind": "dialog",
+  "first": 931,
+  "last": 931,
+  "speaker": "道心",
+  "text": "あの男は――――――、",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0393",
+  "kind": "dialog",
+  "first": 937,
+  "last": 937,
+  "speaker": "京一",
+  "text": "なッ、何だッ！？",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0394",
+  "kind": "dialog",
+  "first": 938,
+  "last": 938,
+  "speaker": "小蒔",
+  "text": "地震―――！？",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0395",
+  "kind": "dialog",
+  "first": 945,
+  "last": 945,
+  "speaker": "道心",
+  "text": "方陣が破られたな。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0396",
+  "kind": "dialog",
+  "first": 947,
+  "last": 947,
+  "speaker": "道心",
+  "text": "どうやら・・・¦客«・»が来たようだ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0397",
+  "kind": "dialog",
+  "first": 948,
+  "last": 948,
+  "speaker": "美里",
+  "text": "そんな・・・、",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0398",
+  "kind": "dialog",
+  "first": 949,
+  "last": 950,
+  "speaker": "美里",
+  "text": "一体・・・、\n誰――――――？",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0399",
+  "kind": "dialog",
+  "first": 951,
+  "last": 952,
+  "speaker": "道心",
+  "text": "このおれの方陣を\nいとも¦容易«たやす»く破りやがった。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0400",
+  "kind": "dialog",
+  "first": 953,
+  "last": 953,
+  "speaker": "道心",
+  "text": "まさか――――――？",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0401",
+  "kind": "dialog",
+  "first": 957,
+  "last": 958,
+  "speaker": "醍醐",
+  "text": "先生、\n下がっていてください。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0402",
+  "kind": "dialog",
+  "first": 959,
+  "last": 960,
+  "speaker": "醍醐",
+  "text": "ここは、\n俺たちでなんとかします。",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0403",
+  "kind": "dialog",
+  "first": 962,
+  "last": 962,
+  "speaker": "醍醐",
+  "text": "いいな？{pr02}。",
+  "end": "_",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0404",
+  "kind": "dialog",
+  "first": 965,
+  "last": 966,
+  "speaker": "醍醐",
+  "text": "ふッ。\nいつも通り・・・だな。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0405",
+  "kind": "dialog",
+  "first": 967,
+  "last": 967,
+  "speaker": "醍醐",
+  "text": "それでこそ、{pr02}だ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0406",
+  "kind": "dialog",
+  "first": 968,
+  "last": 969,
+  "speaker": "醍醐",
+  "text": "この場はなんとしても、\n俺たちで切り抜けるぞッ。",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0407",
+  "kind": "dialog",
+  "first": 972,
+  "last": 972,
+  "speaker": "醍醐",
+  "text": "あァ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0408",
+  "kind": "dialog",
+  "first": 973,
+  "last": 974,
+  "speaker": "醍醐",
+  "text": "ここから先はもう、\n一歩も後には引けないからな。",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0409",
+  "kind": "dialog",
+  "first": 976,
+  "last": 976,
+  "speaker": "醍醐",
+  "text": "{pr02}・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0410",
+  "kind": "dialog",
+  "first": 977,
+  "last": 978,
+  "speaker": "醍醐",
+  "text": "こんな時に、お前が\nしっかりしなくてどうする！？",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0411",
+  "kind": "dialog",
+  "first": 979,
+  "last": 980,
+  "speaker": "醍醐",
+  "text": "俺たちはもう・・・、\n一歩も後には引けないんだ。",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0412",
+  "kind": "dialog",
+  "first": 982,
+  "last": 982,
+  "speaker": "醍醐",
+  "text": "{pr02}・・・、",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0413",
+  "kind": "dialog",
+  "first": 983,
+  "last": 984,
+  "speaker": "醍醐",
+  "text": "考え事なら、後でゆっくり、\nみんなですればいい。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0414",
+  "kind": "dialog",
+  "first": 985,
+  "last": 986,
+  "speaker": "醍醐",
+  "text": "今は、\nこの場を切り抜けるのが先決だ。",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0415",
+  "kind": "dialog",
+  "first": 990,
+  "last": 990,
+  "speaker": "小蒔",
+  "text": "醍醐クンのいう通りだね。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0416",
+  "kind": "dialog",
+  "first": 991,
+  "last": 992,
+  "speaker": "小蒔",
+  "text": "おじいちゃん。\nここはボクたちに任せてッ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0417",
+  "kind": "dialog",
+  "first": 993,
+  "last": 993,
+  "speaker": "道心",
+  "text": "そうだな・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0418",
+  "kind": "dialog",
+  "first": 996,
+  "last": 997,
+  "speaker": "道心",
+  "text": "今、この地を背負ってるのは\nおめェらだからな・・・。",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0419",
+  "kind": "dialog",
+  "first": 998,
+  "last": 999,
+  "speaker": "道心",
+  "text": "相手は恐らく人間じゃねェ。\n油断するんじゃねェぞ。",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0420",
+  "kind": "dialog",
+  "first": 1000,
+  "last": 1000,
+  "speaker": "道心",
+  "text": "死ぬなよ、餓鬼共・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0421",
+  "kind": "dialog",
+  "first": 1005,
+  "last": 1006,
+  "speaker": "京一",
+  "text": "人間じゃねェ―――、か。\nへッ、上等だぜッ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0422",
+  "kind": "dialog",
+  "first": 1007,
+  "last": 1008,
+  "speaker": "京一",
+  "text": "それでこそ、おもう存分\n暴れられるってもんよッ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0423",
+  "kind": "dialog",
+  "first": 1009,
+  "last": 1010,
+  "speaker": "美里",
+  "text": "うふふ。\n京一くんったら。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0424",
+  "kind": "dialog",
+  "first": 1013,
+  "last": 1014,
+  "speaker": "美里",
+  "text": "でも今は、私たちに\nできることをするだけ・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0425",
+  "kind": "dialog",
+  "first": 1015,
+  "last": 1016,
+  "speaker": "美里",
+  "text": "{pr01}も、\nがんばってね・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0426",
+  "kind": "dialog",
+  "first": 1021,
+  "last": 1022,
+  "speaker": "道心",
+  "text": "まァおれの代わりに、うちの\n¦居候«いそうろう»を¦扱«こ»き使ってくれや。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0427",
+  "kind": "dialog",
+  "first": 1023,
+  "last": 1023,
+  "speaker": "京一",
+  "text": "居候・・・？",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0428",
+  "kind": "dialog",
+  "first": 1024,
+  "last": 1025,
+  "speaker": "京一",
+  "text": "ここに、\n他にも誰かいんのかよ！？",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0429",
+  "kind": "dialog",
+  "first": 1026,
+  "last": 1027,
+  "speaker": "道心",
+  "text": "あァ・・・おい、¦弦月«シェンユエ»！！\n寝たふりしてねェで出てこいや。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0430",
+  "kind": "dialog",
+  "first": 1030,
+  "last": 1030,
+  "speaker": "美里",
+  "text": "弦月って・・・、",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0431",
+  "kind": "dialog",
+  "first": 1031,
+  "last": 1031,
+  "speaker": "美里",
+  "text": "やっぱり―――！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0432",
+  "kind": "dialog",
+  "first": 1036,
+  "last": 1037,
+  "speaker": "劉",
+  "text": "なんや、\nバレとったんかいな。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   3
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0433",
+  "kind": "dialog",
+  "first": 1038,
+  "last": 1038,
+  "speaker": "小蒔",
+  "text": "劉クン―――！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0434",
+  "kind": "dialog",
+  "first": 1040,
+  "last": 1041,
+  "speaker": "劉",
+  "text": "いや～、\nさっきはすまんかったなァ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   3
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0435",
+  "kind": "dialog",
+  "first": 1042,
+  "last": 1043,
+  "speaker": "劉",
+  "text": "じいちゃんは、\nほっとけいうたんやけど、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   3
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0436",
+  "kind": "dialog",
+  "first": 1044,
+  "last": 1045,
+  "speaker": "劉",
+  "text": "やっぱ、わい、アンタらのコト\n心配やったからな。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   3
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0437",
+  "kind": "dialog",
+  "first": 1047,
+  "last": 1048,
+  "speaker": "劉",
+  "text": "せやけどわい、寝たふりやのうて\nほんまに寝とったんやで。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   3
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0438",
+  "kind": "dialog",
+  "first": 1049,
+  "last": 1050,
+  "speaker": "劉",
+  "text": "じいちゃんの話は\n長くて聞いてられへんからなァ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   3
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0439",
+  "kind": "dialog",
+  "first": 1053,
+  "last": 1054,
+  "speaker": "道心",
+  "text": "まったく本当に、口の減らねェ\n餓鬼だな。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0440",
+  "kind": "dialog",
+  "first": 1055,
+  "last": 1056,
+  "speaker": "道心",
+  "text": "大体、おめェときたら食うか\n寝てるか、どっちかじゃねェか。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0441",
+  "kind": "dialog",
+  "first": 1059,
+  "last": 1060,
+  "speaker": "劉",
+  "text": "はははッ、\nいややな、じいちゃん。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   3
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0442",
+  "kind": "dialog",
+  "first": 1061,
+  "last": 1062,
+  "speaker": "劉",
+  "text": "よう食うて、よう寝る子は、\nよう育つっちゅうんやで。",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   3
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0443",
+  "kind": "dialog",
+  "first": 1064,
+  "last": 1064,
+  "speaker": "劉",
+  "text": "なァ、{pr19}？",
+  "end": "_",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0444",
+  "kind": "dialog",
+  "first": 1067,
+  "last": 1068,
+  "speaker": "劉",
+  "text": "なんや、やっぱ\n{pr19}はええ奴やなあ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   3
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0445",
+  "kind": "dialog",
+  "first": 1069,
+  "last": 1070,
+  "speaker": "劉",
+  "text": "ほんまはそこで、ツッこんで\n欲しかったんやけど・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   3
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0446",
+  "kind": "dialog",
+  "first": 1071,
+  "last": 1072,
+  "speaker": "劉",
+  "text": "まッ、\n{pr19}ならええわッ。",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   3
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0447",
+  "kind": "dialog",
+  "first": 1075,
+  "last": 1076,
+  "speaker": "劉",
+  "text": "ははッ、\nそうやろそうやろッ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   3
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0448",
+  "kind": "dialog",
+  "first": 1077,
+  "last": 1077,
+  "speaker": "劉",
+  "text": "有名なことわざやもんなッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0449",
+  "kind": "dialog",
+  "first": 1078,
+  "last": 1079,
+  "speaker": "小蒔",
+  "text": "それは、\n寝る子は育つ、だろッ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0450",
+  "kind": "dialog",
+  "first": 1080,
+  "last": 1081,
+  "speaker": "劉",
+  "text": "ははッ、\nまァ、そうともいうけどなッ。",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   3
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0451",
+  "kind": "dialog",
+  "first": 1083,
+  "last": 1084,
+  "speaker": "劉",
+  "text": "あははッ、\nええツッコミやなァ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   3
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0452",
+  "kind": "dialog",
+  "first": 1085,
+  "last": 1086,
+  "speaker": "劉",
+  "text": "やっぱ、わいと{pr19}は\n絶妙のコンビやでッ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   3
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0453",
+  "kind": "dialog",
+  "first": 1087,
+  "last": 1087,
+  "speaker": "小蒔",
+  "text": "そうなの・・・？",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0454",
+  "kind": "dialog",
+  "first": 1088,
+  "last": 1089,
+  "speaker": "小蒔",
+  "text": "ボクてっきり、{pr03}は\n呆れてるんだとおもってたよ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0455",
+  "kind": "dialog",
+  "first": 1090,
+  "last": 1091,
+  "speaker": "劉",
+  "text": "ははッ、\nまァ、そうともいうけどな。",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   3
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0456",
+  "kind": "dialog",
+  "first": 1094,
+  "last": 1095,
+  "speaker": "劉",
+  "text": "なんやなんや、\nノリの悪いやっちゃなァ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   3
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0457",
+  "kind": "dialog",
+  "first": 1096,
+  "last": 1096,
+  "speaker": "劉",
+  "text": "せっかく人がボケてるんや、",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0458",
+  "kind": "dialog",
+  "first": 1097,
+  "last": 1097,
+  "speaker": "劉",
+  "text": "景気よく、ツッこまんかいッ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0459",
+  "kind": "dialog",
+  "first": 1098,
+  "last": 1098,
+  "speaker": "小蒔",
+  "text": "さすが未来のお笑い芸人。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0460",
+  "kind": "dialog",
+  "first": 1099,
+  "last": 1100,
+  "speaker": "小蒔",
+  "text": "こんな時でも、\nボケツッコミを忘れてないね。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0461",
+  "kind": "dialog",
+  "first": 1102,
+  "last": 1103,
+  "speaker": "劉",
+  "text": "ははッ、そいつは\n¦褒«ほ»め言葉ととっとくでッ。",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   3
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0462",
+  "kind": "dialog",
+  "first": 1106,
+  "last": 1107,
+  "speaker": "劉",
+  "text": "ちゅー訳や、じいちゃん。\nここはわいらに任して、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   3
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0463",
+  "kind": "dialog",
+  "first": 1108,
+  "last": 1109,
+  "speaker": "劉",
+  "text": "奥で酒でも飲みながら\nのんびり観戦しててやッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   3
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0464",
+  "kind": "dialog",
+  "first": 1112,
+  "last": 1113,
+  "speaker": "道心",
+  "text": "ちッ、おめェにいわれんでも\nそうするわッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0465",
+  "kind": "dialog",
+  "first": 1114,
+  "last": 1114,
+  "speaker": "道心",
+  "text": "・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0466",
+  "kind": "dialog",
+  "first": 1115,
+  "last": 1115,
+  "speaker": "道心",
+  "text": "死ぬなよ、餓鬼共・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0467",
+  "kind": "dialog",
+  "first": 1120,
+  "last": 1121,
+  "speaker": "劉",
+  "text": "さってとッ。\nほな、そろそろ行こかッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   3
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0468",
+  "kind": "dialog",
+  "first": 1122,
+  "last": 1123,
+  "speaker": "京一",
+  "text": "ッたく、いきなり出てきて\n調子のいいヤローだな。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0469",
+  "kind": "dialog",
+  "first": 1124,
+  "last": 1125,
+  "speaker": "小蒔",
+  "text": "けど、それが\n劉クンのイイトコかもねッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0470",
+  "kind": "dialog",
+  "first": 1127,
+  "last": 1128,
+  "speaker": "劉",
+  "text": "はははッ、小蒔はんは\nええこというなァ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   3
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0471",
+  "kind": "dialog",
+  "first": 1129,
+  "last": 1130,
+  "speaker": "劉",
+  "text": "まァ、じいちゃんには\n世話になっとるさかいな。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   3
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0472",
+  "kind": "dialog",
+  "first": 1132,
+  "last": 1133,
+  "speaker": "劉",
+  "text": "それに・・・わいもこの客には\nちィと用がある。",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   3
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0473",
+  "kind": "dialog",
+  "first": 1135,
+  "last": 1136,
+  "speaker": "劉",
+  "text": "話は後で、\nゆ～っくりしよなッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   3
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0474",
+  "kind": "dialog",
+  "first": 1138,
+  "last": 1138,
+  "speaker": "劉",
+  "text": "ほな・・・行ッくでーッ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0475",
+  "kind": "dialog",
+  "first": 1143,
+  "last": 1144,
+  "speaker": "道心",
+  "text": "ちッ、\nそんなことも知らねェのか。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0476",
+  "kind": "dialog",
+  "first": 1145,
+  "last": 1146,
+  "speaker": "道心",
+  "text": "まァいい。特別に、\nわかりやすく説明してやる。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0477",
+  "kind": "dialog",
+  "first": 1147,
+  "last": 1148,
+  "speaker": "道心",
+  "text": "¦言霊«ことた゛ま»ってのは、\nこの日本に古来から伝わる呪法よ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0478",
+  "kind": "dialog",
+  "first": 1149,
+  "last": 1150,
+  "speaker": "道心",
+  "text": "こいつは日本独特のもんでな、\n神々の名前にも由来している。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0479",
+  "kind": "dialog",
+  "first": 1151,
+  "last": 1152,
+  "speaker": "道心",
+  "text": "例えば、¦天照大神«あまてらすおおみかみ»は\n天を照らす大いなる神の意、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0480",
+  "kind": "dialog",
+  "first": 1153,
+  "last": 1154,
+  "speaker": "道心",
+  "text": "¦思兼命«おもいかねのかみ»は、神々の思い―――考えを\nひとりで兼ね備える知恵の神、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0481",
+  "kind": "dialog",
+  "first": 1155,
+  "last": 1156,
+  "speaker": "道心",
+  "text": "そういう具合に、名は体を表す\nという《力》に基づいている。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0482",
+  "kind": "dialog",
+  "first": 1157,
+  "last": 1157,
+  "speaker": "道心",
+  "text": "もっと簡単にいうとな、",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0483",
+  "kind": "dialog",
+  "first": 1158,
+  "last": 1159,
+  "speaker": "道心",
+  "text": "あるものに、\n別の名を与えることによって、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0484",
+  "kind": "dialog",
+  "first": 1160,
+  "last": 1161,
+  "speaker": "道心",
+  "text": "その名通りの《力》を持たせる事を\n可能とする呪法が、¦言霊«ことた゛ま»さ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0485",
+  "kind": "dialog",
+  "first": 1164,
+  "last": 1164,
+  "speaker": "美里",
+  "text": "つまり・・・、",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0486",
+  "kind": "dialog",
+  "first": 1165,
+  "last": 1166,
+  "speaker": "美里",
+  "text": "名前には、そのものを縛り付ける\n《力》があるという事ですか？",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0487",
+  "kind": "dialog",
+  "first": 1169,
+  "last": 1170,
+  "speaker": "道心",
+  "text": "ふふん。\n嬢ちゃんは筋がいい。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0488",
+  "kind": "dialog",
+  "first": 1171,
+  "last": 1171,
+  "speaker": "道心",
+  "text": "まァ、ようはそういうこったな。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0489",
+  "kind": "dialog",
+  "first": 1174,
+  "last": 1174,
+  "speaker": "京一",
+  "text": "わかんねェ・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0490",
+  "kind": "dialog",
+  "first": 1175,
+  "last": 1175,
+  "speaker": "道心",
+  "text": "・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0491",
+  "kind": "dialog",
+  "first": 1176,
+  "last": 1177,
+  "speaker": "道心",
+  "text": "おめェのような奴には、\nやってみせるのが手っ取り早い。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0492",
+  "kind": "dialog",
+  "first": 1178,
+  "last": 1179,
+  "speaker": "道心",
+  "text": "例えば蓬莱寺。おめェをおれが\n《石》と名付けたとしよう。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0493",
+  "kind": "dialog",
+  "first": 1181,
+  "last": 1181,
+  "speaker": "京一",
+  "text": "石・・・？",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0494",
+  "kind": "dialog",
+  "first": 1182,
+  "last": 1182,
+  "speaker": "道心",
+  "text": "あァ、石さ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0495",
+  "kind": "dialog",
+  "first": 1184,
+  "last": 1185,
+  "speaker": "京一",
+  "text": "わかった。\n俺は今から、石だってコトだな。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0496",
+  "kind": "dialog",
+  "first": 1186,
+  "last": 1187,
+  "speaker": "道心",
+  "text": "よしよし。\nそして、例えばおれが、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0497",
+  "kind": "dialog",
+  "first": 1188,
+  "last": 1189,
+  "speaker": "道心",
+  "text": "おめェに向かって\nこういったとしよう―――、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0498",
+  "kind": "dialog",
+  "first": 1191,
+  "last": 1191,
+  "speaker": "道心",
+  "text": "石よ動くな、と。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0499",
+  "kind": "dialog",
+  "first": 1196,
+  "last": 1196,
+  "speaker": "京一",
+  "text": "――――――！！",
+  "end": "w30c",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0500",
+  "kind": "dialog",
+  "first": 1200,
+  "last": 1201,
+  "speaker": "道心",
+  "text": "ん？\nどうしたい？",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0501",
+  "kind": "dialog",
+  "first": 1202,
+  "last": 1202,
+  "speaker": "美里",
+  "text": "京一くん・・・？",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0502",
+  "kind": "dialog",
+  "first": 1203,
+  "last": 1203,
+  "speaker": "小蒔",
+  "text": "京一・・・息してないよッ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0503",
+  "kind": "dialog",
+  "first": 1204,
+  "last": 1205,
+  "speaker": "醍醐",
+  "text": "まさか・・・、\n本当に石に・・・？",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0504",
+  "kind": "dialog",
+  "first": 1206,
+  "last": 1207,
+  "speaker": "道心",
+  "text": "ふふん。\n仕方ねェな。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0505",
+  "kind": "dialog",
+  "first": 1208,
+  "last": 1209,
+  "speaker": "道心",
+  "text": "おめえは石じゃねェ、\n蓬莱寺って名だ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0506",
+  "kind": "dialog",
+  "first": 1214,
+  "last": 1214,
+  "speaker": "京一",
+  "text": "うッ―――くはッ。",
+  "end": "w30c",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0507",
+  "kind": "dialog",
+  "first": 1217,
+  "last": 1217,
+  "speaker": "京一",
+  "text": "い・・・今のは・・・、",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0508",
+  "kind": "dialog",
+  "first": 1219,
+  "last": 1220,
+  "speaker": "京一",
+  "text": "今のは、\n一体、何なんだよッ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0509",
+  "kind": "dialog",
+  "first": 1221,
+  "last": 1221,
+  "speaker": "道心",
+  "text": "くく、驚いたか。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0510",
+  "kind": "dialog",
+  "first": 1224,
+  "last": 1225,
+  "speaker": "道心",
+  "text": "今やって見せたのが、\n¦言霊«ことた゛ま»っていう《¦呪«しゅ»》よ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0511",
+  "kind": "dialog",
+  "first": 1226,
+  "last": 1227,
+  "speaker": "道心",
+  "text": "名前っていうのは、\nそのものの性質を決定すると共に、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0512",
+  "kind": "dialog",
+  "first": 1228,
+  "last": 1229,
+  "speaker": "道心",
+  "text": "そのものが存在するために\n必要な《力》でもある。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0513",
+  "kind": "dialog",
+  "first": 1230,
+  "last": 1231,
+  "speaker": "道心",
+  "text": "つまり、名前ってのは\nそれ自体が、呪なのさ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0514",
+  "kind": "dialog",
+  "first": 1232,
+  "last": 1232,
+  "speaker": "道心",
+  "text": "どうだ、{pr37}。",
+  "end": "_",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0515",
+  "kind": "dialog",
+  "first": 1233,
+  "last": 1234,
+  "speaker": "道心",
+  "text": "ともかく、\n話の本題はここからよ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0516",
+  "kind": "dialog",
+  "first": 1235,
+  "last": 1236,
+  "speaker": "道心",
+  "text": "この東京を護るもの、\nそいつは¦言霊«ことた゛ま»だと教えたな。",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0517",
+  "kind": "dialog",
+  "first": 1237,
+  "last": 1238,
+  "speaker": "道心",
+  "text": "そうか。\nそれなら話は早い。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0518",
+  "kind": "dialog",
+  "first": 1239,
+  "last": 1240,
+  "speaker": "道心",
+  "text": "この東京を護るもの、\nそれこそが¦言霊«ことた゛ま»による呪法よ。",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0519",
+  "kind": "dialog",
+  "first": 1241,
+  "last": 1242,
+  "speaker": "道心",
+  "text": "だが、こいつは誰もが\nかけられるってわけじゃねェ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0520",
+  "kind": "dialog",
+  "first": 1243,
+  "last": 1244,
+  "speaker": "道心",
+  "text": "それ相応に修行を積んだ者が\nかけられる、強力な呪なのさ。",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0521",
+  "kind": "dialog",
+  "first": 1245,
+  "last": 1246,
+  "speaker": "京一",
+  "text": "おい、\n大丈夫か？醍醐。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0522",
+  "kind": "dialog",
+  "first": 1249,
+  "last": 1250,
+  "speaker": "醍醐",
+  "text": "あァ・・・。\n幽霊でも、亡霊でも、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0523",
+  "kind": "dialog",
+  "first": 1251,
+  "last": 1252,
+  "speaker": "醍醐",
+  "text": "この拳が通用する相手なら、\n恐れるに足ることはない。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0524",
+  "kind": "dialog",
+  "first": 1253,
+  "last": 1254,
+  "speaker": "小蒔",
+  "text": "えへへッ、醍醐クンも\n結構、鍛えられてきたねッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0525",
+  "kind": "dialog",
+  "first": 1255,
+  "last": 1256,
+  "speaker": "小蒔",
+  "text": "これなら、もう何が出ても\n大丈夫なんじゃない？",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0526",
+  "kind": "dialog",
+  "first": 1258,
+  "last": 1258,
+  "speaker": "醍醐",
+  "text": "からかうな、桜井。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0527",
+  "kind": "dialog",
+  "first": 1259,
+  "last": 1260,
+  "speaker": "醍醐",
+  "text": "それよりも、\n龍山先生のいった通りだったな。",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0528",
+  "kind": "dialog",
+  "first": 1261,
+  "last": 1262,
+  "speaker": "京一",
+  "text": "さァて、劉。なんでお前がこんな\nトコにいるのか、じっくり―――、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0529",
+  "kind": "dialog",
+  "first": 1264,
+  "last": 1265,
+  "speaker": "京一",
+  "text": "ッて・・・、\nどこ行くんだ、お前はッ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0530",
+  "kind": "dialog",
+  "first": 1266,
+  "last": 1266,
+  "speaker": "劉",
+  "text": "えッ？",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0531",
+  "kind": "dialog",
+  "first": 1269,
+  "last": 1270,
+  "speaker": "劉",
+  "text": "い、いや、アンタらも\n無事やったコトやし、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   3
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0532",
+  "kind": "dialog",
+  "first": 1271,
+  "last": 1272,
+  "speaker": "劉",
+  "text": "わいはそろそろ\nお¦暇«いとま»しよか、と・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   3
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0533",
+  "kind": "dialog",
+  "first": 1273,
+  "last": 1274,
+  "speaker": "小蒔",
+  "text": "えッ？\n劉クン、行っちゃうの？",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0534",
+  "kind": "dialog",
+  "first": 1277,
+  "last": 1278,
+  "speaker": "美里",
+  "text": "それに、さっき\n間にあったって・・・、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0535",
+  "kind": "dialog",
+  "first": 1279,
+  "last": 1280,
+  "speaker": "美里",
+  "text": "もしかして、私たちを\n助けるためにここへ・・・？",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0536",
+  "kind": "dialog",
+  "first": 1283,
+  "last": 1284,
+  "speaker": "劉",
+  "text": "えッ？\nい、いや、わいは・・・、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   3
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0537",
+  "kind": "dialog",
+  "first": 1285,
+  "last": 1286,
+  "speaker": "劉",
+  "text": "その、単なる\n通りすがりっちゅうことで・・・、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   3
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0538",
+  "kind": "dialog",
+  "first": 1288,
+  "last": 1288,
+  "speaker": "劉",
+  "text": "ほな、さいならッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0539",
+  "kind": "dialog",
+  "first": 1291,
+  "last": 1291,
+  "speaker": "小蒔",
+  "text": "あッ、逃げた！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0540",
+  "kind": "dialog",
+  "first": 1292,
+  "last": 1292,
+  "speaker": "醍醐",
+  "text": "またか・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0541",
+  "kind": "dialog",
+  "first": 1293,
+  "last": 1294,
+  "speaker": "醍醐",
+  "text": "劉・・・、\nあいつは一体、何者なんだ？",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0542",
+  "kind": "dialog",
+  "first": 1295,
+  "last": 1295,
+  "speaker": "京一",
+  "text": "さァな・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0543",
+  "kind": "dialog",
+  "first": 1297,
+  "last": 1297,
+  "speaker": "京一",
+  "text": "それより、この公園―――、",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0544",
+  "kind": "dialog",
+  "first": 1298,
+  "last": 1298,
+  "speaker": "京一",
+  "text": "ジジイのいった通りだったな。",
+  "end": "_",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0545",
+  "kind": "dialog",
+  "first": 1301,
+  "last": 1301,
+  "speaker": "美里",
+  "text": "えェ・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0546",
+  "kind": "dialog",
+  "first": 1302,
+  "last": 1303,
+  "speaker": "美里",
+  "text": "名前をいっていたら\n今頃、私たちも―――、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0547",
+  "kind": "dialog",
+  "first": 1304,
+  "last": 1305,
+  "speaker": "美里",
+  "text": "この方陣の中を永遠に¦彷徨«さまよ»う怨霊と\n化していたかもしれないのね。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0548",
+  "kind": "dialog",
+  "first": 1308,
+  "last": 1309,
+  "speaker": "老人の声",
+  "text": "ちッ、\nやっぱりそうだったかよ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   6
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0549",
+  "kind": "dialog",
+  "first": 1310,
+  "last": 1311,
+  "speaker": "老人の声",
+  "text": "龍山の老いぼれが、\n余計な入れ知恵しやがって。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   6
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0550",
+  "kind": "dialog",
+  "first": 1312,
+  "last": 1312,
+  "speaker": "小蒔",
+  "text": "誰ッ！？",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0551",
+  "kind": "dialog",
+  "first": 1314,
+  "last": 1315,
+  "speaker": "京一",
+  "text": "くそッ、\nまだ残っていやがったのかッ！？",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0552",
+  "kind": "dialog",
+  "first": 1316,
+  "last": 1316,
+  "speaker": "醍醐",
+  "text": "待て、京一。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0553",
+  "kind": "dialog",
+  "first": 1319,
+  "last": 1319,
+  "speaker": "醍醐",
+  "text": "もしかして―――、",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0554",
+  "kind": "dialog",
+  "first": 1320,
+  "last": 1320,
+  "speaker": "醍醐",
+  "text": "道心先生じゃありませんか？",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0555",
+  "kind": "dialog",
+  "first": 1321,
+  "last": 1322,
+  "speaker": "道心",
+  "text": "わかりきったことを\nきくんじゃねェよ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0556",
+  "kind": "dialog",
+  "first": 1324,
+  "last": 1324,
+  "speaker": "道心",
+  "text": "どっこいしょ・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0557",
+  "kind": "dialog",
+  "first": 1328,
+  "last": 1329,
+  "speaker": "道心",
+  "text": "そうじゃなけりゃあ、\nこのおれの張った方陣の中を、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0558",
+  "kind": "dialog",
+  "first": 1330,
+  "last": 1330,
+  "speaker": "道心",
+  "text": "自在に歩けるわきゃあねェだろ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0559",
+  "kind": "dialog",
+  "first": 1331,
+  "last": 1331,
+  "speaker": "小蒔",
+  "text": "えェ―――ッ！？",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0560",
+  "kind": "dialog",
+  "first": 1332,
+  "last": 1333,
+  "speaker": "京一",
+  "text": "この酒くせェ、サイケなジジイが\n道心だって！？",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0561",
+  "kind": "dialog",
+  "first": 1334,
+  "last": 1334,
+  "speaker": "京一",
+  "text": "さすがは破戒僧・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0562",
+  "kind": "dialog",
+  "first": 1335,
+  "last": 1336,
+  "speaker": "道心",
+  "text": "¦餓鬼«か゛き»が、\n知った風な口を¦利«き»くんじゃねェよ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0563",
+  "kind": "dialog",
+  "first": 1337,
+  "last": 1338,
+  "speaker": "道心",
+  "text": "それよりも、おめェらは\nおれを捜しに来たんだろう？",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0564",
+  "kind": "dialog",
+  "first": 1339,
+  "last": 1340,
+  "speaker": "道心",
+  "text": "いいから、\nさっさとついてきな。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0565",
+  "kind": "dialog",
+  "first": 1342,
+  "last": 1343,
+  "speaker": "小蒔",
+  "text": "あッ、\nちょっと待っ―――、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0566",
+  "kind": "dialog",
+  "first": 1344,
+  "last": 1344,
+  "speaker": "小蒔",
+  "text": "行っちゃった・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S20_2-0567",
+  "kind": "dialog",
+  "first": 1346,
+  "last": 1346,
+  "speaker": "京一",
+  "text": "おい、どうすんだよ。",
+  "end": "_",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ }
+]

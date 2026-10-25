@@ -1,0 +1,1814 @@
+[
+ {
+  "id": "S26_2-0001",
+  "kind": "dialog",
+  "first": 9,
+  "last": 9,
+  "speaker": "女生徒の声",
+  "text": "・・・くん―――。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S26_2-0002",
+  "kind": "dialog",
+  "first": 10,
+  "last": 10,
+  "speaker": "女生徒の声",
+  "text": "{pr01}―――。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S26_2-0003",
+  "kind": "dialog",
+  "first": 14,
+  "last": 14,
+  "speaker": "美里",
+  "text": "{pr01}・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S26_2-0004",
+  "kind": "dialog",
+  "first": 15,
+  "last": 15,
+  "speaker": "美里",
+  "text": "・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S26_2-0005",
+  "kind": "dialog",
+  "first": 17,
+  "last": 18,
+  "speaker": "美里",
+  "text": "あの―――\n聞いて・・・欲しいことがあるの。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S26_2-0006",
+  "kind": "dialog",
+  "first": 19,
+  "last": 19,
+  "speaker": "美里",
+  "text": "ちょっと・・・いい？",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S26_2-0007",
+  "kind": "dialog",
+  "first": 27,
+  "last": 27,
+  "speaker": "美里",
+  "text": "・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S26_2-0008",
+  "kind": "dialog",
+  "first": 28,
+  "last": 28,
+  "speaker": "美里",
+  "text": "あなたが―――、",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S26_2-0009",
+  "kind": "dialog",
+  "first": 29,
+  "last": 30,
+  "speaker": "美里",
+  "text": "あなたが転校してきてから、\n本当に色々なことがあったわ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S26_2-0010",
+  "kind": "dialog",
+  "first": 31,
+  "last": 31,
+  "speaker": "美里",
+  "text": "色々なこと・・",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S26_2-0011",
+  "kind": "dialog",
+  "first": 32,
+  "last": 33,
+  "speaker": "美里",
+  "text": "たくさんの出来事があって、\nたくさんの友だちができて。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S26_2-0012",
+  "kind": "dialog",
+  "first": 34,
+  "last": 35,
+  "speaker": "美里",
+  "text": "それまでなんでもなかった毎日が\nとっても大事なものになって。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S26_2-0013",
+  "kind": "dialog",
+  "first": 36,
+  "last": 37,
+  "speaker": "美里",
+  "text": "そう―――、\n小さいけれど、大事なこと。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S26_2-0014",
+  "kind": "dialog",
+  "first": 38,
+  "last": 39,
+  "speaker": "美里",
+  "text": "私・・・、はじめて\n大事なものを見つけた。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S26_2-0015",
+  "kind": "dialog",
+  "first": 41,
+  "last": 41,
+  "speaker": "美里",
+  "text": "そして、その中に・・・",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S26_2-0016",
+  "kind": "dialog",
+  "first": 42,
+  "last": 42,
+  "speaker": "美里",
+  "text": "その中にあなたがいた。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S26_2-0017",
+  "kind": "dialog",
+  "first": 43,
+  "last": 44,
+  "speaker": "美里",
+  "text": "あなたが、いつもそばにいて、\nあなたと一緒に闘って、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S26_2-0018",
+  "kind": "dialog",
+  "first": 45,
+  "last": 45,
+  "speaker": "美里",
+  "text": "それが当たり前のようになって",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S26_2-0019",
+  "kind": "dialog",
+  "first": 46,
+  "last": 47,
+  "speaker": "美里",
+  "text": "それだけでいいんだって\n思えなくなって・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S26_2-0020",
+  "kind": "dialog",
+  "first": 48,
+  "last": 48,
+  "speaker": "美里",
+  "text": "・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S26_2-0021",
+  "kind": "dialog",
+  "first": 49,
+  "last": 49,
+  "speaker": "美里",
+  "text": "{pr01}―――。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S26_2-0022",
+  "kind": "dialog",
+  "first": 50,
+  "last": 50,
+  "speaker": "美里",
+  "text": "・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S26_2-0023",
+  "kind": "dialog",
+  "first": 53,
+  "last": 53,
+  "speaker": "美里",
+  "text": "私・・・あなたが好き。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S26_2-0024",
+  "kind": "dialog",
+  "first": 57,
+  "last": 58,
+  "speaker": "美里",
+  "text": "こんな風に人を\n好きになることがあるんだって",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S26_2-0025",
+  "kind": "dialog",
+  "first": 59,
+  "last": 60,
+  "speaker": "美里",
+  "text": "こんな風に誰かを\n大切に想えることがあるんだって",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S26_2-0026",
+  "kind": "dialog",
+  "first": 61,
+  "last": 61,
+  "speaker": "美里",
+  "text": "はじめて・・・知りました。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S26_2-0027",
+  "kind": "dialog",
+  "first": 62,
+  "last": 63,
+  "speaker": "美里",
+  "text": "私、いっしょうけんめい\n・・・歩きます。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S26_2-0028",
+  "kind": "dialog",
+  "first": 64,
+  "last": 64,
+  "speaker": "美里",
+  "text": "いっしょうけんめい進みます。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S26_2-0029",
+  "kind": "dialog",
+  "first": 65,
+  "last": 66,
+  "speaker": "美里",
+  "text": "あなたの後を―――じゃなく、\n隣で一緒に歩いていきたい。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S26_2-0030",
+  "kind": "dialog",
+  "first": 67,
+  "last": 68,
+  "speaker": "美里",
+  "text": "あなたに、\n必要だと・・・いって欲しい。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S26_2-0031",
+  "kind": "dialog",
+  "first": 69,
+  "last": 69,
+  "speaker": "美里",
+  "text": "あなたが・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S26_2-0032",
+  "kind": "dialog",
+  "first": 70,
+  "last": 70,
+  "speaker": "美里",
+  "text": "・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S26_2-0033",
+  "kind": "dialog",
+  "first": 71,
+  "last": 71,
+  "speaker": "美里",
+  "text": "あなたが、好きだから・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S26_2-0034",
+  "kind": "dialog",
+  "first": 72,
+  "last": 73,
+  "speaker": "美里",
+  "text": "あなたの気持ちを教えて。\n本当の気持ちを・・・。",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S26_2-0035",
+  "kind": "dialog",
+  "first": 74,
+  "last": 74,
+  "speaker": "美里",
+  "text": "私の事・・・好き？",
+  "end": "_",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S26_2-0036",
+  "kind": "dialog",
+  "first": 75,
+  "last": 75,
+  "speaker": "美里",
+  "text": "うれしい・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S26_2-0037",
+  "kind": "dialog",
+  "first": 76,
+  "last": 77,
+  "speaker": "美里",
+  "text": "良かった・・・、\n勇気だして。",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S26_2-0038",
+  "kind": "dialog",
+  "first": 78,
+  "last": 78,
+  "speaker": "美里",
+  "text": "そう・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S26_2-0039",
+  "kind": "dialog",
+  "first": 79,
+  "last": 79,
+  "speaker": "美里",
+  "text": "でも、友達でもいい。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S26_2-0040",
+  "kind": "dialog",
+  "first": 80,
+  "last": 81,
+  "speaker": "美里",
+  "text": "あなたのそばに、\nいられるなら。",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S26_2-0041",
+  "kind": "dialog",
+  "first": 85,
+  "last": 85,
+  "speaker": "美里",
+  "text": "・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S26_2-0042",
+  "kind": "dialog",
+  "first": 87,
+  "last": 88,
+  "speaker": "美里",
+  "text": "そう・・・。\nごめんなさい・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S26_2-0043",
+  "kind": "dialog",
+  "first": 89,
+  "last": 89,
+  "speaker": "美里",
+  "text": "今まで、ありがとう。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S26_2-0044",
+  "kind": "dialog",
+  "first": 90,
+  "last": 90,
+  "speaker": "美里",
+  "text": "さようなら・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S26_2-0045",
+  "kind": "dialog",
+  "first": 94,
+  "last": 94,
+  "speaker": "男生徒",
+  "text": "あーあ、もったいねェ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S26_2-0046",
+  "kind": "dialog",
+  "first": 97,
+  "last": 98,
+  "speaker": "美里",
+  "text": "私、{pr01}と\n会えて良かった。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S26_2-0047",
+  "kind": "dialog",
+  "first": 99,
+  "last": 99,
+  "speaker": "美里",
+  "text": "うふふ・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S26_2-0048",
+  "kind": "dialog",
+  "first": 107,
+  "last": 107,
+  "speaker": "京一",
+  "text": "よッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S26_2-0049",
+  "kind": "dialog",
+  "first": 108,
+  "last": 108,
+  "speaker": "京一",
+  "text": "美里をフるとは、お前もやるねェ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S26_2-0050",
+  "kind": "dialog",
+  "first": 109,
+  "last": 109,
+  "speaker": "京一",
+  "text": "俺だったら―――、",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S26_2-0051",
+  "kind": "dialog",
+  "first": 110,
+  "last": 110,
+  "speaker": "醍醐",
+  "text": "はははッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S26_2-0052",
+  "kind": "dialog",
+  "first": 113,
+  "last": 114,
+  "speaker": "醍醐",
+  "text": "{pr02}は、お前とは\n違うって事さ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S26_2-0053",
+  "kind": "dialog",
+  "first": 115,
+  "last": 115,
+  "speaker": "京一",
+  "text": "けッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S26_2-0054",
+  "kind": "dialog",
+  "first": 116,
+  "last": 117,
+  "speaker": "京一",
+  "text": "それよりも、卒業式で\n緊張したせいか、腹が減ったぜ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S26_2-0055",
+  "kind": "dialog",
+  "first": 119,
+  "last": 120,
+  "speaker": "醍醐",
+  "text": "そうだな。それじゃ、\nいつもの所へ行くか。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S26_2-0056",
+  "kind": "dialog",
+  "first": 123,
+  "last": 123,
+  "speaker": "京一",
+  "text": "おッ、いいねェ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S26_2-0057",
+  "kind": "dialog",
+  "first": 124,
+  "last": 125,
+  "speaker": "醍醐",
+  "text": "はははッ。\nそれじゃ、行こう。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S26_2-0058",
+  "kind": "dialog",
+  "first": 128,
+  "last": 129,
+  "speaker": "京一",
+  "text": "あァ―――。\n行こうぜ{pr00}ッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S26_2-0059",
+  "kind": "dialog",
+  "first": 136,
+  "last": 136,
+  "speaker": "京一",
+  "text": "よッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S26_2-0060",
+  "kind": "dialog",
+  "first": 137,
+  "last": 138,
+  "speaker": "京一",
+  "text": "とうとう、この学園とも\nお別れだな。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S26_2-0061",
+  "kind": "dialog",
+  "first": 139,
+  "last": 140,
+  "speaker": "京一",
+  "text": "この１年間―――、\nいろいろ、あったなァ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S26_2-0062",
+  "kind": "dialog",
+  "first": 141,
+  "last": 141,
+  "speaker": "醍醐",
+  "text": "はははッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S26_2-0063",
+  "kind": "dialog",
+  "first": 144,
+  "last": 145,
+  "speaker": "醍醐",
+  "text": "お前が、そんな事を\nいいだすとはな。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S26_2-0064",
+  "kind": "dialog",
+  "first": 146,
+  "last": 146,
+  "speaker": "京一",
+  "text": "けッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S26_2-0065",
+  "kind": "dialog",
+  "first": 147,
+  "last": 148,
+  "speaker": "京一",
+  "text": "俺は、お前と違って、\n繊細だからな。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S26_2-0066",
+  "kind": "dialog",
+  "first": 150,
+  "last": 150,
+  "speaker": "醍醐",
+  "text": "ははははッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S26_2-0067",
+  "kind": "dialog",
+  "first": 151,
+  "last": 152,
+  "speaker": "醍醐",
+  "text": "お前が繊細だとは、今の今まで\n知らなかったよ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S26_2-0068",
+  "kind": "dialog",
+  "first": 155,
+  "last": 155,
+  "speaker": "京一",
+  "text": "ふんッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S26_2-0069",
+  "kind": "dialog",
+  "first": 156,
+  "last": 157,
+  "speaker": "京一",
+  "text": "それよりも、卒業式で\n緊張したせいか、腹が減ったぜ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S26_2-0070",
+  "kind": "dialog",
+  "first": 160,
+  "last": 161,
+  "speaker": "醍醐",
+  "text": "そうだな。それじゃ、\nいつもの所へ行くか。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S26_2-0071",
+  "kind": "dialog",
+  "first": 164,
+  "last": 164,
+  "speaker": "京一",
+  "text": "おッ、いいねェ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S26_2-0072",
+  "kind": "dialog",
+  "first": 165,
+  "last": 166,
+  "speaker": "醍醐",
+  "text": "はははッ。\nそれじゃ、行こう。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S26_2-0073",
+  "kind": "dialog",
+  "first": 169,
+  "last": 170,
+  "speaker": "京一",
+  "text": "あァ―――。\n行こうぜ{pr00}ッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S26_2-0074",
+  "kind": "dialog",
+  "first": 174,
+  "last": 174,
+  "speaker": "女生徒の声",
+  "text": "・・・クン―――。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S26_2-0075",
+  "kind": "dialog",
+  "first": 175,
+  "last": 175,
+  "speaker": "女生徒の声",
+  "text": "{pr01}―――。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S26_2-0076",
+  "kind": "dialog",
+  "first": 179,
+  "last": 179,
+  "speaker": "小蒔",
+  "text": "卒業おめでとうッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S26_2-0077",
+  "kind": "dialog",
+  "first": 180,
+  "last": 181,
+  "speaker": "小蒔",
+  "text": "いろいろあったけど、\nみんな一緒に卒業できたね。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S26_2-0078",
+  "kind": "dialog",
+  "first": 183,
+  "last": 183,
+  "speaker": "小蒔",
+  "text": "えへへッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S26_2-0079",
+  "kind": "dialog",
+  "first": 184,
+  "last": 184,
+  "speaker": "小蒔",
+  "text": "・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S26_2-0080",
+  "kind": "dialog",
+  "first": 185,
+  "last": 185,
+  "speaker": "小蒔",
+  "text": "でも・・・複雑だね。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S26_2-0081",
+  "kind": "dialog",
+  "first": 186,
+  "last": 187,
+  "speaker": "小蒔",
+  "text": "卒業したら、みんな\nバラバラになっちゃうんだ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S26_2-0082",
+  "kind": "dialog",
+  "first": 188,
+  "last": 188,
+  "speaker": "小蒔",
+  "text": "なんか、寂しいよね・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S26_2-0083",
+  "kind": "dialog",
+  "first": 189,
+  "last": 189,
+  "speaker": "小蒔",
+  "text": "・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S26_2-0084",
+  "kind": "dialog",
+  "first": 190,
+  "last": 190,
+  "speaker": "小蒔",
+  "text": "・・・あッ、あのさ、",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S26_2-0085",
+  "kind": "dialog",
+  "first": 191,
+  "last": 192,
+  "speaker": "小蒔",
+  "text": "ボク、{pr03}に話して\nおきたい事があるんだ・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S26_2-0086",
+  "kind": "dialog",
+  "first": 194,
+  "last": 194,
+  "speaker": "小蒔",
+  "text": "・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S26_2-0087",
+  "kind": "dialog",
+  "first": 201,
+  "last": 202,
+  "speaker": "小蒔",
+  "text": "今までのコトが終わって、\nこれから新しいコトが始まる。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S26_2-0088",
+  "kind": "dialog",
+  "first": 203,
+  "last": 203,
+  "speaker": "小蒔",
+  "text": "・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S26_2-0089",
+  "kind": "dialog",
+  "first": 204,
+  "last": 205,
+  "speaker": "小蒔",
+  "text": "ボクは、これから、なにが\nできるんだろう・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S26_2-0090",
+  "kind": "dialog",
+  "first": 206,
+  "last": 207,
+  "speaker": "小蒔",
+  "text": "ボク・・・ホントは、みんなが\nおもってるほど、強くない。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S26_2-0091",
+  "kind": "dialog",
+  "first": 208,
+  "last": 208,
+  "speaker": "小蒔",
+  "text": "ボク・・・怖いんだ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S26_2-0092",
+  "kind": "dialog",
+  "first": 209,
+  "last": 210,
+  "speaker": "小蒔",
+  "text": "{pr03}・・・、\nキミと離れるのが―――。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S26_2-0093",
+  "kind": "dialog",
+  "first": 211,
+  "last": 212,
+  "speaker": "小蒔",
+  "text": "キミが、他の女の子に笑いかけて、\n他の女の子と話して―――。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S26_2-0094",
+  "kind": "dialog",
+  "first": 213,
+  "last": 214,
+  "speaker": "小蒔",
+  "text": "ボクのコト、どんどん忘れちゃうん\nじゃないか・・・って。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S26_2-0095",
+  "kind": "dialog",
+  "first": 215,
+  "last": 215,
+  "speaker": "小蒔",
+  "text": "・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S26_2-0096",
+  "kind": "dialog",
+  "first": 216,
+  "last": 216,
+  "speaker": "小蒔",
+  "text": "{pr03}・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S26_2-0097",
+  "kind": "dialog",
+  "first": 218,
+  "last": 218,
+  "speaker": "小蒔",
+  "text": "ボク―――キミのコト好きなんだ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S26_2-0098",
+  "kind": "dialog",
+  "first": 221,
+  "last": 222,
+  "speaker": "小蒔",
+  "text": "どうしようもないくらい、\n好きになっちゃったんだッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S26_2-0099",
+  "kind": "dialog",
+  "first": 223,
+  "last": 224,
+  "speaker": "小蒔",
+  "text": "だから、聞かせて・・・。\nキミの気持ちを。",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S26_2-0100",
+  "kind": "dialog",
+  "first": 225,
+  "last": 225,
+  "speaker": "小蒔",
+  "text": "ボクのコト―――好き？",
+  "end": "_",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S26_2-0101",
+  "kind": "dialog",
+  "first": 226,
+  "last": 226,
+  "speaker": "小蒔",
+  "text": "ホント？",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S26_2-0102",
+  "kind": "dialog",
+  "first": 227,
+  "last": 228,
+  "speaker": "小蒔",
+  "text": "・・・えへへッ、\n良かった。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S26_2-0103",
+  "kind": "dialog",
+  "first": 229,
+  "last": 229,
+  "speaker": "小蒔",
+  "text": "勇気だして・・・。",
+  "end": "_",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S26_2-0104",
+  "kind": "dialog",
+  "first": 230,
+  "last": 230,
+  "speaker": "小蒔",
+  "text": "・・・そっか。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S26_2-0105",
+  "kind": "dialog",
+  "first": 231,
+  "last": 231,
+  "speaker": "小蒔",
+  "text": "・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S26_2-0106",
+  "kind": "dialog",
+  "first": 232,
+  "last": 232,
+  "speaker": "小蒔",
+  "text": "うんッ。友達でもいいよ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S26_2-0107",
+  "kind": "dialog",
+  "first": 233,
+  "last": 233,
+  "speaker": "小蒔",
+  "text": "へへへッ・・・。",
+  "end": "_",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S26_2-0108",
+  "kind": "dialog",
+  "first": 236,
+  "last": 236,
+  "speaker": "小蒔",
+  "text": "・・・そっか。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S26_2-0109",
+  "kind": "dialog",
+  "first": 238,
+  "last": 238,
+  "speaker": "小蒔",
+  "text": "ゴメン・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S26_2-0110",
+  "kind": "dialog",
+  "first": 239,
+  "last": 239,
+  "speaker": "小蒔",
+  "text": "・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S26_2-0111",
+  "kind": "dialog",
+  "first": 241,
+  "last": 241,
+  "speaker": "小蒔",
+  "text": "あーあッ、なんかカッコ悪いなァ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S26_2-0112",
+  "kind": "dialog",
+  "first": 242,
+  "last": 242,
+  "speaker": "小蒔",
+  "text": "・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S26_2-0113",
+  "kind": "dialog",
+  "first": 243,
+  "last": 243,
+  "speaker": "小蒔",
+  "text": "それじゃ、ボク行くよ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S26_2-0114",
+  "kind": "dialog",
+  "first": 244,
+  "last": 244,
+  "speaker": "小蒔",
+  "text": "じゃあねッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S26_2-0115",
+  "kind": "dialog",
+  "first": 248,
+  "last": 248,
+  "speaker": "男生徒",
+  "text": "あーあ、泣かしてやんの。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S26_2-0116",
+  "kind": "dialog",
+  "first": 253,
+  "last": 253,
+  "speaker": "京一",
+  "text": "よッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S26_2-0117",
+  "kind": "dialog",
+  "first": 254,
+  "last": 254,
+  "speaker": "京一",
+  "text": "お前も、わるいヤツだねェ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S26_2-0118",
+  "kind": "dialog",
+  "first": 256,
+  "last": 257,
+  "speaker": "京一",
+  "text": "まッ、人の好みは\nそれぞれだからな。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S26_2-0119",
+  "kind": "dialog",
+  "first": 258,
+  "last": 259,
+  "speaker": "京一",
+  "text": "もっと、女らしいのがいいって\nいう気持ちはわかるがね。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S26_2-0120",
+  "kind": "dialog",
+  "first": 265,
+  "last": 265,
+  "speaker": "京一",
+  "text": "いてッ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S26_2-0121",
+  "kind": "dialog",
+  "first": 267,
+  "last": 267,
+  "speaker": "京一",
+  "text": "なッ、なにすんだよッ、醍醐。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S26_2-0122",
+  "kind": "dialog",
+  "first": 268,
+  "last": 268,
+  "speaker": "醍醐",
+  "text": "ふんッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S26_2-0123",
+  "kind": "dialog",
+  "first": 271,
+  "last": 272,
+  "speaker": "醍醐",
+  "text": "桜井の良さは、お前らには\nわからんさ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S26_2-0124",
+  "kind": "dialog",
+  "first": 273,
+  "last": 274,
+  "speaker": "京一",
+  "text": "別に、わかりたいとも\nおもわないね。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S26_2-0125",
+  "kind": "dialog",
+  "first": 276,
+  "last": 276,
+  "speaker": "醍醐",
+  "text": "・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S26_2-0126",
+  "kind": "dialog",
+  "first": 279,
+  "last": 279,
+  "speaker": "京一",
+  "text": "おッ、そうそう。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S26_2-0127",
+  "kind": "dialog",
+  "first": 280,
+  "last": 281,
+  "speaker": "京一",
+  "text": "それよりも、卒業式で\n緊張したせいか、腹が減った。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S26_2-0128",
+  "kind": "dialog",
+  "first": 282,
+  "last": 282,
+  "speaker": "醍醐",
+  "text": "・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S26_2-0129",
+  "kind": "dialog",
+  "first": 284,
+  "last": 284,
+  "speaker": "京一",
+  "text": "なんか、食いに行こうぜッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S26_2-0130",
+  "kind": "dialog",
+  "first": 287,
+  "last": 287,
+  "speaker": "醍醐",
+  "text": "・・・まったく。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S26_2-0131",
+  "kind": "dialog",
+  "first": 288,
+  "last": 288,
+  "speaker": "京一",
+  "text": "へへへッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S26_2-0132",
+  "kind": "dialog",
+  "first": 290,
+  "last": 291,
+  "speaker": "醍醐",
+  "text": "そうだな。それじゃ、\nいつもの所へ行くか。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S26_2-0133",
+  "kind": "dialog",
+  "first": 294,
+  "last": 294,
+  "speaker": "京一",
+  "text": "おッ、いいねェ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S26_2-0134",
+  "kind": "dialog",
+  "first": 295,
+  "last": 296,
+  "speaker": "醍醐",
+  "text": "はははッ。\nそれじゃ、行こう。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S26_2-0135",
+  "kind": "dialog",
+  "first": 299,
+  "last": 300,
+  "speaker": "京一",
+  "text": "あァ―――。\n行こうぜ{pr00}ッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S26_2-0136",
+  "kind": "dialog",
+  "first": 306,
+  "last": 307,
+  "speaker": "小蒔",
+  "text": "えへへ・・・。\nヘンなの・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S26_2-0137",
+  "kind": "dialog",
+  "first": 308,
+  "last": 308,
+  "speaker": "小蒔",
+  "text": "なんか、涙がでてきた・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S26_2-0138",
+  "kind": "dialog",
+  "first": 309,
+  "last": 309,
+  "speaker": "小蒔",
+  "text": "えへへ・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S26_2-0139",
+  "kind": "dialog",
+  "first": 310,
+  "last": 310,
+  "speaker": "小蒔",
+  "text": "・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S26_2-0140",
+  "kind": "dialog",
+  "first": 311,
+  "last": 311,
+  "speaker": "小蒔",
+  "text": "{pr03}―――。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S26_2-0141",
+  "kind": "dialog",
+  "first": 312,
+  "last": 312,
+  "speaker": "小蒔",
+  "text": "ボク、キミに会えて良かった。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S26_2-0142",
+  "kind": "dialog",
+  "first": 315,
+  "last": 316,
+  "speaker": "小蒔",
+  "text": "ありがと・・・、\n{pr03}――――――。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ }
+]

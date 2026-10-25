@@ -1,0 +1,2136 @@
+[
+ {
+  "id": "S26_1-0001",
+  "kind": "caption",
+  "first": 2,
+  "last": 2,
+  "speaker": null,
+  "text": "３｜Ｃ教室｜｜｜卒業式当日",
+  "end": "",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S26_1-0002",
+  "kind": "dialog",
+  "first": 4,
+  "last": 4,
+  "speaker": "男生徒の声",
+  "text": "おいッ、{pr00}。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S26_1-0003",
+  "kind": "dialog",
+  "first": 7,
+  "last": 7,
+  "speaker": "京一",
+  "text": "へへへッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S26_1-0004",
+  "kind": "dialog",
+  "first": 8,
+  "last": 8,
+  "speaker": "京一",
+  "text": "俺たちも、いよいよ卒業だな。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S26_1-0005",
+  "kind": "dialog",
+  "first": 10,
+  "last": 10,
+  "speaker": "京一",
+  "text": "この学園とも、おさらばか。",
+  "end": "_",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S26_1-0006",
+  "kind": "dialog",
+  "first": 17,
+  "last": 18,
+  "speaker": "京一",
+  "text": "そういや、お前、卒業したら\nどうするんだっけ？",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S26_1-0007",
+  "kind": "dialog",
+  "first": 20,
+  "last": 21,
+  "speaker": "京一",
+  "text": "そういや、お前、卒業したら\nどうするんだっけ？",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S26_1-0008",
+  "kind": "dialog",
+  "first": 23,
+  "last": 23,
+  "speaker": "京一",
+  "text": "じゃ、美里と一緒か。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S26_1-0009",
+  "kind": "dialog",
+  "first": 24,
+  "last": 25,
+  "speaker": "京一",
+  "text": "あいつも大学進学だって\nいってたからな。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S26_1-0010",
+  "kind": "dialog",
+  "first": 26,
+  "last": 27,
+  "speaker": "京一",
+  "text": "なんでも、¦教員免許«きょういんめんきょ»を\n取りたいんだとよ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S26_1-0011",
+  "kind": "dialog",
+  "first": 29,
+  "last": 30,
+  "speaker": "京一",
+  "text": "しっかし、お前らも\n変わってるぜ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S26_1-0012",
+  "kind": "dialog",
+  "first": 31,
+  "last": 32,
+  "speaker": "京一",
+  "text": "俺なんて、勉強なんか\nまっぴらだけどな。",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S26_1-0013",
+  "kind": "dialog",
+  "first": 34,
+  "last": 34,
+  "speaker": "京一",
+  "text": "へェ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S26_1-0014",
+  "kind": "dialog",
+  "first": 35,
+  "last": 36,
+  "speaker": "京一",
+  "text": "そういや、醍醐の奴も、プロレス\nの団体に入るとかいってたな。",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S26_1-0015",
+  "kind": "dialog",
+  "first": 37,
+  "last": 37,
+  "speaker": "京一",
+  "text": "へへへッ・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S26_1-0016",
+  "kind": "dialog",
+  "first": 39,
+  "last": 40,
+  "speaker": "京一",
+  "text": "俺はよ、少し旅に出ようと\nおもってんだ・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S26_1-0017",
+  "kind": "dialog",
+  "first": 41,
+  "last": 42,
+  "speaker": "京一",
+  "text": "昔は、俺の師匠と田舎の山ん中に\n¦篭«こも»ったりしたコトもあんだぜ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S26_1-0018",
+  "kind": "dialog",
+  "first": 43,
+  "last": 44,
+  "speaker": "京一",
+  "text": "今回の事件が―――って\nワケでもねェんだが、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S26_1-0019",
+  "kind": "dialog",
+  "first": 45,
+  "last": 46,
+  "speaker": "京一",
+  "text": "久し振りに剣の修業でも\nしようとおもってな。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S26_1-0020",
+  "kind": "dialog",
+  "first": 48,
+  "last": 49,
+  "speaker": "京一",
+  "text": "まッ、とりあえず、中国に\n渡ろうとおもってんだ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S26_1-0021",
+  "kind": "dialog",
+  "first": 50,
+  "last": 51,
+  "speaker": "京一",
+  "text": "出発したら、しばらく会えねェ\nだろうが、元気でやれよッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S26_1-0022",
+  "kind": "dialog",
+  "first": 53,
+  "last": 54,
+  "speaker": "女生徒の声",
+  "text": "おみやげ、期待してる\nからねッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   7
+  ],
+  "code": ""
+ },
+ {
+  "id": "S26_1-0023",
+  "kind": "dialog",
+  "first": 56,
+  "last": 56,
+  "speaker": "京一",
+  "text": "げッ―――。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S26_1-0024",
+  "kind": "dialog",
+  "first": 61,
+  "last": 61,
+  "speaker": "小蒔",
+  "text": "へへへッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S26_1-0025",
+  "kind": "dialog",
+  "first": 62,
+  "last": 62,
+  "speaker": "小蒔",
+  "text": "いーコト、聞いちゃったなァ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S26_1-0026",
+  "kind": "dialog",
+  "first": 64,
+  "last": 64,
+  "speaker": "小蒔",
+  "text": "そっか、中国に行くんだァ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S26_1-0027",
+  "kind": "dialog",
+  "first": 65,
+  "last": 66,
+  "speaker": "京一",
+  "text": "お前なァ、俺は、遊びに\n行くんじゃねェんだよッ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S26_1-0028",
+  "kind": "dialog",
+  "first": 67,
+  "last": 67,
+  "speaker": "小蒔",
+  "text": "でも、似たようなもんだろ？",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S26_1-0029",
+  "kind": "dialog",
+  "first": 68,
+  "last": 68,
+  "speaker": "京一",
+  "text": "う・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S26_1-0030",
+  "kind": "dialog",
+  "first": 69,
+  "last": 69,
+  "speaker": "小蒔",
+  "text": "おみやげ、なんにしよっかなァ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S26_1-0031",
+  "kind": "dialog",
+  "first": 70,
+  "last": 70,
+  "speaker": "京一",
+  "text": "・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S26_1-0032",
+  "kind": "dialog",
+  "first": 72,
+  "last": 73,
+  "speaker": "小蒔",
+  "text": "あッ―――。ボク、\nパンダがいいやッ、パンダ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S26_1-0033",
+  "kind": "dialog",
+  "first": 76,
+  "last": 77,
+  "speaker": "京一",
+  "text": "お前、俺を犯罪者に\nするつもりか・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S26_1-0034",
+  "kind": "dialog",
+  "first": 78,
+  "last": 79,
+  "speaker": "京一",
+  "text": "第一、パンダなんて、どーやって\n連れて来いってんだよッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S26_1-0035",
+  "kind": "dialog",
+  "first": 80,
+  "last": 80,
+  "speaker": "小蒔",
+  "text": "なんだよ、ケチッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S26_1-0036",
+  "kind": "dialog",
+  "first": 82,
+  "last": 82,
+  "speaker": "京一",
+  "text": "あのな・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S26_1-0037",
+  "kind": "dialog",
+  "first": 84,
+  "last": 84,
+  "speaker": "男生徒の声",
+  "text": "はははッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S26_1-0038",
+  "kind": "dialog",
+  "first": 87,
+  "last": 88,
+  "speaker": "醍醐",
+  "text": "桜井に聞かれたのが、\n運のつきだな。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S26_1-0039",
+  "kind": "dialog",
+  "first": 92,
+  "last": 92,
+  "speaker": "美里",
+  "text": "うふふ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S26_1-0040",
+  "kind": "dialog",
+  "first": 93,
+  "last": 93,
+  "speaker": "小蒔",
+  "text": "あッ、醍醐クンに葵ッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S26_1-0041",
+  "kind": "dialog",
+  "first": 95,
+  "last": 96,
+  "speaker": "美里",
+  "text": "でも、しばらく会えないなんて\n寂しくなるわね。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S26_1-0042",
+  "kind": "dialog",
+  "first": 97,
+  "last": 97,
+  "speaker": "小蒔",
+  "text": "そォ？",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S26_1-0043",
+  "kind": "dialog",
+  "first": 99,
+  "last": 99,
+  "speaker": "京一",
+  "text": "・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S26_1-0044",
+  "kind": "dialog",
+  "first": 105,
+  "last": 106,
+  "speaker": "杏子",
+  "text": "よォー、皆の衆、\n揃ってるわねッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S26_1-0045",
+  "kind": "dialog",
+  "first": 107,
+  "last": 107,
+  "speaker": "美里",
+  "text": "あ・・・アン子ちゃん。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S26_1-0046",
+  "kind": "dialog",
+  "first": 108,
+  "last": 109,
+  "speaker": "京一",
+  "text": "ちッ・・・、\nうるせェのが来たぜ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S26_1-0047",
+  "kind": "dialog",
+  "first": 139,
+  "last": 139,
+  "speaker": "京一",
+  "text": "ぐはッ！！",
+  "end": "c",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S26_1-0048",
+  "kind": "dialog",
+  "first": 146,
+  "last": 146,
+  "speaker": "杏子",
+  "text": "ふぅー、パンパンっと。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S26_1-0049",
+  "kind": "dialog",
+  "first": 147,
+  "last": 147,
+  "speaker": "京一",
+  "text": "うぅ・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S26_1-0050",
+  "kind": "dialog",
+  "first": 148,
+  "last": 148,
+  "speaker": "京一",
+  "text": "てめェ・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S26_1-0051",
+  "kind": "dialog",
+  "first": 149,
+  "last": 150,
+  "speaker": "京一",
+  "text": "おもいっきり、\nやりやがって・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S26_1-0052",
+  "kind": "dialog",
+  "first": 152,
+  "last": 153,
+  "speaker": "杏子",
+  "text": "だってェ、もう、こんな風に\nできるのも、最後じゃなァい？",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S26_1-0053",
+  "kind": "dialog",
+  "first": 156,
+  "last": 156,
+  "speaker": "京一",
+  "text": "・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S26_1-0054",
+  "kind": "dialog",
+  "first": 158,
+  "last": 159,
+  "speaker": "不気味な声",
+  "text": "エロイムエッサイム、\nエロイムエッサイム・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   7
+  ],
+  "code": ""
+ },
+ {
+  "id": "S26_1-0055",
+  "kind": "dialog",
+  "first": 160,
+  "last": 160,
+  "speaker": "京一",
+  "text": "どわァーッ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S26_1-0056",
+  "kind": "dialog",
+  "first": 163,
+  "last": 163,
+  "speaker": "裏密",
+  "text": "うふふふ～。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S26_1-0057",
+  "kind": "dialog",
+  "first": 164,
+  "last": 165,
+  "speaker": "裏密",
+  "text": "この地こそ、¦要素«エレメンツ»の錯覚的な\n相互作用が¦生«しょう»じるところ、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S26_1-0058",
+  "kind": "dialog",
+  "first": 166,
+  "last": 167,
+  "speaker": "裏密",
+  "text": "精神的な領域が¦特性記号«シク゛ニチャー»を通して\nのみ¦認知«にんち»されるところの領域～。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S26_1-0059",
+  "kind": "dialog",
+  "first": 168,
+  "last": 168,
+  "speaker": "醍醐",
+  "text": "・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S26_1-0060",
+  "kind": "dialog",
+  "first": 169,
+  "last": 169,
+  "speaker": "小蒔",
+  "text": "ミサちゃんッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S26_1-0061",
+  "kind": "dialog",
+  "first": 172,
+  "last": 172,
+  "speaker": "裏密",
+  "text": "もう～、式が始まるよ～。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S26_1-0062",
+  "kind": "dialog",
+  "first": 175,
+  "last": 175,
+  "speaker": "小蒔",
+  "text": "あッ、ホントだッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S26_1-0063",
+  "kind": "dialog",
+  "first": 176,
+  "last": 176,
+  "speaker": "裏密",
+  "text": "うふふふ～。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S26_1-0064",
+  "kind": "dialog",
+  "first": 177,
+  "last": 177,
+  "speaker": "小蒔",
+  "text": "みんな、急ごうッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S26_1-0065",
+  "kind": "dialog",
+  "first": 179,
+  "last": 179,
+  "speaker": "醍醐",
+  "text": "あ・・・ああ・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S26_1-0066",
+  "kind": "dialog",
+  "first": 180,
+  "last": 180,
+  "speaker": "京一",
+  "text": "ちッ、面倒臭ェなァ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S26_1-0067",
+  "kind": "dialog",
+  "first": 181,
+  "last": 181,
+  "speaker": "美里",
+  "text": "うふふ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S26_1-0068",
+  "kind": "dialog",
+  "first": 183,
+  "last": 184,
+  "speaker": "美里",
+  "text": "{pr01}―――、\n行きましょうか。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S26_1-0069",
+  "kind": "dialog",
+  "first": 185,
+  "last": 185,
+  "speaker": "美里",
+  "text": "私たち―――、",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S26_1-0070",
+  "kind": "dialog",
+  "first": 186,
+  "last": 186,
+  "speaker": "美里",
+  "text": "真神学園の卒業式に――――――。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S26_1-0071",
+  "kind": "dialog",
+  "first": 202,
+  "last": 203,
+  "speaker": "京一",
+  "text": "お前なァ・・・、\n真面目に答えろよ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S26_1-0072",
+  "kind": "dialog",
+  "first": 204,
+  "last": 204,
+  "speaker": "京一",
+  "text": "人がせっかく―――ッ！？",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S26_1-0073",
+  "kind": "dialog",
+  "first": 207,
+  "last": 208,
+  "speaker": "京一",
+  "text": "おわッ、なッ、なんだッ！！\nなんも見えねェ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S26_1-0074",
+  "kind": "dialog",
+  "first": 210,
+  "last": 210,
+  "speaker": "少女の声",
+  "text": "うふふふ～。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S26_1-0075",
+  "kind": "dialog",
+  "first": 211,
+  "last": 212,
+  "speaker": "少女の声",
+  "text": "ようこそ～、\n暗黒の¦宴«うたけ゛»へ～。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   6
+  ],
+  "code": ""
+ },
+ {
+  "id": "S26_1-0076",
+  "kind": "dialog",
+  "first": 213,
+  "last": 213,
+  "speaker": "京一",
+  "text": "げッ、この声は―――ッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S26_1-0077",
+  "kind": "dialog",
+  "first": 215,
+  "last": 216,
+  "speaker": "別の少女の声",
+  "text": "ようこそ、\n秘密の園へ―――。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   8
+  ],
+  "code": ""
+ },
+ {
+  "id": "S26_1-0078",
+  "kind": "dialog",
+  "first": 217,
+  "last": 217,
+  "speaker": "京一",
+  "text": "――――――ッ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S26_1-0079",
+  "kind": "dialog",
+  "first": 218,
+  "last": 218,
+  "speaker": "裏密の声",
+  "text": "うふふふ～。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S26_1-0080",
+  "kind": "dialog",
+  "first": 219,
+  "last": 219,
+  "speaker": "杏子の声",
+  "text": "輝けッ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S26_1-0081",
+  "kind": "dialog",
+  "first": 220,
+  "last": 220,
+  "speaker": "裏密の声",
+  "text": "第３４２か～い。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S26_1-0082",
+  "kind": "dialog",
+  "first": 225,
+  "last": 226,
+  "speaker": "ふたりの声",
+  "text": "真神学園ッ、\nカルトクイズ―――ッ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   7
+  ],
+  "code": ""
+ },
+ {
+  "id": "S26_1-0083",
+  "kind": "dialog",
+  "first": 227,
+  "last": 228,
+  "speaker": "杏子の声",
+  "text": "どんどんどんッ、\nパフパフパフ―――ッ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   6
+  ],
+  "code": ""
+ },
+ {
+  "id": "S26_1-0084",
+  "kind": "dialog",
+  "first": 231,
+  "last": 232,
+  "speaker": "杏子",
+  "text": "さァ、やってまいりました、\n真神学園カルトクイズ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S26_1-0085",
+  "kind": "dialog",
+  "first": 233,
+  "last": 234,
+  "speaker": "杏子",
+  "text": "全問正解すると、すッばらしい\n賞品が贈られるという、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S26_1-0086",
+  "kind": "dialog",
+  "first": 236,
+  "last": 237,
+  "speaker": "杏子",
+  "text": "アメリカンドリーミングな\nゲームでございますッ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S26_1-0087",
+  "kind": "dialog",
+  "first": 238,
+  "last": 238,
+  "speaker": "京一",
+  "text": "・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S26_1-0088",
+  "kind": "dialog",
+  "first": 240,
+  "last": 240,
+  "speaker": "杏子",
+  "text": "司会進行は、あたくし―――、",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S26_1-0089",
+  "kind": "dialog",
+  "first": 241,
+  "last": 242,
+  "speaker": "杏子",
+  "text": "真神学園最後の¦良心«りょうしん»、\nシッポマデ・アン子と―――、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S26_1-0090",
+  "kind": "dialog",
+  "first": 245,
+  "last": 246,
+  "speaker": "裏密",
+  "text": "魔界の愛の¦伝導師«て゛んと゛うし»～、\nミサちゃんがお送りします～。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S26_1-0091",
+  "kind": "dialog",
+  "first": 249,
+  "last": 250,
+  "speaker": "京一",
+  "text": "ちょッ、ちょっと待て、\nお前ら、なに始める気―――、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S26_1-0092",
+  "kind": "dialog",
+  "first": 280,
+  "last": 280,
+  "speaker": "京一",
+  "text": "ぐはッ！！",
+  "end": "c",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S26_1-0093",
+  "kind": "dialog",
+  "first": 287,
+  "last": 287,
+  "speaker": "京一",
+  "text": "うぅ・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S26_1-0094",
+  "kind": "dialog",
+  "first": 289,
+  "last": 290,
+  "speaker": "杏子",
+  "text": "いやァ～、ミサちゃん、\nそれにしてもアレですねェ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S26_1-0095",
+  "kind": "dialog",
+  "first": 293,
+  "last": 293,
+  "speaker": "裏密",
+  "text": "なんですか～。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S26_1-0096",
+  "kind": "dialog",
+  "first": 296,
+  "last": 297,
+  "speaker": "杏子",
+  "text": "きょうび、女子高生と\nこんな事できるなんて、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S26_1-0097",
+  "kind": "dialog",
+  "first": 299,
+  "last": 300,
+  "speaker": "杏子",
+  "text": "イイご¦時勢«し゛せい»になったもんですねェ。\nうくくくッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S26_1-0098",
+  "kind": "dialog",
+  "first": 301,
+  "last": 301,
+  "speaker": "裏密",
+  "text": "ホントですね～。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S26_1-0099",
+  "kind": "dialog",
+  "first": 303,
+  "last": 304,
+  "speaker": "杏子",
+  "text": "あたしが若い時なんか、\n¦ぢ«・»ょしこーせーったら",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S26_1-0100",
+  "kind": "dialog",
+  "first": 306,
+  "last": 307,
+  "speaker": "杏子",
+  "text": "もー、雲の上のヒト\nでしたからねェ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S26_1-0101",
+  "kind": "dialog",
+  "first": 310,
+  "last": 311,
+  "speaker": "裏密",
+  "text": "アン子ちゃん、\nおっさんくさい～。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S26_1-0102",
+  "kind": "dialog",
+  "first": 314,
+  "last": 315,
+  "speaker": "杏子",
+  "text": "そーでっか？\nまァ、ええわ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S26_1-0103",
+  "kind": "dialog",
+  "first": 317,
+  "last": 318,
+  "speaker": "杏子",
+  "text": "オホンッ。\nたいへん長らく御待たせしました。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S26_1-0104",
+  "kind": "dialog",
+  "first": 321,
+  "last": 322,
+  "speaker": "杏子",
+  "text": "では、さっそく\nいってみましょ―――ッ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S26_1-0105",
+  "kind": "dialog",
+  "first": 324,
+  "last": 324,
+  "speaker": "杏子",
+  "text": "第１問ッ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S26_1-0106",
+  "kind": "dialog",
+  "first": 327,
+  "last": 328,
+  "speaker": "杏子",
+  "text": "真神学園のマドンナ、\n美里　葵。",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S26_1-0107",
+  "kind": "dialog",
+  "first": 330,
+  "last": 331,
+  "speaker": "杏子",
+  "text": "彼女は、主人公に最初会った時、\n何といって挨拶したでしょう？",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S26_1-0108",
+  "kind": "dialog",
+  "first": 336,
+  "last": 336,
+  "speaker": "杏子",
+  "text": "ブ――――――ッ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S26_1-0109",
+  "kind": "dialog",
+  "first": 338,
+  "last": 339,
+  "speaker": "杏子",
+  "text": "正解は２番、\n「こんにちは。」です。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S26_1-0110",
+  "kind": "dialog",
+  "first": 341,
+  "last": 341,
+  "speaker": "杏子",
+  "text": "では、第２問ッ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S26_1-0111",
+  "kind": "dialog",
+  "first": 345,
+  "last": 346,
+  "speaker": "裏密",
+  "text": "ボーイッシュな同級生、\n桜井　小蒔ちゃんが、",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S26_1-0112",
+  "kind": "dialog",
+  "first": 351,
+  "last": 351,
+  "speaker": "杏子",
+  "text": "ピンポンピンポンッ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S26_1-0113",
+  "kind": "dialog",
+  "first": 353,
+  "last": 353,
+  "speaker": "杏子",
+  "text": "では、第２問ッ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S26_1-0114",
+  "kind": "dialog",
+  "first": 357,
+  "last": 358,
+  "speaker": "裏密",
+  "text": "ボーイッシュな同級生～、\n桜井　小蒔ちゃんが～、",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S26_1-0115",
+  "kind": "dialog",
+  "first": 360,
+  "last": 361,
+  "speaker": "裏密",
+  "text": "自己紹介の時、なんていったか、\n覚えてる～？",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S26_1-0116",
+  "kind": "dialog",
+  "first": 366,
+  "last": 366,
+  "speaker": "裏密",
+  "text": "ふふふ・・・はずれ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S26_1-0117",
+  "kind": "dialog",
+  "first": 367,
+  "last": 368,
+  "speaker": "裏密",
+  "text": "正解は１番、\n「花の桜に、井戸の井」～。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S26_1-0118",
+  "kind": "dialog",
+  "first": 369,
+  "last": 369,
+  "speaker": "裏密",
+  "text": "じゃあ、次のもんだ～い。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S26_1-0119",
+  "kind": "dialog",
+  "first": 373,
+  "last": 374,
+  "speaker": "杏子",
+  "text": "振った女は数知れず―――、\n女の敵にして、剣道部の主将、",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S26_1-0120",
+  "kind": "dialog",
+  "first": 379,
+  "last": 379,
+  "speaker": "裏密",
+  "text": "あたり～・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S26_1-0121",
+  "kind": "dialog",
+  "first": 380,
+  "last": 380,
+  "speaker": "裏密",
+  "text": "じゃあ、次のもんだ～い。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S26_1-0122",
+  "kind": "dialog",
+  "first": 384,
+  "last": 385,
+  "speaker": "杏子",
+  "text": "振った女は数知れず―――、\n女の敵にして、剣道部の主将、",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S26_1-0123",
+  "kind": "dialog",
+  "first": 387,
+  "last": 388,
+  "speaker": "杏子",
+  "text": "蓬莱寺　京一は、自分の事を\nなんて呼ぶ？",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S26_1-0124",
+  "kind": "dialog",
+  "first": 393,
+  "last": 393,
+  "speaker": "杏子",
+  "text": "ブ――――――ッ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S26_1-0125",
+  "kind": "dialog",
+  "first": 395,
+  "last": 396,
+  "speaker": "杏子",
+  "text": "正解は１番、\n「俺」です。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S26_1-0126",
+  "kind": "dialog",
+  "first": 398,
+  "last": 398,
+  "speaker": "杏子",
+  "text": "では、第４問ッ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S26_1-0127",
+  "kind": "dialog",
+  "first": 402,
+  "last": 402,
+  "speaker": "裏密",
+  "text": "ふふふふふ・・・、",
+  "end": "_",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S26_1-0128",
+  "kind": "dialog",
+  "first": 407,
+  "last": 407,
+  "speaker": "杏子",
+  "text": "ピンポンピンポンッ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S26_1-0129",
+  "kind": "dialog",
+  "first": 409,
+  "last": 409,
+  "speaker": "杏子",
+  "text": "では、第４問ッ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S26_1-0130",
+  "kind": "dialog",
+  "first": 413,
+  "last": 413,
+  "speaker": "裏密",
+  "text": "ふふふふふ・・・、",
+  "end": "_",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S26_1-0131",
+  "kind": "dialog",
+  "first": 415,
+  "last": 416,
+  "speaker": "裏密",
+  "text": "またまた、きょ～いちくんの\nもんだい～。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S26_1-0132",
+  "kind": "dialog",
+  "first": 418,
+  "last": 419,
+  "speaker": "裏密",
+  "text": "きょ～いちくんが、\n{pm}くんに初めて会った時、",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S26_1-0133",
+  "kind": "dialog",
+  "first": 421,
+  "last": 422,
+  "speaker": "裏密",
+  "text": "{pm}くんの事を、\nなんて呼んだか、覚えてる～？",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S26_1-0134",
+  "kind": "dialog",
+  "first": 427,
+  "last": 427,
+  "speaker": "裏密",
+  "text": "ふふふ・・・はずれ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S26_1-0135",
+  "kind": "dialog",
+  "first": 428,
+  "last": 429,
+  "speaker": "裏密",
+  "text": "正解は２番、\n「転校生」～。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S26_1-0136",
+  "kind": "dialog",
+  "first": 430,
+  "last": 430,
+  "speaker": "裏密",
+  "text": "じゃあ、次のもんだ～い。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S26_1-0137",
+  "kind": "dialog",
+  "first": 434,
+  "last": 435,
+  "speaker": "杏子",
+  "text": "あたしこと、遠野　杏子が\n責任編集している―――",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S26_1-0138",
+  "kind": "dialog",
+  "first": 440,
+  "last": 440,
+  "speaker": "裏密",
+  "text": "あたり～・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S26_1-0139",
+  "kind": "dialog",
+  "first": 441,
+  "last": 441,
+  "speaker": "裏密",
+  "text": "じゃあ、次のもんだ～い。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S26_1-0140",
+  "kind": "dialog",
+  "first": 445,
+  "last": 446,
+  "speaker": "杏子",
+  "text": "あたしこと、遠野　杏子が\n責任編集している―――",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S26_1-0141",
+  "kind": "dialog",
+  "first": 448,
+  "last": 449,
+  "speaker": "杏子",
+  "text": "真神新聞―――、\nその料金はッ？",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S26_1-0142",
+  "kind": "dialog",
+  "first": 454,
+  "last": 454,
+  "speaker": "杏子",
+  "text": "ブ――――――ッ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S26_1-0143",
+  "kind": "dialog",
+  "first": 456,
+  "last": 457,
+  "speaker": "杏子",
+  "text": "正解は３番、\n「１５０円」。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S26_1-0144",
+  "kind": "dialog",
+  "first": 459,
+  "last": 459,
+  "speaker": "杏子",
+  "text": "こんな事も知らないなんて、",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S26_1-0145",
+  "kind": "dialog",
+  "first": 460,
+  "last": 461,
+  "speaker": "杏子",
+  "text": "あなたには、特別に\n年間購読させてあげるわ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S26_1-0146",
+  "kind": "dialog",
+  "first": 463,
+  "last": 464,
+  "speaker": "杏子",
+  "text": "あッ、もちろん\nお金は、もらうわよ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S26_1-0147",
+  "kind": "dialog",
+  "first": 466,
+  "last": 466,
+  "speaker": "杏子",
+  "text": "では、第６問ッ！！",
+  "end": "_",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S26_1-0148",
+  "kind": "dialog",
+  "first": 471,
+  "last": 472,
+  "speaker": "杏子",
+  "text": "ピンポンピンポンッ！！\nすごいわッ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S26_1-0149",
+  "kind": "dialog",
+  "first": 474,
+  "last": 475,
+  "speaker": "杏子",
+  "text": "あなたには、特別に\n年間購読させてあ・げ・る。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S26_1-0150",
+  "kind": "dialog",
+  "first": 477,
+  "last": 478,
+  "speaker": "杏子",
+  "text": "あッ、もちろん\nお金は、もらうから",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S26_1-0151",
+  "kind": "dialog",
+  "first": 479,
+  "last": 479,
+  "speaker": "杏子",
+  "text": "心配しないで。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S26_1-0152",
+  "kind": "dialog",
+  "first": 481,
+  "last": 481,
+  "speaker": "杏子",
+  "text": "では、第６問ッ！！",
+  "end": "_",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S26_1-0153",
+  "kind": "dialog",
+  "first": 482,
+  "last": 483,
+  "speaker": "少女の声",
+  "text": "ナニやってんの？\nみんなで・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   6
+  ],
+  "code": ""
+ },
+ {
+  "id": "S26_1-0154",
+  "kind": "dialog",
+  "first": 484,
+  "last": 484,
+  "speaker": "杏子",
+  "text": "あッ、桜井ちゃんと美里ちゃん。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S26_1-0155",
+  "kind": "dialog",
+  "first": 488,
+  "last": 488,
+  "speaker": "小蒔",
+  "text": "へへへッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S26_1-0156",
+  "kind": "dialog",
+  "first": 492,
+  "last": 493,
+  "speaker": "美里",
+  "text": "うふふ。\nみんな、楽しそうね。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S26_1-0157",
+  "kind": "dialog",
+  "first": 494,
+  "last": 494,
+  "speaker": "京一",
+  "text": "美里ォ・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S26_1-0158",
+  "kind": "dialog",
+  "first": 496,
+  "last": 497,
+  "speaker": "京一",
+  "text": "こいつら、どっかに\n連れてってくれよォ～。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S26_1-0159",
+  "kind": "dialog",
+  "first": 498,
+  "last": 498,
+  "speaker": "美里",
+  "text": "あ、京一くん。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S26_1-0160",
+  "kind": "dialog",
+  "first": 499,
+  "last": 499,
+  "speaker": "杏子",
+  "text": "あら、いたの、¦京一«あんた»。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S26_1-0161",
+  "kind": "dialog",
+  "first": 501,
+  "last": 501,
+  "speaker": "京一",
+  "text": "お前が、殴り倒したんだろがッ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S26_1-0162",
+  "kind": "dialog",
+  "first": 504,
+  "last": 504,
+  "speaker": "杏子",
+  "text": "まあまあ、そんなカッカしないの。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S26_1-0163",
+  "kind": "dialog",
+  "first": 505,
+  "last": 506,
+  "speaker": "杏子",
+  "text": "あんたにも、問題\n出させてあげるから。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S26_1-0164",
+  "kind": "dialog",
+  "first": 507,
+  "last": 507,
+  "speaker": "京一",
+  "text": "なんで俺が―――ッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S26_1-0165",
+  "kind": "dialog",
+  "first": 508,
+  "last": 508,
+  "speaker": "杏子",
+  "text": "いいからいいから。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ }
+]

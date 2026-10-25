@@ -1,0 +1,1132 @@
+[
+ {
+  "id": "S03_2-0001",
+  "kind": "dialog",
+  "first": 4,
+  "last": 5,
+  "speaker": "醍醐",
+  "text": "とりあえず―――、\nこれで当分は動けまい。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S03_2-0002",
+  "kind": "dialog",
+  "first": 6,
+  "last": 6,
+  "speaker": "小蒔",
+  "text": "うッ、うん・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S03_2-0003",
+  "kind": "dialog",
+  "first": 7,
+  "last": 7,
+  "speaker": "醍醐",
+  "text": "それにしても―――、",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S03_2-0004",
+  "kind": "dialog",
+  "first": 8,
+  "last": 9,
+  "speaker": "醍醐",
+  "text": "俺たちのこの《力》は、\nいったい・・・？",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S03_2-0005",
+  "kind": "dialog",
+  "first": 10,
+  "last": 10,
+  "speaker": "美里",
+  "text": "・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S03_2-0006",
+  "kind": "dialog",
+  "first": 12,
+  "last": 12,
+  "speaker": "杏子",
+  "text": "あんたたち・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S03_2-0007",
+  "kind": "dialog",
+  "first": 13,
+  "last": 13,
+  "speaker": "小蒔",
+  "text": "アン子・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S03_2-0008",
+  "kind": "dialog",
+  "first": 16,
+  "last": 17,
+  "speaker": "醍醐",
+  "text": "遠野、この事は、\n誰にもいうな。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S03_2-0009",
+  "kind": "dialog",
+  "first": 18,
+  "last": 18,
+  "speaker": "杏子",
+  "text": "・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S03_2-0010",
+  "kind": "dialog",
+  "first": 19,
+  "last": 19,
+  "speaker": "美里",
+  "text": "アン子ちゃん・・・、お願い。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S03_2-0011",
+  "kind": "dialog",
+  "first": 22,
+  "last": 23,
+  "speaker": "京一",
+  "text": "てめェ。まさか、友達を売るような\nマネすんじゃねェだろうなッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S03_2-0012",
+  "kind": "dialog",
+  "first": 26,
+  "last": 27,
+  "speaker": "杏子",
+  "text": "ふんッ。\n馬鹿にしないでくれるッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S03_2-0013",
+  "kind": "dialog",
+  "first": 28,
+  "last": 28,
+  "speaker": "杏子",
+  "text": "あたしが、そんな事するとおもう？",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S03_2-0014",
+  "kind": "dialog",
+  "first": 29,
+  "last": 29,
+  "speaker": "小蒔",
+  "text": "アン子ォ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S03_2-0015",
+  "kind": "dialog",
+  "first": 30,
+  "last": 30,
+  "speaker": "醍醐",
+  "text": "すまん、遠野。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S03_2-0016",
+  "kind": "dialog",
+  "first": 32,
+  "last": 33,
+  "speaker": "杏子",
+  "text": "どうりで、この前の旧校舎の時から\nおかしいとおもってたのよ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S03_2-0017",
+  "kind": "dialog",
+  "first": 35,
+  "last": 36,
+  "speaker": "杏子",
+  "text": "まッ、いいわ。\n¦貸«・»¦し«・»にしとくから。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S03_2-0018",
+  "kind": "dialog",
+  "first": 37,
+  "last": 37,
+  "speaker": "京一",
+  "text": "ちッ、しっかりしてやがる。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S03_2-0019",
+  "kind": "dialog",
+  "first": 40,
+  "last": 41,
+  "speaker": "醍醐",
+  "text": "先生―――、先生も\nお願いします。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S03_2-0020",
+  "kind": "dialog",
+  "first": 42,
+  "last": 42,
+  "speaker": "醍醐",
+  "text": "この事は―――、",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S03_2-0021",
+  "kind": "dialog",
+  "first": 45,
+  "last": 46,
+  "speaker": "マリア",
+  "text": "アナタたちは、\nいったい・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   5
+  ],
+  "code": ""
+ },
+ {
+  "id": "S03_2-0022",
+  "kind": "dialog",
+  "first": 47,
+  "last": 48,
+  "speaker": "醍醐",
+  "text": "俺たちにも判らないんです。\n何故、こんな《力》が使えるのか。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S03_2-0023",
+  "kind": "dialog",
+  "first": 49,
+  "last": 49,
+  "speaker": "醍醐",
+  "text": "俺たちは―――ッ、",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S03_2-0024",
+  "kind": "dialog",
+  "first": 51,
+  "last": 51,
+  "speaker": "マリア",
+  "text": "・・・わかりました。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S03_2-0025",
+  "kind": "dialog",
+  "first": 52,
+  "last": 53,
+  "speaker": "マリア",
+  "text": "今日のコトは、ここだけの\n秘密にしておきましょう。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   5
+  ],
+  "code": ""
+ },
+ {
+  "id": "S03_2-0026",
+  "kind": "dialog",
+  "first": 55,
+  "last": 56,
+  "speaker": "マリア",
+  "text": "いずれ・・・、何か判る時が\n来るでしょう。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   5
+  ],
+  "code": ""
+ },
+ {
+  "id": "S03_2-0027",
+  "kind": "dialog",
+  "first": 57,
+  "last": 58,
+  "speaker": "マリア",
+  "text": "その時まで、このコトは\n誰にもいわないでおきます。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   5
+  ],
+  "code": ""
+ },
+ {
+  "id": "S03_2-0028",
+  "kind": "dialog",
+  "first": 59,
+  "last": 59,
+  "speaker": "醍醐",
+  "text": "すいません・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S03_2-0029",
+  "kind": "dialog",
+  "first": 62,
+  "last": 63,
+  "speaker": "マリア",
+  "text": "フフフッ。アナタが、\nそんな顔をしてどうするの？",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   5
+  ],
+  "code": ""
+ },
+ {
+  "id": "S03_2-0030",
+  "kind": "dialog",
+  "first": 64,
+  "last": 64,
+  "speaker": "マリア",
+  "text": "もっと、胸を張りなさい。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S03_2-0031",
+  "kind": "dialog",
+  "first": 66,
+  "last": 66,
+  "speaker": "マリア",
+  "text": "醍醐クン・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S03_2-0032",
+  "kind": "dialog",
+  "first": 67,
+  "last": 68,
+  "speaker": "マリア",
+  "text": "《力》というのはね・・・それを\n使う者がいるから存在するの。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   5
+  ],
+  "code": ""
+ },
+ {
+  "id": "S03_2-0033",
+  "kind": "dialog",
+  "first": 69,
+  "last": 70,
+  "speaker": "マリア",
+  "text": "気をしっかりもって、\n自分を見失わなければ、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   5
+  ],
+  "code": ""
+ },
+ {
+  "id": "S03_2-0034",
+  "kind": "dialog",
+  "first": 71,
+  "last": 71,
+  "speaker": "マリア",
+  "text": "きっと、道は開けるはず。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S03_2-0035",
+  "kind": "dialog",
+  "first": 73,
+  "last": 74,
+  "speaker": "マリア",
+  "text": "アナタたちは、自分の信じた道を\n歩みなさい。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   5
+  ],
+  "code": ""
+ },
+ {
+  "id": "S03_2-0036",
+  "kind": "dialog",
+  "first": 75,
+  "last": 76,
+  "speaker": "マリア",
+  "text": "ワタシは、¦真神«まか゛み»の生徒である\nアナタたちを信じています。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   5
+  ],
+  "code": ""
+ },
+ {
+  "id": "S03_2-0037",
+  "kind": "dialog",
+  "first": 77,
+  "last": 77,
+  "speaker": "美里",
+  "text": "マリア先生・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S03_2-0038",
+  "kind": "dialog",
+  "first": 79,
+  "last": 79,
+  "speaker": "マリア",
+  "text": "フフフッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S03_2-0039",
+  "kind": "dialog",
+  "first": 80,
+  "last": 80,
+  "speaker": "小蒔",
+  "text": "センセー・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S03_2-0040",
+  "kind": "dialog",
+  "first": 83,
+  "last": 84,
+  "speaker": "京一",
+  "text": "小蒔・・・。お前に、落ち込んだ\n姿は、似合わねェぞ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S03_2-0041",
+  "kind": "dialog",
+  "first": 85,
+  "last": 85,
+  "speaker": "小蒔",
+  "text": "なんだとォ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S03_2-0042",
+  "kind": "dialog",
+  "first": 88,
+  "last": 88,
+  "speaker": "美里",
+  "text": "うふふッ・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S03_2-0043",
+  "kind": "dialog",
+  "first": 91,
+  "last": 91,
+  "speaker": "醍醐",
+  "text": "はははッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S03_2-0044",
+  "kind": "dialog",
+  "first": 97,
+  "last": 98,
+  "speaker": "杏子",
+  "text": "ちょっと、みんなッ。\nパトカー来たわよッ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S03_2-0045",
+  "kind": "dialog",
+  "first": 99,
+  "last": 99,
+  "speaker": "醍醐",
+  "text": "やっと来たか。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S03_2-0046",
+  "kind": "dialog",
+  "first": 103,
+  "last": 104,
+  "speaker": "京一",
+  "text": "ちッ。醍醐ッ、いろいろ\n聞かれると面倒だぜ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S03_2-0047",
+  "kind": "dialog",
+  "first": 105,
+  "last": 105,
+  "speaker": "醍醐",
+  "text": "そうだな。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S03_2-0048",
+  "kind": "dialog",
+  "first": 107,
+  "last": 107,
+  "speaker": "京一",
+  "text": "はやいトコずらかろうぜ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S03_2-0049",
+  "kind": "dialog",
+  "first": 110,
+  "last": 111,
+  "speaker": "小蒔",
+  "text": "この状況じゃ、\nいい¦訳«わけ»できないもんね。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S03_2-0050",
+  "kind": "dialog",
+  "first": 112,
+  "last": 112,
+  "speaker": "小蒔",
+  "text": "葵、行こッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S03_2-0051",
+  "kind": "dialog",
+  "first": 113,
+  "last": 114,
+  "speaker": "美里",
+  "text": "えッ、えェ。\nでも、この人・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S03_2-0052",
+  "kind": "dialog",
+  "first": 115,
+  "last": 116,
+  "speaker": "京一",
+  "text": "放っとけ、放っとけ。後は、\nけーさつがやってくれるさ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S03_2-0053",
+  "kind": "dialog",
+  "first": 117,
+  "last": 117,
+  "speaker": "美里",
+  "text": "で・・・でも・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S03_2-0054",
+  "kind": "dialog",
+  "first": 119,
+  "last": 119,
+  "speaker": "杏子",
+  "text": "えーっと、写真、写真。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S03_2-0055",
+  "kind": "dialog",
+  "first": 130,
+  "last": 130,
+  "speaker": "醍醐",
+  "text": "遠野―――、まさかお前・・・",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S03_2-0056",
+  "kind": "dialog",
+  "first": 131,
+  "last": 132,
+  "speaker": "醍醐",
+  "text": "それ¦真神«まか゛み»新聞に載せるんじゃ\nないだろーなッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S03_2-0057",
+  "kind": "dialog",
+  "first": 135,
+  "last": 135,
+  "speaker": "杏子",
+  "text": "あったりまえじゃないッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S03_2-0058",
+  "kind": "dialog",
+  "first": 136,
+  "last": 137,
+  "speaker": "杏子",
+  "text": "あッ、安心して。\nみんなの事は書かないから。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S03_2-0059",
+  "kind": "dialog",
+  "first": 140,
+  "last": 141,
+  "speaker": "マリア",
+  "text": "でッ、でも遠野サン・・・、\n少し校内新聞としては―――、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   5
+  ],
+  "code": ""
+ },
+ {
+  "id": "S03_2-0060",
+  "kind": "dialog",
+  "first": 144,
+  "last": 144,
+  "speaker": "杏子",
+  "text": "先生ッ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S03_2-0061",
+  "kind": "dialog",
+  "first": 145,
+  "last": 145,
+  "speaker": "マリア",
+  "text": "ハッ、ハイッ・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S03_2-0062",
+  "kind": "dialog",
+  "first": 147,
+  "last": 148,
+  "speaker": "杏子",
+  "text": "読者は常に、刺激を\n求めているんですッ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S03_2-0063",
+  "kind": "dialog",
+  "first": 149,
+  "last": 150,
+  "speaker": "杏子",
+  "text": "我々記者は、ペン一本でその期待に\n応えなければならないんですッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S03_2-0064",
+  "kind": "dialog",
+  "first": 152,
+  "last": 153,
+  "speaker": "杏子",
+  "text": "たとえ、この身が戦火に\n¦晒«さら»されよーとも―――、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S03_2-0065",
+  "kind": "dialog",
+  "first": 154,
+  "last": 155,
+  "speaker": "京一",
+  "text": "{pr00}ッ、はやいとこ\nずらかろーぜッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S03_2-0066",
+  "kind": "dialog",
+  "first": 156,
+  "last": 157,
+  "speaker": "小蒔",
+  "text": "センセーも\n早く行こーよッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S03_2-0067",
+  "kind": "dialog",
+  "first": 160,
+  "last": 160,
+  "speaker": "マリア",
+  "text": "フゥ・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S03_2-0068",
+  "kind": "dialog",
+  "first": 161,
+  "last": 162,
+  "speaker": "マリア",
+  "text": "犬神センセイの気持ちが少し\n判った気がするわ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   5
+  ],
+  "code": ""
+ },
+ {
+  "id": "S03_2-0069",
+  "kind": "dialog",
+  "first": 163,
+  "last": 163,
+  "speaker": "小蒔",
+  "text": "へへへッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S03_2-0070",
+  "kind": "dialog",
+  "first": 166,
+  "last": 167,
+  "speaker": "京一",
+  "text": "ん―――？\nナニやってんだよ、アン子。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S03_2-0071",
+  "kind": "dialog",
+  "first": 168,
+  "last": 168,
+  "speaker": "京一",
+  "text": "行くぞ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S03_2-0072",
+  "kind": "dialog",
+  "first": 171,
+  "last": 172,
+  "speaker": "杏子",
+  "text": "あたしの事は気にしないで、\n行っていいわよ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S03_2-0073",
+  "kind": "dialog",
+  "first": 173,
+  "last": 173,
+  "speaker": "京一",
+  "text": "ナニいってんだ、お前？",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S03_2-0074",
+  "kind": "dialog",
+  "first": 174,
+  "last": 175,
+  "speaker": "杏子",
+  "text": "警察に情報提供して、\n¦金一封«きんいっふ゜う»もらうの。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S03_2-0075",
+  "kind": "dialog",
+  "first": 177,
+  "last": 178,
+  "speaker": "杏子",
+  "text": "もしかしたら、ジャーナリストと\nしての道が開けるかもしれないわ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S03_2-0076",
+  "kind": "dialog",
+  "first": 179,
+  "last": 179,
+  "speaker": "京一",
+  "text": "・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S03_2-0077",
+  "kind": "dialog",
+  "first": 180,
+  "last": 181,
+  "speaker": "杏子",
+  "text": "うーん、写真週刊誌に売るのも\nいいわね・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S03_2-0078",
+  "kind": "dialog",
+  "first": 182,
+  "last": 182,
+  "speaker": "京一",
+  "text": "醍醐。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S03_2-0079",
+  "kind": "dialog",
+  "first": 183,
+  "last": 184,
+  "speaker": "醍醐",
+  "text": "仕方ないな。\nよっと―――。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S03_2-0080",
+  "kind": "dialog",
+  "first": 186,
+  "last": 187,
+  "speaker": "杏子",
+  "text": "ちょッ、ちょっとッ。\n何すんのよッ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S03_2-0081",
+  "kind": "dialog",
+  "first": 188,
+  "last": 188,
+  "speaker": "杏子",
+  "text": "離してッ、離してよッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S03_2-0082",
+  "kind": "dialog",
+  "first": 189,
+  "last": 190,
+  "speaker": "杏子",
+  "text": "キャーッ、どこ触ってんのよーッ。\nお金取るわよーッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S03_2-0083",
+  "kind": "dialog",
+  "first": 191,
+  "last": 192,
+  "speaker": "醍醐",
+  "text": "いッ、痛てッ。こらッ、遠野。\nおとなしくしろッ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S03_2-0084",
+  "kind": "dialog",
+  "first": 193,
+  "last": 193,
+  "speaker": "京一",
+  "text": "よっしゃ、ずらかるぜ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S03_2-0085",
+  "kind": "dialog",
+  "first": 194,
+  "last": 195,
+  "speaker": "マリア",
+  "text": "フフフッ。\nたいしたモノね、あなたたちは。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   5
+  ],
+  "code": ""
+ },
+ {
+  "id": "S03_2-0086",
+  "kind": "dialog",
+  "first": 196,
+  "last": 196,
+  "speaker": "醍醐",
+  "text": "行くぞ、{pr02}ッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S03_2-0087",
+  "kind": "dialog",
+  "first": 197,
+  "last": 197,
+  "speaker": "京一",
+  "text": "やれやれ・・・。",
+  "end": "w40c",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ }
+]

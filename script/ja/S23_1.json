@@ -1,0 +1,1724 @@
+[
+ {
+  "id": "S23_1-0001",
+  "kind": "caption",
+  "first": 2,
+  "last": 2,
+  "speaker": null,
+  "text": "渋谷区｜｜｜某所",
+  "end": "",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S23_1-0002",
+  "kind": "dialog",
+  "first": 5,
+  "last": 5,
+  "speaker": "唐栖",
+  "text": "クックックッ・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S23_1-0003",
+  "kind": "dialog",
+  "first": 7,
+  "last": 8,
+  "speaker": "唐栖",
+  "text": "見るがいい・・・。\nついに、¦裁«さは゛»きの¦刻«とき»が来たんだ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S23_1-0004",
+  "kind": "dialog",
+  "first": 11,
+  "last": 11,
+  "speaker": "唐栖",
+  "text": "これで、わかる・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S23_1-0005",
+  "kind": "dialog",
+  "first": 12,
+  "last": 13,
+  "speaker": "唐栖",
+  "text": "僕たち―――人間の犯した\n罪の重さが。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S23_1-0006",
+  "kind": "dialog",
+  "first": 14,
+  "last": 14,
+  "speaker": "唐栖",
+  "text": "見せてもらうよ、{pm}くん。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S23_1-0007",
+  "kind": "dialog",
+  "first": 15,
+  "last": 16,
+  "speaker": "唐栖",
+  "text": "君たちが信じるこの¦東京«ま　ち»が\nどうなるのかを―――。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S23_1-0008",
+  "kind": "dialog",
+  "first": 21,
+  "last": 21,
+  "speaker": "少年の声",
+  "text": "¦亜里沙«あ　り　さ»・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S23_1-0009",
+  "kind": "dialog",
+  "first": 23,
+  "last": 23,
+  "speaker": "少年の声",
+  "text": "亜里沙―――。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S23_1-0010",
+  "kind": "caption",
+  "first": 25,
+  "last": 25,
+  "speaker": null,
+  "text": "新宿区桜ヶ丘中央病院",
+  "end": "",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S23_1-0011",
+  "kind": "dialog",
+  "first": 27,
+  "last": 27,
+  "speaker": "藤咲",
+  "text": "うゥ・・・ん・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S23_1-0012",
+  "kind": "dialog",
+  "first": 29,
+  "last": 29,
+  "speaker": "少年の声",
+  "text": "亜里沙―――。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S23_1-0013",
+  "kind": "dialog",
+  "first": 31,
+  "last": 31,
+  "speaker": "藤咲",
+  "text": "う・・・んん。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S23_1-0014",
+  "kind": "dialog",
+  "first": 33,
+  "last": 33,
+  "speaker": "嵯峨野",
+  "text": "目が覚めたかい、亜里沙。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S23_1-0015",
+  "kind": "dialog",
+  "first": 34,
+  "last": 34,
+  "speaker": "藤咲",
+  "text": "¦麗«れい»・・・¦司«し゛»？",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S23_1-0016",
+  "kind": "dialog",
+  "first": 35,
+  "last": 35,
+  "speaker": "嵯峨野",
+  "text": "・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S23_1-0017",
+  "kind": "dialog",
+  "first": 36,
+  "last": 37,
+  "speaker": "藤咲",
+  "text": "麗司ッ！！\n意識が戻ったのねッ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S23_1-0018",
+  "kind": "dialog",
+  "first": 38,
+  "last": 38,
+  "speaker": "嵯峨野",
+  "text": "うん・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S23_1-0019",
+  "kind": "dialog",
+  "first": 39,
+  "last": 39,
+  "speaker": "藤咲",
+  "text": "すぐ、先生を呼んで来るよッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S23_1-0020",
+  "kind": "dialog",
+  "first": 40,
+  "last": 40,
+  "speaker": "嵯峨野",
+  "text": "待って、亜里沙―――。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S23_1-0021",
+  "kind": "dialog",
+  "first": 41,
+  "last": 41,
+  "speaker": "藤咲",
+  "text": "・・・・・・？",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S23_1-0022",
+  "kind": "dialog",
+  "first": 43,
+  "last": 44,
+  "speaker": "嵯峨野",
+  "text": "もうすぐ、闘いが始まる。\nつらく、苦しい闘いが・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   5
+  ],
+  "code": ""
+ },
+ {
+  "id": "S23_1-0023",
+  "kind": "dialog",
+  "first": 45,
+  "last": 46,
+  "speaker": "嵯峨野",
+  "text": "{pm}くん・・・。\n君は、勝つ事ができるのかい？",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   5
+  ],
+  "code": ""
+ },
+ {
+  "id": "S23_1-0024",
+  "kind": "dialog",
+  "first": 47,
+  "last": 47,
+  "speaker": "嵯峨野",
+  "text": "自分の心に負けずに―――。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S23_1-0025",
+  "kind": "dialog",
+  "first": 51,
+  "last": 51,
+  "speaker": "道心",
+  "text": "おっとっと・・・。ひっく。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S23_1-0026",
+  "kind": "dialog",
+  "first": 55,
+  "last": 56,
+  "speaker": "道心",
+  "text": "ちッ、おちおち酒も飲めやしねェ。\n¦危«あや»うく酒が¦溢«こほ゛»れる所だったわ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S23_1-0027",
+  "kind": "dialog",
+  "first": 58,
+  "last": 58,
+  "speaker": "道心",
+  "text": "・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S23_1-0028",
+  "kind": "dialog",
+  "first": 60,
+  "last": 60,
+  "speaker": "道心",
+  "text": "柳生よ・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S23_1-0029",
+  "kind": "dialog",
+  "first": 61,
+  "last": 62,
+  "speaker": "道心",
+  "text": "人が、龍脈の力を得ようなどとは\nおこがましいとはおもわねェか。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S23_1-0030",
+  "kind": "dialog",
+  "first": 63,
+  "last": 64,
+  "speaker": "道心",
+  "text": "大地の力は、人の手に入らぬ\nからこそ価値がある。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S23_1-0031",
+  "kind": "dialog",
+  "first": 65,
+  "last": 66,
+  "speaker": "道心",
+  "text": "おめェが、今まで求めてきたものの\n答えを、しかと見届けるがいい。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S23_1-0032",
+  "kind": "dialog",
+  "first": 67,
+  "last": 68,
+  "speaker": "道心",
+  "text": "長き¦刻«とき»の中を生きて来た\nおめェが正しいのかを・・・な。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S23_1-0033",
+  "kind": "caption",
+  "first": 75,
+  "last": 75,
+  "speaker": null,
+  "text": "桜ヶ丘中央病院ロビ｜",
+  "end": "",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S23_1-0034",
+  "kind": "dialog",
+  "first": 77,
+  "last": 77,
+  "speaker": "岩山",
+  "text": "この振動は・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S23_1-0035",
+  "kind": "dialog",
+  "first": 78,
+  "last": 78,
+  "speaker": "岩山",
+  "text": "それに、この氣の乱れ・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S23_1-0036",
+  "kind": "dialog",
+  "first": 79,
+  "last": 79,
+  "speaker": "岩山",
+  "text": "あの時と同じだね。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S23_1-0037",
+  "kind": "dialog",
+  "first": 80,
+  "last": 81,
+  "speaker": "岩山",
+  "text": "{pr35}―――。\n死ぬんじゃないよ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S23_1-0038",
+  "kind": "caption",
+  "first": 88,
+  "last": 88,
+  "speaker": null,
+  "text": "龍山邸",
+  "end": "",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S23_1-0039",
+  "kind": "dialog",
+  "first": 89,
+  "last": 89,
+  "speaker": "龍山",
+  "text": "む・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S23_1-0040",
+  "kind": "dialog",
+  "first": 97,
+  "last": 97,
+  "speaker": "龍山",
+  "text": "いよいよ、始まりおったか。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S23_1-0041",
+  "kind": "dialog",
+  "first": 98,
+  "last": 98,
+  "speaker": "龍山",
+  "text": "柳生め・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S23_1-0042",
+  "kind": "dialog",
+  "first": 105,
+  "last": 105,
+  "speaker": "龍山",
+  "text": "¦弦麻«け゛んま»よ・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S23_1-0043",
+  "kind": "dialog",
+  "first": 106,
+  "last": 107,
+  "speaker": "龍山",
+  "text": "あの若者たちの行く手を\n照らしてやってくれ・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S23_1-0044",
+  "kind": "dialog",
+  "first": 108,
+  "last": 109,
+  "speaker": "龍山",
+  "text": "お¦主«ぬし»の子供が、\n闇に迷わぬ様に―――。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S23_1-0045",
+  "kind": "dialog",
+  "first": 112,
+  "last": 113,
+  "speaker": "龍山",
+  "text": "この東京の全てが、あの若者たちの\n肩にかかっておるのじゃ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S23_1-0046",
+  "kind": "caption",
+  "first": 129,
+  "last": 129,
+  "speaker": null,
+  "text": "上野寛永寺",
+  "end": "",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S23_1-0047",
+  "kind": "dialog",
+  "first": 130,
+  "last": 131,
+  "speaker": "醍醐",
+  "text": "くそッ、まるで、地の底から\n何かが這い上がって来るようだ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S23_1-0048",
+  "kind": "dialog",
+  "first": 133,
+  "last": 134,
+  "speaker": "京一",
+  "text": "あァ、こいつは\n急がねェとやばいぜッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S23_1-0049",
+  "kind": "caption",
+  "first": 138,
+  "last": 138,
+  "speaker": null,
+  "text": "上野寛永寺｜｜｜境内",
+  "end": "",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S23_1-0050",
+  "kind": "dialog",
+  "first": 145,
+  "last": 145,
+  "speaker": "醍醐",
+  "text": "う・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S23_1-0051",
+  "kind": "dialog",
+  "first": 146,
+  "last": 146,
+  "speaker": "京一",
+  "text": "なんだ、この感じは。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S23_1-0052",
+  "kind": "dialog",
+  "first": 150,
+  "last": 150,
+  "speaker": "小蒔",
+  "text": "醍醐クン・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S23_1-0053",
+  "kind": "dialog",
+  "first": 151,
+  "last": 151,
+  "speaker": "美里",
+  "text": "・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S23_1-0054",
+  "kind": "dialog",
+  "first": 156,
+  "last": 156,
+  "speaker": "美里",
+  "text": "あァ・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S23_1-0055",
+  "kind": "dialog",
+  "first": 157,
+  "last": 157,
+  "speaker": "美里",
+  "text": "感情が流れ込んで来る。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S23_1-0056",
+  "kind": "dialog",
+  "first": 158,
+  "last": 158,
+  "speaker": "美里",
+  "text": "これは、憎悪―――、",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S23_1-0057",
+  "kind": "dialog",
+  "first": 159,
+  "last": 159,
+  "speaker": "美里",
+  "text": "哀しみ―――、",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S23_1-0058",
+  "kind": "dialog",
+  "first": 160,
+  "last": 160,
+  "speaker": "美里",
+  "text": "怒り―――。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S23_1-0059",
+  "kind": "dialog",
+  "first": 161,
+  "last": 161,
+  "speaker": "美里",
+  "text": "やめて・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S23_1-0060",
+  "kind": "dialog",
+  "first": 162,
+  "last": 162,
+  "speaker": "美里",
+  "text": "お願い、そんな事―――。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S23_1-0061",
+  "kind": "dialog",
+  "first": 168,
+  "last": 168,
+  "speaker": "小蒔",
+  "text": "葵ッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S23_1-0062",
+  "kind": "dialog",
+  "first": 175,
+  "last": 175,
+  "speaker": "男の声",
+  "text": "ふっふっふっ・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S23_1-0063",
+  "kind": "dialog",
+  "first": 176,
+  "last": 177,
+  "speaker": "男の声",
+  "text": "ようやく、俺の¦元«もと»へ\n¦辿«たと゛»り着いたな。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   5
+  ],
+  "code": ""
+ },
+ {
+  "id": "S23_1-0064",
+  "kind": "dialog",
+  "first": 178,
+  "last": 178,
+  "speaker": "醍醐",
+  "text": "誰だッ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S23_1-0065",
+  "kind": "dialog",
+  "first": 179,
+  "last": 179,
+  "speaker": "男の声",
+  "text": "ふっふっふっ・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S23_1-0066",
+  "kind": "dialog",
+  "first": 184,
+  "last": 185,
+  "speaker": "柳生",
+  "text": "よく来たな。\n{pm}　{pn}―――。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S23_1-0067",
+  "kind": "dialog",
+  "first": 186,
+  "last": 187,
+  "speaker": "柳生",
+  "text": "そして、¦菩薩眼«ほ゛さつか゛ん»の娘と\n《力》持つ者共よ―――。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S23_1-0068",
+  "kind": "dialog",
+  "first": 188,
+  "last": 189,
+  "speaker": "柳生",
+  "text": "すべては¦宿星«しゅくせい»によって定められた\n¦因果«いんか゛»の輪の内というわけか・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S23_1-0069",
+  "kind": "dialog",
+  "first": 190,
+  "last": 190,
+  "speaker": "京一",
+  "text": "てめェ―――。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S23_1-0070",
+  "kind": "dialog",
+  "first": 195,
+  "last": 195,
+  "speaker": "柳生",
+  "text": "ふっふっふっ・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S23_1-0071",
+  "kind": "dialog",
+  "first": 196,
+  "last": 196,
+  "speaker": "柳生",
+  "text": "俺の名は、¦柳生«やき゛ゅう»　¦宗祟«むねたか»。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S23_1-0072",
+  "kind": "dialog",
+  "first": 197,
+  "last": 197,
+  "speaker": "醍醐",
+  "text": "貴様が、柳生・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S23_1-0073",
+  "kind": "dialog",
+  "first": 198,
+  "last": 198,
+  "speaker": "柳生",
+  "text": "・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S23_1-0074",
+  "kind": "dialog",
+  "first": 199,
+  "last": 200,
+  "speaker": "柳生",
+  "text": "貴様らは、実に\nよく働いてくれた。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S23_1-0075",
+  "kind": "dialog",
+  "first": 201,
+  "last": 202,
+  "speaker": "柳生",
+  "text": "¦龍脈«りゅうみゃく»の《力》を\n¦活性化«かっせいか»させるために・・・な。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S23_1-0076",
+  "kind": "dialog",
+  "first": 203,
+  "last": 203,
+  "speaker": "醍醐",
+  "text": "何だと・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S23_1-0077",
+  "kind": "dialog",
+  "first": 205,
+  "last": 205,
+  "speaker": "柳生",
+  "text": "見ろ、この氣の¦奔流«ほんりゅう»を―――。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S23_1-0078",
+  "kind": "dialog",
+  "first": 209,
+  "last": 209,
+  "speaker": "柳生",
+  "text": "聞くがいい、大地の¦鳴動«めいと゛う»を―――。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S23_1-0079",
+  "kind": "dialog",
+  "first": 214,
+  "last": 214,
+  "speaker": "柳生",
+  "text": "ふっふっふっ・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S23_1-0080",
+  "kind": "dialog",
+  "first": 215,
+  "last": 215,
+  "speaker": "美里",
+  "text": "・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S23_1-0081",
+  "kind": "dialog",
+  "first": 217,
+  "last": 218,
+  "speaker": "柳生",
+  "text": "そこで、見ているがいい。\nヒトの滅びる¦様«さま»を―――。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S23_1-0082",
+  "kind": "dialog",
+  "first": 219,
+  "last": 219,
+  "speaker": "京一",
+  "text": "ふざけんじゃねェッ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S23_1-0083",
+  "kind": "dialog",
+  "first": 220,
+  "last": 221,
+  "speaker": "京一",
+  "text": "俺たちが、この場で\n¦引導«いんと゛う»を渡してやるぜッ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S23_1-0084",
+  "kind": "dialog",
+  "first": 224,
+  "last": 224,
+  "speaker": "柳生",
+  "text": "愚かな・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S23_1-0085",
+  "kind": "dialog",
+  "first": 225,
+  "last": 226,
+  "speaker": "柳生",
+  "text": "この俺を、¦斃«たお»せる\nつもりでいるのか。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S23_1-0086",
+  "kind": "dialog",
+  "first": 227,
+  "last": 228,
+  "speaker": "柳生",
+  "text": "俺を¦斃«たお»す事は、誰にもできぬ。\nたとえそれが、神であろうともな。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S23_1-0087",
+  "kind": "dialog",
+  "first": 230,
+  "last": 231,
+  "speaker": "柳生",
+  "text": "この¦無限«むけ゛ん»の¦刻«とき»の中を生きる俺を、\nたかがヒトが、¦斃«たお»せると思うか？",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S23_1-0088",
+  "kind": "dialog",
+  "first": 232,
+  "last": 232,
+  "speaker": "醍醐",
+  "text": "無限の刻？",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S23_1-0089",
+  "kind": "dialog",
+  "first": 233,
+  "last": 233,
+  "speaker": "柳生",
+  "text": "そうだ・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S23_1-0090",
+  "kind": "dialog",
+  "first": 234,
+  "last": 235,
+  "speaker": "柳生",
+  "text": "俺は、¦幕末«は゛くまつ»の¦動乱«と゛うらん»の時代に\n¦生«せい»を受け―――、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S23_1-0091",
+  "kind": "dialog",
+  "first": 236,
+  "last": 237,
+  "speaker": "柳生",
+  "text": "以来、１３０¦余年«よねん»の長き刻を\n生き続けて来た。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S23_1-0092",
+  "kind": "dialog",
+  "first": 238,
+  "last": 239,
+  "speaker": "柳生",
+  "text": "この龍脈の《力》を\n手に入れるためにな。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S23_1-0093",
+  "kind": "dialog",
+  "first": 240,
+  "last": 241,
+  "speaker": "小蒔",
+  "text": "いッ、生き続けて\n来た―――って・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S23_1-0094",
+  "kind": "dialog",
+  "first": 242,
+  "last": 243,
+  "speaker": "柳生",
+  "text": "ふっふっふっ・・・。\n貴様らには、理解できんだろう。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S23_1-0095",
+  "kind": "dialog",
+  "first": 244,
+  "last": 245,
+  "speaker": "柳生",
+  "text": "平凡なヒトの¦生«せい»を受けた\n貴様らには。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S23_1-0096",
+  "kind": "dialog",
+  "first": 249,
+  "last": 249,
+  "speaker": "醍醐",
+  "text": "・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S23_1-0097",
+  "kind": "dialog",
+  "first": 253,
+  "last": 254,
+  "speaker": "柳生",
+  "text": "もうすぐ、新たな\n¦覇王«はおう»が誕生する。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S23_1-0098",
+  "kind": "dialog",
+  "first": 255,
+  "last": 256,
+  "speaker": "柳生",
+  "text": "《器たる者》に、この地下に集まる\n龍脈の力が流れ込めば、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S23_1-0099",
+  "kind": "dialog",
+  "first": 257,
+  "last": 258,
+  "speaker": "柳生",
+  "text": "偉大なる¦黄龍«こうりゅう»の力を\n手中に収める事ができる―――。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S23_1-0100",
+  "kind": "dialog",
+  "first": 259,
+  "last": 259,
+  "speaker": "醍醐",
+  "text": "黄龍の力を・・・？",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S23_1-0101",
+  "kind": "dialog",
+  "first": 261,
+  "last": 261,
+  "speaker": "柳生",
+  "text": "ふっふっふっ・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S23_1-0102",
+  "kind": "dialog",
+  "first": 262,
+  "last": 263,
+  "speaker": "柳生",
+  "text": "そうなれば、俺は黄龍の《力》を\nもった《器》を操り、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S23_1-0103",
+  "kind": "dialog",
+  "first": 264,
+  "last": 265,
+  "speaker": "柳生",
+  "text": "この¦現世«うつしよ»を¦混沌«こんとん»の¦陰«かけ゛»に\n覆われた世界へ変えてみせる。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S23_1-0104",
+  "kind": "dialog",
+  "first": 268,
+  "last": 268,
+  "speaker": "小蒔",
+  "text": "そんなコトさせるもんかッ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S23_1-0105",
+  "kind": "dialog",
+  "first": 270,
+  "last": 271,
+  "speaker": "小蒔",
+  "text": "この東京を、キミの自由になんか\nさせてたまるかッ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S23_1-0106",
+  "kind": "dialog",
+  "first": 272,
+  "last": 272,
+  "speaker": "柳生",
+  "text": "・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S23_1-0107",
+  "kind": "dialog",
+  "first": 275,
+  "last": 275,
+  "speaker": "醍醐",
+  "text": "柳生とかいったな・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S23_1-0108",
+  "kind": "dialog",
+  "first": 276,
+  "last": 277,
+  "speaker": "醍醐",
+  "text": "貴様が、その¦永«なか゛»い刻の中で何を見、\n何を聞いてきたかは知らないが、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S23_1-0109",
+  "kind": "dialog",
+  "first": 278,
+  "last": 279,
+  "speaker": "醍醐",
+  "text": "たかが、１３０年の¦年月«としつき»を\n生きて来た奴のために、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S23_1-0110",
+  "kind": "dialog",
+  "first": 280,
+  "last": 281,
+  "speaker": "醍醐",
+  "text": "この東京を滅ぼさせる\n訳にはいかない。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S23_1-0111",
+  "kind": "dialog",
+  "first": 283,
+  "last": 283,
+  "speaker": "柳生",
+  "text": "¦た«・»¦か«・»¦が«・»・・・だと？",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S23_1-0112",
+  "kind": "dialog",
+  "first": 286,
+  "last": 287,
+  "speaker": "柳生",
+  "text": "俺は、今まで、ずっと\nこの国の歴史を¦観«み»てきた。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S23_1-0113",
+  "kind": "dialog",
+  "first": 288,
+  "last": 289,
+  "speaker": "柳生",
+  "text": "ヒトの無力さと\nヒトの愚かさを―――、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S23_1-0114",
+  "kind": "dialog",
+  "first": 290,
+  "last": 291,
+  "speaker": "柳生",
+  "text": "そして、¦天命«てんめい»という、\nもって産まれた¦宿星«しゅくせい»の力を―――。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S23_1-0115",
+  "kind": "dialog",
+  "first": 292,
+  "last": 293,
+  "speaker": "柳生",
+  "text": "¦因果«いんか゛»の流れは、全ての者に\n平等ではない・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S23_1-0116",
+  "kind": "dialog",
+  "first": 294,
+  "last": 295,
+  "speaker": "柳生",
+  "text": "¦現世«うつしよ»に¦於«お»いて、その流れに¦逆«さか»らう\n事ができる《力》を得られるのは、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S23_1-0117",
+  "kind": "dialog",
+  "first": 296,
+  "last": 296,
+  "speaker": "柳生",
+  "text": "天に選ばれた者だけなのだ・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S23_1-0118",
+  "kind": "dialog",
+  "first": 297,
+  "last": 297,
+  "speaker": "京一",
+  "text": "ちッ、狂ってやがるぜ・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S23_1-0119",
+  "kind": "dialog",
+  "first": 299,
+  "last": 299,
+  "speaker": "柳生",
+  "text": "ふっふっふっ・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S23_1-0120",
+  "kind": "dialog",
+  "first": 300,
+  "last": 301,
+  "speaker": "柳生",
+  "text": "貴様ら―――ヒトに\n何がわかる・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S23_1-0121",
+  "kind": "dialog",
+  "first": 302,
+  "last": 302,
+  "speaker": "美里",
+  "text": "・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S23_1-0122",
+  "kind": "dialog",
+  "first": 305,
+  "last": 306,
+  "speaker": "美里",
+  "text": "人の歴史が愚かなもの\nだというなら、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S23_1-0123",
+  "kind": "dialog",
+  "first": 307,
+  "last": 308,
+  "speaker": "美里",
+  "text": "その愚かな¦刻«とき»を生きてきた\nあなたは、何なの・・・？",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S23_1-0124",
+  "kind": "dialog",
+  "first": 309,
+  "last": 310,
+  "speaker": "美里",
+  "text": "あなたは、その歴史の中で、\n泣いていた赤子と同じじゃない。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S23_1-0125",
+  "kind": "dialog",
+  "first": 311,
+  "last": 312,
+  "speaker": "美里",
+  "text": "何もできず、誰にも認められず、\nただ、泣いていただけの・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S23_1-0126",
+  "kind": "dialog",
+  "first": 313,
+  "last": 313,
+  "speaker": "美里",
+  "text": "あなたは――――――、",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S23_1-0127",
+  "kind": "dialog",
+  "first": 317,
+  "last": 317,
+  "speaker": "柳生",
+  "text": "ふっふっふっ・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S23_1-0128",
+  "kind": "dialog",
+  "first": 318,
+  "last": 318,
+  "speaker": "柳生",
+  "text": "よく口の¦廻«まわ»る女よ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S23_1-0129",
+  "kind": "dialog",
+  "first": 319,
+  "last": 320,
+  "speaker": "柳生",
+  "text": "貴様らの《力》が\nいかに無力か―――、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S23_1-0130",
+  "kind": "dialog",
+  "first": 321,
+  "last": 322,
+  "speaker": "柳生",
+  "text": "その考えが、いかに愚かか、\n教えなければわからぬか・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S23_1-0131",
+  "kind": "dialog",
+  "first": 323,
+  "last": 323,
+  "speaker": "美里",
+  "text": "・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S23_1-0132",
+  "kind": "dialog",
+  "first": 325,
+  "last": 325,
+  "speaker": "柳生",
+  "text": "まあ良い・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S23_1-0133",
+  "kind": "dialog",
+  "first": 327,
+  "last": 328,
+  "speaker": "柳生",
+  "text": "見せてやろう、\n俺の《力》を―――。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S23_1-0134",
+  "kind": "dialog",
+  "first": 329,
+  "last": 330,
+  "speaker": "柳生",
+  "text": "俺が、刻の中で、\n何を観てきたか―――。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ }
+]

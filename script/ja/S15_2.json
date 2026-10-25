@@ -1,0 +1,2688 @@
+[
+ {
+  "id": "S15_2-0001",
+  "kind": "dialog",
+  "first": 3,
+  "last": 3,
+  "speaker": "醍醐",
+  "text": "全員、無事か―――？",
+  "end": "_",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S15_2-0002",
+  "kind": "dialog",
+  "first": 5,
+  "last": 6,
+  "speaker": "京一",
+  "text": "あァ、\n俺たちは・・・、な。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S15_2-0003",
+  "kind": "dialog",
+  "first": 7,
+  "last": 7,
+  "speaker": "小蒔",
+  "text": "３人とも、大丈夫？",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S15_2-0004",
+  "kind": "dialog",
+  "first": 8,
+  "last": 8,
+  "speaker": "紅井",
+  "text": "あ・・・・、",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S15_2-0005",
+  "kind": "dialog",
+  "first": 9,
+  "last": 9,
+  "speaker": "黒崎",
+  "text": "あ、あァ・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S15_2-0006",
+  "kind": "dialog",
+  "first": 10,
+  "last": 11,
+  "speaker": "本郷",
+  "text": "ねェ・・・、\nあれ、一体何なの？",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S15_2-0007",
+  "kind": "dialog",
+  "first": 14,
+  "last": 15,
+  "speaker": "美里",
+  "text": "私たちにも\nよくはわからないけれど、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S15_2-0008",
+  "kind": "dialog",
+  "first": 16,
+  "last": 17,
+  "speaker": "美里",
+  "text": "恐らく、誰かがあの人たちを\n鬼に変えてしまった・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S15_2-0009",
+  "kind": "dialog",
+  "first": 18,
+  "last": 19,
+  "speaker": "京一",
+  "text": "間違いなく、ヤツらの狙いは\n俺たちだろうな。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S15_2-0010",
+  "kind": "dialog",
+  "first": 20,
+  "last": 21,
+  "speaker": "京一",
+  "text": "くそッ、\nふざけた真似しやがって。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S15_2-0011",
+  "kind": "dialog",
+  "first": 24,
+  "last": 24,
+  "speaker": "紅井",
+  "text": "アンタたち・・・、",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S15_2-0012",
+  "kind": "dialog",
+  "first": 25,
+  "last": 26,
+  "speaker": "紅井",
+  "text": "ただもんじゃないような\n気はしてたけど、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S15_2-0013",
+  "kind": "dialog",
+  "first": 27,
+  "last": 28,
+  "speaker": "紅井",
+  "text": "まさか、いつもあんなのを\n相手に闘ってんのか？",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S15_2-0014",
+  "kind": "dialog",
+  "first": 29,
+  "last": 29,
+  "speaker": "醍醐",
+  "text": "今回は、まだマシな方だ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S15_2-0015",
+  "kind": "dialog",
+  "first": 30,
+  "last": 31,
+  "speaker": "小蒔",
+  "text": "うん。鬼にはなっちゃったけど、\nもとは普通の人間だもんね。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S15_2-0016",
+  "kind": "dialog",
+  "first": 34,
+  "last": 34,
+  "speaker": "黒崎",
+  "text": "普通の人間って・・・、",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S15_2-0017",
+  "kind": "dialog",
+  "first": 35,
+  "last": 35,
+  "speaker": "黒崎",
+  "text": "何なんだよ、それ・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S15_2-0018",
+  "kind": "dialog",
+  "first": 38,
+  "last": 39,
+  "speaker": "京一",
+  "text": "だから、人を鬼に変えちまうことが\nできるヤツがいるってことで、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S15_2-0019",
+  "kind": "dialog",
+  "first": 40,
+  "last": 41,
+  "speaker": "京一",
+  "text": "まァ、お前らが３人¦揃«そろ»った時に\n使える《力》と同じようなもんだ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S15_2-0020",
+  "kind": "dialog",
+  "first": 42,
+  "last": 43,
+  "speaker": "京一",
+  "text": "本当なら、個人個人にも\nありそうなもんだけどな。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S15_2-0021",
+  "kind": "dialog",
+  "first": 46,
+  "last": 47,
+  "speaker": "醍醐",
+  "text": "それより、いくら裏道でも\nこれだけ騒ぎを起こせば、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S15_2-0022",
+  "kind": "dialog",
+  "first": 48,
+  "last": 48,
+  "speaker": "醍醐",
+  "text": "そろそろ人が来るぞ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S15_2-0023",
+  "kind": "dialog",
+  "first": 51,
+  "last": 52,
+  "speaker": "小蒔",
+  "text": "うん、通報でもされてたら\nメンドくさいことになっちゃう。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S15_2-0024",
+  "kind": "dialog",
+  "first": 53,
+  "last": 54,
+  "speaker": "小蒔",
+  "text": "３人も、\n早く行った方がいいよッ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S15_2-0025",
+  "kind": "dialog",
+  "first": 55,
+  "last": 55,
+  "speaker": "本郷",
+  "text": "え、えェ・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S15_2-0026",
+  "kind": "dialog",
+  "first": 58,
+  "last": 59,
+  "speaker": "本郷",
+  "text": "ねェ、もしかして\nあなたたちも、",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S15_2-0027",
+  "kind": "dialog",
+  "first": 61,
+  "last": 61,
+  "speaker": "本郷",
+  "text": "正義の味方・・・なの？",
+  "end": "_",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S15_2-0028",
+  "kind": "dialog",
+  "first": 64,
+  "last": 65,
+  "speaker": "本郷",
+  "text": "ホント！？\nふふッ、やっぱりねェ～。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S15_2-0029",
+  "kind": "dialog",
+  "first": 66,
+  "last": 67,
+  "speaker": "黒崎",
+  "text": "オレも、５人組ってのが\n初めから気になってたんだ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S15_2-0030",
+  "kind": "dialog",
+  "first": 70,
+  "last": 71,
+  "speaker": "紅井",
+  "text": "それでッ！？\n名前はなんていうんだ？",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S15_2-0031",
+  "kind": "dialog",
+  "first": 72,
+  "last": 73,
+  "speaker": "紅井",
+  "text": "もしかして、\n真神戦隊――――――、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S15_2-0032",
+  "kind": "dialog",
+  "first": 76,
+  "last": 76,
+  "speaker": "京一",
+  "text": "そんなんじゃねェッ！！",
+  "end": "_",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S15_2-0033",
+  "kind": "dialog",
+  "first": 79,
+  "last": 80,
+  "speaker": "本郷",
+  "text": "え―――ッ！！\nやっぱりそうなのッ！？",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S15_2-0034",
+  "kind": "dialog",
+  "first": 81,
+  "last": 82,
+  "speaker": "黒崎",
+  "text": "そうか。\n新宿にも同士がいたとはな。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S15_2-0035",
+  "kind": "dialog",
+  "first": 83,
+  "last": 84,
+  "speaker": "紅井",
+  "text": "う～ん。\nやっぱ、時代は５人組かもなァ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S15_2-0036",
+  "kind": "dialog",
+  "first": 87,
+  "last": 88,
+  "speaker": "京一",
+  "text": "お前らと一緒にすんな、\nお前らとッ！！",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S15_2-0037",
+  "kind": "dialog",
+  "first": 90,
+  "last": 91,
+  "speaker": "京一",
+  "text": "{pr00}！！お前も、\n適当なこというんじゃねェよ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S15_2-0038",
+  "kind": "dialog",
+  "first": 93,
+  "last": 94,
+  "speaker": "京一",
+  "text": "俺たちが闘ってんのは\n正義のためなんかじゃねェ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S15_2-0039",
+  "kind": "dialog",
+  "first": 95,
+  "last": 95,
+  "speaker": "京一",
+  "text": "ただ―――、",
+  "end": "_",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S15_2-0040",
+  "kind": "dialog",
+  "first": 98,
+  "last": 99,
+  "speaker": "本郷",
+  "text": "えッ？\nでも・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S15_2-0041",
+  "kind": "dialog",
+  "first": 102,
+  "last": 103,
+  "speaker": "京一",
+  "text": "俺たちは\nそんなんじゃねェよ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S15_2-0042",
+  "kind": "dialog",
+  "first": 104,
+  "last": 105,
+  "speaker": "京一",
+  "text": "俺たちが闘ってんのは、\n正義のためなんかじゃねェ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S15_2-0043",
+  "kind": "dialog",
+  "first": 107,
+  "last": 107,
+  "speaker": "京一",
+  "text": "ただ―――、",
+  "end": "_",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S15_2-0044",
+  "kind": "dialog",
+  "first": 111,
+  "last": 112,
+  "speaker": "美里",
+  "text": "そうね、\nきっと―――、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S15_2-0045",
+  "kind": "dialog",
+  "first": 113,
+  "last": 114,
+  "speaker": "美里",
+  "text": "自分たちの大切なものを\n護るため・・・、だとおもうの。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S15_2-0046",
+  "kind": "dialog",
+  "first": 117,
+  "last": 117,
+  "speaker": "本郷",
+  "text": "カッコいい・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S15_2-0047",
+  "kind": "dialog",
+  "first": 119,
+  "last": 119,
+  "speaker": "美里",
+  "text": "えッ？",
+  "end": "_",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S15_2-0048",
+  "kind": "dialog",
+  "first": 122,
+  "last": 123,
+  "speaker": "黒崎",
+  "text": "あァ。なんかこう、\nジ～ンとしたぜ。",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S15_2-0049",
+  "kind": "dialog",
+  "first": 125,
+  "last": 126,
+  "speaker": "紅井",
+  "text": "俺ッちたちも、\nまだまだ修行が足りないな。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S15_2-0050",
+  "kind": "dialog",
+  "first": 129,
+  "last": 129,
+  "speaker": "紅井",
+  "text": "よしッ、みんなッ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S15_2-0051",
+  "kind": "dialog",
+  "first": 130,
+  "last": 131,
+  "speaker": "紅井",
+  "text": "さっそく練馬へ帰って、\n猛特訓だッ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S15_2-0052",
+  "kind": "dialog",
+  "first": 132,
+  "last": 132,
+  "speaker": "黒崎・本郷",
+  "text": "おうッ―――！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S15_2-0053",
+  "kind": "dialog",
+  "first": 133,
+  "last": 134,
+  "speaker": "紅井",
+  "text": "少なくとも、練馬の平和は俺ッち\nたちが護るから、安心してくれ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S15_2-0054",
+  "kind": "dialog",
+  "first": 135,
+  "last": 135,
+  "speaker": "紅井",
+  "text": "じゃあなッ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S15_2-0055",
+  "kind": "dialog",
+  "first": 139,
+  "last": 140,
+  "speaker": "黒崎",
+  "text": "今日は楽しかったぜ。\nアンタたちもがんばれよ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S15_2-0056",
+  "kind": "dialog",
+  "first": 144,
+  "last": 145,
+  "speaker": "本郷",
+  "text": "それじゃ、\nバイバイ、{pr16}！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S15_2-0057",
+  "kind": "dialog",
+  "first": 151,
+  "last": 151,
+  "speaker": "醍醐",
+  "text": "行ったか・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S15_2-0058",
+  "kind": "dialog",
+  "first": 152,
+  "last": 153,
+  "speaker": "醍醐",
+  "text": "やっていることは\n悪くないんだがな。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S15_2-0059",
+  "kind": "dialog",
+  "first": 154,
+  "last": 154,
+  "speaker": "小蒔",
+  "text": "うん・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S15_2-0060",
+  "kind": "dialog",
+  "first": 155,
+  "last": 156,
+  "speaker": "小蒔",
+  "text": "ホント、\nおもしろい人たちだったね。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S15_2-0061",
+  "kind": "dialog",
+  "first": 159,
+  "last": 160,
+  "speaker": "京一",
+  "text": "まァ、\nいろんな意味でな。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S15_2-0062",
+  "kind": "dialog",
+  "first": 161,
+  "last": 162,
+  "speaker": "京一",
+  "text": "それより、俺たちも早く\nここを離れようぜ。",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S15_2-0063",
+  "kind": "dialog",
+  "first": 166,
+  "last": 166,
+  "speaker": "紅井",
+  "text": "よしッ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S15_2-0064",
+  "kind": "dialog",
+  "first": 167,
+  "last": 168,
+  "speaker": "紅井",
+  "text": "今日からコスモレンジャーは\nアンタたちの味方だッ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S15_2-0065",
+  "kind": "dialog",
+  "first": 171,
+  "last": 171,
+  "speaker": "黒崎",
+  "text": "あァッ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S15_2-0066",
+  "kind": "dialog",
+  "first": 172,
+  "last": 173,
+  "speaker": "黒崎",
+  "text": "アンタたちがピンチの時には\n必ず¦駆«か»けつけるぜッ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S15_2-0067",
+  "kind": "dialog",
+  "first": 176,
+  "last": 177,
+  "speaker": "本郷",
+  "text": "よーしッ、さっそく\n練馬に帰って、猛特訓よッ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S15_2-0068",
+  "kind": "dialog",
+  "first": 178,
+  "last": 179,
+  "speaker": "本郷",
+  "text": "次に会う時には、\nさらにパワーアップした、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S15_2-0069",
+  "kind": "dialog",
+  "first": 180,
+  "last": 181,
+  "speaker": "本郷",
+  "text": "コスモレンジャーを、\n見せてあげるわッ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S15_2-0070",
+  "kind": "dialog",
+  "first": 182,
+  "last": 183,
+  "speaker": "小蒔",
+  "text": "見せてあげるわッて、\nいわれても・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S15_2-0071",
+  "kind": "dialog",
+  "first": 184,
+  "last": 185,
+  "speaker": "醍醐",
+  "text": "・・・・・・。\n何をいっても無駄だろう。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S15_2-0072",
+  "kind": "dialog",
+  "first": 188,
+  "last": 189,
+  "speaker": "紅井",
+  "text": "はははッ、\n遠慮することないぜッ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S15_2-0073",
+  "kind": "dialog",
+  "first": 191,
+  "last": 191,
+  "speaker": "紅井",
+  "text": "俺ッちたちは正義の味方！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S15_2-0074",
+  "kind": "dialog",
+  "first": 192,
+  "last": 193,
+  "speaker": "紅井",
+  "text": "困ったことがあったら、\nいつでも呼んでくれッ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S15_2-0075",
+  "kind": "dialog",
+  "first": 194,
+  "last": 194,
+  "speaker": "紅井",
+  "text": "じゃあなッ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S15_2-0076",
+  "kind": "dialog",
+  "first": 198,
+  "last": 199,
+  "speaker": "黒崎",
+  "text": "今日は楽しかったぜ。\nまたなッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S15_2-0077",
+  "kind": "dialog",
+  "first": 203,
+  "last": 204,
+  "speaker": "本郷",
+  "text": "それじゃ、\nバイバイ、{pr16}！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S15_2-0078",
+  "kind": "dialog",
+  "first": 210,
+  "last": 210,
+  "speaker": "醍醐",
+  "text": "行ったか・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S15_2-0079",
+  "kind": "dialog",
+  "first": 211,
+  "last": 212,
+  "speaker": "醍醐",
+  "text": "やっていることは\n悪くないんだがな。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S15_2-0080",
+  "kind": "dialog",
+  "first": 213,
+  "last": 213,
+  "speaker": "小蒔",
+  "text": "うん・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S15_2-0081",
+  "kind": "dialog",
+  "first": 214,
+  "last": 215,
+  "speaker": "小蒔",
+  "text": "ホント、\nおもしろい人たちだったね。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S15_2-0082",
+  "kind": "dialog",
+  "first": 218,
+  "last": 219,
+  "speaker": "京一",
+  "text": "まァ、\nいろんな意味でな。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S15_2-0083",
+  "kind": "dialog",
+  "first": 220,
+  "last": 221,
+  "speaker": "京一",
+  "text": "それより、俺たちも早く\nここを離れようぜ。",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S15_2-0084",
+  "kind": "dialog",
+  "first": 223,
+  "last": 223,
+  "speaker": "本郷",
+  "text": "なァんだ、違うんだ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S15_2-0085",
+  "kind": "dialog",
+  "first": 226,
+  "last": 227,
+  "speaker": "紅井",
+  "text": "アンタたち、それだけの《力》を\n持ってるってのに・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S15_2-0086",
+  "kind": "dialog",
+  "first": 228,
+  "last": 229,
+  "speaker": "紅井",
+  "text": "世のため人のために役立てよう\nとはおもわねえのかッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S15_2-0087",
+  "kind": "dialog",
+  "first": 232,
+  "last": 232,
+  "speaker": "京一",
+  "text": "あのなァ、",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S15_2-0088",
+  "kind": "dialog",
+  "first": 233,
+  "last": 234,
+  "speaker": "京一",
+  "text": "俺たちゃ、自分のコトだけで\n手一杯なんだよッ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S15_2-0089",
+  "kind": "dialog",
+  "first": 236,
+  "last": 237,
+  "speaker": "京一",
+  "text": "それ以外のモンは、\nてめェらに任すッ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S15_2-0090",
+  "kind": "dialog",
+  "first": 238,
+  "last": 239,
+  "speaker": "小蒔",
+  "text": "もうッ、\n適当なこといってるなァ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S15_2-0091",
+  "kind": "dialog",
+  "first": 240,
+  "last": 241,
+  "speaker": "小蒔",
+  "text": "でも、確かにボクたちは正義の\nために闘ってるわけじゃないよね。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S15_2-0092",
+  "kind": "dialog",
+  "first": 244,
+  "last": 245,
+  "speaker": "美里",
+  "text": "そうね、\nきっと―――、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S15_2-0093",
+  "kind": "dialog",
+  "first": 246,
+  "last": 247,
+  "speaker": "美里",
+  "text": "自分たちの大切なものを\n護るため・・・、だとおもうわ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S15_2-0094",
+  "kind": "dialog",
+  "first": 249,
+  "last": 249,
+  "speaker": "本郷",
+  "text": "カッコいい・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S15_2-0095",
+  "kind": "dialog",
+  "first": 251,
+  "last": 251,
+  "speaker": "美里",
+  "text": "えッ？",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S15_2-0096",
+  "kind": "dialog",
+  "first": 252,
+  "last": 253,
+  "speaker": "黒崎",
+  "text": "あァ。なんかこう、\nジ～ンとしたぜ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S15_2-0097",
+  "kind": "dialog",
+  "first": 254,
+  "last": 255,
+  "speaker": "紅井",
+  "text": "俺ッちたちも、\nまだまだ修行が足りないな。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S15_2-0098",
+  "kind": "dialog",
+  "first": 258,
+  "last": 258,
+  "speaker": "紅井",
+  "text": "よしッ、みんなッ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S15_2-0099",
+  "kind": "dialog",
+  "first": 259,
+  "last": 260,
+  "speaker": "紅井",
+  "text": "さっそく練馬へ帰って、\n猛特訓だッ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S15_2-0100",
+  "kind": "dialog",
+  "first": 261,
+  "last": 261,
+  "speaker": "黒崎・本郷",
+  "text": "おうッ―――！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S15_2-0101",
+  "kind": "dialog",
+  "first": 263,
+  "last": 264,
+  "speaker": "紅井",
+  "text": "少なくとも、練馬の平和は俺ッち\nたちが護るから、安心してくれ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S15_2-0102",
+  "kind": "dialog",
+  "first": 265,
+  "last": 265,
+  "speaker": "紅井",
+  "text": "じゃあなッ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S15_2-0103",
+  "kind": "dialog",
+  "first": 269,
+  "last": 270,
+  "speaker": "黒崎",
+  "text": "今日は楽しかったぜ。\nアンタたちもがんばれよッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S15_2-0104",
+  "kind": "dialog",
+  "first": 274,
+  "last": 275,
+  "speaker": "本郷",
+  "text": "それじゃ、\nバイバイ、{pr16}！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S15_2-0105",
+  "kind": "dialog",
+  "first": 281,
+  "last": 281,
+  "speaker": "醍醐",
+  "text": "行ったか・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S15_2-0106",
+  "kind": "dialog",
+  "first": 282,
+  "last": 283,
+  "speaker": "醍醐",
+  "text": "やっていることは\n悪くないんだがな。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S15_2-0107",
+  "kind": "dialog",
+  "first": 284,
+  "last": 284,
+  "speaker": "小蒔",
+  "text": "うん。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S15_2-0108",
+  "kind": "dialog",
+  "first": 285,
+  "last": 286,
+  "speaker": "小蒔",
+  "text": "ホント、\nおもしろい人たちだったね。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S15_2-0109",
+  "kind": "dialog",
+  "first": 289,
+  "last": 290,
+  "speaker": "京一",
+  "text": "まァ、\nいろんな意味でな。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S15_2-0110",
+  "kind": "dialog",
+  "first": 291,
+  "last": 292,
+  "speaker": "京一",
+  "text": "それより、俺たちも早く\nここを離れようぜ。",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S15_2-0111",
+  "kind": "dialog",
+  "first": 294,
+  "last": 295,
+  "speaker": "京一",
+  "text": "あァ・・・。\n大したことはなかったな。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S15_2-0112",
+  "kind": "dialog",
+  "first": 298,
+  "last": 299,
+  "speaker": "美里",
+  "text": "でも、\n人を鬼に変えるなんて・・・、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S15_2-0113",
+  "kind": "dialog",
+  "first": 300,
+  "last": 300,
+  "speaker": "美里",
+  "text": "鬼道衆・・・、なの？",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S15_2-0114",
+  "kind": "dialog",
+  "first": 303,
+  "last": 303,
+  "speaker": "醍醐",
+  "text": "わからん。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S15_2-0115",
+  "kind": "dialog",
+  "first": 304,
+  "last": 305,
+  "speaker": "醍醐",
+  "text": "だが、俺たちを狙ったのに\n間違いはなさそうだな。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S15_2-0116",
+  "kind": "dialog",
+  "first": 308,
+  "last": 308,
+  "speaker": "小蒔",
+  "text": "こんなことになるなんて、",
+  "end": "_",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S15_2-0117",
+  "kind": "dialog",
+  "first": 310,
+  "last": 311,
+  "speaker": "小蒔",
+  "text": "これじゃあ、せっかくの縁日の\n想い出がだいなしだね・・・。",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S15_2-0118",
+  "kind": "dialog",
+  "first": 314,
+  "last": 314,
+  "speaker": "小蒔",
+  "text": "えへへ・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S15_2-0119",
+  "kind": "dialog",
+  "first": 315,
+  "last": 316,
+  "speaker": "小蒔",
+  "text": "そうだね。\nもしかしたら、この方が、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S15_2-0120",
+  "kind": "dialog",
+  "first": 317,
+  "last": 317,
+  "speaker": "小蒔",
+  "text": "ボクたちらしいのかもねッ。",
+  "end": "_",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S15_2-0121",
+  "kind": "dialog",
+  "first": 320,
+  "last": 321,
+  "speaker": "小蒔",
+  "text": "そうだね。\nそんなことないかッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S15_2-0122",
+  "kind": "dialog",
+  "first": 322,
+  "last": 323,
+  "speaker": "小蒔",
+  "text": "結局こうなるのが、ボクらの\n宿命、ッてヤツなのかもね。",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S15_2-0123",
+  "kind": "dialog",
+  "first": 325,
+  "last": 325,
+  "speaker": "小蒔",
+  "text": "もしかしたら、",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S15_2-0124",
+  "kind": "dialog",
+  "first": 326,
+  "last": 327,
+  "speaker": "小蒔",
+  "text": "まだ、何も終わっては\nいないのかも・・・。",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S15_2-0125",
+  "kind": "dialog",
+  "first": 331,
+  "last": 332,
+  "speaker": "醍醐",
+  "text": "それより、いくら裏道でも\nこれだけ騒ぎを起こせば、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S15_2-0126",
+  "kind": "dialog",
+  "first": 333,
+  "last": 333,
+  "speaker": "醍醐",
+  "text": "そろそろ人が来るぞ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S15_2-0127",
+  "kind": "dialog",
+  "first": 334,
+  "last": 335,
+  "speaker": "小蒔",
+  "text": "うん、通報でもされてたら\nメンドくさいことになっちゃう。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S15_2-0128",
+  "kind": "dialog",
+  "first": 336,
+  "last": 337,
+  "speaker": "小蒔",
+  "text": "とにかく、\n早くここを離れようッ！！",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S15_2-0129",
+  "kind": "dialog",
+  "first": 341,
+  "last": 341,
+  "speaker": "美里",
+  "text": "えェ―――、",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S15_2-0130",
+  "kind": "dialog",
+  "first": 343,
+  "last": 343,
+  "speaker": "美里",
+  "text": "あッ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S15_2-0131",
+  "kind": "dialog",
+  "first": 344,
+  "last": 344,
+  "speaker": "醍醐",
+  "text": "どうした、美里・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S15_2-0132",
+  "kind": "dialog",
+  "first": 348,
+  "last": 348,
+  "speaker": "チンピラ",
+  "text": "うッ・・・、うう・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S15_2-0133",
+  "kind": "dialog",
+  "first": 349,
+  "last": 350,
+  "speaker": "醍醐",
+  "text": "む・・・、まだ\n起き上がれる奴がいたのか。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S15_2-0134",
+  "kind": "dialog",
+  "first": 351,
+  "last": 351,
+  "speaker": "京一",
+  "text": "てめェ、まだやる気かよ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S15_2-0135",
+  "kind": "dialog",
+  "first": 352,
+  "last": 352,
+  "speaker": "チンピラ",
+  "text": "竹林に――――――、",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S15_2-0136",
+  "kind": "dialog",
+  "first": 353,
+  "last": 354,
+  "speaker": "チンピラ",
+  "text": "底深き\n¦怨念«おんねん»の花ぞ咲く――――――。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   6
+  ],
+  "code": ""
+ },
+ {
+  "id": "S15_2-0137",
+  "kind": "dialog",
+  "first": 355,
+  "last": 355,
+  "speaker": "京一",
+  "text": "何だ？",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S15_2-0138",
+  "kind": "dialog",
+  "first": 358,
+  "last": 359,
+  "speaker": "醍醐",
+  "text": "わからん・・・。\n一体――――――、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S15_2-0139",
+  "kind": "dialog",
+  "first": 361,
+  "last": 362,
+  "speaker": "チンピラ",
+  "text": "我―――、\n竹林に――――――、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   6
+  ],
+  "code": ""
+ },
+ {
+  "id": "S15_2-0140",
+  "kind": "dialog",
+  "first": 363,
+  "last": 364,
+  "speaker": "チンピラ",
+  "text": "龍を\n捕らえて待つ――――――。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   6
+  ],
+  "code": ""
+ },
+ {
+  "id": "S15_2-0141",
+  "kind": "dialog",
+  "first": 365,
+  "last": 365,
+  "speaker": "醍醐",
+  "text": "竹林・・・・・・、",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S15_2-0142",
+  "kind": "dialog",
+  "first": 367,
+  "last": 367,
+  "speaker": "醍醐",
+  "text": "龍・・・・・！？",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S15_2-0143",
+  "kind": "dialog",
+  "first": 368,
+  "last": 368,
+  "speaker": "美里",
+  "text": "まさか―――、",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S15_2-0144",
+  "kind": "dialog",
+  "first": 369,
+  "last": 369,
+  "speaker": "小蒔",
+  "text": "龍山のおじいちゃん！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S15_2-0145",
+  "kind": "dialog",
+  "first": 371,
+  "last": 372,
+  "speaker": "醍醐",
+  "text": "貴様ら・・・、\n先生に何をしたッ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S15_2-0146",
+  "kind": "dialog",
+  "first": 373,
+  "last": 373,
+  "speaker": "チンピラ",
+  "text": "う・・・、ううう・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S15_2-0147",
+  "kind": "dialog",
+  "first": 376,
+  "last": 376,
+  "speaker": "醍醐",
+  "text": "くそッ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S15_2-0148",
+  "kind": "dialog",
+  "first": 378,
+  "last": 378,
+  "speaker": "美里",
+  "text": "あッ、醍醐くん！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S15_2-0149",
+  "kind": "dialog",
+  "first": 380,
+  "last": 381,
+  "speaker": "美里",
+  "text": "私たちも、\n龍山さんの所へ急ぎましょう！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S15_2-0150",
+  "kind": "dialog",
+  "first": 384,
+  "last": 385,
+  "speaker": "京一",
+  "text": "あァ、誰の仕業か知らねェが、\n行くしかねェなッ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S15_2-0151",
+  "kind": "caption",
+  "first": 392,
+  "last": 392,
+  "speaker": null,
+  "text": "龍山邸｜｜｜竹林",
+  "end": "",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S15_2-0152",
+  "kind": "dialog",
+  "first": 393,
+  "last": 394,
+  "speaker": "醍醐",
+  "text": "先生・・・、\n龍山先生―――！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S15_2-0153",
+  "kind": "dialog",
+  "first": 395,
+  "last": 396,
+  "speaker": "小蒔",
+  "text": "おじいちゃん！！\nどこにいるのッ！？",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S15_2-0154",
+  "kind": "dialog",
+  "first": 397,
+  "last": 398,
+  "speaker": "京一",
+  "text": "ジジイッ！！\n無事なら返事しろッ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S15_2-0155",
+  "kind": "dialog",
+  "first": 400,
+  "last": 401,
+  "speaker": "龍山",
+  "text": "そう大声を出さずとも、\nわしはここにおる。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S15_2-0156",
+  "kind": "dialog",
+  "first": 402,
+  "last": 402,
+  "speaker": "醍醐",
+  "text": "先生―――！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S15_2-0157",
+  "kind": "dialog",
+  "first": 405,
+  "last": 406,
+  "speaker": "龍山",
+  "text": "しばらく見んうちに、どの顔も\n¦逞«たくま»しくなりおったな。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S15_2-0158",
+  "kind": "dialog",
+  "first": 407,
+  "last": 408,
+  "speaker": "美里",
+  "text": "龍山さん・・・。\nお怪我はありませんか？",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S15_2-0159",
+  "kind": "dialog",
+  "first": 409,
+  "last": 410,
+  "speaker": "龍山",
+  "text": "わしは大丈夫じゃ。\nそれよりも、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S15_2-0160",
+  "kind": "dialog",
+  "first": 411,
+  "last": 412,
+  "speaker": "龍山",
+  "text": "こんな形でまた会うことに\nなろうとはの・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S15_2-0161",
+  "kind": "dialog",
+  "first": 413,
+  "last": 414,
+  "speaker": "京一",
+  "text": "なんだよ、ジジイ。\nピンピンしてんじゃねェか。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S15_2-0162",
+  "kind": "dialog",
+  "first": 417,
+  "last": 418,
+  "speaker": "醍醐",
+  "text": "先生、\nこれは一体――――――、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S15_2-0163",
+  "kind": "dialog",
+  "first": 426,
+  "last": 426,
+  "speaker": "醍醐",
+  "text": "な、何だッ！？",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S15_2-0164",
+  "kind": "dialog",
+  "first": 432,
+  "last": 432,
+  "speaker": "美里",
+  "text": "何か・・・来るわ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S15_2-0165",
+  "kind": "dialog",
+  "first": 443,
+  "last": 443,
+  "speaker": "京一",
+  "text": "―――ッ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S15_2-0166",
+  "kind": "dialog",
+  "first": 455,
+  "last": 455,
+  "speaker": "巨大な影",
+  "text": "ククク・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S15_2-0167",
+  "kind": "dialog",
+  "first": 456,
+  "last": 457,
+  "speaker": "巨大な影",
+  "text": "この時を、\n待ちわびたぞ・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   6
+  ],
+  "code": ""
+ },
+ {
+  "id": "S15_2-0168",
+  "kind": "dialog",
+  "first": 458,
+  "last": 458,
+  "speaker": "京一",
+  "text": "てめェは・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S15_2-0169",
+  "kind": "dialog",
+  "first": 459,
+  "last": 459,
+  "speaker": "醍醐",
+  "text": "九角―――！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S15_2-0170",
+  "kind": "dialog",
+  "first": 460,
+  "last": 460,
+  "speaker": "小蒔",
+  "text": "そんなッ・・・、",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S15_2-0171",
+  "kind": "dialog",
+  "first": 461,
+  "last": 462,
+  "speaker": "小蒔",
+  "text": "あの時、確かに\n¦斃«たお»したはずなのに・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S15_2-0172",
+  "kind": "dialog",
+  "first": 464,
+  "last": 465,
+  "speaker": "九角",
+  "text": "ククク・・・、\nそうだなァ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S15_2-0173",
+  "kind": "dialog",
+  "first": 467,
+  "last": 468,
+  "speaker": "九角",
+  "text": "あの時、\n死んだものがあるとすれば―――、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S15_2-0174",
+  "kind": "dialog",
+  "first": 469,
+  "last": 470,
+  "speaker": "九角",
+  "text": "それは、俺の中で\n¦醜«みにく»く垂れ下がっていた、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S15_2-0175",
+  "kind": "dialog",
+  "first": 471,
+  "last": 471,
+  "speaker": "九角",
+  "text": "人間の¦部«・»¦分«・»って奴だろうぜ・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S15_2-0176",
+  "kind": "dialog",
+  "first": 472,
+  "last": 473,
+  "speaker": "京一",
+  "text": "なるほど。\nそれじゃあ、今のてめェは、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S15_2-0177",
+  "kind": "dialog",
+  "first": 474,
+  "last": 474,
+  "speaker": "京一",
+  "text": "名実共に、化け物ってことかよ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S15_2-0178",
+  "kind": "dialog",
+  "first": 475,
+  "last": 476,
+  "speaker": "九角",
+  "text": "ククク・・・。\nこの俺にはもう、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S15_2-0179",
+  "kind": "dialog",
+  "first": 477,
+  "last": 478,
+  "speaker": "九角",
+  "text": "何も\n残されてはいない・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S15_2-0180",
+  "kind": "dialog",
+  "first": 479,
+  "last": 479,
+  "speaker": "九角",
+  "text": "あるのはただ、",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S15_2-0181",
+  "kind": "dialog",
+  "first": 480,
+  "last": 481,
+  "speaker": "九角",
+  "text": "この全身を支配する、\n底深き怨念のみ・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S15_2-0182",
+  "kind": "dialog",
+  "first": 482,
+  "last": 483,
+  "speaker": "九角",
+  "text": "三百余年に渡る、九角の怨念だけが\n今の俺を動かしている。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S15_2-0183",
+  "kind": "dialog",
+  "first": 487,
+  "last": 487,
+  "speaker": "美里",
+  "text": "そんな・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S15_2-0184",
+  "kind": "dialog",
+  "first": 488,
+  "last": 488,
+  "speaker": "美里",
+  "text": "九角・・・さん・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S15_2-0185",
+  "kind": "dialog",
+  "first": 489,
+  "last": 489,
+  "speaker": "九角",
+  "text": "みさとあおい・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S15_2-0186",
+  "kind": "dialog",
+  "first": 490,
+  "last": 490,
+  "speaker": "九角",
+  "text": "ク・・・ククククク・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S15_2-0187",
+  "kind": "dialog",
+  "first": 491,
+  "last": 492,
+  "speaker": "九角",
+  "text": "お前の肉は\n柔らかくて旨そうだなァ・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S15_2-0188",
+  "kind": "dialog",
+  "first": 494,
+  "last": 494,
+  "speaker": "美里",
+  "text": "――――――！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S15_2-0189",
+  "kind": "dialog",
+  "first": 495,
+  "last": 495,
+  "speaker": "京一",
+  "text": "てめェッ―――！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S15_2-0190",
+  "kind": "dialog",
+  "first": 499,
+  "last": 500,
+  "speaker": "九角",
+  "text": "ククククク・・・。\nさァ、来い。人間ども。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S15_2-0191",
+  "kind": "dialog",
+  "first": 508,
+  "last": 509,
+  "speaker": "九角",
+  "text": "貴様ら、ひとり残らず、\nこの俺が喰い尽くしてくれるッ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S15_2-0192",
+  "kind": "dialog",
+  "first": 524,
+  "last": 525,
+  "speaker": "京一",
+  "text": "くッ・・・、\nなんてェ¦氣«・»だッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S15_2-0193",
+  "kind": "dialog",
+  "first": 530,
+  "last": 531,
+  "speaker": "醍醐",
+  "text": "以前闘ったときより、\n格段に強くなっている・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S15_2-0194",
+  "kind": "dialog",
+  "first": 532,
+  "last": 533,
+  "speaker": "醍醐",
+  "text": "皆、油断するなよ！！\n――――――行くぞッ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S15_2-0195",
+  "kind": "dialog",
+  "first": 541,
+  "last": 541,
+  "speaker": "紅井",
+  "text": "ちょっと待ったあァッ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S15_2-0196",
+  "kind": "dialog",
+  "first": 542,
+  "last": 543,
+  "speaker": "京一",
+  "text": "なんだ、\nまだいたのかよ・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S15_2-0197",
+  "kind": "dialog",
+  "first": 545,
+  "last": 546,
+  "speaker": "紅井",
+  "text": "へへへッ、{pr14}。\nアンタに、これやるよッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S15_2-0198",
+  "kind": "dialog",
+  "first": 548,
+  "last": 549,
+  "speaker": "紅井",
+  "text": "俺ッちとアンタの友情の証だッ。\n大事にしてくれよなッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S15_2-0199",
+  "kind": "dialog",
+  "first": 550,
+  "last": 550,
+  "speaker": "紅井",
+  "text": "じゃ、またなッ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S15_2-0200",
+  "kind": "dialog",
+  "first": 556,
+  "last": 556,
+  "speaker": "醍醐",
+  "text": "やれやれ・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S15_2-0201",
+  "kind": "dialog",
+  "first": 557,
+  "last": 558,
+  "speaker": "醍醐",
+  "text": "{pr02}は、あいつに\n随分と気に入られたようだな。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S15_2-0202",
+  "kind": "dialog",
+  "first": 561,
+  "last": 562,
+  "speaker": "京一",
+  "text": "まァ、あんなのにつきまとわれても\nうざってェだけだろうけどな。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S15_2-0203",
+  "kind": "dialog",
+  "first": 563,
+  "last": 564,
+  "speaker": "京一",
+  "text": "それより、¦本気«マシ゛»で\nそろそろ動いた方がいいな。",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ }
+]

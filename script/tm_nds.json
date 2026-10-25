@@ -1,0 +1,4414 @@
+{
+ "男生徒Ａ|―――どうやら、逃げねェで来たようだな。": {
+  "en": "Well, well... Looks like you didn't run away after all.",
+  "nds": "s002-0001"
+ },
+ "男生徒Ｂ|転校生だから知らなかったじゃすまねェぜ…。": {
+  "en": "You're new, so you didn't know. Too bad...",
+  "nds": "s002-0002"
+ },
+ "男生徒Ａ|くくくッ、誰に喧嘩売ったか、わからせてやる…。": {
+  "en": "Heh heh. We'll teach you who you're messing with...",
+  "nds": "s002-0003"
+ },
+ "男生徒Ｃ|土下座して、俺らの靴でも嘗めりゃ、勘弁してやるぜッ。": {
+  "en": "Kneel and lick our shoes, and we might let you go.",
+  "nds": "s002-0004"
+ },
+ "男生徒Ｂ|ひゃひゃひゃッ。": {
+  "en": "Hyah hyah hyah!",
+  "nds": "s002-0005"
+ },
+ "男生徒Ｃ|けけけけッ。": {
+  "en": "Keh heh heh heh!",
+  "nds": "s002-0006"
+ },
+ "学生服の男|刻が満ちる…。": {
+  "en": "The hour is at hand...",
+  "nds": "s002-0007"
+ },
+ "男生徒たち|……？": {
+  "en": "......?",
+  "nds": "s002-0008"
+ },
+ "学生服の男|狂気と混沌の帳がおりる…。": {
+  "en": "The curtain of madness and chaos falls...",
+  "nds": "s002-0009"
+ },
+ "男生徒Ａ|ナッ、ナンだとォ？": {
+  "en": "Wh-What'd you say?",
+  "nds": "s002-0010"
+ },
+ "学生服の男|何人たりとも、逃れる事はできない…。": {
+  "en": "None shall escape it...",
+  "nds": "s002-0011"
+ },
+ "男生徒Ｂ|てッ、てめェ。": {
+  "en": "Wh-Why you...",
+  "nds": "s002-0012"
+ },
+ "男生徒Ｂ|ナニわけわかんねェコトいってんだッ！！": {
+  "en": "What the hell are you babbling about!?",
+  "nds": "s002-0013"
+ },
+ "男生徒Ｃ|ナメてんじゃねェぞッ！！": {
+  "en": "You lookin' down on us!?",
+  "nds": "s002-0014"
+ },
+ "学生服の男|……。": {
+  "en": "......",
+  "nds": "s002-0015"
+ },
+ "学生服の男|お前たちは、相応しいか。": {
+  "en": "Are you worthy?",
+  "nds": "s002-0016"
+ },
+ "学生服の男|闇の世界を生きる者に。": {
+  "en": "Worthy to live in the city of darkness?",
+  "nds": "s002-0017"
+ },
+ "男生徒Ｃ|うわぁぁぁぁぁッ！！うッ、腕が…俺の…。": {
+  "en": "Aaaaaaaagh!! My... my arm...!",
+  "nds": "s002-0018"
+ },
+ "学生服の男|もつ者たりうるのか。": {
+  "en": "Can you become one who holds <Power>?",
+  "nds": "s002-0019"
+ },
+ "男生徒Ｂ|ぎゃぁぁぁぁぁッ！！耳がッ、耳がぁぁぁッ。": {
+  "en": "Gyaaaaaah!! My ear! My eaaaar!!",
+  "nds": "s002-0020"
+ },
+ "学生服の男|見せてみるがいい…。": {
+  "en": "Show me, then...",
+  "nds": "s002-0021"
+ },
+ "学生服の男|愚かなるヒトの力を。": {
+  "en": "Show me the power of foolish humans.",
+  "nds": "s002-0022"
+ },
+ "男生徒Ａ|ヒッ―――！！": {
+  "en": "Hiii--!!",
+  "nds": "s002-0023"
+ },
+ "男生徒Ｃ|う…うゥ…。": {
+  "en": "Ugh... uuugh...",
+  "nds": "s002-0024"
+ },
+ "男生徒Ｂ|痛ェ…痛ェよォ…。": {
+  "en": "It hurts... it hurts...",
+  "nds": "s002-0025"
+ },
+ "男生徒Ａ|た…助けてくれェ。": {
+  "en": "S-Somebody help me...",
+  "nds": "s002-0026"
+ },
+ "男生徒Ｂ|助けてェ―――。": {
+  "en": "Heeelp--",
+  "nds": "s002-0027"
+ },
+ "男生徒Ａ|うぎゃぁぁぁぁぁッ！！": {
+  "en": "Uwaaaaaaaagh!!",
+  "nds": "s002-0028"
+ },
+ "学生服の男|お前ら、ヒトの力がどれほどのものか―――。": {
+  "en": "Show me just how much human power is worth--",
+  "nds": "s002-0030"
+ },
+ "学生服の男|くくくくッ…。": {
+  "en": "Heh heh heh heh...",
+  "nds": "s002-0031"
+ },
+ "学生服の男|あーははははははッ―――。": {
+  "en": "Ahahahahahahaha--",
+  "nds": "s002-0032"
+ },
+ "|真神学園―――３―Ｃ教室": {
+  "en": "Magami Academy -- Class 3-C",
+  "nds": "s002-0033"
+ },
+ "女生徒|ねェねェ、知ってる？": {
+  "en": "Hey, hey, did you hear?",
+  "nds": "s002-0034"
+ },
+ "女生徒|今日、うちのクラスに転校生が来るッてハナシ。": {
+  "en": "They say a transfer student is joining our class today.",
+  "nds": "s002-0035"
+ },
+ "女生徒|聞いた聞いたッ。": {
+  "en": "I heard, I heard!",
+  "nds": "s002-0036"
+ },
+ "女生徒|職員室で、教頭がマリア先生と話してたんでしょ！？": {
+  "en": "The vice principal was talking to Maria-sensei about it, right!?",
+  "nds": "s002-0037"
+ },
+ "女生徒|男子だってハナシじゃない。": {
+  "en": "And they say it's a boy.",
+  "nds": "s002-0038"
+ },
+ "女生徒|あッ、噂をすれば…。": {
+  "en": "Oh, speak of the devil...",
+  "nds": "s002-0039"
+ },
+ "女生徒|起立。": {
+  "en": "All rise.",
+  "nds": "s002-0040"
+ },
+ "女生徒|礼。": {
+  "en": "Bow.",
+  "nds": "s002-0041"
+ },
+ "女生徒|着席。": {
+  "en": "Be seated.",
+  "nds": "s002-0042"
+ },
+ "女の先生|ＧｏｏｄＭｏｒｎｉｎｇＥｖｅｒｙｂｏｄｙ．": {
+  "en": "Good morning, everybody.",
+  "nds": "s002-0043"
+ },
+ "生徒たち|ＧｏｏｄＭｏｒｎｉｎｇＭｉｓｓ．Ｍａｒｉａ．": {
+  "en": "Good morning, Miss Maria.",
+  "nds": "s002-0044"
+ },
+ "マリア|おはよう。みんな揃ってるかしら。": {
+  "en": "Good morning. Is everyone here?",
+  "nds": "s002-0045"
+ },
+ "マリア|もう知ってるヒトもいるとおもうけど…、": {
+  "en": "Some of you may already know, but...",
+  "nds": "s002-0046"
+ },
+ "マリア|ＨＲに入る前に、今日からこの真神学園で、": {
+  "en": "Before homeroom, I'd like to introduce someone.",
+  "nds": "s002-0047"
+ },
+ "マリア|一緒に勉強する事になった転校生のコを紹介します。": {
+  "en": "A transfer student who'll be studying with us from today.",
+  "nds": "s002-0048"
+ },
+ "マリア|それじゃ、みんなに自己紹介を―――。": {
+  "en": "Now then, please introduce yourself to everyone--",
+  "nds": "s002-0049"
+ },
+ "マリア|自分の名前を黒板に書いて。": {
+  "en": "Write your name on the board.",
+  "nds": "s002-0050"
+ },
+ "マリア|{pm}クンは、１ヶ月ほど前に御家庭の事情で、": {
+  "en": "{pm}-kun moved here about a month ago for family reasons...",
+  "nds": "s002-0051"
+ },
+ "マリア|こちらに引っ越してきたばかりなの…。": {
+  "en": "so everything is still very new to him.",
+  "nds": "s002-0052"
+ },
+ "マリア|わからないトコロが多くてとまどうかもしれないから、": {
+  "en": "There will be plenty he doesn't know, so he may get confused.",
+  "nds": "s002-0053"
+ },
+ "マリア|みんな、イロイロ、{pm}クンに教えてあげてね。": {
+  "en": "Everyone, please help {pm}-kun out, okay?",
+  "nds": "s002-0054"
+ },
+ "女生徒|{pm}くーんッ。": {
+  "en": "{pm}-kuuun!",
+  "nds": "s002-0055"
+ },
+ "女生徒|前の学校では、なんて呼ばれてたの？": {
+  "en": "What did they call you at your old school?",
+  "nds": "s002-0056"
+ },
+ "女生徒|へェ～、{pa}かァ。": {
+  "en": "Ooh, {pa}, huh?",
+  "nds": "s002-0057"
+ },
+ "女生徒|ねェねェ、{pm}くんッ。今まで、どこに住んでたの？": {
+  "en": "Hey, hey, {pm}-kun! Where did you live before?",
+  "nds": "s002-0058"
+ },
+ "女生徒|つぎ、アタシ―――ッ！！": {
+  "en": "Me next--!!",
+  "nds": "s002-0059"
+ },
+ "女生徒|へへへッ、血液型と生年月日を教えて下さ～い。": {
+  "en": "Hee hee! Tell us your blood type and birthday!",
+  "nds": "s002-0060"
+ },
+ "女生徒|きゃあッ、アタシと相性ピッタリィ。": {
+  "en": "Kyaa! We're a perfect match!",
+  "nds": "s002-0061"
+ },
+ "女生徒|あんた、この間も、王蘭高校の如月くんに": {
+  "en": "You said the exact same thing the other day to Kisaragi-kun...",
+  "nds": "s002-0062"
+ },
+ "女生徒|おんなじような事いって迫ってたでしょ。": {
+  "en": "from Ouran High, when you were hitting on him.",
+  "nds": "s002-0063"
+ },
+ "女生徒|さあねェ～。": {
+  "en": "Who knows~",
+  "nds": "s002-0064"
+ },
+ "女生徒|あたしも、しつも～んッ！！": {
+  "en": "I have a question too~!",
+  "nds": "s002-0065"
+ },
+ "女生徒|あたしもあたしもッ！！": {
+  "en": "Me too, me too!",
+  "nds": "s002-0066"
+ },
+ "女生徒|好きな食べ物はァ？": {
+  "en": "What's your favorite food?",
+  "nds": "s002-0067"
+ },
+ "女生徒|好きな女の子のタイプはッ？": {
+  "en": "What's your type of girl?",
+  "nds": "s002-0068"
+ },
+ "男生徒|お姉さんか妹いるッ？": {
+  "en": "Do you have an older or younger sister?",
+  "nds": "s002-0069"
+ },
+ "女生徒|スポーツなにやってんのォ？": {
+  "en": "What sports do you play?",
+  "nds": "s002-0070"
+ },
+ "マリア|チョッ…チョット、みんな、待って。": {
+  "en": "W-Wait a moment, everyone.",
+  "nds": "s002-0071"
+ },
+ "マリア|{pm}クンが困ってるでしょッ。": {
+  "en": "You're making {pm}-kun uncomfortable.",
+  "nds": "s002-0072"
+ },
+ "マリア|質問は、もう終わりにします。": {
+  "en": "That's enough questions.",
+  "nds": "s002-0073"
+ },
+ "生徒たち|えェ～ッ。": {
+  "en": "Awww...",
+  "nds": "s002-0074"
+ },
+ "マリア|ごめんなさいね、{pm}クン。": {
+  "en": "I'm sorry, {pm}-kun.",
+  "nds": "s002-0075"
+ },
+ "マリア|みんな、転校生が珍しくてしょうがないの。": {
+  "en": "Transfer students are such a rare thing here.",
+  "nds": "s002-0076"
+ },
+ "マリア|さッ、みんな。授業に入りますよ。": {
+  "en": "All right, everyone. Time to start class.",
+  "nds": "s002-0077"
+ },
+ "マリア|{pm}クン、それじゃキミの席は…、": {
+  "en": "{pm}-kun, as for your seat...",
+  "nds": "s002-0078"
+ },
+ "マリア|そうね。確か…、美里サンの隣が空いていたわね。": {
+  "en": "Let's see... The seat next to Misato-san was free, I think.",
+  "nds": "s002-0079"
+ },
+ "マリア|美里サンは、クラス委員長だから、": {
+  "en": "Misato-san is our class representative...",
+  "nds": "s002-0080"
+ },
+ "マリア|いろいろ教えてもらうといいわ。": {
+  "en": "so she can help you with all sorts of things.",
+  "nds": "s002-0081"
+ },
+ "マリア|美里サン、よろしくネ。": {
+  "en": "I'm counting on you, Misato-san.",
+  "nds": "s002-0082"
+ },
+ "マリア|それじゃ、ホームルームを始めましょう。": {
+  "en": "Now then, let's begin homeroom.",
+  "nds": "s002-0083"
+ },
+ "マリア|今日の議題は、旧校舎の改築案について…。": {
+  "en": "Today's topic is rebuilding the Old School Building...",
+  "nds": "s002-0084"
+ },
+ "|３―Ｃ教室―――休み時間": {
+  "en": "Class 3-C -- Break",
+  "nds": "s002-0085"
+ },
+ "美里|{pr01}。": {
+  "en": "{pr01}.",
+  "nds": "s002-0086"
+ },
+ "美里|こんにちは。": {
+  "en": "Hello.",
+  "nds": "s002-0087"
+ },
+ "美里|さっきは、すぐにホームルームに入ってしまって、": {
+  "en": "We went straight into homeroom earlier, so...",
+  "nds": "s002-0088"
+ },
+ "美里|挨拶もできなかったけれど、…ごめんなさい。": {
+  "en": "I didn't get to say hello. I'm sorry.",
+  "nds": "s002-0089"
+ },
+ "美里|私、美里葵っていいます。": {
+  "en": "My name is Aoi Misato.",
+  "nds": "s002-0090"
+ },
+ "美里|美里は、美しいにふる里の里。葵は、葵草の葵―――。": {
+  "en": "Misato, \"beautiful hometown.\" Aoi, the hollyhock--",
+  "nds": "s002-0091"
+ },
+ "美里|これからよろしくね。": {
+  "en": "I hope we get along.",
+  "nds": "s002-0092"
+ },
+ "美里|えッ？": {
+  "en": "Huh?",
+  "nds": "s002-0093"
+ },
+ "美里|あ…あのッ…。": {
+  "en": "Oh... um...",
+  "nds": "s002-0094"
+ },
+ "美里|……。": {
+  "en": "......",
+  "nds": "s002-0095"
+ },
+ "美里|あ…ご、ごめんなさい。気安くいってしまって…。": {
+  "en": "Oh... I-I'm sorry. That was too familiar of me...",
+  "nds": "s002-0096"
+ },
+ "美里|転校してきたばかりなのに。": {
+  "en": "when you've only just transferred here.",
+  "nds": "s002-0097"
+ },
+ "美里|クスクスッ…、{pr01}って、面白いのね。": {
+  "en": "Hee hee... {pr01}, you're funny.",
+  "nds": "s002-0098"
+ },
+ "美里|うふふッ…、お隣同士仲良くしましょう。": {
+  "en": "Hee hee... Let's be good neighbors.",
+  "nds": "s002-0099"
+ },
+ "美里|うふふッ…、よろしくね。": {
+  "en": "Hee hee... I hope we get along.",
+  "nds": "s002-0100"
+ },
+ "美里|ご、ごめんなさい。": {
+  "en": "I-I'm sorry.",
+  "nds": "s002-0101"
+ },
+ "美里|もっと早く、声をかけようとおもったんだけど…、": {
+  "en": "I meant to talk to you sooner, but...",
+  "nds": "s002-0102"
+ },
+ "美里|だから、そんな顔しないで。": {
+  "en": "So please don't make that face.",
+  "nds": "s002-0103"
+ },
+ "美里|…ごめんなさい。": {
+  "en": "...I'm sorry.",
+  "nds": "s002-0104"
+ },
+ "美里|あの……。": {
+  "en": "Um......",
+  "nds": "s002-0106"
+ },
+ "美里|学校の事で、わからない事があったら、いつでも聞いて。": {
+  "en": "If there's anything about school you don't know, just ask.",
+  "nds": "s002-0108"
+ },
+ "女生徒|あ～お～いッ！！": {
+  "en": "A~o~i~!!",
+  "nds": "s002-0109"
+ },
+ "美里|きゃッ。": {
+  "en": "Kyah!",
+  "nds": "s002-0110"
+ },
+ "女生徒|へへへ―――ッ。": {
+  "en": "Heh heh heh--",
+  "nds": "s002-0111"
+ },
+ "美里|小蒔―――。": {
+  "en": "Komaki--",
+  "nds": "s002-0112"
+ },
+ "小蒔|葵も、やるねェ～。": {
+  "en": "Not bad, Aoi~",
+  "nds": "s002-0113"
+ },
+ "小蒔|早速、転校生クンをナンパにかかるとは―――。": {
+  "en": "Already making a move on Transfer-kun--",
+  "nds": "s002-0114"
+ },
+ "美里|えッ…？": {
+  "en": "Huh...?",
+  "nds": "s002-0115"
+ },
+ "小蒔|うんうん―――。": {
+  "en": "Mm-hm, mm-hm--",
+  "nds": "s002-0116"
+ },
+ "小蒔|生徒会長殿も、よ～やく男に興味を示してくれたんだねェ。": {
+  "en": "Our council president finally likes boys, huh?",
+  "nds": "s002-0117"
+ },
+ "美里|――――――！！": {
+  "en": "------!!",
+  "nds": "s002-0118"
+ },
+ "小蒔|いやいや、クラス委員長でしかも、生徒会長なんてやってると": {
+  "en": "I mean, class rep AND student council president...",
+  "nds": "s002-0119"
+ },
+ "小蒔|男とは無縁になっちゃうの、わかるけどさ。もうちょっと―――": {
+  "en": "I get why you've got no time for boys. But you could at least--",
+  "nds": "s002-0120"
+ },
+ "美里|もう、小蒔ッ。": {
+  "en": "Geez, Komaki.",
+  "nds": "s002-0121"
+ },
+ "小蒔|へへへッ。まァまァ。": {
+  "en": "Heh heh. Now, now.",
+  "nds": "s002-0122"
+ },
+ "小蒔|転校生クン。はじめまして。": {
+  "en": "Hi there, Transfer-kun. Nice to meet you.",
+  "nds": "s002-0123"
+ },
+ "小蒔|ボク、桜井小蒔。": {
+  "en": "I'm Komaki Sakurai.",
+  "nds": "s002-0124"
+ },
+ "小蒔|花の桜に、井戸の井。小さいに、種蒔きの蒔。": {
+  "en": "\"Sakura\" as in cherry blossom, \"Komaki\" as in sowing seeds.",
+  "nds": "s002-0125"
+ },
+ "小蒔|弓道部の主将をやってんだ。": {
+  "en": "I'm captain of the archery club.",
+  "nds": "s002-0126"
+ },
+ "小蒔|これから１年間、仲良くしよーねッ。": {
+  "en": "Let's be friends this year, okay?",
+  "nds": "s002-0127"
+ },
+ "小蒔|キミも節操ないなァ。": {
+  "en": "You sure don't hold back, huh?",
+  "nds": "s002-0128"
+ },
+ "美里|小蒔ッ。": {
+  "en": "Komaki!",
+  "nds": "s002-0129"
+ },
+ "小蒔|ま、ボクが魅力的なのはわかるけど、": {
+  "en": "I mean, I get that I'm charming and all, but...",
+  "nds": "s002-0130"
+ },
+ "小蒔|そうゆーのは、あんまり感心しないなァ。": {
+  "en": "that kind of thing doesn't impress me much.",
+  "nds": "s002-0131"
+ },
+ "小蒔|あんまり色目ばっか使ってると、信用なくすぞッ。": {
+  "en": "Keep making eyes at girls and nobody'll trust you!",
+  "nds": "s002-0132"
+ },
+ "美里|もう、小蒔ったら…。": {
+  "en": "Geez, Komaki...",
+  "nds": "s002-0133"
+ },
+ "小蒔|へへへッ、まッ、いっか。": {
+  "en": "Heh heh. Oh well, whatever.",
+  "nds": "s002-0134"
+ },
+ "小蒔|でもさ…、": {
+  "en": "But hey...",
+  "nds": "s002-0135"
+ },
+ "小蒔|あははッ。": {
+  "en": "Ahaha!",
+  "nds": "s002-0136"
+ },
+ "小蒔|キミって、イイひとだね。": {
+  "en": "You're a nice guy, aren't you?",
+  "nds": "s002-0137"
+ },
+ "小蒔|そんなに真剣に考えないでもいいよ。": {
+  "en": "You don't have to take it so seriously.",
+  "nds": "s002-0138"
+ },
+ "小蒔|これから、仲良くしようね。": {
+  "en": "Let's get along from now on.",
+  "nds": "s002-0139"
+ },
+ "小蒔|あッ、でもなァ…。": {
+  "en": "Oh, but you know...",
+  "nds": "s002-0140"
+ },
+ "小蒔|へへへッ。": {
+  "en": "Heh heh heh.",
+  "nds": "s002-0141"
+ },
+ "小蒔|そんなに、喜んでもらえて、ボクもうれしいけど…。": {
+  "en": "I'm glad you're so happy about it, but...",
+  "nds": "s002-0142"
+ },
+ "小蒔|うんッ。こちらこそ、ヨロシク。": {
+  "en": "Yeah! Same here. Nice to meet you.",
+  "nds": "s002-0143"
+ },
+ "小蒔|キミみたいな転校生なら大歓迎だよッ。": {
+  "en": "A transfer student like you is totally welcome!",
+  "nds": "s002-0144"
+ },
+ "小蒔|仲良くしようね。": {
+  "en": "Let's be friends.",
+  "nds": "s002-0145"
+ },
+ "小蒔|うんッ、そうだね。": {
+  "en": "Yeah, you're right.",
+  "nds": "s002-0147"
+ },
+ "小蒔|キミ、悪いヒトじゃなさそうだし、仲良くやってけるとおもうよ。": {
+  "en": "You don't seem like a bad guy. I think we'll get along.",
+  "nds": "s002-0148"
+ },
+ "小蒔|なんだよ、その顔。": {
+  "en": "What's with that face?",
+  "nds": "s002-0150"
+ },
+ "小蒔|ボクと仲良くできないっていうの？": {
+  "en": "You're saying you can't be friends with me?",
+  "nds": "s002-0151"
+ },
+ "小蒔|なんだよ、その態度ッ！！": {
+  "en": "What's with that attitude!?",
+  "nds": "s002-0152"
+ },
+ "小蒔|キミって、寂しいヤツだな。": {
+  "en": "You're a pretty lonely guy, huh?",
+  "nds": "s002-0153"
+ },
+ "小蒔|あきれたね…。": {
+  "en": "Unbelievable...",
+  "nds": "s002-0155"
+ },
+ "小蒔|初対面の相手にとる態度とはおもえないよッ。": {
+  "en": "That's no way to act with someone you just met!",
+  "nds": "s002-0156"
+ },
+ "小蒔|葵ッ―――、こんなヤツほっとこッ。": {
+  "en": "Aoi-- just ignore this guy.",
+  "nds": "s002-0157"
+ },
+ "小蒔|葵に免じて、今回は許してあげるけど…。": {
+  "en": "For Aoi's sake, I'll let it slide this time...",
+  "nds": "s002-0158"
+ },
+ "小蒔|他の人には、そういう態度しない方がいいよ。": {
+  "en": "But don't act like that with other people.",
+  "nds": "s002-0159"
+ },
+ "美里|{pr01}、きっとまだ転校してきたばかりで、緊張してるのよ。": {
+  "en": "{pr01} just transferred here. He must be nervous.",
+  "nds": "s002-0164"
+ },
+ "美里|あんまり責めては、かわいそうだわ…。": {
+  "en": "It's not fair to be so hard on him...",
+  "nds": "s002-0165"
+ },
+ "小蒔|……。": {
+  "en": "......",
+  "nds": "s002-0166"
+ },
+ "小蒔|……わかったよ。葵が、そういうなら…。": {
+  "en": "......Fine. If you say so, Aoi...",
+  "nds": "s002-0168"
+ },
+ "小蒔|キミッ！！": {
+  "en": "Hey, you!!",
+  "nds": "s002-0169"
+ },
+ "小蒔|他の人には、そういう態度…しない方がいいよ。": {
+  "en": "But don't act like that with other people.",
+  "nds": "s002-0171"
+ },
+ "小蒔|いこ、葵。": {
+  "en": "Let's go, Aoi.",
+  "nds": "s002-0172"
+ },
+ "美里|あッ…、小蒔。": {
+  "en": "Ah... Komaki.",
+  "nds": "s002-0173"
+ },
+ "小蒔|じゃあね、転校生クン。": {
+  "en": "See ya, Transfer-kun.",
+  "nds": "s002-0174"
+ },
+ "男生徒|あ～あ～。": {
+  "en": "Aw, man.",
+  "nds": "s002-0175"
+ },
+ "男生徒|あんなに怒らせちまってどーすんだよ。": {
+  "en": "You made her so mad. What're you gonna do?",
+  "nds": "s002-0176"
+ },
+ "小蒔|{pr03}って、葵みたいなタイプが好みじゃないの？": {
+  "en": "{pr03}, isn't a girl like Aoi your type?",
+  "nds": "s002-0177"
+ },
+ "小蒔|へへへッ、やっぱりね。": {
+  "en": "Heh heh, I knew it.",
+  "nds": "s002-0178"
+ },
+ "小蒔|どうも、態度が怪しいとおもってたんだ。": {
+  "en": "I thought you were acting kinda suspicious.",
+  "nds": "s002-0179"
+ },
+ "小蒔|じゃあ、イイ事教えてあげるよ。": {
+  "en": "Then I'll tell you something good.",
+  "nds": "s002-0180"
+ },
+ "小蒔|うんうん、わかるよ。その気持ち…。": {
+  "en": "Mm-hm, I get it. I know how you feel...",
+  "nds": "s002-0181"
+ },
+ "小蒔|悩むってコトは、脈アリってコトだよね。": {
+  "en": "If you're torn, that means there's a chance.",
+  "nds": "s002-0182"
+ },
+ "小蒔|そっか…、": {
+  "en": "I see...",
+  "nds": "s002-0183"
+ },
+ "小蒔|わかってるって。態度見てれば、一目瞭然だよ。": {
+  "en": "I know. It's written all over your face.",
+  "nds": "s002-0185"
+ },
+ "小蒔|う～ん、仕方ないなァ…。": {
+  "en": "Hmm, guess it can't be helped...",
+  "nds": "s002-0187"
+ },
+ "小蒔|ホントにィ？": {
+  "en": "Really?",
+  "nds": "s002-0189"
+ },
+ "小蒔|でも、ほらッ。基本は友達からだからね。": {
+  "en": "But hey, it always starts with being friends.",
+  "nds": "s002-0190"
+ },
+ "小蒔|な、なんだよ。その恨めしそうな瞳は…。": {
+  "en": "Wh-What's with that resentful look...?",
+  "nds": "s002-0193"
+ },
+ "小蒔|葵みたいなタイプがどうか、って聞いただけじゃないか。": {
+  "en": "I only asked if a girl like Aoi was your type.",
+  "nds": "s002-0194"
+ },
+ "小蒔|なんか、触れられたくない過去でもあるっていうの？": {
+  "en": "What, is there some past you don't want to talk about?",
+  "nds": "s002-0195"
+ },
+ "小蒔|ふ～ん…、脈なし、か。": {
+  "en": "Hmm... No chance, huh?",
+  "nds": "s002-0198"
+ },
+ "小蒔|ちょっと、耳貸して…。": {
+  "en": "Come here, let me whisper...",
+  "nds": "s002-0199"
+ },
+ "小蒔|あのねェ…、": {
+  "en": "So, listen...",
+  "nds": "s002-0200"
+ },
+ "小蒔|葵って、こう見えてもカレシいないんだ。": {
+  "en": "Believe it or not, Aoi doesn't have a boyfriend.",
+  "nds": "s002-0201"
+ },
+ "小蒔|声は、結構掛けられてるみたいだけど…、": {
+  "en": "Lots of guys ask her out, it seems...",
+  "nds": "s002-0202"
+ },
+ "小蒔|全部断ってるし…、": {
+  "en": "but she turns them all down...",
+  "nds": "s002-0203"
+ },
+ "小蒔|別に話を聞くと、理想が高いってワケでもないんだけど。": {
+  "en": "And from what she says, it's not like she's picky.",
+  "nds": "s002-0204"
+ },
+ "小蒔|{pr03}なら、イイ線いくとおもうんだけどなァ…。": {
+  "en": "{pr03}, I think you'd have a pretty good shot...",
+  "nds": "s002-0205"
+ },
+ "小蒔|ねッ。": {
+  "en": "Right?",
+  "nds": "s002-0206"
+ },
+ "小蒔|うんうん、がんばりなよッ。": {
+  "en": "Mm-hm, go for it!",
+  "nds": "s002-0207"
+ },
+ "小蒔|オトコのコだもんね。": {
+  "en": "You're a guy, after all.",
+  "nds": "s002-0208"
+ },
+ "小蒔|もっと、男なら自分に自信もたなきゃ。": {
+  "en": "A guy's gotta have more confidence in himself.",
+  "nds": "s002-0209"
+ },
+ "小蒔|まんざらでもないみたいだね。": {
+  "en": "Looks like you don't hate the idea.",
+  "nds": "s002-0211"
+ },
+ "小蒔|へへへッ。がんばりなよ。": {
+  "en": "Heh heh. Go for it.",
+  "nds": "s002-0212"
+ },
+ "小蒔|おッ、自信アリそうだね。": {
+  "en": "Ooh, you sound confident.",
+  "nds": "s002-0213"
+ },
+ "小蒔|はじめから、そんな弱気でどうすんのさッ！！": {
+  "en": "What good is giving up before you even start!?",
+  "nds": "s002-0215"
+ },
+ "小蒔|男なら、ダメだとわかってても、": {
+  "en": "Even when a guy knows he'll lose...",
+  "nds": "s002-0216"
+ },
+ "小蒔|闘わなきゃならない時があるっていうだろ？": {
+  "en": "there are times he's gotta fight, right?",
+  "nds": "s002-0217"
+ },
+ "小蒔|あッ…まだダメだと決まったわけじゃないか。": {
+  "en": "Oh... well, it's not like you've lost yet.",
+  "nds": "s002-0218"
+ },
+ "小蒔|またまた、そんな興味なさそうなカオしちゃって、": {
+  "en": "There you go again, acting like you don't care.",
+  "nds": "s002-0219"
+ },
+ "小蒔|{pr03}ったら。": {
+  "en": "Oh, {pr03}.",
+  "nds": "s002-0220"
+ },
+ "小蒔|怒ったってしょうがないでしょ、怒ったって…。": {
+  "en": "There's no point getting mad, you know.",
+  "nds": "s002-0222"
+ },
+ "小蒔|まッ、いずれにしても―――、": {
+  "en": "Well, either way--",
+  "nds": "s002-0223"
+ },
+ "小蒔|恋敵が多いのは、覚悟した方がイイよ。": {
+  "en": "You'd better be ready for a lot of rivals.",
+  "nds": "s002-0224"
+ },
+ "小蒔|葵は、男に対する免疫がないから大変だとおもうけど、": {
+  "en": "Aoi's got no immunity to boys, so it'll be tough...",
+  "nds": "s002-0225"
+ },
+ "小蒔|玉砕しても、骨ぐらいは拾ってあげるからさ。": {
+  "en": "but if you crash and burn, I'll pick up the pieces.",
+  "nds": "s002-0226"
+ },
+ "美里|小蒔…。聞こえてるわよ。": {
+  "en": "Komaki... I can hear you.",
+  "nds": "s002-0227"
+ },
+ "小蒔|いやァ～、へへへへッ。": {
+  "en": "Oh, uh~ heh heh heh!",
+  "nds": "s002-0228"
+ },
+ "美里|…小蒔ッ。": {
+  "en": "...Komaki!",
+  "nds": "s002-0229"
+ },
+ "小蒔|{pr03}、ボク応援してるからねッ。": {
+  "en": "{pr03}, I'm rooting for you!",
+  "nds": "s002-0230"
+ },
+ "小蒔|がんばりなよッ！！": {
+  "en": "Go for it!!",
+  "nds": "s002-0231"
+ },
+ "美里|あッ、ちょっと…、もうッ、小蒔ったらッ！！": {
+  "en": "Ah, wait... Geez, Komaki!!",
+  "nds": "s002-0232"
+ },
+ "美里|あ…あの…、小蒔が、変な事いっちゃって。": {
+  "en": "U-Um... Komaki said something weird...",
+  "nds": "s002-0233"
+ },
+ "美里|その…。": {
+  "en": "I mean...",
+  "nds": "s002-0234"
+ },
+ "美里|ほ…本当に、ごめんなさい…。": {
+  "en": "I-I'm really sorry...",
+  "nds": "s002-0235"
+ },
+ "男生徒|あ～あ～、": {
+  "en": "Aw, man...",
+  "nds": "s002-0236"
+ },
+ "男生徒|あんなにカオ真っ赤にしちゃってカワイイねェ～。": {
+  "en": "Her face got all red. How cute~",
+  "nds": "s002-0237"
+ },
+ "男生徒|よォ、転校生。": {
+  "en": "Hey, new guy.",
+  "nds": "s002-0238"
+ },
+ "男生徒|俺は、蓬莱寺京一。": {
+  "en": "I'm Kyouichi Houraiji.",
+  "nds": "s002-0239"
+ },
+ "京一|これでも、剣道部の主将をやってんだ。": {
+  "en": "Believe it or not, I'm captain of the kendo club.",
+  "nds": "s002-0240"
+ },
+ "京一|まァ、縁あって同じクラスになったんだ、仲良くしようぜ。": {
+  "en": "Fate put us in the same class. Let's get along.",
+  "nds": "s002-0241"
+ },
+ "京一|お、おいッ。あんまりくっつくなよ。": {
+  "en": "H-Hey! Don't get so close.",
+  "nds": "s002-0242"
+ },
+ "京一|俺は、そーいう趣味ねェからなッ。": {
+  "en": "I don't swing that way, got it!?",
+  "nds": "s002-0243"
+ },
+ "京一|なんだよ、そんな悩むようなコトかよ。": {
+  "en": "What, is that so hard to think about?",
+  "nds": "s002-0244"
+ },
+ "京一|気がちいせェのか、慎重なのか…。": {
+  "en": "Are you timid, or just careful...",
+  "nds": "s002-0245"
+ },
+ "京一|まッ、楽しくやろうぜ。": {
+  "en": "Well, let's have some fun.",
+  "nds": "s002-0246"
+ },
+ "京一|こっちこそよろしくな。": {
+  "en": "Likewise, pal.",
+  "nds": "s002-0248"
+ },
+ "京一|なんだよ――――――。": {
+  "en": "What the------",
+  "nds": "s002-0249"
+ },
+ "京一|別に取って食おうってわけじゃねェんだから。": {
+  "en": "It's not like I'm gonna eat you.",
+  "nds": "s002-0250"
+ },
+ "京一|そんな目で見るなよ。": {
+  "en": "Don't look at me like that.",
+  "nds": "s002-0251"
+ },
+ "京一|まるで、俺がいじめてるみたいじゃねーかッ。": {
+  "en": "You're making it look like I'm bullying you!",
+  "nds": "s002-0252"
+ },
+ "京一|おいおい、俺がなんかいったか？": {
+  "en": "Whoa, whoa, did I say something?",
+  "nds": "s002-0253"
+ },
+ "京一|そんな顔すんなよ。": {
+  "en": "Don't make that face.",
+  "nds": "s002-0254"
+ },
+ "京一|なッ。仲良くやろうぜッ。": {
+  "en": "C'mon. Let's be friends.",
+  "nds": "s002-0255"
+ },
+ "京一|そうだ――――――、": {
+  "en": "Oh yeah------",
+  "nds": "s002-0256"
+ },
+ "京一|ひとつ忠告しておくが…、": {
+  "en": "A word of advice...",
+  "nds": "s002-0257"
+ },
+ "京一|あんまり、目立ったマネはしない方が、身のためだぜ。": {
+  "en": "For your own good, don't stand out too much.",
+  "nds": "s002-0258"
+ },
+ "京一|学園の聖女を崇拝してる奴はいくらでもいるって事さ。": {
+  "en": "Plenty of guys here worship the school's Madonna.",
+  "nds": "s002-0259"
+ },
+ "京一|特に、この３ーＣには―――、": {
+  "en": "Especially in this class, 3-C--",
+  "nds": "s002-0260"
+ },
+ "京一|頭に血が上り易い奴らが多いしな…。": {
+  "en": "lots of guys here have short fuses...",
+  "nds": "s002-0261"
+ },
+ "京一|まッ、そういうこった。": {
+  "en": "Well, that's how it is.",
+  "nds": "s002-0262"
+ },
+ "京一|無事に学園生活を送りたいなら、": {
+  "en": "If you want to get through school in one piece...",
+  "nds": "s002-0263"
+ },
+ "京一|それ相応の処世術も必要って事さ。": {
+  "en": "you'll need the right manners to survive.",
+  "nds": "s002-0264"
+ },
+ "京一|じゃ、また後でな。": {
+  "en": "Later.",
+  "nds": "s002-0265"
+ },
+ "|３―Ｃ教室―――昼休み": {
+  "en": "Class 3-C -- Lunch Break",
+  "nds": "s002-0267"
+ },
+ "美里|{pr01}…、あの…。": {
+  "en": "{pr01}... um...",
+  "nds": "s002-0268"
+ },
+ "美里|さっきは、小蒔が変な事をいって、その…ごめんなさい。": {
+  "en": "About earlier... Komaki said weird things. I'm sorry.",
+  "nds": "s002-0269"
+ },
+ "美里|ううん…、": {
+  "en": "Oh, no...",
+  "nds": "s002-0271"
+ },
+ "美里|転校早々、嫌な思いさせちゃったかとおもって。": {
+  "en": "I was worried we'd upset you on your first day.",
+  "nds": "s002-0272"
+ },
+ "美里|くすくすッ。おもしろいのね、{pr01}って。": {
+  "en": "Hee hee. You're funny, {pr01}.",
+  "nds": "s002-0273"
+ },
+ "美里|あ、あの…。": {
+  "en": "U-Um...",
+  "nds": "s002-0274"
+ },
+ "美里|…本当にごめんなさい。": {
+  "en": "...I'm really sorry.",
+  "nds": "s002-0276"
+ },
+ "美里|そうだ…。": {
+  "en": "Oh, I know...",
+  "nds": "s002-0277"
+ },
+ "美里|今日は生徒会があるから無理だけど…、": {
+  "en": "I have student council today, so I can't, but...",
+  "nds": "s002-0278"
+ },
+ "美里|明日にでも、学校の事とかいろいろ教えてあげる。": {
+  "en": "tomorrow I can show you around the school.",
+  "nds": "s002-0279"
+ },
+ "美里|あ…あの…。": {
+  "en": "U-Um...",
+  "nds": "s002-0280"
+ },
+ "美里|こういう事も、委員長としての仕事だから…。": {
+  "en": "It's part of my job as class rep, so...",
+  "nds": "s002-0281"
+ },
+ "美里|き、気にしないでね…。": {
+  "en": "D-Don't worry about it...",
+  "nds": "s002-0282"
+ },
+ "美里|そんなに、気にしないで。": {
+  "en": "Please don't worry about it.",
+  "nds": "s002-0283"
+ },
+ "美里|これから、１年間同じクラスなんだから。": {
+  "en": "We'll be in the same class for a whole year.",
+  "nds": "s002-0284"
+ },
+ "美里|そんなに喜んでもらえて、うれしいわ。": {
+  "en": "I'm glad you're so happy about it.",
+  "nds": "s002-0285"
+ },
+ "美里|でしゃばった真似してごめんなさい…。": {
+  "en": "I'm sorry for being so pushy...",
+  "nds": "s002-0288"
+ },
+ "美里|それじゃ。": {
+  "en": "Well, then.",
+  "nds": "s002-0289"
+ },
+ "ガラの悪い男生徒|オイッ…。": {
+  "en": "Hey...",
+  "nds": "s002-0290"
+ },
+ "ガラの悪い男生徒|……。": {
+  "en": "......",
+  "nds": "s002-0291"
+ },
+ "京一|おいッ、{pr00}ッ。": {
+  "en": "Hey, {pr00}!",
+  "nds": "s002-0292"
+ },
+ "ガラの悪い男生徒|けッ。": {
+  "en": "Tch.",
+  "nds": "s002-0293"
+ },
+ "京一|よォ。": {
+  "en": "Yo.",
+  "nds": "s002-0294"
+ },
+ "京一|ナンだ、佐久間のヤロー…。": {
+  "en": "What's with Sakuma, that jerk...",
+  "nds": "s002-0295"
+ },
+ "京一|まァ、いいや。": {
+  "en": "Eh, whatever.",
+  "nds": "s002-0296"
+ },
+ "京一|そういえば、美里のヤツどうかしたのか？": {
+  "en": "By the way, what's up with Misato?",
+  "nds": "s002-0297"
+ },
+ "京一|なんだよ、それ。": {
+  "en": "What's that supposed to mean?",
+  "nds": "s002-0298"
+ },
+ "京一|美里狙ってんなら、やめとけやめとけ。": {
+  "en": "If you're after Misato, forget it. Forget it.",
+  "nds": "s002-0299"
+ },
+ "京一|俺たちには、つりあわねェよ。": {
+  "en": "She's out of our league.",
+  "nds": "s002-0300"
+ },
+ "京一|なんってたって、聖女だぜ。": {
+  "en": "She's the school Madonna, after all.",
+  "nds": "s002-0301"
+ },
+ "京一|まァ、どんな理由があるにせよ、": {
+  "en": "Well, whatever the reason...",
+  "nds": "s002-0302"
+ },
+ "京一|あんまり、女を泣かせないこった。": {
+  "en": "Try not to make girls cry.",
+  "nds": "s002-0303"
+ },
+ "京一|―――って、俺がいえた義理でもないけどな。": {
+  "en": "--Not that I'm one to talk.",
+  "nds": "s002-0304"
+ },
+ "京一|なに、ニヤついてんだよ。気持ちわりーな。": {
+  "en": "What're you grinning about? It's creepy.",
+  "nds": "s002-0305"
+ },
+ "京一|なんだよ、振られたのか？": {
+  "en": "What, she turned you down?",
+  "nds": "s002-0306"
+ },
+ "京一|そりゃ、とーぜんだろ。": {
+  "en": "Well, obviously.",
+  "nds": "s002-0307"
+ },
+ "京一|俺たちじゃ、つりあわねェって。": {
+  "en": "I told you, she's out of our league.",
+  "nds": "s002-0308"
+ },
+ "京一|まッ、いいたくなけりゃ、かまわねェけどな。": {
+  "en": "Eh, if you don't wanna talk about it, that's fine.",
+  "nds": "s002-0309"
+ },
+ "京一|なんだよ、さっそく痴話喧嘩か？": {
+  "en": "What, a lovers' quarrel already?",
+  "nds": "s002-0310"
+ },
+ "京一|やるねェ、{pm}。": {
+  "en": "Not bad, {pm}, my man.",
+  "nds": "s002-0311"
+ },
+ "京一|へへッ。": {
+  "en": "Heh heh.",
+  "nds": "s002-0312"
+ },
+ "京一|それよりも、どうだ、この真神学園は。": {
+  "en": "Anyway, what do you think of Magami Academy?",
+  "nds": "s002-0313"
+ },
+ "京一|どうだ、この真神学園は。": {
+  "en": "So, what do you think of Magami Academy?",
+  "nds": "s002-0321"
+ },
+ "京一|やめとけやめとけ。": {
+  "en": "Forget it, forget it.",
+  "nds": "s002-0322"
+ },
+ "京一|愛校精神なんて、今どき流行んねェぜ。": {
+  "en": "School spirit's out of style these days.",
+  "nds": "s002-0323"
+ },
+ "京一|俺なら、そんなもんに情熱を注ぐぐらいなら、": {
+  "en": "If I had that kind of passion to pour into something...",
+  "nds": "s002-0324"
+ },
+ "京一|ネーちゃんにいろいろ注ぎたいけどね。": {
+  "en": "I'd rather pour it into the nee-chans.",
+  "nds": "s002-0325"
+ },
+ "京一|はははッ。おまえって、案外イイ奴だな。": {
+  "en": "Hahaha! You're a pretty good guy after all.",
+  "nds": "s002-0326"
+ },
+ "京一|なんだかんだいって、": {
+  "en": "Say what you want, but...",
+  "nds": "s002-0327"
+ },
+ "京一|俺も、ウチの真神学園気にいってんだ。": {
+  "en": "I actually kinda like this school.",
+  "nds": "s002-0328"
+ },
+ "京一|俺？": {
+  "en": "Me?",
+  "nds": "s002-0329"
+ },
+ "京一|俺は、なんだかんだいって、気にいってんだ、ウチの真神学園。": {
+  "en": "Say what you want, but I kinda like this school.",
+  "nds": "s002-0330"
+ },
+ "京一|そうかそうか。わかるぜ、その気持ち。": {
+  "en": "I see, I see. I know how you feel.",
+  "nds": "s002-0331"
+ },
+ "京一|ウチの真神学園は、カワイイ娘が多いからな。": {
+  "en": "This school's got lots of cute girls.",
+  "nds": "s002-0332"
+ },
+ "京一|俺も、毎日学校来んのが楽しみで、楽しみで…。": {
+  "en": "I can't wait to come to school every day...",
+  "nds": "s002-0333"
+ },
+ "京一|まあなァ…、": {
+  "en": "Well, yeah...",
+  "nds": "s002-0334"
+ },
+ "京一|坊ちゃん嬢ちゃんの学校じゃねェからな―――": {
+  "en": "It ain't some rich kids' school--",
+  "nds": "s002-0335"
+ },
+ "京一|いろいろ問題もあるってもんさ。": {
+  "en": "so there's all kinds of trouble.",
+  "nds": "s002-0336"
+ },
+ "京一|まァまァ、{pm}。": {
+  "en": "Now, now, {pm}, my man.",
+  "nds": "s002-0337"
+ },
+ "京一|細かい事、気にしてちゃ、キリがねェだろ？": {
+  "en": "Sweat the small stuff and you'll never stop.",
+  "nds": "s002-0338"
+ },
+ "京一|もっと物事、楽しい方に考えないと、なッ。": {
+  "en": "Gotta look on the bright side, y'know?",
+  "nds": "s002-0339"
+ },
+ "京一|おッ、そうだ。": {
+  "en": "Oh, I know.",
+  "nds": "s002-0340"
+ },
+ "京一|昼メシがてら、俺がガッコん中案内してやるよ。": {
+  "en": "I'll show you around the school over lunch.",
+  "nds": "s002-0341"
+ },
+ "京一|――――――ついて来な。": {
+  "en": "------Follow me.",
+  "nds": "s002-0342"
+ },
+ "|３階廊下": {
+  "en": "3rd Floor Hallway",
+  "nds": "s002-0343"
+ },
+ "京一|さァてと、ドコに行こうか？": {
+  "en": "Okay then, where to?",
+  "nds": "s002-0344"
+ },
+ "京一|えェ～っとだな。": {
+  "en": "Let's see...",
+  "nds": "s002-0346"
+ },
+ "京一|おまえも知ってのとおり、": {
+  "en": "As you know...",
+  "nds": "s002-0347"
+ },
+ "京一|俺たち３年生のクラスは、この３階にある。": {
+  "en": "our 3rd-year classes are here on the 3rd floor.",
+  "nds": "s002-0348"
+ },
+ "京一|他には、図書室と音楽室、そんでもって―――、": {
+  "en": "There's also the library, the music room, and--",
+  "nds": "s002-0349"
+ },
+ "京一|（キョロキョロ）": {
+  "en": "(Glances around)",
+  "nds": "s002-0350"
+ },
+ "京一|{pr00}、ちょっと、こっち来い。": {
+  "en": "{pr00}, c'mere a sec.",
+  "nds": "s002-0351"
+ },
+ "京一|この３階にはだな…": {
+  "en": "On this floor...",
+  "nds": "s002-0352"
+ },
+ "京一|（ゴクリッ）": {
+  "en": "(Gulp)",
+  "nds": "s002-0353"
+ },
+ "京一|真神イチ悪名高き新聞部の部室があるのさ。": {
+  "en": "the room of Magami's most notorious club: the paper.",
+  "nds": "s002-0354"
+ },
+ "京一|しかもだな、その部長ってのが…。": {
+  "en": "And the club president is...",
+  "nds": "s002-0355"
+ },
+ "女生徒|誰が悪名高きですって？": {
+  "en": "Who's notorious?",
+  "nds": "s002-0356"
+ },
+ "京一|わァッッ！！": {
+  "en": "Waaagh!!",
+  "nds": "s002-0357"
+ },
+ "京一|げッ、アッ、アン子―――ッ！！": {
+  "en": "Gah! A-Anko--!!",
+  "nds": "s002-0358"
+ },
+ "杏子|きょ～いちィ、あんたねェ～。": {
+  "en": "Kyouichiii, you...",
+  "nds": "s002-0359"
+ },
+ "杏子|なんにも知らない転校生にナニ吹き込んでんのよッ！！": {
+  "en": "What are you telling a clueless new student!?",
+  "nds": "s002-0360"
+ },
+ "京一|い…いやァ、": {
+  "en": "W-Well...",
+  "nds": "s002-0361"
+ },
+ "京一|ボクは事実を…いや、根も葉もある噂を…。": {
+  "en": "I was telling the truth... er, I mean, well-founded rumors...",
+  "nds": "s002-0362"
+ },
+ "杏子|……。": {
+  "en": "......",
+  "nds": "s002-0363"
+ },
+ "京一|新聞部には、恐いオネーさんがいて、": {
+  "en": "Just told him a scary onee-san runs the newspaper club...",
+  "nds": "s002-0364"
+ },
+ "京一|近付いたらアブナイよって教えてあげてただけです。": {
+  "en": "and it's dangerous to get close.",
+  "nds": "s002-0365"
+ },
+ "杏子|あんたねェ～。": {
+  "en": "Why, you...",
+  "nds": "s002-0366"
+ },
+ "京一|おっと…、": {
+  "en": "Oops...",
+  "nds": "s002-0367"
+ },
+ "京一|ボク、そういえば、用事を忘れてました。": {
+  "en": "Oh, I just remembered, I've got something to do.",
+  "nds": "s002-0368"
+ },
+ "京一|良識ある新聞部の良識ある部長の遠野さん、": {
+  "en": "Bye, Tohno-san, sensible head of a sensible club.",
+  "nds": "s002-0369"
+ },
+ "京一|それじゃッ。": {
+  "en": "See ya!",
+  "nds": "s002-0370"
+ },
+ "京一|（わりィな、{pr00}ッ）": {
+  "en": "(Sorry, {pr00}!)",
+  "nds": "s002-0371"
+ },
+ "京一|（また、今度ジックリ案内してやるよ―――）": {
+  "en": "(I'll give you a proper tour another time--)",
+  "nds": "s002-0372"
+ },
+ "京一|じゃあなッ。": {
+  "en": "Later!",
+  "nds": "s002-0373"
+ },
+ "杏子|ちッ、ちょっと、京一ッ！！": {
+  "en": "H-Hey, wait, Kyouichi!!",
+  "nds": "s002-0374"
+ },
+ "京一|ハハハハッ、アン子ッ。": {
+  "en": "Hahahaha! Anko!",
+  "nds": "s002-0375"
+ },
+ "京一|転校生にヘンな事吹き込むなよッ。": {
+  "en": "Don't tell the new guy weird stuff!",
+  "nds": "s002-0376"
+ },
+ "杏子|あッ、逃げた…。": {
+  "en": "Ah, he ran...",
+  "nds": "s002-0377"
+ },
+ "杏子|こらッ、京一ッ！！": {
+  "en": "Hey, Kyouichi!!",
+  "nds": "s002-0378"
+ },
+ "杏子|まったく、もォ。": {
+  "en": "Honestly, geez.",
+  "nds": "s002-0379"
+ },
+ "杏子|―――あッ、ゴメンね。": {
+  "en": "--Oh, sorry.",
+  "nds": "s002-0380"
+ },
+ "杏子|あの京一のいった事真に受けないでね。": {
+  "en": "Don't take anything that idiot Kyouichi says seriously.",
+  "nds": "s002-0381"
+ },
+ "杏子|あたし、遠野杏子。": {
+  "en": "I'm Kyouko Tohno.",
+  "nds": "s002-0382"
+ },
+ "杏子|みんなからは、アン子って呼ばれてんだ。": {
+  "en": "Everybody calls me Anko.",
+  "nds": "s002-0383"
+ },
+ "杏子|新聞部の部長をやってるの。": {
+  "en": "I'm president of the newspaper club.",
+  "nds": "s002-0384"
+ },
+ "杏子|―――といっても、": {
+  "en": "--Though really...",
+  "nds": "s002-0385"
+ },
+ "杏子|部長兼部員ひとりの寂しい部だけどね。": {
+  "en": "it's a lonely club. I'm the president AND the only member.",
+  "nds": "s002-0386"
+ },
+ "杏子|ヘヘヘッ…。": {
+  "en": "Hehehe...",
+  "nds": "s002-0387"
+ },
+ "杏子|キミ…、今日から、３ーＣに来た転校生でしょッ。": {
+  "en": "You're the transfer student who came to 3-C today, right?",
+  "nds": "s002-0388"
+ },
+ "杏子|確か名前は…、{pm}{pn}ッ。": {
+  "en": "Your name was... {pn} {pm}!",
+  "nds": "s002-0389"
+ },
+ "杏子|隣の３ーＢのクラスにも噂は聞こえてきてるわよ。": {
+  "en": "We've heard the rumors next door in 3-B.",
+  "nds": "s002-0390"
+ },
+ "杏子|よろしくね、{pr26}。": {
+  "en": "Nice to meet you, {pr26}.",
+  "nds": "s002-0391"
+ },
+ "杏子|ちょォォッと、まったァ！！": {
+  "en": "Hooold it right there!!",
+  "nds": "s002-0392"
+ },
+ "杏子|えェと…そうね、": {
+  "en": "Um... let's see...",
+  "nds": "s002-0393"
+ },
+ "杏子|わかったわ。最後までいわないでッ。": {
+  "en": "Got it. Don't say another word.",
+  "nds": "s002-0394"
+ },
+ "杏子|それじゃ、こうしましょ。": {
+  "en": "Then here's the deal.",
+  "nds": "s002-0395"
+ },
+ "杏子|まず、デートするんで、２万。": {
+  "en": "First, a date: 20,000 yen.",
+  "nds": "s002-0396"
+ },
+ "杏子|話をするんで、１万。": {
+  "en": "Talking: 10,000.",
+  "nds": "s002-0397"
+ },
+ "杏子|手をつなぐと、追加で１万。": {
+  "en": "Holding hands: 10,000 extra.",
+  "nds": "s002-0398"
+ },
+ "杏子|夕方５時を回ると、深夜料金でプラス１万。": {
+  "en": "After 5 p.m., there's a late-night fee: 10,000 more.",
+  "nds": "s002-0399"
+ },
+ "杏子|夜景のキレイなレストランでの食事を一緒にするんで、１万。": {
+  "en": "Dinner at a restaurant with a nice view: 10,000.",
+  "nds": "s002-0400"
+ },
+ "杏子|あッ、この時、夕食代はそっちでもってね。": {
+  "en": "Oh, and you're paying for dinner, of course.",
+  "nds": "s002-0401"
+ },
+ "杏子|あと、そうね…、": {
+  "en": "And then, let's see...",
+  "nds": "s002-0402"
+ },
+ "杏子|ふふふッ。これから楽しくなるわ。": {
+  "en": "Hee hee! Things are gonna get fun.",
+  "nds": "s002-0403"
+ },
+ "杏子|しばらく退屈しないで済みそう…。": {
+  "en": "Looks like I won't be bored for a while...",
+  "nds": "s002-0404"
+ },
+ "杏子|オッ！！なかなか礼儀正しいでないの。": {
+  "en": "Oh! Well, aren't you polite!",
+  "nds": "s002-0405"
+ },
+ "杏子|感心感心。": {
+  "en": "Very good, very good.",
+  "nds": "s002-0406"
+ },
+ "杏子|困った時には、なんでもオネーさんに相談しなさい。": {
+  "en": "If you're ever in trouble, come talk to Onee-san.",
+  "nds": "s002-0407"
+ },
+ "杏子|でも、お金の話は勘弁してよね。": {
+  "en": "Just don't ask me about money, okay?",
+  "nds": "s002-0408"
+ },
+ "杏子|ちょっとォ、ナニ無視してんのよッ！！": {
+  "en": "Hey, are you ignoring me!?",
+  "nds": "s002-0409"
+ },
+ "杏子|そんな態度してると、キミの恥ずかしい写真撮って、": {
+  "en": "Keep it up and your embarrassing photos...",
+  "nds": "s002-0410"
+ },
+ "杏子|真神新聞の一面を飾る事になるわよ。": {
+  "en": "and put them on the front page of the Magami Paper.",
+  "nds": "s002-0411"
+ },
+ "杏子|ふふふふッ。": {
+  "en": "Hee hee hee hee.",
+  "nds": "s002-0412"
+ },
+ "杏子|ちょっとォ、勘弁してよね。": {
+  "en": "Hey, give me a break.",
+  "nds": "s002-0413"
+ },
+ "杏子|まるで、あたしがなんかしたみたいじゃないッ。": {
+  "en": "You're making it look like I did something to you!",
+  "nds": "s002-0414"
+ },
+ "杏子|こんなところあの京一が見たら、": {
+  "en": "If that idiot Kyouichi saw this...",
+  "nds": "s002-0415"
+ },
+ "杏子|またナニいわれるかわかったもんじゃないわ。": {
+  "en": "who knows what he'd say.",
+  "nds": "s002-0416"
+ },
+ "杏子|ブツブツ…。": {
+  "en": "Grumble, grumble...",
+  "nds": "s002-0417"
+ },
+ "杏子|んッ？": {
+  "en": "Hm?",
+  "nds": "s002-0418"
+ },
+ "杏子|あァ―――ッ！！もう行かなきゃ。": {
+  "en": "Aaah--!! I have to go.",
+  "nds": "s002-0419"
+ },
+ "杏子|センセーに呼び出されてたんだ。": {
+  "en": "A teacher called me in.",
+  "nds": "s002-0420"
+ },
+ "杏子|ごめんね、{pr26}。": {
+  "en": "Sorry, {pr26}.",
+  "nds": "s002-0421"
+ },
+ "杏子|あッ。そうだッ。": {
+  "en": "Oh, right!",
+  "nds": "s002-0422"
+ },
+ "杏子|これ、あげるわ。": {
+  "en": "Here, take this.",
+  "nds": "s002-0423"
+ },
+ "杏子|新聞部が発行している新聞―――。": {
+  "en": "It's the paper our club puts out--",
+  "nds": "s002-0424"
+ },
+ "杏子|今度、{pr26}の取材もさせてよね。": {
+  "en": "Let me interview you sometime, {pr26}.",
+  "nds": "s002-0425"
+ },
+ "杏子|じゃあね。": {
+  "en": "See you.",
+  "nds": "s002-0426"
+ },
+ "京一|ふゥ―――ッ。": {
+  "en": "Phew--",
+  "nds": "s002-0427"
+ },
+ "京一|ようやく行ったか。": {
+  "en": "She's finally gone.",
+  "nds": "s002-0428"
+ },
+ "京一|どうも、アイツ苦手なんだよなァ。": {
+  "en": "I just can't handle her.",
+  "nds": "s002-0429"
+ },
+ "京一|わりーな、{pr00}。": {
+  "en": "Sorry about that, {pr00}.",
+  "nds": "s002-0430"
+ },
+ "京一|―――って、あとは、１階だけだな。": {
+  "en": "--So, that just leaves the 1st floor.",
+  "nds": "s002-0431"
+ },
+ "京一|行こうぜ、{pr00}。": {
+  "en": "Let's go, {pr00}.",
+  "nds": "s002-0432"
+ },
+ "京一|―――って、あとは、２階だけか。": {
+  "en": "--So, that just leaves the 2nd floor.",
+  "nds": "s002-0433"
+ },
+ "京一|―――って、あとは、３階だけか。": {
+  "en": "--So, that just leaves the 3rd floor.",
+  "nds": "s002-0435"
+ },
+ "|２階廊下": {
+  "en": "2nd Floor Hallway",
+  "nds": "s002-0437"
+ },
+ "京一|２階には、２年生のクラスと生物室がある。": {
+  "en": "The 2nd floor has the 2nd-year classes and the biology lab.",
+  "nds": "s002-0438"
+ },
+ "京一|そうだ、{pr00}。": {
+  "en": "Oh yeah, {pr00}.",
+  "nds": "s002-0439"
+ },
+ "京一|生物室にまつわる、チョット変わった話があるんだが。": {
+  "en": "There's a kinda weird story about the biology lab.",
+  "nds": "s002-0440"
+ },
+ "京一|聞きたいか？": {
+  "en": "Wanna hear it?",
+  "nds": "s002-0441"
+ },
+ "京一|へーッ。お前、そういう話好きなのか。": {
+  "en": "Huh. So you like that kind of story.",
+  "nds": "s002-0442"
+ },
+ "京一|３ーＣの隣のクラスにも、オカルト好きなヤツがいるけど、": {
+  "en": "There's an occult nut in the class next to ours...",
+  "nds": "s002-0443"
+ },
+ "京一|案外、話があうんじゃねェか？": {
+  "en": "maybe you two would hit it off.",
+  "nds": "s002-0444"
+ },
+ "京一|まァ、そんな事はいいや。": {
+  "en": "Well, never mind that.",
+  "nds": "s002-0445"
+ },
+ "京一|なんだよ…、ナニ考え込んでんだよ。": {
+  "en": "What... what are you thinking so hard about?",
+  "nds": "s002-0446"
+ },
+ "京一|聞きたいのか、聞きたくないのかハッキリしろよ。": {
+  "en": "Do you wanna hear it or not? Make up your mind.",
+  "nds": "s002-0447"
+ },
+ "京一|たくッ。": {
+  "en": "Geez.",
+  "nds": "s002-0448"
+ },
+ "京一|女、子どもじゃ、あるまいし、男なら、ビクビクすんなッ。": {
+  "en": "You're not a woman or a kid. A man doesn't get scared!",
+  "nds": "s002-0449"
+ },
+ "京一|そうか。": {
+  "en": "I see.",
+  "nds": "s002-0450"
+ },
+ "京一|なんだよ、そのカオは。": {
+  "en": "What's with that face?",
+  "nds": "s002-0451"
+ },
+ "京一|わかったよ、話さねーよ。安心しな。": {
+  "en": "Fine, I won't tell it. Relax.",
+  "nds": "s002-0452"
+ },
+ "京一|だけど、お前、この手の話ダメなのか。": {
+  "en": "So you can't handle this kind of story, huh?",
+  "nds": "s002-0453"
+ },
+ "京一|へへッ、俺の知ってるヤツにもからっきしなのがいるけど、": {
+  "en": "Heh, I know a guy who's hopeless with 'em too...",
+  "nds": "s002-0454"
+ },
+ "京一|ヒトは見掛けによらねェもんだな。": {
+  "en": "You can't judge people by their looks.",
+  "nds": "s002-0455"
+ },
+ "京一|なんだよ。": {
+  "en": "What?",
+  "nds": "s002-0456"
+ },
+ "京一|聞きたくねェならそういえよ。": {
+  "en": "If you don't wanna hear it, just say so.",
+  "nds": "s002-0457"
+ },
+ "京一|それともなにか？お前、もしかして…。": {
+  "en": "Or what? Don't tell me you're...",
+  "nds": "s002-0458"
+ },
+ "京一|恐いとか？": {
+  "en": "scared?",
+  "nds": "s002-0459"
+ },
+ "京一|おいおい、なにも怒る事ねェじゃねーか。": {
+  "en": "Whoa, whoa, no need to get mad.",
+  "nds": "s002-0460"
+ },
+ "京一|バ、バカッ！！離れろッ。": {
+  "en": "Y-You idiot!! Get off me!",
+  "nds": "s002-0465"
+ },
+ "京一|誰かに見られたら、誤解されるじゃねーかッ！！": {
+  "en": "If someone sees us, they'll get the wrong idea!!",
+  "nds": "s002-0466"
+ },
+ "京一|わかった、わかったよ。この事は誰にも話さねェよ。": {
+  "en": "Okay, okay. I won't tell anyone about this.",
+  "nds": "s002-0467"
+ },
+ "京一|まッ、深くは追及しないが、": {
+  "en": "Well, I won't dig any deeper...",
+  "nds": "s002-0471"
+ },
+ "京一|人間、苦手なモノのひとつやふたつあるってもんさ。": {
+  "en": "but everybody's got a thing or two they can't handle.",
+  "nds": "s002-0472"
+ },
+ "京一|気にすんなって。": {
+  "en": "Don't sweat it.",
+  "nds": "s002-0473"
+ },
+ "京一|なんだ、その乾いた笑いは。": {
+  "en": "What's with that dry laugh?",
+  "nds": "s002-0474"
+ },
+ "京一|俺には、カラ元気にしか見えないけどな。": {
+  "en": "Looks like you're just putting on a brave face.",
+  "nds": "s002-0475"
+ },
+ "京一|じゃあ、話してやるから、よく聞けよ…。": {
+  "en": "All right, I'll tell you. Listen up...",
+  "nds": "s002-0476"
+ },
+ "京一|別にたいした事じゃないんだけどな。": {
+  "en": "It's not a big deal or anything.",
+  "nds": "s002-0477"
+ },
+ "京一|あの教室にはなァ…、": {
+  "en": "In that classroom...",
+  "nds": "s002-0478"
+ },
+ "京一|でるんだってよ。": {
+  "en": "they say something appears.",
+  "nds": "s002-0479"
+ },
+ "京一|…日も落ちた月の明るい晩に。": {
+  "en": "...On moonlit nights, after the sun goes down.",
+  "nds": "s002-0480"
+ },
+ "京一|最初に、それを見たのは、２年生の女子生徒だった。": {
+  "en": "The first to see it was a 2nd-year girl.",
+  "nds": "s002-0481"
+ },
+ "京一|その日、部活で遅くなった彼女―――Ａ子としておこう―――は、": {
+  "en": "That day, she--let's call her Girl A--stayed late at club...",
+  "nds": "s002-0482"
+ },
+ "京一|荷物を取りに、自分のクラスに戻ってきた。": {
+  "en": "and went back to her classroom for her things.",
+  "nds": "s002-0483"
+ },
+ "京一|日も暮れ、薄暗くなった校内に残っている者はなく、": {
+  "en": "The sun had set, and no one was left in the dark school.",
+  "nds": "s002-0484"
+ },
+ "京一|静まり返った空気は、Ａ子の足を早めるのに充分だった。": {
+  "en": "The deathly quiet was enough to make Girl A hurry.",
+  "nds": "s002-0485"
+ },
+ "Ａ子|あ～、もォ、すっかり遅くなっちゃった。": {
+  "en": "Ugh, it got so late.",
+  "nds": "s002-0486"
+ },
+ "Ａ子|まったく…、ミキのヤツ、": {
+  "en": "Seriously... Miki...",
+  "nds": "s002-0487"
+ },
+ "Ａ子|いつまでも、グズグズしてるから、先輩に掴まっちゃうのよ。": {
+  "en": "She dawdled forever, so of course her senpai caught her.",
+  "nds": "s002-0488"
+ },
+ "Ａ子|だいたい、な～んでアタシまで一緒になって、あんな事―――、": {
+  "en": "Why did I have to get dragged into that too--",
+  "nds": "s002-0489"
+ },
+ "Ａ子|！？": {
+  "en": "!?",
+  "nds": "s002-0490"
+ },
+ "Ａ子|誰…？": {
+  "en": "Who's there...?",
+  "nds": "s002-0491"
+ },
+ "Ａ子|だ、誰かいるの？": {
+  "en": "I-Is someone there?",
+  "nds": "s002-0492"
+ },
+ "Ａ子|ミキ…ミキでしょッ。脅かさないでよ。": {
+  "en": "Miki... It's you, Miki, right? Don't scare me.",
+  "nds": "s002-0493"
+ },
+ "Ａ子|いいかげんにしなさいよッ！！": {
+  "en": "Cut it out already!!",
+  "nds": "s002-0494"
+ },
+ "Ａ子|あんまりふざけてると、アタシ怒るからねッ！！": {
+  "en": "Keep fooling around and I'm gonna get mad!!",
+  "nds": "s002-0495"
+ },
+ "Ａ子|出てきなさいよッ！！": {
+  "en": "Come out already!!",
+  "nds": "s002-0496"
+ },
+ "Ａ子|出てきなさいったらッ！！": {
+  "en": "I said come out!!",
+  "nds": "s002-0497"
+ },
+ "Ａ子|ミキッ！！": {
+  "en": "Miki!!",
+  "nds": "s002-0498"
+ },
+ "Ａ子|――――――！！": {
+  "en": "------!!",
+  "nds": "s002-0499"
+ },
+ "Ａ子|あ…あんた、誰よ。": {
+  "en": "Wh-Who are you?",
+  "nds": "s002-0500"
+ },
+ "Ａ子|キャァァァァッッ！！": {
+  "en": "Kyaaaaaaah!!",
+  "nds": "s002-0501"
+ },
+ "京一|次の日、登校してきた生徒たちの見たものは、": {
+  "en": "The next morning, what the arriving students found...",
+  "nds": "s002-0502"
+ },
+ "京一|生物室の前で気を失っているＡ子の姿だった…。": {
+  "en": "was Girl A, passed out in front of the bio lab...",
+  "nds": "s002-0503"
+ },
+ "京一|そして、その体には…、": {
+  "en": "And all over her body...",
+  "nds": "s002-0504"
+ },
+ "京一|無数の、動物の長い毛が付着していた。": {
+  "en": "were countless long strands of animal hair.",
+  "nds": "s002-0505"
+ },
+ "京一|……。": {
+  "en": "......",
+  "nds": "s002-0506"
+ },
+ "京一|俺も、剣道部の部員から聞いた話なんだがな。": {
+  "en": "I heard it from a guy in my kendo club, though.",
+  "nds": "s002-0507"
+ },
+ "京一|あるヤツは、真っ白い着物を着た老婆だっていうし、": {
+  "en": "One guy says it's an old woman in a pure white kimono...",
+  "nds": "s002-0508"
+ },
+ "京一|別のヤツは、オカッパ頭の女の子だともいうし…、": {
+  "en": "another says it's a girl with a bob cut...",
+  "nds": "s002-0509"
+ },
+ "京一|全身毛むくじゃらの悪魔だっていうヤツもいるしで、": {
+  "en": "and someone else says it's a hairy demon...",
+  "nds": "s002-0510"
+ },
+ "京一|目撃したヤツの話を集めると、取り留めないんだけどな。": {
+  "en": "Put the witnesses together and it's all over the place.",
+  "nds": "s002-0511"
+ },
+ "京一|ホントかウソか…。": {
+  "en": "True or false...",
+  "nds": "s002-0512"
+ },
+ "京一|場所が場所だけに、いかにもな雰囲気ではあるけどな。": {
+  "en": "Given the place, it sure has the right atmosphere.",
+  "nds": "s002-0513"
+ },
+ "京一|俺は信じちゃいねェけどよ。": {
+  "en": "Not that I believe it.",
+  "nds": "s002-0514"
+ },
+ "女生徒の声|そんな事いってると、呪われちゃうぞ～。": {
+  "en": "Say that and you'll get cursed~",
+  "nds": "s002-0515"
+ },
+ "京一|こッ、この声は…。": {
+  "en": "Th-That voice...",
+  "nds": "s002-0516"
+ },
+ "京一|う、裏密ッ。": {
+  "en": "U-Urami!",
+  "nds": "s002-0517"
+ },
+ "裏密|うふふふ～。ミサちゃんて呼んでェ～。": {
+  "en": "Hee hee hee~ Call me Misa-chan~",
+  "nds": "s002-0518"
+ },
+ "裏密|あァ～、この人、もしかして～、今日きた転校生～？": {
+  "en": "Oh~ Could this be the transfer student who came today~?",
+  "nds": "s002-0520"
+ },
+ "京一|あ、あァ…まあ、な。": {
+  "en": "Y-Yeah... I guess.",
+  "nds": "s002-0521"
+ },
+ "裏密|うふふふ～。": {
+  "en": "Hee hee hee~",
+  "nds": "s002-0522"
+ },
+ "裏密|あたし～、魔界の愛の伝導師～ミサちゃんです～。": {
+  "en": "I'm Misa-chan~ the evangelist of love from the demon realm~",
+  "nds": "s002-0523"
+ },
+ "裏密|どうぞ、よろしく～。": {
+  "en": "Pleased to meet you~",
+  "nds": "s002-0524"
+ },
+ "裏密|愛という思考の形は～、末那から生まれ、星気面上に存在する～、": {
+  "en": "Love is a thought-form born of Manas, on the Astral Plane~",
+  "nds": "s002-0526"
+ },
+ "裏密|透視によって視ることのできる震動の精神像なの～。": {
+  "en": "a vibrating Vision that can be seen through clairvoyance~",
+  "nds": "s002-0527"
+ },
+ "裏密|悩むっていう事は～、人間の破壊不可能な永久存在である～、": {
+  "en": "Worry is an ego born from a disturbance in the eternal...",
+  "nds": "s002-0530"
+ },
+ "裏密|精神域の単子の乱れがもたらす自我のひとつなの～。": {
+  "en": "indestructible Monad of the human mind~",
+  "nds": "s002-0531"
+ },
+ "裏密|うふふふ～。ミサちゃんもうれし～。": {
+  "en": "Hee hee hee~ Misa-chan is happy too~",
+  "nds": "s002-0533"
+ },
+ "裏密|これは、因果律によって～、定められた事なのね～。": {
+  "en": "This was decided by Fatum, the law of causality~",
+  "nds": "s002-0534"
+ },
+ "裏密|悲しみって～、精神界の樹の第４の神性の放射とは～、": {
+  "en": "Sorrow may not tie directly to the Sephirah of the 4th...",
+  "nds": "s002-0535"
+ },
+ "裏密|直接結び付かないにしても～、慈悲として～、輝ける者の～、": {
+  "en": "divine emanation of the Sephirot tree, but as mercy~",
+  "nds": "s002-0536"
+ },
+ "裏密|天使階級が支配している事に変わりはないの～。": {
+  "en": "it is still ruled by the angelic order of the Chashmalim~",
+  "nds": "s002-0537"
+ },
+ "裏密|興味深いな～。": {
+  "en": "How interesting~",
+  "nds": "s002-0539"
+ },
+ "裏密|その態度の変遷は、荒野の教父たちのいうところの～、": {
+  "en": "That change in attitude is what the Desert Fathers would call~",
+  "nds": "s002-0540"
+ },
+ "裏密|憑衣に似ているわ～。": {
+  "en": "Possession~",
+  "nds": "s002-0541"
+ },
+ "京一|あはははは…。": {
+  "en": "Ahahahaha...",
+  "nds": "s002-0543"
+ },
+ "裏密|そうだ～…。": {
+  "en": "Oh, I know~...",
+  "nds": "s002-0544"
+ },
+ "裏密|今度ふたりで、霊研に遊びに来て～。": {
+  "en": "Next time, come visit the Occult Club together~",
+  "nds": "s002-0545"
+ },
+ "京一|れッ、霊研にかッ！？": {
+  "en": "Th-The Occult Club!?",
+  "nds": "s002-0546"
+ },
+ "裏密|じゃあね～。また今度ね～。": {
+  "en": "Bye-bye~ See you next time~",
+  "nds": "s002-0549"
+ },
+ "|１階廊下": {
+  "en": "1st Floor Hallway",
+  "nds": "s002-0552"
+ },
+ "京一|ここ１階にはだな、": {
+  "en": "Here on the 1st floor...",
+  "nds": "s002-0553"
+ },
+ "京一|１年のクラスと、職員室と保健室がある。": {
+  "en": "1st-year classes, the staff room and the nurse's office.",
+  "nds": "s002-0554"
+ },
+ "京一|そうだな。": {
+  "en": "Well...",
+  "nds": "s002-0555"
+ },
+ "京一|これで、ひととおり上から下まで見て回った事になるな。": {
+  "en": "That's the whole school, top to bottom.",
+  "nds": "s002-0556"
+ },
+ "京一|それじゃ、教室に戻ろうぜ。": {
+  "en": "Let's head back to class.",
+  "nds": "s002-0557"
+ },
+ "京一|１階は終わりだ。": {
+  "en": "That's it for the 1st floor.",
+  "nds": "s002-0558"
+ },
+ "京一|俺たちの担任の、マリアせんせに会いたけりゃ、": {
+  "en": "If you wanna see our homeroom teacher, Maria-sensei...",
+  "nds": "s002-0559"
+ },
+ "京一|職員室に行けば会えるぜ。": {
+  "en": "you can find her in the staff room.",
+  "nds": "s002-0560"
+ },
+ "京一|マリアせんせは、前の英語の担任に代わって、": {
+  "en": "Maria-sensei replaced our old English teacher...",
+  "nds": "s002-0561"
+ },
+ "京一|３ヶ月前に、この学園に来たばっかりなんだけどな…、": {
+  "en": "She only came here three months ago, but...",
+  "nds": "s002-0562"
+ },
+ "京一|ヨーロッパのナントカってトコから来たってハナシだぜ。": {
+  "en": "they say she's from someplace in Europe.",
+  "nds": "s002-0563"
+ },
+ "京一|あのとおり、美人だから、止めときゃいいのに、": {
+  "en": "She's a looker, so plenty of guys...",
+  "nds": "s002-0564"
+ },
+ "京一|狙ってるヤローも多いって話だ。": {
+  "en": "are after her, even though they shouldn't be.",
+  "nds": "s002-0565"
+ },
+ "京一|もしかして…、": {
+  "en": "Don't tell me...",
+  "nds": "s002-0566"
+ },
+ "京一|お前も、マリアせんせの事狙ってるクチじゃねーだろうな？": {
+  "en": "You're not one of the guys after Maria-sensei, are you?",
+  "nds": "s002-0567"
+ },
+ "京一|そーかい、そーかい。": {
+  "en": "I see, I see.",
+  "nds": "s002-0568"
+ },
+ "京一|お前の気持ちは、よォ～く、わかった。": {
+  "en": "I know exactly how you feel.",
+  "nds": "s002-0569"
+ },
+ "京一|でもな、{pr00}。": {
+  "en": "But listen, {pr00}.",
+  "nds": "s002-0570"
+ },
+ "京一|男は、あきらめも肝心っていうだろ？": {
+  "en": "A man's gotta know when to give up, right?",
+  "nds": "s002-0571"
+ },
+ "京一|誰がどー考えたって…、": {
+  "en": "Anyone can see it...",
+  "nds": "s002-0572"
+ },
+ "京一|金も権力もない、しがない高校生が相手にするにゃ、荷が重ェぜ。": {
+  "en": "she's too much for a broke high schooler with no power.",
+  "nds": "s002-0573"
+ },
+ "京一|まァ、火傷しねェよーに気を付けるこったな。": {
+  "en": "Just be careful not to get burned.",
+  "nds": "s002-0574"
+ },
+ "京一|なんたって、あれだけの美人だからな。": {
+  "en": "I mean, she's a real beauty.",
+  "nds": "s002-0575"
+ },
+ "京一|わかった、わかった。なにもいうなって。": {
+  "en": "Okay, okay. You don't have to say anything.",
+  "nds": "s002-0576"
+ },
+ "京一|お前の、そのダラシないカオ見りゃ、": {
+  "en": "One look at that dopey face...",
+  "nds": "s002-0577"
+ },
+ "京一|なに考えてっか充分すぎるほどわかるぜ。": {
+  "en": "tells me exactly what you're thinking.",
+  "nds": "s002-0578"
+ },
+ "京一|確かに、あのデカい胸は、俺たちしがない高校生にとっちゃ、": {
+  "en": "For poor high schoolers like us, a chest that big...",
+  "nds": "s002-0579"
+ },
+ "京一|未知の領域だからなァ。": {
+  "en": "is uncharted territory.",
+  "nds": "s002-0580"
+ },
+ "京一|そうだなァ。": {
+  "en": "Yeah, I guess.",
+  "nds": "s002-0581"
+ },
+ "京一|確かに、最初は友達からだろうな。": {
+  "en": "Sure, you gotta start as friends.",
+  "nds": "s002-0582"
+ },
+ "京一|俺なんて、外人だからとおもって、": {
+  "en": "I figured since she's a foreigner...",
+  "nds": "s002-0583"
+ },
+ "京一|挨拶がわりにキスしようとしたら、": {
+  "en": "I'd try a kiss as a greeting...",
+  "nds": "s002-0584"
+ },
+ "京一|おもいっきし、スネ蹴っとばされたからな。": {
+  "en": "and she kicked me hard in the shin.",
+  "nds": "s002-0585"
+ },
+ "京一|まァ、お前も気をつけるこった。": {
+  "en": "So, you be careful too.",
+  "nds": "s002-0586"
+ },
+ "京一|泣くな、{pr00}ッ。": {
+  "en": "Don't cry, {pr00}!",
+  "nds": "s002-0587"
+ },
+ "京一|俺たちには、まだ、": {
+  "en": "We've still got...",
+  "nds": "s002-0588"
+ },
+ "京一|ヨーロッパやアメリカが残されてるじゃないか。": {
+  "en": "Europe and America out there!",
+  "nds": "s002-0589"
+ },
+ "京一|いつか、俺も付き合ってやっから、": {
+  "en": "One day I'll go with you...",
+  "nds": "s002-0590"
+ },
+ "京一|ふたりで金髪のネーちゃんと仲良くなろーぜ、なッ。": {
+  "en": "and we'll both get cozy with the blonde nee-chan, okay?",
+  "nds": "s002-0591"
+ },
+ "京一|なんだ、違うのかよ…。": {
+  "en": "What, that's not it?",
+  "nds": "s002-0592"
+ },
+ "京一|そーだよなァ。": {
+  "en": "Yeah, I guess so.",
+  "nds": "s002-0593"
+ },
+ "京一|チョット、俺たちにとっちゃ、手の届かねェ存在かもな。": {
+  "en": "She might be a little out of reach for guys like us.",
+  "nds": "s002-0594"
+ },
+ "京一|わりィなッ、変なコト聞いて。": {
+  "en": "Sorry for the weird question.",
+  "nds": "s002-0595"
+ },
+ "京一|なんだよッ。怒ったってしょーがねェだろ。": {
+  "en": "What? Getting mad won't help.",
+  "nds": "s002-0596"
+ },
+ "京一|どーせ、ムリだって…。やめとけ、やめとけ。": {
+  "en": "It's hopeless anyway. Forget it, forget it.",
+  "nds": "s002-0597"
+ },
+ "京一|そんな無駄な労力使ってるヒマがあんなら、": {
+  "en": "If I had time to waste on a lost cause...",
+  "nds": "s002-0598"
+ },
+ "京一|俺は他のネーちゃんでも、ナンパしに行くね。": {
+  "en": "I'd go hit on some other nee-chan.",
+  "nds": "s002-0599"
+ },
+ "京一|へへへッ…。": {
+  "en": "Heh heh heh...",
+  "nds": "s002-0600"
+ },
+ "京一|まァ、いいさ。": {
+  "en": "Well, whatever.",
+  "nds": "s002-0601"
+ },
+ "京一|そーだな…、": {
+  "en": "Let's see...",
+  "nds": "s002-0602"
+ },
+ "京一|ちょっと、マリアせんせの顔でも覗いていくとするか。": {
+  "en": "Let's go peek at Maria-sensei's face.",
+  "nds": "s002-0603"
+ },
+ "|職員室": {
+  "en": "Staff Room",
+  "nds": "s002-0604"
+ },
+ "京一|―――っと、マリアせんせは、っと。": {
+  "en": "--Now, where's Maria-sensei...",
+  "nds": "s002-0605"
+ },
+ "京一|オッ、いたいた。": {
+  "en": "Oh, there she is.",
+  "nds": "s002-0606"
+ },
+ "京一|よォ、せんせ。": {
+  "en": "Yo, sensei.",
+  "nds": "s002-0607"
+ },
+ "マリア|アラッ、アナタたちどうかしたの？": {
+  "en": "Oh my, is something the matter, you two?",
+  "nds": "s002-0608"
+ },
+ "京一|いやァ、別に。": {
+  "en": "Nah, not really.",
+  "nds": "s002-0609"
+ },
+ "京一|ただ、{pr00}がせんせに会いたいっていうもんだからね。": {
+  "en": "It's just that {pr00} here wanted to see you.",
+  "nds": "s002-0610"
+ },
+ "京一|なッ、{pr00}ッ。": {
+  "en": "Right, {pr00}?",
+  "nds": "s002-0611"
+ },
+ "マリア|フフフッ…。": {
+  "en": "Hee hee...",
+  "nds": "s002-0612"
+ },
+ "マリア|アリガト、{pr27}。うれしいわ。": {
+  "en": "Thank you, {pr27}. That makes me happy.",
+  "nds": "s002-0613"
+ },
+ "マリア|ワタシの国でも、男性は、女性を重んじて、": {
+  "en": "In my country too, they say men should respect women...",
+  "nds": "s002-0615"
+ },
+ "マリア|やさしく、大切にしなければならないといわれています。": {
+  "en": "and treat them kindly and with care.",
+  "nds": "s002-0616"
+ },
+ "マリア|いつまでも、その気持ちを忘れないでね。": {
+  "en": "Please never forget that feeling.",
+  "nds": "s002-0617"
+ },
+ "マリア|センセイも、あんまり堅苦しいのは、キライなの。": {
+  "en": "I don't like being too formal either.",
+  "nds": "s002-0619"
+ },
+ "マリア|これから、仲良くしましょうね。": {
+  "en": "Let's get along from now on.",
+  "nds": "s002-0620"
+ },
+ "マリア|きっと、蓬莱寺クンにムリヤリ連れて来られたんでしょう。": {
+  "en": "Houraiji-kun must have dragged you here, didn't he?",
+  "nds": "s002-0622"
+ },
+ "マリア|まったく、困ったコね。": {
+  "en": "Honestly, what a troublesome boy.",
+  "nds": "s002-0623"
+ },
+ "マリア|そんなカオしないの。": {
+  "en": "Don't make that face.",
+  "nds": "s002-0625"
+ },
+ "マリア|ゴメンなさい、ふたりとも。": {
+  "en": "I'm sorry, both of you.",
+  "nds": "s002-0628"
+ },
+ "マリア|センセイ、今から職員会議なの。": {
+  "en": "I have a staff meeting now.",
+  "nds": "s002-0629"
+ },
+ "マリア|また、後でゆっくり、話を聞くわ。": {
+  "en": "I'll hear you out properly later.",
+  "nds": "s002-0630"
+ },
+ "京一|あー、いいって、せんせ。たいした用事じゃないんだし。": {
+  "en": "Ah, it's fine, sensei. It was nothing important.",
+  "nds": "s002-0631"
+ },
+ "京一|じゃッ、俺たち行くわ。": {
+  "en": "Well, we're off.",
+  "nds": "s002-0632"
+ },
+ "男の教師|おっとッ。": {
+  "en": "Whoa there.",
+  "nds": "s002-0634"
+ },
+ "男の教師|ん？なんだ蓬莱寺じゃないか。": {
+  "en": "Hm? Well, if it isn't Houraiji.",
+  "nds": "s002-0635"
+ },
+ "京一|（げッ。マズイ―――）": {
+  "en": "(Crap. Bad timing--)",
+  "nds": "s002-0636"
+ },
+ "男の教師|どうしたんだ。お前が、職員室に顔を出すなんて。": {
+  "en": "What brings you to the staff room, of all places?",
+  "nds": "s002-0637"
+ },
+ "京一|いッ、いやァ。別に…。": {
+  "en": "N-Nah. No reason...",
+  "nds": "s002-0638"
+ },
+ "男の教師|そういや、お前。先月の卒業式の―――、": {
+  "en": "Come to think of it, about last month's graduation--",
+  "nds": "s002-0639"
+ },
+ "マリア|犬神センセイ。": {
+  "en": "Inugami-sensei.",
+  "nds": "s002-0640"
+ },
+ "犬神|マリア先生…。": {
+  "en": "Maria-sensei...",
+  "nds": "s002-0641"
+ },
+ "マリア|すいません。蓬莱寺クンを呼んだのは、ワタシです。": {
+  "en": "I'm sorry. I'm the one who called Houraiji-kun here.",
+  "nds": "s002-0642"
+ },
+ "マリア|今日、ワタシのクラスに転入してきたコがいて、": {
+  "en": "A new student transferred into my class today...",
+  "nds": "s002-0643"
+ },
+ "マリア|いろいろ手続きがあるので、連れてきてもらったんです。": {
+  "en": "and there was paperwork, so I had him bring the boy.",
+  "nds": "s002-0644"
+ },
+ "マリア|蓬莱寺クン、どうもありがとう。{pr27}も、ありがとう。": {
+  "en": "Thank you, Houraiji-kun. And you too, {pr27}.",
+  "nds": "s002-0645"
+ },
+ "マリア|ふたりとも、もう行っていいわよ。": {
+  "en": "You may both go now.",
+  "nds": "s002-0646"
+ },
+ "京一|そッ、それじゃ、俺たちは、これで。": {
+  "en": "W-Well then, we'll be going.",
+  "nds": "s002-0647"
+ },
+ "犬神|……。": {
+  "en": "......",
+  "nds": "s002-0648"
+ },
+ "マリア|どうかしたんですか、犬神センセイ。": {
+  "en": "Is something wrong, Inugami-sensei?",
+  "nds": "s002-0649"
+ },
+ "犬神|いッ、いや。": {
+  "en": "N-No.",
+  "nds": "s002-0650"
+ },
+ "犬神|マリア先生。今の転校生、名前、なんていいましたかね。": {
+  "en": "Maria-sensei. What was that transfer student's name?",
+  "nds": "s002-0651"
+ },
+ "マリア|{pm}{pn}ですけど…、それが、なにか？": {
+  "en": "{pn} {pm}... Why do you ask?",
+  "nds": "s002-0652"
+ },
+ "犬神|いやあ、別に、なんでも。ただ、聞いてみただけです。": {
+  "en": "Oh, no reason. I was just curious.",
+  "nds": "s002-0653"
+ },
+ "マリア|……？": {
+  "en": "......?",
+  "nds": "s002-0654"
+ },
+ "犬神|{pm}{pn}…ね。": {
+  "en": "{pn} {pm}... huh.",
+  "nds": "s002-0655"
+ },
+ "京一|ふゥー、まったく危なかったぜ。": {
+  "en": "Phew, that was close.",
+  "nds": "s002-0657"
+ },
+ "京一|犬神のヤロー、つまんねェコトいつまでも覚えてやがって。": {
+  "en": "That jerk Inugami never forgets the stupidest things.",
+  "nds": "s002-0658"
+ },
+ "京一|あれは、あいつらが先に―――っと、まァ、いいや。": {
+  "en": "Those guys started it-- Ah, never mind.",
+  "nds": "s002-0659"
+ },
+ "京一|さッ、行こうぜ、{pr00}。": {
+  "en": "C'mon, let's go, {pr00}.",
+  "nds": "s002-0660"
+ },
+ "マリア|それで…、": {
+  "en": "So...",
+  "nds": "s002-0661"
+ },
+ "マリア|{pr27}は、ワタシにどんな用なのかしら？": {
+  "en": "What did you want with me, {pr27}?",
+  "nds": "s002-0662"
+ },
+ "マリア|カワイイわね…、{pm}クンは。": {
+  "en": "Aren't you cute, {pm}-kun.",
+  "nds": "s002-0663"
+ },
+ "マリア|センセイ、そういう自分に素直なコ、好きよ。": {
+  "en": "I like students who are honest with themselves.",
+  "nds": "s002-0664"
+ },
+ "マリア|アナタたちは、まだ若いんだもの―――、": {
+  "en": "You're all still young--",
+  "nds": "s002-0665"
+ },
+ "マリア|たくさん恋をして、ステキな大人になって欲しいわ。": {
+  "en": "I hope you fall in love a lot and grow into fine adults.",
+  "nds": "s002-0666"
+ },
+ "マリア|{pr27}…。": {
+  "en": "{pr27}...",
+  "nds": "s002-0667"
+ },
+ "マリア|悩みがあるっていうのは、幸せなコトよ。": {
+  "en": "Having worries is a happy thing.",
+  "nds": "s002-0668"
+ },
+ "マリア|ヒトは、そういう風に、悩んで成長していく生き物なの。": {
+  "en": "People are creatures who grow by worrying like that.",
+  "nds": "s002-0669"
+ },
+ "マリア|フフフッ。": {
+  "en": "Hee hee.",
+  "nds": "s002-0670"
+ },
+ "マリア|{pr27}には、女性を口説く才能があるかもね。": {
+  "en": "{pr27}, you may have a talent for wooing women.",
+  "nds": "s002-0671"
+ },
+ "マリア|どうしたの？": {
+  "en": "What's wrong?",
+  "nds": "s002-0674"
+ },
+ "マリア|フフフッ…。おかしなコね。": {
+  "en": "Hee hee... What a funny boy.",
+  "nds": "s002-0675"
+ },
+ "マリア|……。": {
+  "en": "......",
+  "nds": "s002-0676"
+ },
+ "京一|まァ、俺たちもチョット寄っただけだから。": {
+  "en": "Eh, we were just dropping by anyway.",
+  "nds": "s002-0680"
+ },
+ "京一|また後でな、せんせ。": {
+  "en": "See ya later, sensei.",
+  "nds": "s002-0681"
+ },
+ "マリア|蓬莱寺クン、どうもありがとう。{pm}クンも、ありがとう。": {
+  "en": "Thank you, Houraiji-kun. And you too, {pm}-kun.",
+  "nds": "s002-0694"
+ },
+ "|３―Ｃ教室": {
+  "en": "Class 3-C",
+  "nds": "s002-0710"
+ },
+ "京一|どうだった、俺のガイドは。": {
+  "en": "So, how was my tour?",
+  "nds": "s002-0711"
+ },
+ "京一|なかなかのモンだろ。": {
+  "en": "Pretty good, huh?",
+  "nds": "s002-0712"
+ },
+ "京一|これから、楽しくやってこうぜ。": {
+  "en": "Let's have some fun from now on.",
+  "nds": "s002-0713"
+ },
+ "佐久間|ようやく、いなくなりやがったか。": {
+  "en": "He's finally gone.",
+  "nds": "s002-0715"
+ },
+ "佐久間|うっとおしい野郎だぜ…。": {
+  "en": "What an annoying jerk...",
+  "nds": "s002-0716"
+ },
+ "佐久間|てめェ…。": {
+  "en": "You...",
+  "nds": "s002-0717"
+ },
+ "佐久間|目障りなんだよ…。": {
+  "en": "You're an eyesore...",
+  "nds": "s002-0718"
+ },
+ "佐久間|転校生だからって、イイ気になってんじゃねェぞッ。": {
+  "en": "Don't get cocky just 'cause you're the new guy.",
+  "nds": "s002-0719"
+ },
+ "佐久間|ちッ。": {
+  "en": "Tch.",
+  "nds": "s002-0721"
+ },
+ "女生徒|礼": {
+  "en": "Bow.",
+  "nds": "s002-0722"
+ },
+ "|３―Ｃ教室―――放課後": {
+  "en": "Class 3-C -- After School",
+  "nds": "s002-0723"
+ },
+ "女生徒の声|{pr26}ッ。": {
+  "en": "{pr26}!",
+  "nds": "s002-0724"
+ },
+ "杏子|よッ、こんちわッ。": {
+  "en": "Hey, hi!",
+  "nds": "s002-0725"
+ },
+ "杏子|アラッ？": {
+  "en": "Huh?",
+  "nds": "s002-0726"
+ },
+ "杏子|うるさいのの姿が見えないわね…。": {
+  "en": "I don't see the noisy one...",
+  "nds": "s002-0727"
+ },
+ "杏子|剣道部にでも行ったのかしら。": {
+  "en": "Did he go to kendo club or something?",
+  "nds": "s002-0728"
+ },
+ "杏子|まッ、いいか。": {
+  "en": "Oh well.",
+  "nds": "s002-0729"
+ },
+ "杏子|この方が、{pr26}と話もしやすいしね。": {
+  "en": "This makes it easier to talk to {pr26}.",
+  "nds": "s002-0730"
+ },
+ "杏子|フフフッ…。": {
+  "en": "Hee hee...",
+  "nds": "s002-0731"
+ },
+ "杏子|ねェねェ、{pr26}。ものは相談だけどさァ…。": {
+  "en": "Hey, hey, {pr26}. I have a proposal...",
+  "nds": "s002-0732"
+ },
+ "杏子|一緒に帰らない？": {
+  "en": "Wanna walk home together?",
+  "nds": "s002-0734"
+ },
+ "杏子|ウフフッ。": {
+  "en": "Hee hee.",
+  "nds": "s002-0735"
+ },
+ "杏子|アタシたちって、気が合うわね。": {
+  "en": "We really click, don't we?",
+  "nds": "s002-0736"
+ },
+ "杏子|いろいろインタビュ―――じゃなかった、": {
+  "en": "We can do an interview-- I mean...",
+  "nds": "s002-0737"
+ },
+ "杏子|おハナシしながら、帰りましょッ。": {
+  "en": "Let's chat on the way home.",
+  "nds": "s002-0738"
+ },
+ "杏子|なによォ、あたしじゃ不服なの。": {
+  "en": "What? Am I not good enough for you?",
+  "nds": "s002-0739"
+ },
+ "杏子|ホントは、こんなイイ女と一緒に歩きたいクセに。": {
+  "en": "You know you want to walk with a hot girl like me.",
+  "nds": "s002-0740"
+ },
+ "杏子|素直じゃないんだから…。": {
+  "en": "You're so not honest...",
+  "nds": "s002-0741"
+ },
+ "杏子|{pr26}ったら…、": {
+  "en": "Oh, {pr26}...",
+  "nds": "s002-0742"
+ },
+ "杏子|なんかヘンな事考えてるんでしょッ。": {
+  "en": "You're thinking something naughty, aren't you?",
+  "nds": "s002-0743"
+ },
+ "杏子|もォ、えっちィ。杏子、困っちゃうゥ。": {
+  "en": "Geez, you perv. Kyouko doesn't know what to do~",
+  "nds": "s002-0744"
+ },
+ "杏子|なんで、そこで黙るのよ。": {
+  "en": "Why go quiet on me now?",
+  "nds": "s002-0745"
+ },
+ "杏子|なに怒ってんのよッ。": {
+  "en": "What are you mad about?",
+  "nds": "s002-0748"
+ },
+ "杏子|キャッ。": {
+  "en": "Kyah!",
+  "nds": "s002-0751"
+ },
+ "不良生徒Ａ|転校生…。": {
+  "en": "New guy...",
+  "nds": "s002-0752"
+ },
+ "杏子|――――――！！": {
+  "en": "------!!",
+  "nds": "s002-0753"
+ },
+ "不良生徒Ｂ|ちょっと、面貸せや。": {
+  "en": "Come with us for a sec.",
+  "nds": "s002-0754"
+ },
+ "杏子|チョッ、チョットッ、アンタたち、待ちなさいよッ。": {
+  "en": "H-Hey, hold it right there, you two!",
+  "nds": "s002-0755"
+ },
+ "不良生徒Ａ|なんだァ…。": {
+  "en": "What...",
+  "nds": "s002-0756"
+ },
+ "不良生徒Ｂ|文句あんのか？": {
+  "en": "Got a problem?",
+  "nds": "s002-0757"
+ },
+ "杏子|文句あんのか？―――じゃないわよッ！！": {
+  "en": "\"Got a problem?\" Don't give me that!!",
+  "nds": "s002-0758"
+ },
+ "杏子|アンタたち、{pr26}をどうするつもりッ。": {
+  "en": "What are you planning to do with {pr26}!?",
+  "nds": "s002-0759"
+ },
+ "不良生徒Ｂ|ケッ。": {
+  "en": "Tch.",
+  "nds": "s002-0760"
+ },
+ "不良生徒Ａ|てめェみたいな、新聞屋にいうつもりはねェな。": {
+  "en": "Ain't telling a newspaper hack like you.",
+  "nds": "s002-0761"
+ },
+ "不良生徒Ｂ|そうそう、おめェみたいな女は、": {
+  "en": "Yeah, yeah. A girl like you...",
+  "nds": "s002-0762"
+ },
+ "不良生徒Ｂ|男に尻尾だけ振ってりゃイイんだよ。": {
+  "en": "should just wag her tail at guys.",
+  "nds": "s002-0763"
+ },
+ "杏子|フンッ。": {
+  "en": "Hmph.",
+  "nds": "s002-0764"
+ },
+ "杏子|アンタたちこそ、そのデカイ図体の使いみち考えたら？": {
+  "en": "Why don't YOU find a use for those huge bodies?",
+  "nds": "s002-0765"
+ },
+ "杏子|今なら、ウチの部で荷物持ちぐらいになら、": {
+  "en": "Right now our club could hire you...",
+  "nds": "s002-0766"
+ },
+ "杏子|雇ってあげてもいいわよッ。": {
+  "en": "as bag carriers, maybe.",
+  "nds": "s002-0767"
+ },
+ "不良生徒Ｂ|なんだとォ…。": {
+  "en": "What'd you say...",
+  "nds": "s002-0768"
+ },
+ "杏子|へェ～、アンタたちにも、プライドなんてモンあんの？": {
+  "en": "Oh my, you guys actually have pride?",
+  "nds": "s002-0769"
+ },
+ "不良生徒Ｂ|…このアマァ。": {
+  "en": "...You little...",
+  "nds": "s002-0770"
+ },
+ "杏子|いっとくけど…、": {
+  "en": "Just so you know...",
+  "nds": "s002-0771"
+ },
+ "杏子|アタシの新聞部は、アンタたちみたいな、": {
+  "en": "my newspaper club will gladly take on...",
+  "nds": "s002-0772"
+ },
+ "杏子|能無しに売られた喧嘩ならいつでも買ってやるわよッ。": {
+  "en": "any fight picked by useless losers like you.",
+  "nds": "s002-0773"
+ },
+ "杏子|そうねェ…。": {
+  "en": "Let's see...",
+  "nds": "s002-0774"
+ },
+ "杏子|なんなら、真神新聞の一面を飾ってあげましょうか？": {
+  "en": "Maybe I'll put you on the front page of the Magami Paper?",
+  "nds": "s002-0775"
+ },
+ "不良生徒Ｂ|うッ…。": {
+  "en": "Ugh...",
+  "nds": "s002-0776"
+ },
+ "不良生徒Ａ|……。": {
+  "en": "......",
+  "nds": "s002-0777"
+ },
+ "不良生徒Ｂ|チッ、佐久間さんッ！！": {
+  "en": "Tch, Sakuma-san!!",
+  "nds": "s002-0778"
+ },
+ "佐久間|…しょうがねェな、おめェらは…。": {
+  "en": "...You guys are hopeless...",
+  "nds": "s002-0779"
+ },
+ "佐久間|使いも満足にできねェのかよ。": {
+  "en": "Can't even run a simple errand?",
+  "nds": "s002-0780"
+ },
+ "不良生徒Ａ・Ｂ|すッ、すいませんッ！！": {
+  "en": "S-Sorry!!",
+  "nds": "s002-0781"
+ },
+ "杏子|佐久間、アンタ…。": {
+  "en": "Sakuma, you...",
+  "nds": "s002-0782"
+ },
+ "佐久間|遠野、少し黙ってろや…。": {
+  "en": "Tohno, keep quiet for a bit...",
+  "nds": "s002-0783"
+ },
+ "佐久間|俺は、コイツに用があんだ。": {
+  "en": "My business is with him.",
+  "nds": "s002-0784"
+ },
+ "佐久間|へッ…。{pr28}とかいったな。": {
+  "en": "Heh... {pr28}, was it?",
+  "nds": "s002-0786"
+ },
+ "佐久間|ずいぶんと、女に囲まれて御満悦じゃねェか…。": {
+  "en": "You sure look pleased, surrounded by girls...",
+  "nds": "s002-0787"
+ },
+ "佐久間|そォかい、そォかい。": {
+  "en": "Is that right, is that right.",
+  "nds": "s002-0788"
+ },
+ "佐久間|そんなに女が好きかい…。": {
+  "en": "You like girls that much...",
+  "nds": "s002-0789"
+ },
+ "佐久間|じゃあ、せーぜェ、": {
+  "en": "Then you'd better enjoy...",
+  "nds": "s002-0790"
+ },
+ "佐久間|病院の看護師のネーちゃんにサービスしてもらうこった。": {
+  "en": "the nurse nee-chans at the hospital.",
+  "nds": "s002-0791"
+ },
+ "佐久間|まだ、そんな気分でいられたら、な…。": {
+  "en": "If you're still in the mood by then, that is...",
+  "nds": "s002-0792"
+ },
+ "佐久間|ケッ。気に入らねェな。": {
+  "en": "Tch. I don't like you.",
+  "nds": "s002-0793"
+ },
+ "佐久間|スかしやがって…。": {
+  "en": "Acting all cool...",
+  "nds": "s002-0794"
+ },
+ "佐久間|そのニヤけた面をいつまでしてられるか。": {
+  "en": "Let's see how long you can keep that smirk on.",
+  "nds": "s002-0795"
+ },
+ "佐久間|楽しみだぜ…。": {
+  "en": "Can't wait...",
+  "nds": "s002-0796"
+ },
+ "佐久間|てめェの、その面を柿みてェに潰してやる。": {
+  "en": "I'm gonna smash that face of yours like a rotten fruit.",
+  "nds": "s002-0798"
+ },
+ "佐久間|ずいぶんと、威勢がイイじゃねェか…。": {
+  "en": "Ain't you got some nerve...",
+  "nds": "s002-0799"
+ },
+ "佐久間|チッ、気に入らねェな。": {
+  "en": "Tch, I don't like you.",
+  "nds": "s002-0800"
+ },
+ "佐久間|さいわい、あの剣道バカはいねェし―――、": {
+  "en": "Lucky for us, that kendo idiot ain't around--",
+  "nds": "s002-0802"
+ },
+ "佐久間|俺たちだけで話つけようじゃねェか。": {
+  "en": "so let's settle this between ourselves.",
+  "nds": "s002-0803"
+ },
+ "杏子|ダメよ、{pr26}。こいつは…。": {
+  "en": "Don't, {pr26}. This guy is...",
+  "nds": "s002-0804"
+ },
+ "佐久間|……。": {
+  "en": "......",
+  "nds": "s002-0805"
+ },
+ "佐久間|体育館の裏まで、来いや。逃げんじゃねェぜ…。": {
+  "en": "Come out behind the gym. Don't you run...",
+  "nds": "s002-0806"
+ },
+ "佐久間|まァ…、": {
+  "en": "Well...",
+  "nds": "s002-0807"
+ },
+ "佐久間|イヤだといっても一緒に来てもらうまでだがな。": {
+  "en": "you're coming whether you like it or not.",
+  "nds": "s002-0808"
+ },
+ "|真神学園体育館裏": {
+  "en": "Magami -- Behind the Gym",
+  "nds": "s002-0809"
+ },
+ "佐久間|オイッ、おめェら。": {
+  "en": "Hey, you two.",
+  "nds": "s002-0810"
+ },
+ "佐久間|誰か来ないか見張ってろ。": {
+  "en": "Keep watch in case anyone comes.",
+  "nds": "s002-0811"
+ },
+ "佐久間|終わるまで、誰も近づけんじゃねェぞ…。": {
+  "en": "Don't let anybody near till we're done...",
+  "nds": "s002-0812"
+ },
+ "不良生徒Ａ・Ｂ|オスッ。": {
+  "en": "Yes, sir!",
+  "nds": "s002-0813"
+ },
+ "佐久間|{pr28}…。": {
+  "en": "{pr28}...",
+  "nds": "s002-0814"
+ },
+ "佐久間|てめェに、この学園の流儀ってヤツを教えてやる。": {
+  "en": "I'm gonna teach you the rules of this school.",
+  "nds": "s002-0815"
+ },
+ "不良生徒Ａ|{pm}よォ、てめェもついてねェぜ。": {
+  "en": "{pm}, you're out of luck.",
+  "nds": "s002-0816"
+ },
+ "不良生徒Ａ|佐久間さんに、": {
+  "en": "Getting on Sakuma-san's...",
+  "nds": "s002-0817"
+ },
+ "不良生徒Ａ|目ェつけられちまうなんてよ…。": {
+  "en": "bad side like that...",
+  "nds": "s002-0818"
+ },
+ "不良生徒Ｂ|転校してきて、いきなり入院たァ、": {
+  "en": "First day here, and off to the hospital...",
+  "nds": "s002-0819"
+ },
+ "不良生徒Ｂ|かわいそうになァ。": {
+  "en": "Poor guy.",
+  "nds": "s002-0820"
+ },
+ "京一|オイオイッ―――、": {
+  "en": "Whoa, whoa--",
+  "nds": "s002-0822"
+ },
+ "京一|ちょっと転校生をからかうにしちゃァ、度が過ぎてるぜ。": {
+  "en": "That's going a bit far for teasing a new guy.",
+  "nds": "s002-0823"
+ },
+ "不良生徒Ａ・Ｂ|――――――！！": {
+  "en": "------!!",
+  "nds": "s002-0824"
+ },
+ "佐久間|てめェ、蓬莱寺…。": {
+  "en": "You... Houraiji...",
+  "nds": "s002-0825"
+ },
+ "京一|足元が、こうウルさくちゃ、": {
+  "en": "With all this racket going on down there...",
+  "nds": "s002-0826"
+ },
+ "京一|おちおち、部活サボって、昼寝もできねェぜ。": {
+  "en": "a guy can't even skip club and take a nap.",
+  "nds": "s002-0827"
+ },
+ "不良生徒Ｂ|てめェ、転校生に味方すんのかよッ！！": {
+  "en": "You're siding with the new guy!?",
+  "nds": "s002-0828"
+ },
+ "京一|さァね―――。": {
+  "en": "Who knows--",
+  "nds": "s002-0829"
+ },
+ "不良生徒Ａ|野郎ッ…。": {
+  "en": "You bastard...",
+  "nds": "s002-0830"
+ },
+ "不良生徒Ｂ|てめェ…。降りてきやがれッ！！": {
+  "en": "You... get down here!!",
+  "nds": "s002-0831"
+ },
+ "佐久間|蓬莱寺…。": {
+  "en": "Houraiji...",
+  "nds": "s002-0832"
+ },
+ "佐久間|俺はなァ…、": {
+  "en": "You know...",
+  "nds": "s002-0833"
+ },
+ "佐久間|てめェも、前から気に入らなかったんだよ。": {
+  "en": "I never liked you either.",
+  "nds": "s002-0834"
+ },
+ "佐久間|スかした面しやがって。": {
+  "en": "With that smug face of yours.",
+  "nds": "s002-0835"
+ },
+ "京一|奇遇だな、佐久間。": {
+  "en": "What a coincidence, Sakuma.",
+  "nds": "s002-0836"
+ },
+ "京一|よッ―――と。": {
+  "en": "Hup--",
+  "nds": "s002-0837"
+ },
+ "京一|実をいうと、俺も前からお前の不細工なツラが、": {
+  "en": "Truth is, I never liked your ugly mug...",
+  "nds": "s002-0838"
+ },
+ "京一|気に入らなかったんだよ。": {
+  "en": "either.",
+  "nds": "s002-0839"
+ },
+ "佐久間|てめェ…、無事に帰れるとおもうなよ。": {
+  "en": "Don't think you're leaving in one piece.",
+  "nds": "s002-0841"
+ },
+ "京一|フンッ。": {
+  "en": "Hmph.",
+  "nds": "s002-0842"
+ },
+ "京一|しゃーねェなァ。": {
+  "en": "Guess I've got no choice.",
+  "nds": "s002-0843"
+ },
+ "京一|オイッ、{pr00}ッ。": {
+  "en": "Hey, {pr00}!",
+  "nds": "s002-0844"
+ },
+ "京一|俺のそばから、離れんじゃねーぜッ。": {
+  "en": "Stay close to me!",
+  "nds": "s002-0845"
+ },
+ "京一|この２階には、２年生のクラスと生物室がある。": {
+  "en": "The 2nd floor has the 2nd-year classes and the bio lab.",
+  "nds": "s002-0847"
+ },
+ "京一|あとは、そうだな―――、": {
+  "en": "Then there's, let's see--",
+  "nds": "s002-0848"
+ },
+ "女生徒Ａ|あァ、もうあんなに並んでるゥ。": {
+  "en": "Ah, there's already a line!",
+  "nds": "s002-0849"
+ },
+ "女生徒Ｂ|はやく、はやく―――。": {
+  "en": "Hurry, hurry--",
+  "nds": "s002-0850"
+ },
+ "女生徒Ａ|チョット、待ってよォ。": {
+  "en": "Hey, wait for me!",
+  "nds": "s002-0851"
+ },
+ "京一|あァ、と…、その―――、": {
+  "en": "Um... so...",
+  "nds": "s002-0853"
+ },
+ "女生徒Ｃ|キャーッ、シンジらんないッ！！": {
+  "en": "Kyaa! I can't believe it!!",
+  "nds": "s002-0854"
+ },
+ "女生徒Ｃ|ソッコウ来たのにィ！！": {
+  "en": "And I came right away!!",
+  "nds": "s002-0855"
+ },
+ "京一|相変わらず凄え人気だな。": {
+  "en": "Popular as always, huh?",
+  "nds": "s002-0857"
+ },
+ "京一|ナンで、女ってのはああも占い好きなのかねェ。": {
+  "en": "Why do girls love fortune-telling so much?",
+  "nds": "s002-0858"
+ },
+ "京一|あッ、お前には、まだ説明してなかったッけな。": {
+  "en": "Oh, I haven't explained it to you yet.",
+  "nds": "s002-0859"
+ },
+ "京一|あれさ――――――。": {
+  "en": "That there------",
+  "nds": "s002-0860"
+ },
+ "京一|オカルト研究会―――、通称、霊研。": {
+  "en": "The Occult Research Society-- the Occult Club for short.",
+  "nds": "s002-0861"
+ },
+ "京一|Ｂ組の裏密ってのが、部長をやってんだが…、": {
+  "en": "A girl from class B, Urami, is the president...",
+  "nds": "s002-0862"
+ },
+ "京一|そいつのやる占いがよく当たるってんで、": {
+  "en": "and her fortunes are supposed to be dead-on...",
+  "nds": "s002-0863"
+ },
+ "京一|休み時間ともなるとこの有様さ。": {
+  "en": "so every break it looks like this.",
+  "nds": "s002-0864"
+ },
+ "京一|どうだい、{pm}。お前もなんか占ってもらうか？": {
+  "en": "How about it, {pm}, my man? Want your fortune told?",
+  "nds": "s002-0865"
+ },
+ "京一|ふ～ん、恋愛運ねェ…。": {
+  "en": "Hmm, your love life, huh...",
+  "nds": "s002-0866"
+ },
+ "京一|占いで、ネーちゃんが引っ掛かるなら、苦労しねェんだけどな。": {
+  "en": "If fortunes could hook nee-chans, life'd be easy.",
+  "nds": "s002-0867"
+ },
+ "京一|おいおい、なんだよ。": {
+  "en": "Whoa, whoa, what?",
+  "nds": "s002-0868"
+ },
+ "京一|そんなに占ってもらいたいコトがあんのか？": {
+  "en": "Is there something you really wanna know?",
+  "nds": "s002-0869"
+ },
+ "京一|俺は、そういうの信じねェからなァ。": {
+  "en": "I don't believe in that stuff.",
+  "nds": "s002-0871"
+ },
+ "京一|わりィけど、行くならひとりで行ってくれ。": {
+  "en": "Sorry, but if you're going, go alone.",
+  "nds": "s002-0872"
+ },
+ "京一|ちッ、しゃーねェなァ。": {
+  "en": "Tch, fine, fine.",
+  "nds": "s002-0873"
+ },
+ "京一|そうそう。": {
+  "en": "Yeah, yeah.",
+  "nds": "s002-0874"
+ },
+ "京一|占いなんて、女、子どもがやるもんさ。": {
+  "en": "Fortune-telling is for women and kids.",
+  "nds": "s002-0875"
+ },
+ "京一|なんだ、嬉しそうなカオして。": {
+  "en": "What're you so happy about?",
+  "nds": "s002-0876"
+ },
+ "京一|はははッ、わりィわりィ。": {
+  "en": "Hahaha, sorry, sorry.",
+  "nds": "s002-0879"
+ },
+ "京一|しかし、お前も物好きだなァ。": {
+  "en": "Man, you've got weird tastes.",
+  "nds": "s002-0882"
+ },
+ "京一|占いなんて、当たるも八卦当たらぬも八卦っていうだろが？": {
+  "en": "You know what they say: fortunes are hit or miss.",
+  "nds": "s002-0883"
+ },
+ "京一|まァ、いいさ―――。": {
+  "en": "Well, whatever--",
+  "nds": "s002-0884"
+ },
+ "京一|俺は、ここで待っててやるからはやく行ってこいよ。": {
+  "en": "I'll wait here, so hurry up and go.",
+  "nds": "s002-0885"
+ },
+ "|オカルト研究会": {
+  "en": "Occult Research Society",
+  "nds": "s002-0886"
+ },
+ "受付の女生徒|つぎのヒト～、どうぞ～。": {
+  "en": "Next, please~",
+  "nds": "s002-0887"
+ },
+ "最後に並んでいる女生徒|は～いッ。": {
+  "en": "Okaaay!",
+  "nds": "s002-0888"
+ },
+ "受付の女生徒|さて、と～。": {
+  "en": "Now then~",
+  "nds": "s002-0889"
+ },
+ "受付の女生徒|ようやく終わった～。": {
+  "en": "Finally done~",
+  "nds": "s002-0890"
+ },
+ "受付の女生徒|この喋り方も～疲れるのよね～。": {
+  "en": "Talking like this~ is so tiring~",
+  "nds": "s002-0891"
+ },
+ "受付の女生徒|でも～、せんぱいのようになるためには～、": {
+  "en": "But~ if I want to be like Senpai~",
+  "nds": "s002-0892"
+ },
+ "受付の女生徒|がんばんないと～。": {
+  "en": "I have to try hard~",
+  "nds": "s002-0893"
+ },
+ "受付の女生徒|ふゥ…。": {
+  "en": "Phew...",
+  "nds": "s002-0894"
+ },
+ "受付の女生徒|……。": {
+  "en": "......",
+  "nds": "s002-0895"
+ },
+ "受付の女生徒|あの～…。": {
+  "en": "Um~...",
+  "nds": "s002-0897"
+ },
+ "受付の女生徒|あの～、そこのひと～。": {
+  "en": "Um~, you there~",
+  "nds": "s002-0899"
+ },
+ "受付の女生徒|もしかして～、霊研に御用ですか～？": {
+  "en": "Do you have business~ with the Occult Club~?",
+  "nds": "s002-0900"
+ },
+ "受付の女生徒|あの～、困ります～。": {
+  "en": "Um~, I can't do that~",
+  "nds": "s002-0901"
+ },
+ "受付の女生徒|わたし～、あなたの事知らないですし～。": {
+  "en": "I don't~ even know you~",
+  "nds": "s002-0902"
+ },
+ "受付の女生徒|それに～…、": {
+  "en": "And besides~...",
+  "nds": "s002-0903"
+ },
+ "受付の女生徒|裏密せんぱいに～怒られます～。": {
+  "en": "Urami-senpai~ will get mad at me~",
+  "nds": "s002-0904"
+ },
+ "受付の女生徒|すいません～。": {
+  "en": "I'm sorry~",
+  "nds": "s002-0905"
+ },
+ "受付の女生徒|お昼の部は～、終わったんです～、": {
+  "en": "The lunchtime session~ is over~",
+  "nds": "s002-0906"
+ },
+ "受付の女生徒|また、放課後に～来て下さい～。": {
+  "en": "Please come back~ after school~",
+  "nds": "s002-0907"
+ },
+ "受付の女生徒|あ…あの～。": {
+  "en": "U-Um~",
+  "nds": "s002-0908"
+ },
+ "受付の女生徒|そんな顔されても～、困ります～。": {
+  "en": "Making that face~ won't help~",
+  "nds": "s002-0909"
+ },
+ "受付の女生徒|あ…あの～。無視しないで下さい～。": {
+  "en": "U-Um~ Please don't ignore me~",
+  "nds": "s002-0913"
+ },
+ "受付の女生徒|え、え～と～…。": {
+  "en": "Uh, um~...",
+  "nds": "s002-0914"
+ },
+ "受付の女生徒|あッ、ちょっと～、待って下さい～。": {
+  "en": "Oh, wait~ just a moment~",
+  "nds": "s002-0915"
+ },
+ "受付の女生徒|せんぱいが、呼んでるんで～。": {
+  "en": "Senpai~ is calling for you~",
+  "nds": "s002-0916"
+ },
+ "|（ゴソゴソ）": {
+  "en": "(Rustle rustle)",
+  "nds": "s002-0917"
+ },
+ "受付の女生徒|（は、はい～。えェ～、そうです～。）": {
+  "en": "(Y-Yes~ That's right~)",
+  "nds": "s002-0918"
+ },
+ "受付の女生徒|（あッ、はい～…。わかりました～。）": {
+  "en": "(Oh, okay~... Understood~)",
+  "nds": "s002-0919"
+ },
+ "受付の女生徒|あッ、どうも～、お待たせしました～。": {
+  "en": "Oh, thank you~ for waiting~",
+  "nds": "s002-0920"
+ },
+ "受付の女生徒|裏密せんぱいが～、占ってくれるそうです～。": {
+  "en": "Urami-senpai~ will read~ your fortune~",
+  "nds": "s002-0921"
+ },
+ "受付の女生徒|どうぞ～、こちらへ～…。": {
+  "en": "This way~ please~...",
+  "nds": "s002-0922"
+ },
+ "受付の女生徒|せんぱい～、お願いします～。": {
+  "en": "Senpai~ he's all yours~",
+  "nds": "s002-0923"
+ },
+ "女の声|……。": {
+  "en": "......",
+  "nds": "s002-0924"
+ },
+ "女の声|迷える魂よ～…、ようこそ、我が館へ～…。": {
+  "en": "Lost soul~... welcome to my house~...",
+  "nds": "s002-0925"
+ },
+ "女の声|どうぞ、座って下さい～。": {
+  "en": "Please, have a seat~",
+  "nds": "s002-0926"
+ },
+ "女の声|あたしが、魔界の愛の伝導師～ミサちゃんです～。": {
+  "en": "I'm Misa-chan~ evangelist of love~",
+  "nds": "s002-0927"
+ },
+ "裏密|今日この場所で～、ふたりが出会い語らう～…。": {
+  "en": "Today, in this place~ we two meet and talk~...",
+  "nds": "s002-0938"
+ },
+ "裏密|それじゃ～、これから、あなたの未来を～、": {
+  "en": "Now then~ I will read your future~",
+  "nds": "s002-0948"
+ },
+ "裏密|この愚者の水晶で～、占ってあげます～。": {
+  "en": "with this Ajna crystal ball~",
+  "nds": "s002-0949"
+ },
+ "裏密|この水晶は～、眉間にある第三の眼の力を活性化させて～、": {
+  "en": "This crystal awakens the third eye between your brows~",
+  "nds": "s002-0950"
+ },
+ "裏密|あなたの星気面に、未来の情景を映しだす事ができます～。": {
+  "en": "and projects visions of the future onto your Astral Plane~",
+  "nds": "s002-0951"
+ },
+ "裏密|じゃあ～、まず～、あなたの現在を視てみましょ～。": {
+  "en": "First~ let's look at your present~",
+  "nds": "s002-0952"
+ },
+ "裏密|（ボソボソボソ…）": {
+  "en": "(Mumble mumble mumble...)",
+  "nds": "s002-0953"
+ },
+ "裏密|エロイムエッサイム、エロイムエッサイム…。": {
+  "en": "Eloim, Essaim... Eloim, Essaim...",
+  "nds": "s002-0954"
+ },
+ "裏密|汝、魔界よりいでて、魔界に戻る者。": {
+  "en": "Thou who comest from the demon realm and returnest there.",
+  "nds": "s002-0955"
+ },
+ "裏密|星のダエモーンたる者の輝るエンス・アストラーレを": {
+  "en": "Reveal the shining Ens Astrale of the star's Daemon...",
+  "nds": "s002-0956"
+ },
+ "裏密|映しだし、凡庸なる我の前にそれを、示さん…。": {
+  "en": "and show it before my humble self...",
+  "nds": "s002-0957"
+ },
+ "裏密|……。": {
+  "en": "......",
+  "nds": "s002-0958"
+ },
+ "裏密|汝の名は、{pm}{pn}…。": {
+  "en": "Thy name is {pn} {pm}...",
+  "nds": "s002-0960"
+ },
+ "裏密|汝、占いしものを告げよ…。": {
+  "en": "Speak, thou who wouldst be divined...",
+  "nds": "s002-0961"
+ },
+ "裏密|螺旋の時の果つる淵にいる鍵たる少女―――。": {
+  "en": "A girl who is the key, at the brink where spiral time ends--",
+  "nds": "s002-0963"
+ },
+ "裏密|檻は、檻にあらず、夢は、夢にあらず―――、": {
+  "en": "The cage is no cage, the dream is no dream--",
+  "nds": "s002-0964"
+ },
+ "裏密|大いなる愛の力以て、覚醒への門を開く。": {
+  "en": "By the power of great love, she opens the gate of awakening.",
+  "nds": "s002-0965"
+ },
+ "裏密|荒ぶる龍の示す道を辿りし時、新たなる道は開く。": {
+  "en": "Follow the raging dragon's path; a new road opens.",
+  "nds": "s002-0967"
+ },
+ "裏密|歓喜とは、月の滴りし甘露。甘露とは、古きものに宿り…、": {
+  "en": "Joy is moon-dripped nectar, dwelling in old things...",
+  "nds": "s002-0969"
+ },
+ "裏密|須弥の地に咲く花の如し。": {
+  "en": "like a flower blooming on Mount Sumeru.",
+  "nds": "s002-0970"
+ },
+ "裏密|光満つる螺旋の友なる車輪、その力、邪気打ち払う。": {
+  "en": "The wheel, friend of the shining spiral, drives out evil.",
+  "nds": "s002-0972"
+ },
+ "裏密|同じ時、同じ場所につらなりしふたつの魂。": {
+  "en": "Two souls, joined in the same time and the same place.",
+  "nds": "s002-0974"
+ },
+ "裏密|炎打ち払い、天つらぬく。その力以て、龍への道開く。": {
+  "en": "They quell fire, pierce heaven, open the way to the dragon.",
+  "nds": "s002-0975"
+ },
+ "裏密|闇は、闇の在るべき処へ、人は、人の在るべき処へ。": {
+  "en": "Darkness where darkness belongs; man where man belongs.",
+  "nds": "s002-0977"
+ },
+ "裏密|無垢なる乙女を贄として、魂は、魂の在るべき処へ還る。": {
+  "en": "With a pure maiden as offering, souls return where they belong.",
+  "nds": "s002-0978"
+ },
+ "裏密|冷たき灰色の林の奥、孤独なる魂と狂気なる魂。": {
+  "en": "Deep in the cold, gray woods, a lonely soul and a mad soul.",
+  "nds": "s002-0980"
+ },
+ "裏密|その瞳は、全てを映し、また、全てを映さず。": {
+  "en": "Those eyes reflect all things, and reflect nothing.",
+  "nds": "s002-0981"
+ },
+ "裏密|それは、冷たき魂の慟哭なり。": {
+  "en": "It is the wailing of a cold soul.",
+  "nds": "s002-0982"
+ },
+ "裏密|彼の者、罪を知らず。": {
+  "en": "That one knows no sin.",
+  "nds": "s002-0984"
+ },
+ "裏密|その白き御手に、抗えし縁が在ろうとも、罪を知らず。": {
+  "en": "Though fate defies those white hands, it knows no sin.",
+  "nds": "s002-0985"
+ },
+ "裏密|その道を、導くは、戒めの心なり。": {
+  "en": "What guides that path is a heart of restraint.",
+  "nds": "s002-0986"
+ },
+ "裏密|龍は沈黙を、沈黙は大極の力を、五匹の龍の顎を以て、力とする。": {
+  "en": "Dragon, silence, Taikyoku: power by five dragons' jaws.",
+  "nds": "s002-0988"
+ },
+ "裏密|…う～ん。": {
+  "en": "...Hmmm.",
+  "nds": "s002-0991"
+ },
+ "裏密|終わりました～。": {
+  "en": "All done~",
+  "nds": "s002-0992"
+ },
+ "裏密|いっておきますけど～、占いは、あくまで占いですから～、": {
+  "en": "Just so you know~ a fortune is only a fortune~",
+  "nds": "s002-0993"
+ },
+ "裏密|自分で行動を起こさなければ～、何も変わらない事を御忘れなく～。": {
+  "en": "Don't forget~ nothing changes unless you act yourself~",
+  "nds": "s002-0994"
+ },
+ "裏密|では、また悩みがあったら、来て下さいね～。": {
+  "en": "Come again~ if you have any worries~",
+  "nds": "s002-0996"
+ },
+ "受付の女生徒|またの御越しを～。": {
+  "en": "Please come again~",
+  "nds": "s002-0997"
+ },
+ "京一|よォ、遅かったな。": {
+  "en": "Yo, you took a while.",
+  "nds": "s002-0998"
+ },
+ "京一|裏密に捕まって、生け贄にでもされてんのかとおもったぜ。": {
+  "en": "I figured Urami caught you and made you a sacrifice.",
+  "nds": "s002-0999"
+ },
+ "京一|真神学園も、いいかげん変わったヤツが多いけど―――、": {
+  "en": "Magami's got its share of weirdos--",
+  "nds": "s002-1000"
+ },
+ "京一|裏密は、そん中でもトップクラスだからなァ。": {
+  "en": "and Urami is top-class among 'em.",
+  "nds": "s002-1001"
+ },
+ "京一|まッ、無事に帰って来れただけ、よしとしねェとな。": {
+  "en": "Well, you made it back alive. Let's call that a win.",
+  "nds": "s002-1002"
+ },
+ "京一|わははははは―――ッ。": {
+  "en": "Wahahahaha--!",
+  "nds": "s002-1003"
+ },
+ "裏密|（うふふふ～）": {
+  "en": "(Hee hee hee~)",
+  "nds": "s002-1004"
+ },
+ "京一|は……。": {
+  "en": "Ha......",
+  "nds": "s002-1005"
+ },
+ "京一|なんか寒気がしてきた…。": {
+  "en": "I suddenly got the chills...",
+  "nds": "s002-1007"
+ },
+ "京一|そろそろ行こうぜ。": {
+  "en": "Let's get going.",
+  "nds": "s002-1008"
+ },
+ "京一|他には、図書室と音楽室ってところかな。": {
+  "en": "There's also the library and the music room.",
+  "nds": "s002-1012"
+ },
+ "京一|実はな…この真神学園の図書室には、秘密があるんだ。": {
+  "en": "Actually... Magami's library has a secret.",
+  "nds": "s002-1014"
+ },
+ "京一|くくくくッ…。{pm}屋、おぬしもワルよの～。": {
+  "en": "Heh heh heh heh... You're a wicked one, {pm}.",
+  "nds": "s002-1016"
+ },
+ "京一|ちょっと、こっち来いよ。": {
+  "en": "C'mere a sec.",
+  "nds": "s002-1017"
+ },
+ "京一|実はな…。": {
+  "en": "Thing is...",
+  "nds": "s002-1018"
+ },
+ "京一|見えるんだよ。": {
+  "en": "you can see 'em.",
+  "nds": "s002-1019"
+ },
+ "京一|高いトコロにある本を取るとき、台にのぼるだろ？": {
+  "en": "Girls climb a step to reach the high shelves, right?",
+  "nds": "s002-1020"
+ },
+ "京一|そん時に、チラッとな。": {
+  "en": "You get a little peek.",
+  "nds": "s002-1021"
+ },
+ "京一|いいから聞けって。": {
+  "en": "Just listen, will ya.",
+  "nds": "s002-1023"
+ },
+ "京一|んなカオしねーでも、教えてやるって。": {
+  "en": "No need to make that face, I'll tell you.",
+  "nds": "s002-1029"
+ },
+ "京一|ちょっとだけさ―――、今から行ってみねーか？": {
+  "en": "Just for a bit-- wanna go check it out?",
+  "nds": "s002-1036"
+ },
+ "京一|さすが、話がはえーぜ。": {
+  "en": "Quick on the uptake, I like it.",
+  "nds": "s002-1037"
+ },
+ "京一|そうと決まりゃ、善は急げだ。": {
+  "en": "Then no time like the present.",
+  "nds": "s002-1038"
+ },
+ "京一|まァまァ、いいじゃねーか。": {
+  "en": "C'mon, c'mon, what's the harm?",
+  "nds": "s002-1039"
+ },
+ "京一|ちょっとだけだから、行こーぜ、なッ。": {
+  "en": "Just for a bit. Let's go, okay?",
+  "nds": "s002-1040"
+ },
+ "京一|ほらほらッ。": {
+  "en": "Come on, come on.",
+  "nds": "s002-1041"
+ },
+ "女生徒|きゃッ！！": {
+  "en": "Kyah!!",
+  "nds": "s002-1042"
+ },
+ "女生徒|い、痛った―――ッ。": {
+  "en": "Oww--!",
+  "nds": "s002-1043"
+ },
+ "杏子|チョットォ、どこ見て歩いてんのよッ。": {
+  "en": "Hey! Watch where you're walking!",
+  "nds": "s002-1045"
+ },
+ "杏子|まったく―――んッ！？": {
+  "en": "Honestly-- hm!?",
+  "nds": "s002-1046"
+ },
+ "杏子|きょ、きょ～いちィ。": {
+  "en": "Kyo-Kyouichiii.",
+  "nds": "s002-1047"
+ },
+ "京一|{pm}ッ。俺そういえば、用事を忘れてた。": {
+  "en": "{pm}! Oh, I forgot, I've got stuff to do.",
+  "nds": "s002-1048"
+ },
+ "京一|わりィけど、行くわ。": {
+  "en": "Sorry, gotta go.",
+  "nds": "s002-1049"
+ },
+ "杏子|チ、チョット、京一ッ！！": {
+  "en": "H-Hey, Kyouichi!!",
+  "nds": "s002-1050"
+ },
+ "杏子|まったく、もォ。逃げ足だけは早いんだから。": {
+  "en": "Honestly, geez. He's only fast at running away.",
+  "nds": "s002-1053"
+ },
+ "杏子|痛たた…。": {
+  "en": "Owww...",
+  "nds": "s002-1054"
+ },
+ "杏子|この乙女の柔肌に痣でも残ったら、どうするつもりよッ。": {
+  "en": "What if this maiden's soft skin ends up bruised!?",
+  "nds": "s002-1055"
+ },
+ "杏子|あら―――？": {
+  "en": "Huh--?",
+  "nds": "s002-1056"
+ },
+ "杏子|キミ…、もしかして今日から、３ーＣに来た転校生？": {
+  "en": "Say... are you the new student who joined 3-C next door?",
+  "nds": "s002-1058"
+ },
+ "杏子|確か名前は―――。": {
+  "en": "Your name was--",
+  "nds": "s002-1059"
+ },
+ "杏子|え～と、え～と…、": {
+  "en": "Um, um...",
+  "nds": "s002-1060"
+ },
+ "杏子|そう―――ッ！！{pm}{pn}ッ。": {
+  "en": "That's it--!! {pn} {pm}!",
+  "nds": "s002-1061"
+ },
+ "杏子|へへへへへッ。": {
+  "en": "Hehehehehe.",
+  "nds": "s002-1062"
+ },
+ "杏子|あたし、Ｂ組の遠野杏子。": {
+  "en": "I'm Kyouko Tohno, from class B.",
+  "nds": "s002-1063"
+ },
+ "杏子|じゃ、またね。{pr26}。": {
+  "en": "See you later, {pr26}.",
+  "nds": "s002-1099"
+ },
+ "杏子|じゃね。": {
+  "en": "Bye.",
+  "nds": "s002-1104"
+ },
+ "京一|ん？あれは…、マリアせんせじゃねェか？": {
+  "en": "Hm? Isn't that... Maria-sensei?",
+  "nds": "s002-1119"
+ },
+ "京一|それに、生物の犬神のヤローもいやがる。": {
+  "en": "And that jerk Inugami from biology's there too.",
+  "nds": "s002-1120"
+ },
+ "京一|隠れろッ、{pr00}ッ。": {
+  "en": "Hide, {pr00}!",
+  "nds": "s002-1121"
+ },
+ "犬神|―――君もわかってる筈だ。": {
+  "en": "--You should understand too.",
+  "nds": "s002-1122"
+ },
+ "犬神|俺の話がわからない訳じゃないだろう…。": {
+  "en": "It's not that you don't get what I'm saying...",
+  "nds": "s002-1123"
+ },
+ "マリア|わからないわッ。": {
+  "en": "I don't understand!",
+  "nds": "s002-1124"
+ },
+ "マリア|傲慢で、自分勝手で、他人を傷つけてもおかまいなしッ。": {
+  "en": "Arrogant, selfish, and they don't care who they hurt!",
+  "nds": "s002-1125"
+ },
+ "マリア|アナタこそ、それがわからないワケじゃないでしょッ。": {
+  "en": "Surely YOU understand that.",
+  "nds": "s002-1126"
+ },
+ "犬神|…確かに、人は弱い。": {
+  "en": "...It's true, people are weak.",
+  "nds": "s002-1128"
+ },
+ "犬神|だが、護るべきものがあれば、強くも生きられる生き物なんだ。": {
+  "en": "But with something to protect, they can live strong.",
+  "nds": "s002-1129"
+ },
+ "マリア|それが、愛だとでもいうの？": {
+  "en": "Are you saying that's love?",
+  "nds": "s002-1130"
+ },
+ "マリア|アナタの口から、愛という言葉が聞けるとはおもわなかったわ。": {
+  "en": "I never thought I'd hear the word \"love\" from you.",
+  "nds": "s002-1132"
+ },
+ "犬神|…もう１度、よく考えるんだ。": {
+  "en": "...Think it over carefully, once more.",
+  "nds": "s002-1134"
+ },
+ "京一|やべッ、こっち来るぜッ。隠れろ、{pr00}ッ。": {
+  "en": "Crap, he's coming this way. Hide, {pr00}!",
+  "nds": "s002-1136"
+ },
+ "京一|なんか…えらいモン見ちまったなァ。": {
+  "en": "Man... we saw something big.",
+  "nds": "s002-1139"
+ },
+ "京一|犬神のヤツとマリアせんせが恋人同士とはおもえねェけどなァ。": {
+  "en": "Inugami and Maria-sensei a couple? Nah.",
+  "nds": "s002-1140"
+ },
+ "京一|まッ、深く詮索してもしょーがねェ。": {
+  "en": "Well, no use poking around.",
+  "nds": "s002-1141"
+ },
+ "京一|大人には大人の事情ってもんがあるんだろーしな。": {
+  "en": "Grown-ups have their own business, I guess.",
+  "nds": "s002-1142"
+ },
+ "京一|なんだお前、アン子みたいなヤツだなァ。": {
+  "en": "What, you're just like Anko.",
+  "nds": "s002-1143"
+ },
+ "京一|止めとけよ。": {
+  "en": "Drop it.",
+  "nds": "s002-1146"
+ },
+ "京一|マリアせんせも困るだろーし、深く詮索してもしょーがねェ。": {
+  "en": "It'd only bother Maria-sensei. No use poking around.",
+  "nds": "s002-1147"
+ },
+ "京一|な、なんだよッ。その顔は―――！！": {
+  "en": "Wh-What's with that face--!!",
+  "nds": "s002-1149"
+ },
+ "京一|まァ、今の雰囲気からして、": {
+  "en": "Well, from the mood just now...",
+  "nds": "s002-1150"
+ },
+ "京一|ここで、こーしてても仕様がねェ、別んトコ行こーぜ。": {
+  "en": "No point hanging around here. Let's go somewhere else.",
+  "nds": "s002-1152"
+ },
+ "京一|ワリーなッ、変なコト聞いて。": {
+  "en": "Sorry for the weird question.",
+  "nds": "s002-1192"
+ },
+ "京一|あれ？いねェなァ。": {
+  "en": "Huh? She's not here.",
+  "nds": "s002-1203"
+ },
+ "杏子|マリアセンセーなら、職員会議でいないわよ。": {
+  "en": "Maria-sensei? She's at a staff meeting.",
+  "nds": "s002-1204"
+ },
+ "京一|――――――！！": {
+  "en": "------!!",
+  "nds": "s002-1205"
+ },
+ "杏子|何よ、その顔は…。": {
+  "en": "What's with that face...",
+  "nds": "s002-1206"
+ },
+ "京一|アン子…今からでも遅くない。自首しよう…。": {
+  "en": "Anko... it's not too late. Turn yourself in...",
+  "nds": "s002-1207"
+ },
+ "杏子|はァ？": {
+  "en": "Huh?",
+  "nds": "s002-1208"
+ },
+ "京一|いくら自分が頭がわりィからって職員室に忍び込むとは…。": {
+  "en": "Sneaking into the staff room just 'cause you're dumb...",
+  "nds": "s002-1209"
+ },
+ "京一|ほらッ、出せよ。": {
+  "en": "C'mon, hand it over.",
+  "nds": "s002-1210"
+ },
+ "杏子|何をよ。": {
+  "en": "Hand what over?",
+  "nds": "s002-1211"
+ },
+ "京一|答案だよ、答案ッ。盗んだんだろ？": {
+  "en": "The answers, the test answers! You stole 'em, right?",
+  "nds": "s002-1212"
+ },
+ "京一|俺も何度か挑戦したけど、成功したコトなかったがな。": {
+  "en": "I tried it a bunch of times, but never pulled it off.",
+  "nds": "s002-1213"
+ },
+ "京一|さすが、真神の快盗ルパンの異名をとるアン子だよ。": {
+  "en": "No wonder they call you Magami's Arsene Lupin.",
+  "nds": "s002-1214"
+ },
+ "京一|いや、お見事。まったく―――ん？": {
+  "en": "Bravo, really. Just-- huh?",
+  "nds": "s002-1215"
+ },
+ "京一|なんだ、お前。なんかプルプルしてるぞ。": {
+  "en": "What's up? You're all shaking.",
+  "nds": "s002-1216"
+ },
+ "杏子|―――バ…バ…。": {
+  "en": "--Y... Y...",
+  "nds": "s002-1217"
+ },
+ "京一|…？": {
+  "en": "...?",
+  "nds": "s002-1218"
+ },
+ "杏子|バカァァァァァッ！！": {
+  "en": "You IDIOOOOT!!",
+  "nds": "s002-1219"
+ },
+ "京一|ぐはッ！！": {
+  "en": "Gwah!!",
+  "nds": "s002-1220"
+ },
+ "|（ドサッ）": {
+  "en": "(Thud)",
+  "nds": "s002-1221"
+ },
+ "杏子|あたしが、そんな事するワケないでしょッ！！": {
+  "en": "As if I'd ever do something like that!!",
+  "nds": "s002-1222"
+ },
+ "杏子|あんたって、筋金入りのバカねッ。": {
+  "en": "You're an idiot to the bone!",
+  "nds": "s002-1223"
+ },
+ "京一|あだだ…。": {
+  "en": "Ow ow ow...",
+  "nds": "s002-1224"
+ },
+ "杏子|ふんッ！！": {
+  "en": "Hmph!!",
+  "nds": "s002-1225"
+ },
+ "京一|くそッ。あいつ、おもいっきり叩きやがって…。": {
+  "en": "Damn. She hit me as hard as she could...",
+  "nds": "s002-1226"
+ },
+ "京一|ムチウチにでもなったらどーするつもりなんだッ。": {
+  "en": "What if I get whiplash or something!?",
+  "nds": "s002-1227"
+ },
+ "京一|あたたた…。": {
+  "en": "Ouch...",
+  "nds": "s002-1228"
+ },
+ "京一|マリアせんせはいねェし、平手打ちはされるし―――。": {
+  "en": "No Maria-sensei, and I get slapped--",
+  "nds": "s002-1229"
+ },
+ "京一|くそッ。{pr00}ッ、教室戻ろうぜッ。": {
+  "en": "Damn. {pr00}, let's head back to class.",
+  "nds": "s002-1230"
+ },
+ "京一|じゃ、行こうぜ。": {
+  "en": "Well, let's go.",
+  "nds": "s002-1261"
+ },
+ "女生徒の声|きょ～いちく～ん…。": {
+  "en": "Kyouichi-kuuun...",
+  "nds": "s002-1271"
+ },
+ "京一|うッ、裏密ッ。": {
+  "en": "Ugh, Urami!",
+  "nds": "s002-1273"
+ },
+ "京一|おッ、お前、いま占ってるはずじゃ…。": {
+  "en": "Y-You're supposed to be telling fortunes right now...",
+  "nds": "s002-1275"
+ },
+ "裏密|あたしに似せたゴーレムを置いて、代わりをさせてるの～。": {
+  "en": "I left a golem that looks like me~ to fill in~",
+  "nds": "s002-1277"
+ },
+ "京一|ぢャッ、俺たちは、これで―――。": {
+  "en": "W-Well, we'll be going--",
+  "nds": "s002-1303"
+ },
+ "裏密|うふふふ～、何処行くの～。": {
+  "en": "Hee hee hee~ Where are you going~",
+  "nds": "s002-1304"
+ },
+ "京一|どッ、ドコ行くの、って、昼休みももう終わりだし…。": {
+  "en": "Wh-Where? Well, lunch break's almost over...",
+  "nds": "s002-1305"
+ },
+ "京一|なッ、{pr00}。": {
+  "en": "Right, {pr00}?",
+  "nds": "s002-1306"
+ },
+ "京一|おォ～、愛しの{pr00}よッ。": {
+  "en": "Ohhh, my beloved {pr00}!",
+  "nds": "s002-1307"
+ },
+ "京一|さァ、いざ行かん。我らが、安息の地へ―――。": {
+  "en": "Come, let us depart! To our haven of rest--",
+  "nds": "s002-1308"
+ },
+ "京一|（バッ、バカッ。話を合わせろッ！！）": {
+  "en": "(Y-You idiot! Play along!!)",
+  "nds": "s002-1309"
+ },
+ "京一|おッ、どうした{pr00}ッ。なんだ、深刻な顔してッ。": {
+  "en": "What's wrong, {pr00}? Why so serious?",
+  "nds": "s002-1310"
+ },
+ "京一|そうかッ！！はやく教室に戻りたいんだな？": {
+  "en": "I see!! You want to hurry back to class!",
+  "nds": "s002-1311"
+ },
+ "京一|そーか、そーか。": {
+  "en": "I see, I see.",
+  "nds": "s002-1312"
+ },
+ "京一|そーなんだよ。": {
+  "en": "That's right.",
+  "nds": "s002-1313"
+ },
+ "京一|ホントはもっと、裏密と話してたいんだけどなァ。": {
+  "en": "I'd really love to keep talking with you, Urami...",
+  "nds": "s002-1314"
+ },
+ "京一|俺たち、教室に戻んなきゃなんねェんだよッ。": {
+  "en": "but we've gotta get back to class!",
+  "nds": "s002-1315"
+ },
+ "京一|わりィな、裏密。": {
+  "en": "Sorry, Urami.",
+  "nds": "s002-1316"
+ },
+ "裏密|ふ～ん…。うふふふ～。": {
+  "en": "Hmm~... Hee hee hee~",
+  "nds": "s002-1317"
+ },
+ "京一|あはははははははッ。": {
+  "en": "Ahahahahahahaha!",
+  "nds": "s002-1318"
+ },
+ "裏密|あァ～、そうだ～。": {
+  "en": "Oh~ I know~",
+  "nds": "s002-1324"
+ },
+ "京一|なッ、なんだよ、いったい。": {
+  "en": "Wh-What is it now?",
+  "nds": "s002-1325"
+ },
+ "裏密|{pr07}に、これあげる～。": {
+  "en": "{pr07}, I'll give you this~",
+  "nds": "s002-1326"
+ },
+ "裏密|この間、月刊黒ミサ通信の通販で買ったんだけど～、": {
+  "en": "I bought it from the Monthly Black Mass mail-order~",
+  "nds": "s002-1327"
+ },
+ "裏密|あたしは、使わないから～、あげる～。": {
+  "en": "but I won't use it~ so it's yours~",
+  "nds": "s002-1328"
+ },
+ "裏密|うふふふ～。じゃあね～…。": {
+  "en": "Hee hee hee~ Bye-bye~...",
+  "nds": "s002-1329"
+ },
+ "京一|ははははは…。": {
+  "en": "Hahahahaha...",
+  "nds": "s002-1331"
+ },
+ "京一|はッ、はやく行こうぜ。": {
+  "en": "L-Let's hurry up and go.",
+  "nds": "s002-1335"
+ },
+ "女生徒の声|へへへッ、じゃないわよ。まったく…。": {
+  "en": "Don't \"heh heh heh\" me. Honestly...",
+  "nds": "s002-1371"
+ },
+ "杏子|げッ、アン子じゃないわよッ。": {
+  "en": "Don't \"gah, Anko\" me!",
+  "nds": "s002-1375"
+ },
+ "京一|い…いやァ。": {
+  "en": "W-Well...",
+  "nds": "s002-1377"
+ },
+ "杏子|あんたの、品のなさが伝染ったらどうするつもりッ。": {
+  "en": "What if your lack of class rubs off on him!?",
+  "nds": "s002-1378"
+ },
+ "京一|いや、その…。": {
+  "en": "Well, uh...",
+  "nds": "s002-1379"
+ },
+ "小蒔|まったく…ホントだよ。": {
+  "en": "Seriously... she's right.",
+  "nds": "s002-1380"
+ },
+ "小蒔|京一は、スケベを絵に描いて、額に貼ったようなヤツだからねッ。": {
+  "en": "Kyouichi is the textbook definition of a pervert!",
+  "nds": "s002-1381"
+ },
+ "京一|こ、小蒔ッ。なんで、お前が―――。": {
+  "en": "K-Komaki! What are you doing here--",
+  "nds": "s002-1382"
+ },
+ "小蒔|べーッ。": {
+  "en": "Bleh!",
+  "nds": "s002-1383"
+ },
+ "小蒔|ボクは、アン子が、犬神先生に教材の資料探し頼まれたから、": {
+  "en": "Inugami-sensei asked Anko to find some class materials...",
+  "nds": "s002-1384"
+ },
+ "小蒔|手伝ってあげてたんだよ。": {
+  "en": "so I was helping her.",
+  "nds": "s002-1385"
+ },
+ "杏子|それより、あんたねェ―――。": {
+  "en": "More importantly, you--",
+  "nds": "s002-1386"
+ },
+ "小蒔|そうだよ、京一ッ。": {
+  "en": "That's right, Kyouichi!",
+  "nds": "s002-1387"
+ },
+ "京一|おっと――――――。": {
+  "en": "Oops------",
+  "nds": "s002-1388"
+ },
+ "京一|遠野さんに、桜井さん。": {
+  "en": "Tohno-san, Sakurai-san.",
+  "nds": "s002-1390"
+ },
+ "京一|すいませんが、急ぐんで。それじゃッ。": {
+  "en": "Sorry, but I'm in a hurry. Bye!",
+  "nds": "s002-1391"
+ },
+ "杏子・小蒔|チ、チョット、京一ッ！！": {
+  "en": "H-Hey, Kyouichi!!",
+  "nds": "s002-1394"
+ },
+ "京一|ハハハハッ、さらばッ。": {
+  "en": "Hahahaha! Farewell!",
+  "nds": "s002-1395"
+ },
+ "小蒔|あッ、逃げた…。": {
+  "en": "Ah, he ran...",
+  "nds": "s002-1396"
+ },
+ "小蒔|あいかわらず、逃げ足は超一流だね。": {
+  "en": "First-class at running away, as always.",
+  "nds": "s002-1399"
+ },
+ "杏子|ホント…。": {
+  "en": "Seriously...",
+  "nds": "s002-1400"
+ },
+ "杏子|あの京一に気とられてて―――。": {
+  "en": "I got so distracted by that idiot Kyouichi--",
+  "nds": "s002-1402"
+ },
+ "小蒔|そうそう、アン子ッ。": {
+  "en": "Oh, right, Anko!",
+  "nds": "s002-1403"
+ },
+ "小蒔|カレが、さっき話してた転校生の{pm}{pn}クン。": {
+  "en": "This is the new guy I mentioned, {pn} {pm}-kun.",
+  "nds": "s002-1404"
+ },
+ "小蒔|{pr03}―――、アン子とは初対面だよね。": {
+  "en": "{pr03}-- this is your first time meeting Anko, right?",
+  "nds": "s002-1405"
+ },
+ "小蒔|カノジョ、遠野杏子。": {
+  "en": "This is Kyouko Tohno.",
+  "nds": "s002-1406"
+ },
+ "小蒔|みんなは、アン子って呼んでるけどね。": {
+  "en": "Everybody calls her Anko, though.",
+  "nds": "s002-1407"
+ },
+ "小蒔|新聞部の部長なんだよ。": {
+  "en": "She's president of the newspaper club.",
+  "nds": "s002-1408"
+ },
+ "杏子|こんちはッ、{pr26}。": {
+  "en": "Hi there, {pr26}.",
+  "nds": "s002-1412"
+ },
+ "杏子|あたし、３ーＢの遠野杏子。": {
+  "en": "I'm Kyouko Tohno, from 3-B.",
+  "nds": "s002-1413"
+ },
+ "杏子|君の噂は、隣の３ーＢのクラスにも聞こえてきてるわよ。": {
+  "en": "We've heard rumors about you next door in 3-B.",
+  "nds": "s002-1414"
+ },
+ "杏子|よろしくね。": {
+  "en": "Nice to meet you.",
+  "nds": "s002-1415"
+ },
+ "小蒔|ホントだ、こんな時間ッ。": {
+  "en": "Oh no, look at the time!",
+  "nds": "s002-1444"
+ },
+ "小蒔|アン子、はやく行こッ。": {
+  "en": "Anko, let's hurry.",
+  "nds": "s002-1445"
+ },
+ "杏子|う、うんッ。": {
+  "en": "O-Okay!",
+  "nds": "s002-1446"
+ },
+ "小蒔|じゃあね、{pr03}ッ。": {
+  "en": "See ya, {pr03}!",
+  "nds": "s002-1447"
+ },
+ "杏子|ごめんねッ。今度、ゆっくり話しましょ。": {
+  "en": "Sorry! Let's talk properly next time.",
+  "nds": "s002-1448"
+ },
+ "京一|わりィな、{pr00}。": {
+  "en": "Sorry about that, {pr00}.",
+  "nds": "s002-1457"
+ },
+ "京一|で…、次はどこへ行くんだ、{pr00}。": {
+  "en": "So... where to next, {pr00}?",
+  "nds": "s002-1458"
+ },
+ "京一|あとは、１階だけだな。": {
+  "en": "That just leaves the 1st floor.",
+  "nds": "s002-1461"
+ },
+ "京一|あとは、２階だけだな。": {
+  "en": "That just leaves the 2nd floor.",
+  "nds": "s002-1463"
+ },
+ "京一|あとは、３階だけだな。": {
+  "en": "That just leaves the 3rd floor.",
+  "nds": "s002-1465"
+ },
+ "佐久間|クッ…。": {
+  "en": "Ngh...",
+  "nds": "s004-0001"
+ },
+ "京一|もう、やめときな…。": {
+  "en": "That's enough, man...",
+  "nds": "s004-0002"
+ },
+ "京一|これ以上やるってんなら俺も容赦しないぜ。": {
+  "en": "Keep this up and\nI won't go easy on you either.",
+  "nds": "s004-0003"
+ },
+ "佐久間|うるせェ…。": {
+  "en": "Shut up...",
+  "nds": "s004-0004"
+ },
+ "佐久間|ぶっ…殺して…、や…るッ。": {
+  "en": "I'll... kill...\nyou...",
+  "nds": "s004-0005"
+ },
+ "佐久間|ま…まちやがれ…。": {
+  "en": "W-wait...",
+  "nds": "s004-0007"
+ },
+ "佐久間|クソッ…。": {
+  "en": "Damn it...",
+  "nds": "s004-0008"
+ },
+ "男生徒|そこまでだ、佐久間ッ。": {
+  "en": "That's enough, Sakuma!",
+  "nds": "s004-0009"
+ },
+ "佐久間|醍醐――――！！": {
+  "en": "Daigo----!!",
+  "nds": "s004-0010"
+ },
+ "醍醐|そのぐらいでやめとけ、佐久間……。": {
+  "en": "That'll do,\nSakuma......",
+  "nds": "s004-0011"
+ },
+ "美里|佐久間くん…。": {
+  "en": "Sakuma-kun...",
+  "nds": "s004-0012"
+ },
+ "佐久間|みさ…と…。": {
+  "en": "Mi...sato...",
+  "nds": "s004-0013"
+ },
+ "美里|もう止めて、佐久間くん…。": {
+  "en": "Please stop, Sakuma-kun...",
+  "nds": "s004-0014"
+ },
+ "佐久間|クッ、クソ…。": {
+  "en": "Ngh, damn it...",
+  "nds": "s004-0015"
+ },
+ "美里|…佐久間くん。": {
+  "en": "...Sakuma-kun.",
+  "nds": "s004-0017"
+ },
+ "佐久間|うゥ……。": {
+  "en": "Ugh......",
+  "nds": "s004-0018"
+ },
+ "醍醐|……。": {
+  "en": "......",
+  "nds": "s004-0019"
+ },
+ "醍醐|今やめれば、私刑の事は目をつぶってやろう。": {
+  "en": "Stop now, and I'll turn a blind\neye to this lynching.",
+  "nds": "s004-0020"
+ },
+ "醍醐|佐久間ッ！！": {
+  "en": "Sakuma!!",
+  "nds": "s004-0022"
+ },
+ "佐久間|わ…わかった…。": {
+  "en": "F-fine...",
+  "nds": "s004-0023"
+ },
+ "京一|そうそう、良いコは聞き分けがイイのに限るぜ。": {
+  "en": "That's it. Good boys know\nwhen to listen.",
+  "nds": "s004-0024"
+ },
+ "佐久間|て、てめえッ…。": {
+  "en": "Why, you...",
+  "nds": "s004-0025"
+ },
+ "醍醐|よさないかッ！！": {
+  "en": "Knock it off!!",
+  "nds": "s004-0026"
+ },
+ "醍醐|京一ッ、お前も佐久間を挑発するなッ。": {
+  "en": "Kyouichi, quit\nprovoking Sakuma, too.",
+  "nds": "s004-0027"
+ },
+ "京一|へいへいッ。": {
+  "en": "Yeah, yeah.",
+  "nds": "s004-0028"
+ },
+ "醍醐|まったく…、": {
+  "en": "Honestly...",
+  "nds": "s004-0029"
+ },
+ "醍醐|俺が、学校にいない時に、問題を起こしてくれるな。": {
+  "en": "Don't go making trouble\nwhile I'm not at school.",
+  "nds": "s004-0030"
+ },
+ "京一|ふんッ。そういや、今日は姿が見えなかったな。": {
+  "en": "Hmph. Come to think of it,\nI didn't see you around today.",
+  "nds": "s004-0031"
+ },
+ "醍醐|トレーニングジムに篭りっきりだったのさ。": {
+  "en": "I was holed up at\nthe training gym all day.",
+  "nds": "s004-0032"
+ },
+ "京一|格闘技オタクが…。": {
+  "en": "Martial arts nerd...",
+  "nds": "s004-0033"
+ },
+ "醍醐|ははは。": {
+  "en": "Hahaha.",
+  "nds": "s004-0034"
+ },
+ "醍醐|転校生―――、{pr02}とかいったか。": {
+  "en": "The transfer student---\n{pr02}, was it?",
+  "nds": "s004-0035"
+ },
+ "醍醐|レスリング部の部員がいいがかりをつけたようであやまるよ。": {
+  "en": "I apologize for my wrestlers\npicking a fight with you.",
+  "nds": "s004-0036"
+ },
+ "醍醐|――――――すまん。": {
+  "en": "------I'm sorry.",
+  "nds": "s004-0037"
+ },
+ "醍醐|はははッ。": {
+  "en": "Hahaha!",
+  "nds": "s004-0038"
+ },
+ "醍醐|どこまで本気でいってるのかわからんが、": {
+  "en": "I can't tell how serious\nyou are,",
+  "nds": "s004-0039"
+ },
+ "醍醐|そういってもらえると助かるよ。": {
+  "en": "but I appreciate\nyou saying so.",
+  "nds": "s004-0040"
+ },
+ "醍醐|いや、先に喧嘩を売ったのはこっちだからな。": {
+  "en": "No, we were the ones\nwho picked the fight.",
+  "nds": "s004-0041"
+ },
+ "醍醐|だが…、そういってもらえると助かるよ。": {
+  "en": "But... I appreciate\nyou saying so.",
+  "nds": "s004-0042"
+ },
+ "醍醐|謝るのは、当然さ。": {
+  "en": "An apology's the least I owe.",
+  "nds": "s004-0044"
+ },
+ "醍醐|さっき、佐久間相手に立ち回りを見せた男とは別人だな。": {
+  "en": "You're not the same man who\ntook on Sakuma a moment ago.",
+  "nds": "s004-0045"
+ },
+ "醍醐|案外、執念深いんだな。": {
+  "en": "You hold a grudge more\nthan I'd have guessed.",
+  "nds": "s004-0046"
+ },
+ "醍醐|いや…、先に喧嘩を売ったのはこっちだからな。": {
+  "en": "No... we were the ones\nwho picked the fight.",
+  "nds": "s004-0047"
+ },
+ "醍醐|謝るのは、当然か。": {
+  "en": "I suppose I owe you an apology.",
+  "nds": "s004-0048"
+ },
+ "醍醐|俺は、醍醐雄矢。": {
+  "en": "I'm Yuuya Daigo.",
+  "nds": "s004-0049"
+ },
+ "醍醐|お前と同じＣ組の生徒だ。レスリング部の部長をしている。": {
+  "en": "Class C, same as you.\nCaptain of the wrestling club.",
+  "nds": "s004-0050"
+ },
+ "醍醐|よろしく。": {
+  "en": "Good to meet you.",
+  "nds": "s004-0051"
+ },
+ "醍醐|人の趣味をどうこういうつもりはないが、俺はその…、": {
+  "en": "I'm not one to judge other\npeople's tastes, but I'm, uh...",
+  "nds": "s004-0052"
+ },
+ "醍醐|まァ、なんだ…。": {
+  "en": "Well, you know...",
+  "nds": "s004-0053"
+ },
+ "京一|シャレの通じねェヤツだな。んな事マジメに考えんなよ。": {
+  "en": "Can't you take a joke?\nDon't take it so seriously.",
+  "nds": "s004-0054"
+ },
+ "醍醐|佐久間も、その雰囲気にだまされたって訳か。": {
+  "en": "So that air of yours fooled\nSakuma too, did it?",
+  "nds": "s004-0057"
+ },
+ "醍醐|それにしても…、": {
+  "en": "Still...",
+  "nds": "s004-0058"
+ },
+ "醍醐|はははッ。おもしろい奴だな。": {
+  "en": "Hahaha! You're an\ninteresting guy.",
+  "nds": "s004-0059"
+ },
+ "醍醐|あァ、こっちこそ。": {
+  "en": "Yeah, likewise.",
+  "nds": "s004-0061"
+ },
+ "醍醐|ははははッ。そんな顔すんな。": {
+  "en": "Hahahaha!\nDon't make that face.",
+  "nds": "s004-0063"
+ },
+ "醍醐|こう見えても、俺はやさしいんだぜ。": {
+  "en": "I may not look it,\nbut I'm a gentle guy.",
+  "nds": "s004-0064"
+ },
+ "醍醐|しかし、お前も無茶するなァ。": {
+  "en": "But you're a reckless one, too.",
+  "nds": "s004-0065"
+ },
+ "醍醐|ははははッ。だんまりか。": {
+  "en": "Hahahaha!\nThe silent type, eh?",
+  "nds": "s004-0066"
+ },
+ "醍醐|まァ、最近は、口数の多い男が多いから、貴重な存在だな。": {
+  "en": "Well, these days most guys talk\ntoo much. You're a rare one.",
+  "nds": "s004-0067"
+ },
+ "醍醐|しかし…、": {
+  "en": "But...",
+  "nds": "s004-0068"
+ },
+ "醍醐|その調子でやられたんじゃ、佐久間が怒るのも無理ないな。": {
+  "en": "Treated like that, no wonder\nSakuma got angry.",
+  "nds": "s004-0069"
+ },
+ "醍醐|まァ、そうでなくてもウチの部員は、血の気が多いからな。": {
+  "en": "Well, even without that, my\nclub's full of hotheads.",
+  "nds": "s004-0070"
+ },
+ "醍醐|ははははッ。": {
+  "en": "Hahahaha!",
+  "nds": "s004-0071"
+ },
+ "醍醐|俺が駆けつけたからいいようなものの、": {
+  "en": "It's lucky I got here\nin time, but",
+  "nds": "s004-0074"
+ },
+ "醍醐|君もあんまり粋がらない事だ。": {
+  "en": "don't go acting too tough yourself.",
+  "nds": "s004-0075"
+ },
+ "京一|まァまァ。いいじゃねェか、醍醐。": {
+  "en": "Now, now.\nWhat's the harm, Daigo?",
+  "nds": "s004-0076"
+ },
+ "醍醐|お前なァ…。": {
+  "en": "You, I swear...",
+  "nds": "s004-0077"
+ },
+ "京一|それにしても、よくここがわかったな。": {
+  "en": "Still, how'd you know\nwe were here?",
+  "nds": "s004-0078"
+ },
+ "醍醐|あァ、それなんだが…。": {
+  "en": "Ah, about that...",
+  "nds": "s004-0079"
+ },
+ "醍醐|美里に感謝するんだな。": {
+  "en": "You can thank Misato.",
+  "nds": "s004-0080"
+ },
+ "醍醐|彼女が、真っ先に俺に知らせてくれたんだ。": {
+  "en": "She was the first one\nto tell me.",
+  "nds": "s004-0081"
+ },
+ "美里|あ…あの、私…。": {
+  "en": "Ah... um, I...",
+  "nds": "s004-0082"
+ },
+ "醍醐|あの慌て方は、尋常じゃなかったぜ―――。": {
+  "en": "She was in a real\npanic, too---",
+  "nds": "s004-0083"
+ },
+ "醍醐|{pm}くんが危ない、ってな。": {
+  "en": "saying {pm}-kun was in danger.",
+  "nds": "s004-0084"
+ },
+ "美里|もうッ、醍醐くん。": {
+  "en": "Geez, Daigo-kun.",
+  "nds": "s004-0085"
+ },
+ "醍醐|はははははッ。": {
+  "en": "Hahahahaha!",
+  "nds": "s004-0086"
+ },
+ "醍醐|まァ、いらぬ心配だったみたいだな…。": {
+  "en": "Well, looks like there was\nno need to worry...",
+  "nds": "s004-0087"
+ },
+ "醍醐|それにしても、凄い技だな。": {
+  "en": "That's some technique, though.",
+  "nds": "s004-0088"
+ },
+ "醍醐|昔、古武道で似たような技を見たことがあるが…。": {
+  "en": "I once saw something like it\nin old-style martial arts...",
+  "nds": "s004-0089"
+ },
+ "京一|醍醐―――、お前も手合わせしてみるか？": {
+  "en": "Daigo--- want to\ngo a round with him?",
+  "nds": "s004-0090"
+ },
+ "醍醐|さあ…な。": {
+  "en": "Who knows...",
+  "nds": "s004-0091"
+ },
+ "京一|ふんッ。": {
+  "en": "Hmph.",
+  "nds": "s004-0092"
+ },
+ "醍醐|まァ、いずれにせよ、よく来たな。": {
+  "en": "Well, either way,\nwelcome.",
+  "nds": "s004-0093"
+ },
+ "醍醐|我が真神―――、": {
+  "en": "To our Magami---",
+  "nds": "s004-0094"
+ },
+ "醍醐|いや…、": {
+  "en": "No...",
+  "nds": "s004-0095"
+ },
+ "醍醐|もうひとつの呼び名を教えておいた方がいいかな。": {
+  "en": "Maybe I should tell you\nits other name.",
+  "nds": "s004-0096"
+ },
+ "醍醐|誰がいいだしたかは知らんが、": {
+  "en": "I don't know who started it,",
+  "nds": "s004-0098"
+ },
+ "醍醐|いつの頃からか、この真神学園はこう呼ばれている…。": {
+  "en": "but at some point, Magami\nAcademy came to be called...",
+  "nds": "s004-0099"
+ },
+ "醍醐|魔人学園―――とな。": {
+  "en": "Majin Academy---that's what.",
+  "nds": "s004-0100"
+ }
+}

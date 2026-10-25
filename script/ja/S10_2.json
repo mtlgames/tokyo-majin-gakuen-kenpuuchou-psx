@@ -1,0 +1,224 @@
+[
+ {
+  "id": "S10_2-0001",
+  "kind": "dialog",
+  "first": 3,
+  "last": 3,
+  "speaker": "佐久間",
+  "text": "ぐおォッ・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S10_2-0002",
+  "kind": "dialog",
+  "first": 13,
+  "last": 13,
+  "speaker": "佐久間",
+  "text": "があァァッ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S10_2-0003",
+  "kind": "dialog",
+  "first": 22,
+  "last": 23,
+  "speaker": "小蒔",
+  "text": "佐久間の身体が・・・、\n消えていく・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S10_2-0004",
+  "kind": "dialog",
+  "first": 34,
+  "last": 34,
+  "speaker": "小蒔",
+  "text": "・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S10_2-0005",
+  "kind": "dialog",
+  "first": 35,
+  "last": 35,
+  "speaker": "醍醐",
+  "text": "さ・・・くま・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S10_2-0006",
+  "kind": "dialog",
+  "first": 37,
+  "last": 38,
+  "speaker": "醍醐",
+  "text": "おれ・・・は・・・、\n俺は・・・お前を・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S10_2-0007",
+  "kind": "dialog",
+  "first": 42,
+  "last": 42,
+  "speaker": "醍醐",
+  "text": "佐久間・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S10_2-0008",
+  "kind": "dialog",
+  "first": 43,
+  "last": 43,
+  "speaker": "小蒔",
+  "text": "醍醐クン・・・？",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S10_2-0009",
+  "kind": "dialog",
+  "first": 49,
+  "last": 49,
+  "speaker": "醍醐",
+  "text": "触るな―――ッ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S10_2-0010",
+  "kind": "dialog",
+  "first": 56,
+  "last": 56,
+  "speaker": "醍醐",
+  "text": "俺に触るな、桜井・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S10_2-0011",
+  "kind": "dialog",
+  "first": 57,
+  "last": 58,
+  "speaker": "醍醐",
+  "text": "俺は・・・、\n佐久間を―――、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S10_2-0012",
+  "kind": "dialog",
+  "first": 59,
+  "last": 59,
+  "speaker": "醍醐",
+  "text": "俺は・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S10_2-0013",
+  "kind": "dialog",
+  "first": 65,
+  "last": 65,
+  "speaker": "小蒔",
+  "text": "醍醐クンッ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S10_2-0014",
+  "kind": "dialog",
+  "first": 66,
+  "last": 66,
+  "speaker": "醍醐",
+  "text": "・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S10_2-0015",
+  "kind": "dialog",
+  "first": 67,
+  "last": 67,
+  "speaker": "小蒔",
+  "text": "待ってよッ、醍醐クンッ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S10_2-0016",
+  "kind": "dialog",
+  "first": 68,
+  "last": 68,
+  "speaker": "小蒔",
+  "text": "ドコ行くんだよッ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S10_2-0017",
+  "kind": "dialog",
+  "first": 69,
+  "last": 69,
+  "speaker": "醍醐",
+  "text": "・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S10_2-0018",
+  "kind": "dialog",
+  "first": 76,
+  "last": 76,
+  "speaker": "小蒔",
+  "text": "醍醐クンッ―――！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ }
+]

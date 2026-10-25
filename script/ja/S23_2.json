@@ -1,0 +1,540 @@
+[
+ {
+  "id": "S23_2-0001",
+  "kind": "dialog",
+  "first": 2,
+  "last": 2,
+  "speaker": "柳生",
+  "text": "ば・・・ばかな・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S23_2-0002",
+  "kind": "dialog",
+  "first": 3,
+  "last": 4,
+  "speaker": "柳生",
+  "text": "貴様らのこの《力》は、\nいったい・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S23_2-0003",
+  "kind": "dialog",
+  "first": 5,
+  "last": 5,
+  "speaker": "柳生",
+  "text": "まるで、龍脈の―――ッ！？",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S23_2-0004",
+  "kind": "dialog",
+  "first": 6,
+  "last": 6,
+  "speaker": "柳生",
+  "text": "・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S23_2-0005",
+  "kind": "dialog",
+  "first": 8,
+  "last": 8,
+  "speaker": "柳生",
+  "text": "ふっふっふっ・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S23_2-0006",
+  "kind": "dialog",
+  "first": 11,
+  "last": 12,
+  "speaker": "柳生",
+  "text": "そうか・・・。\nそうだったか・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S23_2-0007",
+  "kind": "dialog",
+  "first": 13,
+  "last": 13,
+  "speaker": "柳生",
+  "text": "貴様らは、¦選«・»¦ば«・»¦れ«・»¦た«・»訳か。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S23_2-0008",
+  "kind": "dialog",
+  "first": 14,
+  "last": 14,
+  "speaker": "小蒔",
+  "text": "・・・・・・？",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S23_2-0009",
+  "kind": "dialog",
+  "first": 15,
+  "last": 16,
+  "speaker": "柳生",
+  "text": "貴様らは、¦天海«てんかい»がこの¦東京«ま　ち»にかけた\n呪法によって、選ばれたのだ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S23_2-0010",
+  "kind": "dialog",
+  "first": 17,
+  "last": 18,
+  "speaker": "柳生",
+  "text": "龍脈と、《黄龍の器》を\n護る者としてな・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S23_2-0011",
+  "kind": "dialog",
+  "first": 19,
+  "last": 19,
+  "speaker": "小蒔",
+  "text": "ボクらが・・・、",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S23_2-0012",
+  "kind": "dialog",
+  "first": 20,
+  "last": 20,
+  "speaker": "醍醐",
+  "text": "俺たちが、龍脈を護る者？",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S23_2-0013",
+  "kind": "dialog",
+  "first": 21,
+  "last": 21,
+  "speaker": "柳生",
+  "text": "・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S23_2-0014",
+  "kind": "dialog",
+  "first": 22,
+  "last": 23,
+  "speaker": "柳生",
+  "text": "《黄龍の器》、\n《菩薩眼の娘》―――、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S23_2-0015",
+  "kind": "dialog",
+  "first": 24,
+  "last": 25,
+  "speaker": "柳生",
+  "text": "そして、その護り手たる\n《選ばれし者》共―――。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S23_2-0016",
+  "kind": "dialog",
+  "first": 26,
+  "last": 27,
+  "speaker": "柳生",
+  "text": "因果の輪は、今も途絶えず\n巡り続けているか・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S23_2-0017",
+  "kind": "dialog",
+  "first": 28,
+  "last": 28,
+  "speaker": "美里",
+  "text": "・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S23_2-0018",
+  "kind": "dialog",
+  "first": 29,
+  "last": 29,
+  "speaker": "柳生",
+  "text": "天海め・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S23_2-0019",
+  "kind": "dialog",
+  "first": 30,
+  "last": 30,
+  "speaker": "柳生",
+  "text": "死して¦尚«なお»、俺の邪魔をするか。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S23_2-0020",
+  "kind": "dialog",
+  "first": 31,
+  "last": 31,
+  "speaker": "柳生",
+  "text": "ふっふっふっ・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S23_2-0021",
+  "kind": "dialog",
+  "first": 34,
+  "last": 34,
+  "speaker": "柳生",
+  "text": "だが、もう遅い・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S23_2-0022",
+  "kind": "dialog",
+  "first": 35,
+  "last": 36,
+  "speaker": "柳生",
+  "text": "まもなく、¦黄龍«こうりゅう»が\n¦目醒«め　さ゛»める・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S23_2-0023",
+  "kind": "dialog",
+  "first": 37,
+  "last": 38,
+  "speaker": "柳生",
+  "text": "この俺の造り上げた\n《陰の器》によってな・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S23_2-0024",
+  "kind": "dialog",
+  "first": 39,
+  "last": 40,
+  "speaker": "柳生",
+  "text": "何もかも、\nもう・・・遅い・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S23_2-0025",
+  "kind": "dialog",
+  "first": 44,
+  "last": 44,
+  "speaker": "醍醐",
+  "text": "・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S23_2-0026",
+  "kind": "dialog",
+  "first": 48,
+  "last": 48,
+  "speaker": "京一",
+  "text": "醍醐ッ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S23_2-0027",
+  "kind": "dialog",
+  "first": 49,
+  "last": 49,
+  "speaker": "醍醐",
+  "text": "ああッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S23_2-0028",
+  "kind": "dialog",
+  "first": 59,
+  "last": 59,
+  "speaker": "小蒔",
+  "text": "あッ、あそこ―――ッ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S23_2-0029",
+  "kind": "dialog",
+  "first": 62,
+  "last": 62,
+  "speaker": "少年",
+  "text": "・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S23_2-0030",
+  "kind": "dialog",
+  "first": 63,
+  "last": 63,
+  "speaker": "美里",
+  "text": "あなた・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S23_2-0031",
+  "kind": "dialog",
+  "first": 64,
+  "last": 64,
+  "speaker": "少年",
+  "text": "・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S23_2-0032",
+  "kind": "dialog",
+  "first": 65,
+  "last": 65,
+  "speaker": "京一",
+  "text": "おいッ、てめェ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S23_2-0033",
+  "kind": "dialog",
+  "first": 66,
+  "last": 66,
+  "speaker": "少年",
+  "text": "・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S23_2-0034",
+  "kind": "dialog",
+  "first": 68,
+  "last": 68,
+  "speaker": "醍醐",
+  "text": "おいッ、こいつ―――。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S23_2-0035",
+  "kind": "dialog",
+  "first": 69,
+  "last": 69,
+  "speaker": "少年",
+  "text": "・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S23_2-0036",
+  "kind": "dialog",
+  "first": 71,
+  "last": 71,
+  "speaker": "少年",
+  "text": "我が名は、¦渦王須«か　お　す»―――。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S23_2-0037",
+  "kind": "dialog",
+  "first": 72,
+  "last": 72,
+  "speaker": "京一",
+  "text": "かおすゥ？",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S23_2-0038",
+  "kind": "dialog",
+  "first": 73,
+  "last": 73,
+  "speaker": "渦王須",
+  "text": "我は、全てを¦統«す»べし者―――。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S23_2-0039",
+  "kind": "dialog",
+  "first": 74,
+  "last": 74,
+  "speaker": "美里",
+  "text": "それじゃ、あなたが・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S23_2-0040",
+  "kind": "dialog",
+  "first": 75,
+  "last": 75,
+  "speaker": "渦王須",
+  "text": "我が名は、¦渦王須«か　お　す»―――。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S23_2-0041",
+  "kind": "dialog",
+  "first": 76,
+  "last": 77,
+  "speaker": "渦王須",
+  "text": "¦太極«たいきょく»を知り、\n¦森羅万象«しんらは゛んしょう»を¦司«つかさと゛»る―――。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   5
+  ],
+  "code": ""
+ },
+ {
+  "id": "S23_2-0042",
+  "kind": "dialog",
+  "first": 81,
+  "last": 81,
+  "speaker": "京一",
+  "text": "この野郎ッ、させるかよッ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S23_2-0043",
+  "kind": "dialog",
+  "first": 82,
+  "last": 82,
+  "speaker": "京一",
+  "text": "行くぜ、{pr00}ッ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ }
+]

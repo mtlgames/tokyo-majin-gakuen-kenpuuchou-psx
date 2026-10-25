@@ -1,0 +1,8786 @@
+[
+ {
+  "id": "S08_2-0001",
+  "kind": "dialog",
+  "first": 4,
+  "last": 4,
+  "speaker": "醍醐",
+  "text": "この魚の化け物が・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0002",
+  "kind": "dialog",
+  "first": 5,
+  "last": 5,
+  "speaker": "小蒔",
+  "text": "あッ、水岐クンがいないよッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0003",
+  "kind": "dialog",
+  "first": 6,
+  "last": 6,
+  "speaker": "京一",
+  "text": "ちッ、やろーッ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0004",
+  "kind": "dialog",
+  "first": 8,
+  "last": 8,
+  "speaker": "水岐の声",
+  "text": "フフフ・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0005",
+  "kind": "dialog",
+  "first": 9,
+  "last": 9,
+  "speaker": "小蒔",
+  "text": "―――ッ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0006",
+  "kind": "dialog",
+  "first": 10,
+  "last": 10,
+  "speaker": "水岐の声",
+  "text": "その《力》・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0007",
+  "kind": "dialog",
+  "first": 11,
+  "last": 12,
+  "speaker": "水岐の声",
+  "text": "フフフ・・・。\nおもしろい・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   6
+  ],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0008",
+  "kind": "dialog",
+  "first": 14,
+  "last": 14,
+  "speaker": "醍醐",
+  "text": "出てこいッ、水岐ッ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0009",
+  "kind": "dialog",
+  "first": 15,
+  "last": 16,
+  "speaker": "水岐の声",
+  "text": "まもなく、この世界は\n変わる・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   6
+  ],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0010",
+  "kind": "dialog",
+  "first": 17,
+  "last": 18,
+  "speaker": "水岐の声",
+  "text": "深き海の底から甦る\n破壊の神と―――、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   6
+  ],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0011",
+  "kind": "dialog",
+  "first": 19,
+  "last": 20,
+  "speaker": "水岐の声",
+  "text": "僕が手に入れた\nこの《力》によってね・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   6
+  ],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0012",
+  "kind": "dialog",
+  "first": 21,
+  "last": 21,
+  "speaker": "醍醐",
+  "text": "何だと・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0013",
+  "kind": "dialog",
+  "first": 22,
+  "last": 23,
+  "speaker": "水岐の声",
+  "text": "それに、僕の¦下僕«しもへ゛»は\nそいつらだけじゃない。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   6
+  ],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0014",
+  "kind": "dialog",
+  "first": 24,
+  "last": 25,
+  "speaker": "水岐の声",
+  "text": "あいつら―――鬼たちも\n僕に力を貸すといっている。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   6
+  ],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0015",
+  "kind": "dialog",
+  "first": 30,
+  "last": 30,
+  "speaker": "小蒔",
+  "text": "鬼・・・って、まさかッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0016",
+  "kind": "dialog",
+  "first": 33,
+  "last": 33,
+  "speaker": "醍醐",
+  "text": "¦鬼道衆«きと゛うしゅう»―――。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0017",
+  "kind": "dialog",
+  "first": 35,
+  "last": 36,
+  "speaker": "水岐の声",
+  "text": "まもなく、ある場所の地下に\n眠る《門》が開く。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   6
+  ],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0018",
+  "kind": "dialog",
+  "first": 37,
+  "last": 38,
+  "speaker": "水岐の声",
+  "text": "破壊の神が¦目醒«め　さ゛»める\n¦刻«とき»も近い・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   6
+  ],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0019",
+  "kind": "dialog",
+  "first": 39,
+  "last": 39,
+  "speaker": "水岐の声",
+  "text": "そうすれば―――",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0020",
+  "kind": "dialog",
+  "first": 40,
+  "last": 41,
+  "speaker": "水岐の声",
+  "text": "僕は、新しい世界の王に\nなれるのさ・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   6
+  ],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0021",
+  "kind": "dialog",
+  "first": 44,
+  "last": 45,
+  "speaker": "京一",
+  "text": "ばかやろーッ！！\nそんなコトさせるかッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0022",
+  "kind": "dialog",
+  "first": 46,
+  "last": 47,
+  "speaker": "水岐の声",
+  "text": "フフフ・・・。\n待っているよ・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   6
+  ],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0023",
+  "kind": "dialog",
+  "first": 48,
+  "last": 49,
+  "speaker": "水岐の声",
+  "text": "君たちが僕の¦元«もと»に\n¦辿«たと゛»り着くのをね・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   6
+  ],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0024",
+  "kind": "dialog",
+  "first": 50,
+  "last": 50,
+  "speaker": "京一",
+  "text": "待ちやがれッ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0025",
+  "kind": "dialog",
+  "first": 52,
+  "last": 53,
+  "speaker": "醍醐",
+  "text": "待てッ、水岐ッ！！\nお前は、¦騙«た゛ま»されているッ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0026",
+  "kind": "dialog",
+  "first": 56,
+  "last": 56,
+  "speaker": "京一",
+  "text": "くそッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0027",
+  "kind": "dialog",
+  "first": 58,
+  "last": 58,
+  "speaker": "京一",
+  "text": "逃げ足の¦速«はえ»ェ野郎だぜッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0028",
+  "kind": "dialog",
+  "first": 61,
+  "last": 61,
+  "speaker": "醍醐",
+  "text": "よしッ、¦水岐«や　つ»の後を追うぞッ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0029",
+  "kind": "dialog",
+  "first": 62,
+  "last": 63,
+  "speaker": "小蒔",
+  "text": "うッ、うんッ。\nでも、どこへ・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0030",
+  "kind": "dialog",
+  "first": 65,
+  "last": 65,
+  "speaker": "醍醐",
+  "text": "そうだな・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0031",
+  "kind": "dialog",
+  "first": 66,
+  "last": 67,
+  "speaker": "醍醐",
+  "text": "とりあえず、あいつの行きそうな\n場所を当たろう。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0032",
+  "kind": "caption",
+  "first": 75,
+  "last": 75,
+  "speaker": null,
+  "text": "港区｜｜｜芝公園",
+  "end": "",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0033",
+  "kind": "dialog",
+  "first": 76,
+  "last": 77,
+  "speaker": "京一",
+  "text": "どうやら、ここには、\nいねェみてェだな。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0034",
+  "kind": "dialog",
+  "first": 78,
+  "last": 79,
+  "speaker": "醍醐",
+  "text": "―――とすると、¦遠野«とおの»のいっていた\n青山の方が怪しいな。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0035",
+  "kind": "dialog",
+  "first": 80,
+  "last": 80,
+  "speaker": "京一",
+  "text": "くそッ、とんだムダ足だぜッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0036",
+  "kind": "dialog",
+  "first": 82,
+  "last": 82,
+  "speaker": "女の声",
+  "text": "あら、あなたたち―――。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0037",
+  "kind": "dialog",
+  "first": 83,
+  "last": 83,
+  "speaker": "京一",
+  "text": "へッ？",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0038",
+  "kind": "dialog",
+  "first": 84,
+  "last": 84,
+  "speaker": "小蒔",
+  "text": "あッ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0039",
+  "kind": "dialog",
+  "first": 88,
+  "last": 89,
+  "speaker": "天野",
+  "text": "ふふふッ。\nやっぱり、また会ったわね。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0040",
+  "kind": "dialog",
+  "first": 90,
+  "last": 90,
+  "speaker": "小蒔",
+  "text": "天野サンッ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0041",
+  "kind": "dialog",
+  "first": 91,
+  "last": 92,
+  "speaker": "京一",
+  "text": "エリちゃん・・・。\nどうしてこんなとこに？",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0042",
+  "kind": "dialog",
+  "first": 93,
+  "last": 93,
+  "speaker": "天野",
+  "text": "もちろん、仕事よ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0043",
+  "kind": "dialog",
+  "first": 94,
+  "last": 94,
+  "speaker": "京一",
+  "text": "仕事って・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0044",
+  "kind": "dialog",
+  "first": 95,
+  "last": 95,
+  "speaker": "天野",
+  "text": "か・い・ぶ・つ・さ・が・し。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0045",
+  "kind": "dialog",
+  "first": 96,
+  "last": 97,
+  "speaker": "京一",
+  "text": "怪物捜し・・・って、\nエリちゃん。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0046",
+  "kind": "dialog",
+  "first": 99,
+  "last": 100,
+  "speaker": "天野",
+  "text": "ふふふッ、何となくあなたたちに\n会えそうな気はしてたの。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0047",
+  "kind": "dialog",
+  "first": 101,
+  "last": 102,
+  "speaker": "京一",
+  "text": "やれやれ、ブン屋ってのは\n¦因果«いんか゛»な商売だよな。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0048",
+  "kind": "dialog",
+  "first": 103,
+  "last": 104,
+  "speaker": "京一",
+  "text": "危険の中に飛び込んでいくのも\nおかまいなしなんだからなッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0049",
+  "kind": "dialog",
+  "first": 106,
+  "last": 106,
+  "speaker": "天野",
+  "text": "ふふふッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0050",
+  "kind": "dialog",
+  "first": 107,
+  "last": 108,
+  "speaker": "天野",
+  "text": "事件って言葉を耳にすると、\nじっとしていられなくてね。",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0051",
+  "kind": "dialog",
+  "first": 110,
+  "last": 111,
+  "speaker": "天野",
+  "text": "もしかして、わたしに会って\n迷惑だったかしら？",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0052",
+  "kind": "dialog",
+  "first": 112,
+  "last": 112,
+  "speaker": "天野",
+  "text": "ねェ、{pr34}。",
+  "end": "_",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0053",
+  "kind": "dialog",
+  "first": 115,
+  "last": 116,
+  "speaker": "天野",
+  "text": "まったく、大人をからかう\nもんじゃないわよッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0054",
+  "kind": "dialog",
+  "first": 118,
+  "last": 119,
+  "speaker": "天野",
+  "text": "安心して。\nあなたたちには迷惑かけないから。",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0055",
+  "kind": "dialog",
+  "first": 122,
+  "last": 123,
+  "speaker": "天野",
+  "text": "そんなに歓迎して\nもらえるとはおもわなかったわ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0056",
+  "kind": "dialog",
+  "first": 125,
+  "last": 126,
+  "speaker": "天野",
+  "text": "ふふふッ・・・。\nありがとう、{pr34}。",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0057",
+  "kind": "dialog",
+  "first": 128,
+  "last": 129,
+  "speaker": "天野",
+  "text": "ふふふッ・・・。\nありがとう、{pr34}。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0058",
+  "kind": "dialog",
+  "first": 130,
+  "last": 131,
+  "speaker": "天野",
+  "text": "安心して。\nあなたたちには迷惑かけないから。",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0059",
+  "kind": "dialog",
+  "first": 134,
+  "last": 134,
+  "speaker": "天野",
+  "text": "そうよね・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0060",
+  "kind": "dialog",
+  "first": 135,
+  "last": 136,
+  "speaker": "天野",
+  "text": "そうおもわれても\n仕方ないわよね・・・。",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0061",
+  "kind": "dialog",
+  "first": 139,
+  "last": 140,
+  "speaker": "天野",
+  "text": "気を使わなくても\nいいのよ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0062",
+  "kind": "dialog",
+  "first": 141,
+  "last": 142,
+  "speaker": "天野",
+  "text": "そうおもわれても、\n仕方がないんだから。",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0063",
+  "kind": "dialog",
+  "first": 145,
+  "last": 145,
+  "speaker": "天野",
+  "text": "ごめんね・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0064",
+  "kind": "dialog",
+  "first": 146,
+  "last": 146,
+  "speaker": "天野",
+  "text": "本当はわかってるのよ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0065",
+  "kind": "dialog",
+  "first": 147,
+  "last": 148,
+  "speaker": "天野",
+  "text": "あなたたちに助けてもらった命を\n再び危険にさらすなんて、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0066",
+  "kind": "dialog",
+  "first": 149,
+  "last": 150,
+  "speaker": "天野",
+  "text": "賢い大人の\nやることじゃないわよね。",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0067",
+  "kind": "dialog",
+  "first": 152,
+  "last": 152,
+  "speaker": "天野",
+  "text": "でも、これだけはわかって。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0068",
+  "kind": "dialog",
+  "first": 154,
+  "last": 155,
+  "speaker": "天野",
+  "text": "わたしは面白半分で、\n事件を追ってるわけじゃない。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0069",
+  "kind": "dialog",
+  "first": 156,
+  "last": 157,
+  "speaker": "天野",
+  "text": "事件の中に自らの身を投じ、\n闇に脅える人々のために、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0070",
+  "kind": "dialog",
+  "first": 158,
+  "last": 159,
+  "speaker": "天野",
+  "text": "隠された真実を、\n解き明かすこと―――。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0071",
+  "kind": "dialog",
+  "first": 160,
+  "last": 160,
+  "speaker": "天野",
+  "text": "これがわたしの・・・、",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0072",
+  "kind": "dialog",
+  "first": 161,
+  "last": 162,
+  "speaker": "天野",
+  "text": "ルポライターの仕事であり、\n使命なのよ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0073",
+  "kind": "dialog",
+  "first": 163,
+  "last": 164,
+  "speaker": "天野",
+  "text": "わたしはその仕事を、\nいつも誇りにおもっているわ。",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0074",
+  "kind": "dialog",
+  "first": 166,
+  "last": 166,
+  "speaker": "天野",
+  "text": "ふふふッ、ありがとう。",
+  "end": "_",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0075",
+  "kind": "dialog",
+  "first": 170,
+  "last": 170,
+  "speaker": "京一",
+  "text": "心配すんなよ、エリちゃん。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0076",
+  "kind": "dialog",
+  "first": 171,
+  "last": 172,
+  "speaker": "京一",
+  "text": "もしも、エリちゃんに\nなんかあったときには、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0077",
+  "kind": "dialog",
+  "first": 173,
+  "last": 174,
+  "speaker": "京一",
+  "text": "この蓬莱寺京一ッ、地球の裏側から\nでも駆け付けるぜッ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0078",
+  "kind": "dialog",
+  "first": 175,
+  "last": 176,
+  "speaker": "小蒔",
+  "text": "また、始まったよ。\nホント見境いないなァ・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0079",
+  "kind": "dialog",
+  "first": 177,
+  "last": 178,
+  "speaker": "小蒔",
+  "text": "自分でいってて、\n恥ずかしくないの？",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0080",
+  "kind": "dialog",
+  "first": 180,
+  "last": 180,
+  "speaker": "京一",
+  "text": "ないッ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0081",
+  "kind": "dialog",
+  "first": 182,
+  "last": 183,
+  "speaker": "京一",
+  "text": "なぜならこれは、\n俺の本心だからだッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0082",
+  "kind": "dialog",
+  "first": 184,
+  "last": 184,
+  "speaker": "天野",
+  "text": "ふふふッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0083",
+  "kind": "dialog",
+  "first": 187,
+  "last": 187,
+  "speaker": "天野",
+  "text": "ありがとう、京一君。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0084",
+  "kind": "dialog",
+  "first": 189,
+  "last": 189,
+  "speaker": "天野",
+  "text": "それにしても―――、",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0085",
+  "kind": "dialog",
+  "first": 191,
+  "last": 192,
+  "speaker": "天野",
+  "text": "あなたたちがもう、下水道という\n結論にまで達してるなんて、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0086",
+  "kind": "dialog",
+  "first": 193,
+  "last": 193,
+  "speaker": "天野",
+  "text": "正直、驚いたわ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0087",
+  "kind": "dialog",
+  "first": 196,
+  "last": 197,
+  "speaker": "小蒔",
+  "text": "それじゃあ、やっぱり\nあの化け物たちは、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0088",
+  "kind": "dialog",
+  "first": 198,
+  "last": 199,
+  "speaker": "小蒔",
+  "text": "下水道を通って、青山霊園と\nプールを行き来してるの？",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0089",
+  "kind": "dialog",
+  "first": 202,
+  "last": 202,
+  "speaker": "天野",
+  "text": "えェ、間違いないわ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0090",
+  "kind": "dialog",
+  "first": 203,
+  "last": 204,
+  "speaker": "天野",
+  "text": "化け物が出たプールに頼み込んで\n調べさせてもらったんだけど、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0091",
+  "kind": "dialog",
+  "first": 205,
+  "last": 206,
+  "speaker": "天野",
+  "text": "プール底の¦排水溝«はいすいこう»に、化け物の\nものらしい、¦爪痕«つめあと»が残ってたの。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0092",
+  "kind": "dialog",
+  "first": 207,
+  "last": 208,
+  "speaker": "天野",
+  "text": "下水道を自在に移動し、\n水辺の人々を¦攫«さら»う・・・。",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0093",
+  "kind": "dialog",
+  "first": 210,
+  "last": 211,
+  "speaker": "天野",
+  "text": "あなたたちは、クトゥルフ神話と\nいうのを知っているかしら？",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0094",
+  "kind": "dialog",
+  "first": 215,
+  "last": 215,
+  "speaker": "天野",
+  "text": "感心だわ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0095",
+  "kind": "dialog",
+  "first": 216,
+  "last": 217,
+  "speaker": "天野",
+  "text": "結構、¦博識«はくしき»なのね。\n{pr34}って。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0096",
+  "kind": "dialog",
+  "first": 219,
+  "last": 220,
+  "speaker": "天野",
+  "text": "それとも、ラヴクラフトの\nファンなのかしら？",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0097",
+  "kind": "dialog",
+  "first": 222,
+  "last": 223,
+  "speaker": "天野",
+  "text": "そうね・・・。\n知らないのも無理はないわ。",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0098",
+  "kind": "dialog",
+  "first": 228,
+  "last": 228,
+  "speaker": "天野",
+  "text": "それじゃ、簡単に説明するわね。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0099",
+  "kind": "dialog",
+  "first": 229,
+  "last": 229,
+  "speaker": "天野",
+  "text": "クトゥルフ神話とは―――、",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0100",
+  "kind": "dialog",
+  "first": 234,
+  "last": 235,
+  "speaker": "天野",
+  "text": "Ｈ．Ｐ．ラヴクラフトによって創造\nされた¦異形«いき゛ょう»の神々の神話の事なの。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0101",
+  "kind": "dialog",
+  "first": 237,
+  "last": 238,
+  "speaker": "天野",
+  "text": "わたしたちの世界に隣接した\n異空間や他の惑星を舞台として、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0102",
+  "kind": "dialog",
+  "first": 239,
+  "last": 240,
+  "speaker": "天野",
+  "text": "¦幾多«いくた»の神々がひしめき合う、\nその¦興亡«こうほ゛う»を描いた神話は、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0103",
+  "kind": "dialog",
+  "first": 241,
+  "last": 242,
+  "speaker": "天野",
+  "text": "その世界の実在を\n強く主張しているわ・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0104",
+  "kind": "dialog",
+  "first": 243,
+  "last": 243,
+  "speaker": "醍醐",
+  "text": "・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0105",
+  "kind": "dialog",
+  "first": 244,
+  "last": 245,
+  "speaker": "小蒔",
+  "text": "でも、その神話と今回の事件と\nどーいう関係があるんですか？",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0106",
+  "kind": "dialog",
+  "first": 246,
+  "last": 247,
+  "speaker": "天野",
+  "text": "ふふふッ。\nまあ、聞いて。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0107",
+  "kind": "dialog",
+  "first": 248,
+  "last": 249,
+  "speaker": "天野",
+  "text": "クトゥルフ神話には、\n異形の神々だけじゃなく",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0108",
+  "kind": "dialog",
+  "first": 250,
+  "last": 251,
+  "speaker": "天野",
+  "text": "それに付随する、様々な化け物たち\nも描かれてるの。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0109",
+  "kind": "dialog",
+  "first": 254,
+  "last": 254,
+  "speaker": "天野",
+  "text": "¦深き者«インスマウス»もその中の一種よ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0110",
+  "kind": "dialog",
+  "first": 255,
+  "last": 255,
+  "speaker": "小蒔",
+  "text": "¦深き者«インスマウス»？",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0111",
+  "kind": "dialog",
+  "first": 256,
+  "last": 257,
+  "speaker": "天野",
+  "text": "彼らは、高い知能をもち、海中に\n都市を造って生活している―――、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0112",
+  "kind": "dialog",
+  "first": 258,
+  "last": 259,
+  "speaker": "天野",
+  "text": "ラヴクラフトは、その著書の中で\nそう記しているわ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0113",
+  "kind": "dialog",
+  "first": 269,
+  "last": 270,
+  "speaker": "天野",
+  "text": "でも、知っているのなら、\n話は早いわね。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0114",
+  "kind": "dialog",
+  "first": 271,
+  "last": 271,
+  "speaker": "天野",
+  "text": "あの化け物は間違いなく、",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0115",
+  "kind": "dialog",
+  "first": 272,
+  "last": 273,
+  "speaker": "天野",
+  "text": "クトゥルフ神話に描かれた、\n¦深き者«インスマウス»だわ。",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0116",
+  "kind": "dialog",
+  "first": 275,
+  "last": 276,
+  "speaker": "天野",
+  "text": "そして、あの化け物が¦深き者«インスマウス»ならば\n目的は、唯ひとつ―――、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0117",
+  "kind": "dialog",
+  "first": 277,
+  "last": 278,
+  "speaker": "天野",
+  "text": "彼らの¦主«あるし゛»である神、\n父なるダゴンの復活よ・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0118",
+  "kind": "dialog",
+  "first": 279,
+  "last": 279,
+  "speaker": "美里",
+  "text": "ダゴンの復活・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0119",
+  "kind": "dialog",
+  "first": 282,
+  "last": 283,
+  "speaker": "天野",
+  "text": "諸説によれば、\nクトゥルフの神々は、遥か昔に、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0120",
+  "kind": "dialog",
+  "first": 285,
+  "last": 286,
+  "speaker": "天野",
+  "text": "星の位置が狂ってしまったために\n現在は眠りについているというわ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0121",
+  "kind": "dialog",
+  "first": 287,
+  "last": 288,
+  "speaker": "天野",
+  "text": "それも、この世界とは、\n異なる世界でね。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0122",
+  "kind": "dialog",
+  "first": 289,
+  "last": 290,
+  "speaker": "小蒔",
+  "text": "それじゃ、復活させるコトは\nできないんだ・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0123",
+  "kind": "dialog",
+  "first": 291,
+  "last": 291,
+  "speaker": "天野",
+  "text": "いいえ・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0124",
+  "kind": "dialog",
+  "first": 292,
+  "last": 293,
+  "speaker": "天野",
+  "text": "彼らが、異境の地で深い\n眠りについているからといって、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0125",
+  "kind": "dialog",
+  "first": 294,
+  "last": 295,
+  "speaker": "天野",
+  "text": "接触する手だてが\nなくなったわけじゃないの。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0126",
+  "kind": "dialog",
+  "first": 296,
+  "last": 297,
+  "speaker": "小蒔",
+  "text": "接触・・・って\n一体、どうやって？",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0127",
+  "kind": "dialog",
+  "first": 298,
+  "last": 299,
+  "speaker": "天野",
+  "text": "わたしもこの目で確かめた\nわけじゃないけれど、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0128",
+  "kind": "dialog",
+  "first": 301,
+  "last": 302,
+  "speaker": "天野",
+  "text": "世界各地に《¦黄泉«よ　み»の門》\nもしくは、《¦鬼門«きもん»》と呼ばれる、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0129",
+  "kind": "dialog",
+  "first": 303,
+  "last": 304,
+  "speaker": "天野",
+  "text": "¦現世«うつしよ»と¦常世«とこよ»を結んでいる\n封印された入口があるというわ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0130",
+  "kind": "dialog",
+  "first": 305,
+  "last": 305,
+  "speaker": "小蒔",
+  "text": "・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0131",
+  "kind": "dialog",
+  "first": 306,
+  "last": 307,
+  "speaker": "天野",
+  "text": "それを¦介«かい»すれば、クトゥルフの神々\nを¦召喚«しょうかん»する事も―――、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0132",
+  "kind": "dialog",
+  "first": 308,
+  "last": 308,
+  "speaker": "醍醐",
+  "text": "可能・・・という事ですか？",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0133",
+  "kind": "dialog",
+  "first": 312,
+  "last": 312,
+  "speaker": "天野",
+  "text": "たぶんね・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0134",
+  "kind": "dialog",
+  "first": 313,
+  "last": 313,
+  "speaker": "醍醐",
+  "text": "そういえば―――、",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0135",
+  "kind": "dialog",
+  "first": 314,
+  "last": 315,
+  "speaker": "醍醐",
+  "text": "水岐もそんなような事を\nいっていたな。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0136",
+  "kind": "dialog",
+  "first": 322,
+  "last": 323,
+  "speaker": "水岐",
+  "text": "この下水道の地下に何があるか\n知っているかい？",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0137",
+  "kind": "dialog",
+  "first": 324,
+  "last": 324,
+  "speaker": "京一",
+  "text": "・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0138",
+  "kind": "dialog",
+  "first": 325,
+  "last": 326,
+  "speaker": "水岐",
+  "text": "フフフ・・・、\n¦異界«いかい»への入り口だよ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0139",
+  "kind": "dialog",
+  "first": 327,
+  "last": 327,
+  "speaker": "水岐",
+  "text": "深く暗い海の底へ続く・・・ね。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0140",
+  "kind": "dialog",
+  "first": 328,
+  "last": 328,
+  "speaker": "醍醐",
+  "text": "海の底？",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0141",
+  "kind": "dialog",
+  "first": 331,
+  "last": 332,
+  "speaker": "水岐",
+  "text": "そこには、偉大なる僕たちの\n神が眠っている・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0142",
+  "kind": "dialog",
+  "first": 336,
+  "last": 337,
+  "speaker": "天野",
+  "text": "そう・・・。\nその子はそんな事を・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0143",
+  "kind": "dialog",
+  "first": 339,
+  "last": 340,
+  "speaker": "天野",
+  "text": "早く、その子を止めないと\n大変な事になるわッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0144",
+  "kind": "dialog",
+  "first": 341,
+  "last": 341,
+  "speaker": "醍醐",
+  "text": "大変な事？",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0145",
+  "kind": "dialog",
+  "first": 343,
+  "last": 343,
+  "speaker": "天野",
+  "text": "えェ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0146",
+  "kind": "dialog",
+  "first": 344,
+  "last": 345,
+  "speaker": "天野",
+  "text": "黄泉の門が開けば、\n門の上にあるこの東京は、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0147",
+  "kind": "dialog",
+  "first": 346,
+  "last": 347,
+  "speaker": "天野",
+  "text": "間違いなく、深い海の底に\n水没するわ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0148",
+  "kind": "dialog",
+  "first": 348,
+  "last": 348,
+  "speaker": "醍醐",
+  "text": "なんだって・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0149",
+  "kind": "dialog",
+  "first": 349,
+  "last": 349,
+  "speaker": "京一",
+  "text": "ちッ、そんな事させるかよッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0150",
+  "kind": "dialog",
+  "first": 350,
+  "last": 350,
+  "speaker": "小蒔",
+  "text": "うんッ。",
+  "end": "_",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0151",
+  "kind": "dialog",
+  "first": 355,
+  "last": 356,
+  "speaker": "小蒔",
+  "text": "そうと決まれば、水岐クンを\n止めないとッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0152",
+  "kind": "dialog",
+  "first": 357,
+  "last": 357,
+  "speaker": "小蒔",
+  "text": "ねッ、{pr03}。",
+  "end": "_",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0153",
+  "kind": "dialog",
+  "first": 359,
+  "last": 360,
+  "speaker": "小蒔",
+  "text": "・・・へえェ、\nやけにはりきってるねッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0154",
+  "kind": "dialog",
+  "first": 363,
+  "last": 363,
+  "speaker": "京一",
+  "text": "いいことじゃねェかッ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0155",
+  "kind": "dialog",
+  "first": 364,
+  "last": 365,
+  "speaker": "京一",
+  "text": "やっぱ、オネェちゃんを\nさらうような野郎は、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0156",
+  "kind": "dialog",
+  "first": 366,
+  "last": 366,
+  "speaker": "京一",
+  "text": "放っておけねェしなッ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0157",
+  "kind": "dialog",
+  "first": 369,
+  "last": 370,
+  "speaker": "小蒔",
+  "text": "まったく、\nそればっかなんだからッ。",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0158",
+  "kind": "dialog",
+  "first": 372,
+  "last": 372,
+  "speaker": "小蒔",
+  "text": "そうだよねッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0159",
+  "kind": "dialog",
+  "first": 373,
+  "last": 374,
+  "speaker": "小蒔",
+  "text": "こんな異常事態、\n放っておけないもんねッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0160",
+  "kind": "dialog",
+  "first": 377,
+  "last": 377,
+  "speaker": "京一",
+  "text": "そうそうッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0161",
+  "kind": "dialog",
+  "first": 378,
+  "last": 379,
+  "speaker": "京一",
+  "text": "エリちゃんのためにも、\nとッとと、解決しようぜッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0162",
+  "kind": "dialog",
+  "first": 382,
+  "last": 382,
+  "speaker": "小蒔",
+  "text": "そういう問題じゃないだろッ！！",
+  "end": "_",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0163",
+  "kind": "dialog",
+  "first": 385,
+  "last": 385,
+  "speaker": "小蒔",
+  "text": "なにを迷ってるのさッ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0164",
+  "kind": "dialog",
+  "first": 387,
+  "last": 388,
+  "speaker": "小蒔",
+  "text": "これ以上、関係のない人たちが\n犠牲になってもいいッての！？",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0165",
+  "kind": "dialog",
+  "first": 391,
+  "last": 391,
+  "speaker": "京一",
+  "text": "そうだぜ、{pr00}ッ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0166",
+  "kind": "dialog",
+  "first": 392,
+  "last": 393,
+  "speaker": "京一",
+  "text": "なんの罪もない、\n綺麗なオネェちゃんたちが、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0167",
+  "kind": "dialog",
+  "first": 394,
+  "last": 395,
+  "speaker": "京一",
+  "text": "化け物に攫われるのを、\nお前は黙って見てるのかッ！？",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0168",
+  "kind": "dialog",
+  "first": 398,
+  "last": 398,
+  "speaker": "小蒔",
+  "text": "そういう問題かなァ。",
+  "end": "_",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0169",
+  "kind": "dialog",
+  "first": 401,
+  "last": 402,
+  "speaker": "小蒔",
+  "text": "・・・もうッ、\n情けないなァ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0170",
+  "kind": "dialog",
+  "first": 403,
+  "last": 404,
+  "speaker": "小蒔",
+  "text": "もしかして、化け物が\n怖くなったんじゃないのッ？",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0171",
+  "kind": "dialog",
+  "first": 407,
+  "last": 407,
+  "speaker": "京一",
+  "text": "{pr00}ッ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0172",
+  "kind": "dialog",
+  "first": 409,
+  "last": 410,
+  "speaker": "京一",
+  "text": "俺がその根性を\n叩き直してやるぜッ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0173",
+  "kind": "dialog",
+  "first": 411,
+  "last": 412,
+  "speaker": "京一",
+  "text": "醍醐に引きずらせてでも、\n連れていくからなッ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0174",
+  "kind": "dialog",
+  "first": 415,
+  "last": 415,
+  "speaker": "小蒔",
+  "text": "強引だなァ、京一は。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0175",
+  "kind": "dialog",
+  "first": 416,
+  "last": 417,
+  "speaker": "小蒔",
+  "text": "まァ、\n{pr03}がいてくれた方が、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0176",
+  "kind": "dialog",
+  "first": 418,
+  "last": 418,
+  "speaker": "小蒔",
+  "text": "ボクも葵も心強いんだよッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0177",
+  "kind": "dialog",
+  "first": 421,
+  "last": 421,
+  "speaker": "美里",
+  "text": "そうよ、{pr01}。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0178",
+  "kind": "dialog",
+  "first": 422,
+  "last": 422,
+  "speaker": "美里",
+  "text": "みんなで行きましょう。",
+  "end": "_",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0179",
+  "kind": "dialog",
+  "first": 425,
+  "last": 425,
+  "speaker": "小蒔",
+  "text": "・・・そんなに嫌なの！？",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0180",
+  "kind": "dialog",
+  "first": 428,
+  "last": 429,
+  "speaker": "醍醐",
+  "text": "お前、プールでの出来事を\n忘れたわけじゃないだろうな？",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0181",
+  "kind": "dialog",
+  "first": 430,
+  "last": 431,
+  "speaker": "醍醐",
+  "text": "あんな化け物を、いつまでも\n放っておくことはできないだろ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0182",
+  "kind": "dialog",
+  "first": 434,
+  "last": 435,
+  "speaker": "京一",
+  "text": "そうだぜ、{pr00}。\nなに怒ってんのか知らねェけど、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0183",
+  "kind": "dialog",
+  "first": 436,
+  "last": 437,
+  "speaker": "京一",
+  "text": "俺は醍醐に引きずらせてでも、\nお前を連れていくからなッ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0184",
+  "kind": "dialog",
+  "first": 440,
+  "last": 440,
+  "speaker": "小蒔",
+  "text": "強引だなァ、京一は。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0185",
+  "kind": "dialog",
+  "first": 441,
+  "last": 442,
+  "speaker": "小蒔",
+  "text": "まァ、\n{pr03}がいてくれた方が、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0186",
+  "kind": "dialog",
+  "first": 443,
+  "last": 443,
+  "speaker": "小蒔",
+  "text": "ボクも葵も心強いんだよッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0187",
+  "kind": "dialog",
+  "first": 446,
+  "last": 446,
+  "speaker": "美里",
+  "text": "そうよ、{pr01}。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0188",
+  "kind": "dialog",
+  "first": 447,
+  "last": 447,
+  "speaker": "美里",
+  "text": "みんなで行きましょう。",
+  "end": "_",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0189",
+  "kind": "dialog",
+  "first": 451,
+  "last": 451,
+  "speaker": "天野",
+  "text": "ふふッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0190",
+  "kind": "dialog",
+  "first": 452,
+  "last": 453,
+  "speaker": "天野",
+  "text": "あなたたちは、\n本当に頼もしいわね。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0191",
+  "kind": "dialog",
+  "first": 455,
+  "last": 456,
+  "speaker": "天野",
+  "text": "わたしの方も、もう少し\n動いてみるわ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0192",
+  "kind": "dialog",
+  "first": 458,
+  "last": 459,
+  "speaker": "天野",
+  "text": "ただ・・・、\n邪魔が入らなければいいんだけど。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0193",
+  "kind": "dialog",
+  "first": 461,
+  "last": 461,
+  "speaker": "京一",
+  "text": "邪魔ァ？",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0194",
+  "kind": "dialog",
+  "first": 462,
+  "last": 463,
+  "speaker": "京一",
+  "text": "なんだよ、エリちゃんの邪魔を\nするなんて、ふてェヤツだな。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0195",
+  "kind": "dialog",
+  "first": 464,
+  "last": 464,
+  "speaker": "京一",
+  "text": "一体、どんなヤツなんだよ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0196",
+  "kind": "dialog",
+  "first": 467,
+  "last": 468,
+  "speaker": "天野",
+  "text": "確か、¦如月«きさらき゛»　¦翡翠«ひすい»君って\nいったかしら？",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0197",
+  "kind": "dialog",
+  "first": 469,
+  "last": 469,
+  "speaker": "京一",
+  "text": "如月ィ！？",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0198",
+  "kind": "dialog",
+  "first": 470,
+  "last": 470,
+  "speaker": "小蒔",
+  "text": "えッ、如月クンが？",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0199",
+  "kind": "dialog",
+  "first": 471,
+  "last": 471,
+  "speaker": "醍醐",
+  "text": "ここでも、如月か・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0200",
+  "kind": "dialog",
+  "first": 472,
+  "last": 472,
+  "speaker": "京一",
+  "text": "あの骨董屋ッ・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0201",
+  "kind": "dialog",
+  "first": 474,
+  "last": 474,
+  "speaker": "天野",
+  "text": "彼の事、知ってるの？",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0202",
+  "kind": "dialog",
+  "first": 475,
+  "last": 475,
+  "speaker": "京一",
+  "text": "知ってるってほどでもねェけど。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0203",
+  "kind": "dialog",
+  "first": 477,
+  "last": 478,
+  "speaker": "天野",
+  "text": "彼に会ったのは、\nこの事件を調べ始めてすぐよ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0204",
+  "kind": "dialog",
+  "first": 479,
+  "last": 479,
+  "speaker": "天野",
+  "text": "それ以来、ことごとく現れては、",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0205",
+  "kind": "dialog",
+  "first": 480,
+  "last": 481,
+  "speaker": "天野",
+  "text": "深刻な表情で、事件から\n手を引けっていうの。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0206",
+  "kind": "dialog",
+  "first": 484,
+  "last": 484,
+  "speaker": "美里",
+  "text": "そういえば・・・、",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0207",
+  "kind": "dialog",
+  "first": 485,
+  "last": 486,
+  "speaker": "美里",
+  "text": "私たちにも、同じような\nことをいっていました。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0208",
+  "kind": "dialog",
+  "first": 487,
+  "last": 488,
+  "speaker": "美里",
+  "text": "プールで見たことは、\n忘れろ・・・って。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0209",
+  "kind": "dialog",
+  "first": 489,
+  "last": 489,
+  "speaker": "天野",
+  "text": "そう・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0210",
+  "kind": "dialog",
+  "first": 490,
+  "last": 490,
+  "speaker": "天野",
+  "text": "他には、何かいってなかった？",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0211",
+  "kind": "dialog",
+  "first": 491,
+  "last": 492,
+  "speaker": "美里",
+  "text": "この東京を護るのが、\n義務だ、ともいってました。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0212",
+  "kind": "dialog",
+  "first": 493,
+  "last": 493,
+  "speaker": "天野",
+  "text": "義務？",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0213",
+  "kind": "dialog",
+  "first": 496,
+  "last": 496,
+  "speaker": "天野",
+  "text": "なるほどね・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0214",
+  "kind": "dialog",
+  "first": 497,
+  "last": 497,
+  "speaker": "美里",
+  "text": "・・・・・・？",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0215",
+  "kind": "dialog",
+  "first": 498,
+  "last": 499,
+  "speaker": "天野",
+  "text": "¦翡翠«ひすい»って聞いて、どこかで\n聞いた事あると思ってたけど、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0216",
+  "kind": "dialog",
+  "first": 500,
+  "last": 501,
+  "speaker": "天野",
+  "text": "かれ―――¦飛水«ひすい»家と関係が\nあるかもしれないわね。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0217",
+  "kind": "dialog",
+  "first": 502,
+  "last": 502,
+  "speaker": "小蒔",
+  "text": "飛水家？",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0218",
+  "kind": "dialog",
+  "first": 503,
+  "last": 503,
+  "speaker": "天野",
+  "text": "えェ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0219",
+  "kind": "dialog",
+  "first": 507,
+  "last": 508,
+  "speaker": "天野",
+  "text": "飛水家はね、別名¦飛水«とひ゛みす゛»家とも\nいってね―――、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0220",
+  "kind": "dialog",
+  "first": 510,
+  "last": 511,
+  "speaker": "如月",
+  "text": "江戸時代、徳川幕府の¦隠密«おんみつ»として\n江戸を護ってきた忍びの家系なの。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0221",
+  "kind": "dialog",
+  "first": 512,
+  "last": 512,
+  "speaker": "醍醐",
+  "text": "随分と¦時代«し゛た゛い»¦錯誤«さくこ゛»な話ですね。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0222",
+  "kind": "dialog",
+  "first": 513,
+  "last": 513,
+  "speaker": "天野",
+  "text": "ふふふッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0223",
+  "kind": "dialog",
+  "first": 514,
+  "last": 514,
+  "speaker": "天野",
+  "text": "それだけじゃないわ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0224",
+  "kind": "dialog",
+  "first": 515,
+  "last": 516,
+  "speaker": "天野",
+  "text": "¦飛水«ひすい»の人間には特殊な《力》が\nあったって話よ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0225",
+  "kind": "dialog",
+  "first": 517,
+  "last": 517,
+  "speaker": "醍醐",
+  "text": "《力》って・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0226",
+  "kind": "dialog",
+  "first": 519,
+  "last": 520,
+  "speaker": "天野",
+  "text": "飛水の人間はね・・・、\n水を操る《力》をもっていたの。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0227",
+  "kind": "dialog",
+  "first": 521,
+  "last": 521,
+  "speaker": "醍醐",
+  "text": "水を・・・操る？",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0228",
+  "kind": "dialog",
+  "first": 522,
+  "last": 523,
+  "speaker": "天野",
+  "text": "そうよ。\n詳しくはわからないけど、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0229",
+  "kind": "dialog",
+  "first": 524,
+  "last": 524,
+  "speaker": "天野",
+  "text": "水を操る《力》を備えた彼らが、",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0230",
+  "kind": "dialog",
+  "first": 525,
+  "last": 526,
+  "speaker": "天野",
+  "text": "¦主«あるし゛»である徳川家の亡き後も、\nその眠りとこの地を護るために、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0231",
+  "kind": "dialog",
+  "first": 528,
+  "last": 529,
+  "speaker": "天野",
+  "text": "数々の水害を未然に\n食い止めたって伝えられているわ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0232",
+  "kind": "dialog",
+  "first": 530,
+  "last": 531,
+  "speaker": "天野",
+  "text": "かつて、水浸しだった土地を\n人が住めるようにしたり、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0233",
+  "kind": "dialog",
+  "first": 533,
+  "last": 534,
+  "speaker": "天野",
+  "text": "水の便の悪い¦武蔵野«むさしの»台地に\n¦上水路«し゛ょうすいろ»を通すのにも、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0234",
+  "kind": "dialog",
+  "first": 535,
+  "last": 536,
+  "speaker": "天野",
+  "text": "その《力》を発揮して、\n大いに貢献したそうよ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0235",
+  "kind": "dialog",
+  "first": 541,
+  "last": 541,
+  "speaker": "醍醐",
+  "text": "・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0236",
+  "kind": "dialog",
+  "first": 543,
+  "last": 543,
+  "speaker": "天野",
+  "text": "あッ―――と、",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0237",
+  "kind": "dialog",
+  "first": 544,
+  "last": 545,
+  "speaker": "天野",
+  "text": "いけないッ。\nもう、約束の時間だわッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0238",
+  "kind": "dialog",
+  "first": 547,
+  "last": 548,
+  "speaker": "天野",
+  "text": "これから、クトゥルフに詳しい\n作家の先生と会うの。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0239",
+  "kind": "dialog",
+  "first": 549,
+  "last": 550,
+  "speaker": "天野",
+  "text": "それじゃ、\nあなたたちも気をつけてねッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0240",
+  "kind": "dialog",
+  "first": 551,
+  "last": 551,
+  "speaker": "醍醐",
+  "text": "天野さんも、お気をつけて。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0241",
+  "kind": "dialog",
+  "first": 552,
+  "last": 552,
+  "speaker": "京一",
+  "text": "じゃあな、エリちゃんッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0242",
+  "kind": "dialog",
+  "first": 553,
+  "last": 553,
+  "speaker": "天野",
+  "text": "ふふふッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0243",
+  "kind": "dialog",
+  "first": 557,
+  "last": 557,
+  "speaker": "京一",
+  "text": "エリちゃん、大丈夫かな？",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0244",
+  "kind": "dialog",
+  "first": 559,
+  "last": 560,
+  "speaker": "醍醐",
+  "text": "何か、未来の遠野を\n見てるようだな。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0245",
+  "kind": "dialog",
+  "first": 561,
+  "last": 562,
+  "speaker": "京一",
+  "text": "馬鹿野郎ッ。アン子とエリちゃん\nじゃ、月とスッポンだぜ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0246",
+  "kind": "dialog",
+  "first": 563,
+  "last": 563,
+  "speaker": "醍醐",
+  "text": "はははッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0247",
+  "kind": "dialog",
+  "first": 565,
+  "last": 566,
+  "speaker": "小蒔",
+  "text": "それより、早く水岐クンを\n捜さないと・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0248",
+  "kind": "dialog",
+  "first": 567,
+  "last": 568,
+  "speaker": "小蒔",
+  "text": "やっぱり、青山霊園が\n怪しいよ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0249",
+  "kind": "dialog",
+  "first": 572,
+  "last": 573,
+  "speaker": "醍醐",
+  "text": "そうだな・・・。\n遠野の話もあるしな。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0250",
+  "kind": "dialog",
+  "first": 574,
+  "last": 574,
+  "speaker": "京一",
+  "text": "あァ、行こうぜ。",
+  "end": "_",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0251",
+  "kind": "dialog",
+  "first": 580,
+  "last": 581,
+  "speaker": "小蒔",
+  "text": "それじゃ、早く\n青山に向かおうよッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0252",
+  "kind": "dialog",
+  "first": 583,
+  "last": 584,
+  "speaker": "醍醐",
+  "text": "だが、その前に―――、\n美里と桜井。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0253",
+  "kind": "dialog",
+  "first": 585,
+  "last": 585,
+  "speaker": "小蒔",
+  "text": "なに？",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0254",
+  "kind": "dialog",
+  "first": 587,
+  "last": 587,
+  "speaker": "醍醐",
+  "text": "もう、日も暮れる・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0255",
+  "kind": "dialog",
+  "first": 588,
+  "last": 589,
+  "speaker": "小蒔",
+  "text": "そうだね。でも、暗くなっても\nチョット蒸すよね。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0256",
+  "kind": "dialog",
+  "first": 591,
+  "last": 592,
+  "speaker": "醍醐",
+  "text": "暗くなれば、いろいろと\n女には物騒になる。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0257",
+  "kind": "dialog",
+  "first": 593,
+  "last": 594,
+  "speaker": "小蒔",
+  "text": "うんうん。最近は、特に\nいろいろあったからねェ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0258",
+  "kind": "dialog",
+  "first": 596,
+  "last": 596,
+  "speaker": "醍醐",
+  "text": "・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0259",
+  "kind": "dialog",
+  "first": 597,
+  "last": 597,
+  "speaker": "小蒔",
+  "text": "醍醐クン。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0260",
+  "kind": "dialog",
+  "first": 600,
+  "last": 601,
+  "speaker": "小蒔",
+  "text": "まさか、ボクたちに帰れとは\nいわないよねェ？",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0261",
+  "kind": "dialog",
+  "first": 602,
+  "last": 602,
+  "speaker": "醍醐",
+  "text": "・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0262",
+  "kind": "dialog",
+  "first": 605,
+  "last": 605,
+  "speaker": "美里",
+  "text": "醍醐くん。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0263",
+  "kind": "dialog",
+  "first": 607,
+  "last": 608,
+  "speaker": "美里",
+  "text": "ここで、私たちだけ\n帰るなんてできないわ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0264",
+  "kind": "dialog",
+  "first": 609,
+  "last": 609,
+  "speaker": "美里",
+  "text": "わかるでしょ？",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0265",
+  "kind": "dialog",
+  "first": 610,
+  "last": 610,
+  "speaker": "醍醐",
+  "text": "・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0266",
+  "kind": "dialog",
+  "first": 611,
+  "last": 612,
+  "speaker": "美里",
+  "text": "{pr01}も京一くんも、\nお願い・・・。",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0267",
+  "kind": "dialog",
+  "first": 614,
+  "last": 614,
+  "speaker": "美里",
+  "text": "私たちも、行っていいでしょ？",
+  "end": "_",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0268",
+  "kind": "dialog",
+  "first": 616,
+  "last": 616,
+  "speaker": "美里",
+  "text": "{pr01}・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0269",
+  "kind": "dialog",
+  "first": 617,
+  "last": 618,
+  "speaker": "美里",
+  "text": "私、{pr01}の\n役に立てるようにがんばるから。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0270",
+  "kind": "dialog",
+  "first": 619,
+  "last": 619,
+  "speaker": "美里",
+  "text": "絶対・・・。",
+  "end": "_",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0271",
+  "kind": "dialog",
+  "first": 622,
+  "last": 623,
+  "speaker": "美里",
+  "text": "ありがとう、{pr01}。\n私もみんなと一緒に行くわ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0272",
+  "kind": "dialog",
+  "first": 625,
+  "last": 625,
+  "speaker": "美里",
+  "text": "少しでもみんなの―――、",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0273",
+  "kind": "dialog",
+  "first": 626,
+  "last": 627,
+  "speaker": "美里",
+  "text": "{pr01}の\n役に立てるように・・・。",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0274",
+  "kind": "dialog",
+  "first": 630,
+  "last": 630,
+  "speaker": "美里",
+  "text": "ありがとう、{pr01}。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0275",
+  "kind": "dialog",
+  "first": 632,
+  "last": 633,
+  "speaker": "美里",
+  "text": "私、{pr01}の\n役に立てるようにがんばるわ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0276",
+  "kind": "dialog",
+  "first": 634,
+  "last": 634,
+  "speaker": "京一",
+  "text": "どうしたんだよ、美里。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0277",
+  "kind": "dialog",
+  "first": 635,
+  "last": 635,
+  "speaker": "京一",
+  "text": "今日は随分はりきってるな。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0278",
+  "kind": "dialog",
+  "first": 637,
+  "last": 638,
+  "speaker": "美里",
+  "text": "えッ・・・？\nそッ、そんなこと・・・。",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0279",
+  "kind": "dialog",
+  "first": 642,
+  "last": 643,
+  "speaker": "小蒔",
+  "text": "葵・・・。\nまだ、¦比良坂«ひらさか»サンのこと・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0280",
+  "kind": "dialog",
+  "first": 644,
+  "last": 644,
+  "speaker": "京一",
+  "text": "ん？ナンかいったか？",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0281",
+  "kind": "dialog",
+  "first": 646,
+  "last": 647,
+  "speaker": "小蒔",
+  "text": "うッ、ううん。\nなんでもないッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0282",
+  "kind": "dialog",
+  "first": 648,
+  "last": 648,
+  "speaker": "醍醐",
+  "text": "・・・・・・。",
+  "end": "_",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0283",
+  "kind": "dialog",
+  "first": 651,
+  "last": 651,
+  "speaker": "美里",
+  "text": "どうして？",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0284",
+  "kind": "dialog",
+  "first": 653,
+  "last": 654,
+  "speaker": "美里",
+  "text": "私が・・・、\n役に立たないから？",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0285",
+  "kind": "dialog",
+  "first": 657,
+  "last": 657,
+  "speaker": "美里",
+  "text": "{pr01}・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0286",
+  "kind": "dialog",
+  "first": 658,
+  "last": 658,
+  "speaker": "美里",
+  "text": "私、そんなに頼りない？",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0287",
+  "kind": "dialog",
+  "first": 659,
+  "last": 660,
+  "speaker": "美里",
+  "text": "私は・・・、\nなんの役にも立てない？",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0288",
+  "kind": "dialog",
+  "first": 664,
+  "last": 664,
+  "speaker": "京一",
+  "text": "どうしたんだよ、美里。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0289",
+  "kind": "dialog",
+  "first": 666,
+  "last": 667,
+  "speaker": "京一",
+  "text": "お前が、そんなコト\nいいだすなんてよ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0290",
+  "kind": "dialog",
+  "first": 668,
+  "last": 669,
+  "speaker": "京一",
+  "text": "{pr00}は多分、\nお前を心配していってるんだぜ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0291",
+  "kind": "dialog",
+  "first": 670,
+  "last": 671,
+  "speaker": "京一",
+  "text": "お前が、役に立つとか立たねェとか\nそーいう問題じゃねェだろ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0292",
+  "kind": "dialog",
+  "first": 672,
+  "last": 672,
+  "speaker": "美里",
+  "text": "・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0293",
+  "kind": "dialog",
+  "first": 675,
+  "last": 675,
+  "speaker": "美里",
+  "text": "ごめんなさい・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0294",
+  "kind": "dialog",
+  "first": 676,
+  "last": 676,
+  "speaker": "美里",
+  "text": "変なこといって・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0295",
+  "kind": "dialog",
+  "first": 679,
+  "last": 680,
+  "speaker": "小蒔",
+  "text": "葵・・・。\nまだ、¦比良坂«ひらさか»サンのこと・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0296",
+  "kind": "dialog",
+  "first": 681,
+  "last": 681,
+  "speaker": "京一",
+  "text": "ん？ナンかいったか？",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0297",
+  "kind": "dialog",
+  "first": 683,
+  "last": 684,
+  "speaker": "小蒔",
+  "text": "うッ、ううん。\nなんでもないッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0298",
+  "kind": "dialog",
+  "first": 685,
+  "last": 685,
+  "speaker": "醍醐",
+  "text": "・・・・・・。",
+  "end": "_",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0299",
+  "kind": "dialog",
+  "first": 690,
+  "last": 691,
+  "speaker": "醍醐",
+  "text": "よしッ。そうだな。\nここは、みんなで行くとしよう。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0300",
+  "kind": "dialog",
+  "first": 692,
+  "last": 692,
+  "speaker": "小蒔",
+  "text": "醍醐クン・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0301",
+  "kind": "dialog",
+  "first": 694,
+  "last": 694,
+  "speaker": "美里",
+  "text": "ありがとう・・・、醍醐くん。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0302",
+  "kind": "dialog",
+  "first": 695,
+  "last": 695,
+  "speaker": "醍醐",
+  "text": "うむ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0303",
+  "kind": "dialog",
+  "first": 696,
+  "last": 697,
+  "speaker": "醍醐",
+  "text": "だが、ふたりとも\n家の方はどうするんだ？",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0304",
+  "kind": "dialog",
+  "first": 700,
+  "last": 700,
+  "speaker": "小蒔",
+  "text": "う～ん・・・、",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0305",
+  "kind": "dialog",
+  "first": 702,
+  "last": 702,
+  "speaker": "小蒔",
+  "text": "そうだッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0306",
+  "kind": "dialog",
+  "first": 703,
+  "last": 704,
+  "speaker": "小蒔",
+  "text": "どうせ、\n明日は学校も休みだし、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0307",
+  "kind": "dialog",
+  "first": 705,
+  "last": 706,
+  "speaker": "小蒔",
+  "text": "葵はボクの家に\n泊まることにしときなよッ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0308",
+  "kind": "dialog",
+  "first": 709,
+  "last": 709,
+  "speaker": "美里",
+  "text": "そうね・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0309",
+  "kind": "dialog",
+  "first": 710,
+  "last": 711,
+  "speaker": "美里",
+  "text": "小蒔の家には、前にも\n泊まったことがあるし・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0310",
+  "kind": "dialog",
+  "first": 714,
+  "last": 715,
+  "speaker": "小蒔",
+  "text": "じゃッ、ボクはアン子の家に\n泊まるッてことにしとこッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0311",
+  "kind": "dialog",
+  "first": 716,
+  "last": 717,
+  "speaker": "小蒔",
+  "text": "事件に関わることだし、\nアン子も協力してくれるよ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0312",
+  "kind": "dialog",
+  "first": 720,
+  "last": 721,
+  "speaker": "美里",
+  "text": "それじゃあ、\n家に電話してくるわね。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0313",
+  "kind": "dialog",
+  "first": 723,
+  "last": 724,
+  "speaker": "美里",
+  "text": "でも・・・、\nうまく嘘をつけるかしら・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0314",
+  "kind": "dialog",
+  "first": 727,
+  "last": 727,
+  "speaker": "小蒔",
+  "text": "ダイジョブだって。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0315",
+  "kind": "dialog",
+  "first": 728,
+  "last": 729,
+  "speaker": "小蒔",
+  "text": "ボクも電話に\n出てあげるからさッ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0316",
+  "kind": "dialog",
+  "first": 730,
+  "last": 730,
+  "speaker": "小蒔",
+  "text": "さッ、行こ行こッ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0317",
+  "kind": "dialog",
+  "first": 732,
+  "last": 733,
+  "speaker": "醍醐",
+  "text": "うーむ。なんだか少し\n罪悪感を覚えるな。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0318",
+  "kind": "dialog",
+  "first": 735,
+  "last": 736,
+  "speaker": "京一",
+  "text": "親に嘘をつかせてまで、\nッてコトか？",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0319",
+  "kind": "dialog",
+  "first": 737,
+  "last": 738,
+  "speaker": "京一",
+  "text": "まァ、どうせ\n本当のことはいえねェし、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0320",
+  "kind": "dialog",
+  "first": 739,
+  "last": 740,
+  "speaker": "京一",
+  "text": "たまにはよ、\nこういうのもいいんじゃねェの？",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0321",
+  "kind": "dialog",
+  "first": 742,
+  "last": 742,
+  "speaker": "京一",
+  "text": "なァ、{pr00}？",
+  "end": "_",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0322",
+  "kind": "dialog",
+  "first": 744,
+  "last": 744,
+  "speaker": "京一",
+  "text": "へへへッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0323",
+  "kind": "dialog",
+  "first": 745,
+  "last": 746,
+  "speaker": "京一",
+  "text": "お前、ヘンなコト考えてんじゃ\nねェだろーな？",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0324",
+  "kind": "dialog",
+  "first": 747,
+  "last": 748,
+  "speaker": "京一",
+  "text": "まったく、しょーがねェ\nヤツだぜッ。",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0325",
+  "kind": "dialog",
+  "first": 750,
+  "last": 750,
+  "speaker": "京一",
+  "text": "だろォ？",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0326",
+  "kind": "dialog",
+  "first": 751,
+  "last": 751,
+  "speaker": "京一",
+  "text": "へへへッ。",
+  "end": "_",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0327",
+  "kind": "dialog",
+  "first": 753,
+  "last": 753,
+  "speaker": "京一",
+  "text": "だろッ？",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0328",
+  "kind": "dialog",
+  "first": 754,
+  "last": 754,
+  "speaker": "京一",
+  "text": "なんか、久しぶりだよな。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0329",
+  "kind": "dialog",
+  "first": 755,
+  "last": 755,
+  "speaker": "京一",
+  "text": "こんな風に・・・、",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0330",
+  "kind": "dialog",
+  "first": 756,
+  "last": 757,
+  "speaker": "京一",
+  "text": "ガキの頃みたいに\nワクワクすんのはよ・・・。",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0331",
+  "kind": "dialog",
+  "first": 760,
+  "last": 761,
+  "speaker": "京一",
+  "text": "けッ。\n醒めたやろーだな、お前は。",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0332",
+  "kind": "dialog",
+  "first": 764,
+  "last": 764,
+  "speaker": "京一",
+  "text": "ちェ、頭の固ェヤツだぜ。",
+  "end": "_",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0333",
+  "kind": "dialog",
+  "first": 767,
+  "last": 768,
+  "speaker": "京一",
+  "text": "なんだよ・・・、\n不謹慎だっていいてェのか？",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0334",
+  "kind": "dialog",
+  "first": 769,
+  "last": 769,
+  "speaker": "京一",
+  "text": "ちェ、頭の固ェヤツだぜ。",
+  "end": "_",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0335",
+  "kind": "dialog",
+  "first": 771,
+  "last": 771,
+  "speaker": "小蒔",
+  "text": "お待たせッ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0336",
+  "kind": "dialog",
+  "first": 774,
+  "last": 775,
+  "speaker": "小蒔",
+  "text": "こっちはバッチリ\nアリバイ工作してきたよッ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0337",
+  "kind": "dialog",
+  "first": 776,
+  "last": 777,
+  "speaker": "美里",
+  "text": "・・・なんだか、少し\nドキドキするわ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0338",
+  "kind": "dialog",
+  "first": 780,
+  "last": 781,
+  "speaker": "京一",
+  "text": "なに、俺たちだって\nみんなそうさッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0339",
+  "kind": "dialog",
+  "first": 782,
+  "last": 783,
+  "speaker": "京一",
+  "text": "さてッ、そうと決まれば、\n青山霊園へ行くとしようぜっ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0340",
+  "kind": "caption",
+  "first": 789,
+  "last": 789,
+  "speaker": null,
+  "text": "港区｜｜｜青山霊園",
+  "end": "",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0341",
+  "kind": "dialog",
+  "first": 790,
+  "last": 790,
+  "speaker": "小蒔",
+  "text": "うわ～。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0342",
+  "kind": "dialog",
+  "first": 791,
+  "last": 792,
+  "speaker": "小蒔",
+  "text": "やっぱり、夜の墓地って\n不気味だね・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0343",
+  "kind": "dialog",
+  "first": 793,
+  "last": 794,
+  "speaker": "美里",
+  "text": "ええ・・・。\n静かね・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0344",
+  "kind": "dialog",
+  "first": 797,
+  "last": 798,
+  "speaker": "醍醐",
+  "text": "きッ、気のせいか、さっきより少し\n寒くなってないか・・・？",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0345",
+  "kind": "dialog",
+  "first": 799,
+  "last": 799,
+  "speaker": "京一",
+  "text": "そりゃ気のせいだろ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0346",
+  "kind": "dialog",
+  "first": 800,
+  "last": 800,
+  "speaker": "醍醐",
+  "text": "そッ、そうか・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0347",
+  "kind": "dialog",
+  "first": 802,
+  "last": 802,
+  "speaker": "美里",
+  "text": "うふふッ・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0348",
+  "kind": "dialog",
+  "first": 807,
+  "last": 807,
+  "speaker": "小蒔",
+  "text": "―――！？",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0349",
+  "kind": "dialog",
+  "first": 808,
+  "last": 808,
+  "speaker": "小蒔",
+  "text": "（今、聞こえた？）",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0350",
+  "kind": "dialog",
+  "first": 809,
+  "last": 809,
+  "speaker": "美里",
+  "text": "（ええ・・・）",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0351",
+  "kind": "dialog",
+  "first": 810,
+  "last": 810,
+  "speaker": "京一",
+  "text": "（近いな・・・）",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0352",
+  "kind": "dialog",
+  "first": 811,
+  "last": 811,
+  "speaker": "醍醐",
+  "text": "・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0353",
+  "kind": "dialog",
+  "first": 813,
+  "last": 813,
+  "speaker": "醍醐",
+  "text": "―――ッ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0354",
+  "kind": "dialog",
+  "first": 814,
+  "last": 815,
+  "speaker": "小蒔",
+  "text": "（あッ！！\nあのお墓、動いてるよッ）",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   5
+  ],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0355",
+  "kind": "dialog",
+  "first": 816,
+  "last": 816,
+  "speaker": "醍醐",
+  "text": "なッ、なに―――（もごもごッ）",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0356",
+  "kind": "dialog",
+  "first": 817,
+  "last": 817,
+  "speaker": "小蒔",
+  "text": "（醍醐クンッ、声が大きいよッ）",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0357",
+  "kind": "dialog",
+  "first": 818,
+  "last": 818,
+  "speaker": "醍醐",
+  "text": "（すッ、すまん・・・）",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0358",
+  "kind": "dialog",
+  "first": 819,
+  "last": 819,
+  "speaker": "京一",
+  "text": "（とりあえず、隠れるぞッ）",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0359",
+  "kind": "dialog",
+  "first": 820,
+  "last": 820,
+  "speaker": "小蒔",
+  "text": "（そッ、そうだね・・・）",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0360",
+  "kind": "dialog",
+  "first": 823,
+  "last": 824,
+  "speaker": "小蒔",
+  "text": "（なにが、\n出てくるのかなァ？）",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   5
+  ],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0361",
+  "kind": "dialog",
+  "first": 825,
+  "last": 825,
+  "speaker": "京一",
+  "text": "（しッ）",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0362",
+  "kind": "dialog",
+  "first": 826,
+  "last": 826,
+  "speaker": "美里",
+  "text": "（あれは・・・）",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0363",
+  "kind": "dialog",
+  "first": 828,
+  "last": 829,
+  "speaker": "京一",
+  "text": "ここにあの化け物が\nいるってコトは・・・、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0364",
+  "kind": "dialog",
+  "first": 830,
+  "last": 831,
+  "speaker": "醍醐",
+  "text": "ああ・・・。\n間違いなさそうだな。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0365",
+  "kind": "dialog",
+  "first": 832,
+  "last": 833,
+  "speaker": "京一",
+  "text": "よしッ。\n行ってみようぜ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0366",
+  "kind": "dialog",
+  "first": 837,
+  "last": 838,
+  "speaker": "京一",
+  "text": "こっから、地下へ降りて\n行きやがったのか。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0367",
+  "kind": "dialog",
+  "first": 839,
+  "last": 839,
+  "speaker": "醍醐",
+  "text": "ああ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0368",
+  "kind": "dialog",
+  "first": 841,
+  "last": 842,
+  "speaker": "小蒔",
+  "text": "あの怪物たち・・・、\nどこへ行くんだろう？",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0369",
+  "kind": "dialog",
+  "first": 843,
+  "last": 843,
+  "speaker": "醍醐",
+  "text": "・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0370",
+  "kind": "dialog",
+  "first": 845,
+  "last": 846,
+  "speaker": "京一",
+  "text": "ここでこうしてても、\nしょうがねェ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0371",
+  "kind": "dialog",
+  "first": 847,
+  "last": 847,
+  "speaker": "京一",
+  "text": "降りようぜッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0372",
+  "kind": "dialog",
+  "first": 850,
+  "last": 851,
+  "speaker": "醍醐",
+  "text": "そうだな。\nそれじゃ―――、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0373",
+  "kind": "dialog",
+  "first": 854,
+  "last": 854,
+  "speaker": "男の声",
+  "text": "君たち・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0374",
+  "kind": "dialog",
+  "first": 855,
+  "last": 855,
+  "speaker": "醍醐",
+  "text": "ん？",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0375",
+  "kind": "dialog",
+  "first": 856,
+  "last": 856,
+  "speaker": "京一",
+  "text": "あッ、お前―――ッ、",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0376",
+  "kind": "dialog",
+  "first": 860,
+  "last": 860,
+  "speaker": "如月",
+  "text": "何故、君たちがここに・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0377",
+  "kind": "dialog",
+  "first": 861,
+  "last": 861,
+  "speaker": "小蒔",
+  "text": "如月クンッ―――！！",
+  "end": "_",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0378",
+  "kind": "dialog",
+  "first": 863,
+  "last": 863,
+  "speaker": "如月",
+  "text": "・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0379",
+  "kind": "dialog",
+  "first": 864,
+  "last": 865,
+  "speaker": "如月",
+  "text": "君たちは、僕の忠告を、\n無視するつもりなのか？",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0380",
+  "kind": "dialog",
+  "first": 867,
+  "last": 867,
+  "speaker": "如月",
+  "text": "・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0381",
+  "kind": "dialog",
+  "first": 870,
+  "last": 871,
+  "speaker": "醍醐",
+  "text": "それより、お前は\n何でここにいるんだ？",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0382",
+  "kind": "dialog",
+  "first": 874,
+  "last": 875,
+  "speaker": "如月",
+  "text": "自ら危険に向かっていくなど、\nそれは、勇気とはいわない。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0383",
+  "kind": "dialog",
+  "first": 876,
+  "last": 876,
+  "speaker": "京一",
+  "text": "ふんッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0384",
+  "kind": "dialog",
+  "first": 879,
+  "last": 880,
+  "speaker": "京一",
+  "text": "じゃ、お前は、なんで\nこんなトコにいるんだよ？",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0385",
+  "kind": "dialog",
+  "first": 882,
+  "last": 882,
+  "speaker": "如月",
+  "text": "・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0386",
+  "kind": "dialog",
+  "first": 884,
+  "last": 885,
+  "speaker": "如月",
+  "text": "悪いが、僕は君たちと\n手を組むつもりはない。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0387",
+  "kind": "dialog",
+  "first": 888,
+  "last": 889,
+  "speaker": "京一",
+  "text": "まだ、そんな事いってん\nのかよッ・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0388",
+  "kind": "dialog",
+  "first": 890,
+  "last": 891,
+  "speaker": "京一",
+  "text": "じゃ、お前は、なんで\nこんなトコにいるんだ？",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0389",
+  "kind": "dialog",
+  "first": 894,
+  "last": 894,
+  "speaker": "如月",
+  "text": "僕はあの時―――、",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0390",
+  "kind": "dialog",
+  "first": 895,
+  "last": 896,
+  "speaker": "如月",
+  "text": "全てを忘れてしまうよう、\nいったはずだ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0391",
+  "kind": "dialog",
+  "first": 898,
+  "last": 899,
+  "speaker": "如月",
+  "text": "なのに、どうして\nこんな所にいるんだ・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0392",
+  "kind": "dialog",
+  "first": 902,
+  "last": 903,
+  "speaker": "醍醐",
+  "text": "如月。お前にはお前の\n¦理由«わ　け»があるように、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0393",
+  "kind": "dialog",
+  "first": 904,
+  "last": 905,
+  "speaker": "醍醐",
+  "text": "俺たちは俺たちなりの理由が\nあって、今、ここにいる。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0394",
+  "kind": "dialog",
+  "first": 906,
+  "last": 907,
+  "speaker": "醍醐",
+  "text": "それより、お前は\n何でここにいるんだ？",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0395",
+  "kind": "dialog",
+  "first": 909,
+  "last": 910,
+  "speaker": "如月",
+  "text": "明確な返答が\nできないのなら―――、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0396",
+  "kind": "dialog",
+  "first": 911,
+  "last": 912,
+  "speaker": "如月",
+  "text": "一刻も早く、ここから\n立ち去るんだね。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0397",
+  "kind": "dialog",
+  "first": 913,
+  "last": 913,
+  "speaker": "京一",
+  "text": "ふんッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0398",
+  "kind": "dialog",
+  "first": 916,
+  "last": 917,
+  "speaker": "京一",
+  "text": "じゃ、お前は、なんで\nこんなトコにいるんだよ？",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0399",
+  "kind": "dialog",
+  "first": 921,
+  "last": 922,
+  "speaker": "如月",
+  "text": "僕の理由を君たちに\n話す必要はない。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0400",
+  "kind": "dialog",
+  "first": 923,
+  "last": 924,
+  "speaker": "如月",
+  "text": "僕は、今からこの地下に\n降りる―――。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0401",
+  "kind": "dialog",
+  "first": 925,
+  "last": 925,
+  "speaker": "京一",
+  "text": "地下ァ？",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0402",
+  "kind": "dialog",
+  "first": 926,
+  "last": 926,
+  "speaker": "京一",
+  "text": "じゃ、俺たちと同じじゃねェかッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0403",
+  "kind": "dialog",
+  "first": 928,
+  "last": 928,
+  "speaker": "如月",
+  "text": "同じ？",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0404",
+  "kind": "dialog",
+  "first": 930,
+  "last": 931,
+  "speaker": "如月",
+  "text": "何度もいうようだが、君たちは\nこの件から手を引くべきだ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0405",
+  "kind": "dialog",
+  "first": 933,
+  "last": 934,
+  "speaker": "如月",
+  "text": "君たちの未熟な《力》では\nあまりに危険すぎる・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0406",
+  "kind": "dialog",
+  "first": 935,
+  "last": 936,
+  "speaker": "醍醐",
+  "text": "お前・・・、俺たちの《力》の\n事を知っているのか？",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0407",
+  "kind": "dialog",
+  "first": 937,
+  "last": 937,
+  "speaker": "如月",
+  "text": "・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0408",
+  "kind": "dialog",
+  "first": 938,
+  "last": 938,
+  "speaker": "小蒔",
+  "text": "如月クンッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0409",
+  "kind": "dialog",
+  "first": 941,
+  "last": 941,
+  "speaker": "如月",
+  "text": "・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0410",
+  "kind": "dialog",
+  "first": 942,
+  "last": 943,
+  "speaker": "如月",
+  "text": "これは、僕が決着をつけなければ\nならない事件なんだ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0411",
+  "kind": "dialog",
+  "first": 944,
+  "last": 944,
+  "speaker": "美里",
+  "text": "如月くん・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0412",
+  "kind": "dialog",
+  "first": 946,
+  "last": 947,
+  "speaker": "如月",
+  "text": "僕の中を流れる¦飛水«ひすい»の血が、\n命じるんだよ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0413",
+  "kind": "dialog",
+  "first": 948,
+  "last": 949,
+  "speaker": "如月",
+  "text": "¦主«あるし゛»の眠りと、この地の¦清流«せいりゅう»を\n¦汚«けか゛»す者を¦斃«たお»せ・・・とね。",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0414",
+  "kind": "dialog",
+  "first": 950,
+  "last": 951,
+  "speaker": "小蒔",
+  "text": "それじゃ、キミはやっぱり、\n天野サンのいう通り・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0415",
+  "kind": "dialog",
+  "first": 953,
+  "last": 953,
+  "speaker": "如月",
+  "text": "天野？",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0416",
+  "kind": "dialog",
+  "first": 954,
+  "last": 954,
+  "speaker": "如月",
+  "text": "・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0417",
+  "kind": "dialog",
+  "first": 955,
+  "last": 956,
+  "speaker": "如月",
+  "text": "そうか・・・、\n彼女に会ったのか・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0418",
+  "kind": "dialog",
+  "first": 957,
+  "last": 958,
+  "speaker": "小蒔",
+  "text": "天野サンは、如月クンが\n忍者の¦末裔«まつえい»だって。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0419",
+  "kind": "dialog",
+  "first": 960,
+  "last": 960,
+  "speaker": "如月",
+  "text": "ふう・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0420",
+  "kind": "dialog",
+  "first": 961,
+  "last": 961,
+  "speaker": "如月",
+  "text": "困った¦女«ひと»だ・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0421",
+  "kind": "dialog",
+  "first": 962,
+  "last": 963,
+  "speaker": "如月",
+  "text": "最近、僕の周りを嗅ぎ回っていると\nおもえば・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0422",
+  "kind": "dialog",
+  "first": 964,
+  "last": 965,
+  "speaker": "如月",
+  "text": "彼女も今回の事件に関わろうと\nしていたから、忠告したんだが。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0423",
+  "kind": "dialog",
+  "first": 966,
+  "last": 966,
+  "speaker": "小蒔",
+  "text": "・・・・・・。",
+  "end": "_",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0424",
+  "kind": "dialog",
+  "first": 967,
+  "last": 968,
+  "speaker": "小蒔",
+  "text": "如月クンッ、\nキミはいったい・・・？",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0425",
+  "kind": "dialog",
+  "first": 969,
+  "last": 969,
+  "speaker": "如月",
+  "text": "・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0426",
+  "kind": "dialog",
+  "first": 972,
+  "last": 973,
+  "speaker": "如月",
+  "text": "飛水家は、別名¦飛水«とひ゛みす゛»家とも\nいって―――、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0427",
+  "kind": "dialog",
+  "first": 975,
+  "last": 976,
+  "speaker": "如月",
+  "text": "江戸時代、徳川幕府の¦隠密«おんみつ»として\n江戸を護ってきた忍びの家系だ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0428",
+  "kind": "dialog",
+  "first": 977,
+  "last": 977,
+  "speaker": "京一",
+  "text": "忍びィ！？",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0429",
+  "kind": "dialog",
+  "first": 978,
+  "last": 978,
+  "speaker": "醍醐",
+  "text": "随分と¦時代«し゛た゛い»¦錯誤«さくこ゛»な話だな。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0430",
+  "kind": "dialog",
+  "first": 979,
+  "last": 979,
+  "speaker": "如月",
+  "text": "・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0431",
+  "kind": "dialog",
+  "first": 980,
+  "last": 980,
+  "speaker": "如月",
+  "text": "僕は¦飛水«ひすい»の¦末裔«まつえい»として、",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0432",
+  "kind": "dialog",
+  "first": 982,
+  "last": 983,
+  "speaker": "如月",
+  "text": "徳川家の眠りとこの東京を、\n護る義務がある。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0433",
+  "kind": "dialog",
+  "first": 984,
+  "last": 985,
+  "speaker": "如月",
+  "text": "この事件の¦首謀者«しゅほ゛うしゃ»は、明らかに\n徳川の眠りを犯そうとしている。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0434",
+  "kind": "dialog",
+  "first": 989,
+  "last": 990,
+  "speaker": "如月",
+  "text": "この事件を解決するのは、\n僕の使命だ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0435",
+  "kind": "dialog",
+  "first": 992,
+  "last": 993,
+  "speaker": "如月",
+  "text": "他の人たちを\n巻き添えにはできない。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0436",
+  "kind": "dialog",
+  "first": 994,
+  "last": 995,
+  "speaker": "京一",
+  "text": "お前ひとりで、なにが\nできるってんだよッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0437",
+  "kind": "dialog",
+  "first": 996,
+  "last": 996,
+  "speaker": "京一",
+  "text": "敵は、化け物なんだぜ？",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0438",
+  "kind": "dialog",
+  "first": 997,
+  "last": 997,
+  "speaker": "如月",
+  "text": "・・・・・・。",
+  "end": "_",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0439",
+  "kind": "dialog",
+  "first": 1000,
+  "last": 1001,
+  "speaker": "醍醐",
+  "text": "如月・・・。\n俺たちにも、目的がある。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0440",
+  "kind": "dialog",
+  "first": 1002,
+  "last": 1003,
+  "speaker": "醍醐",
+  "text": "まだ、はっきりとした正体は\n¦掴«つか»めないが、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0441",
+  "kind": "dialog",
+  "first": 1004,
+  "last": 1005,
+  "speaker": "醍醐",
+  "text": "¦鬼道衆«きと゛うしゅう»という奴らが、この東京で\n何かをしようと¦企«たくら»んでいる。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0442",
+  "kind": "dialog",
+  "first": 1006,
+  "last": 1006,
+  "speaker": "如月",
+  "text": "鬼道衆？",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0443",
+  "kind": "dialog",
+  "first": 1009,
+  "last": 1009,
+  "speaker": "美里",
+  "text": "如月くん・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0444",
+  "kind": "dialog",
+  "first": 1010,
+  "last": 1011,
+  "speaker": "美里",
+  "text": "あなたの使命が、\nこの東京を護ることならば、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0445",
+  "kind": "dialog",
+  "first": 1012,
+  "last": 1013,
+  "speaker": "美里",
+  "text": "私たちの使命も、鬼道衆から\nこの¦東京«ま　ち»を護ることなの。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0446",
+  "kind": "dialog",
+  "first": 1016,
+  "last": 1017,
+  "speaker": "醍醐",
+  "text": "この事件にも、鬼道衆が\n関与している可能性が高いんだ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0447",
+  "kind": "dialog",
+  "first": 1018,
+  "last": 1019,
+  "speaker": "如月",
+  "text": "僕たちの敵は、共通しているかも\nしれないということか・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0448",
+  "kind": "dialog",
+  "first": 1020,
+  "last": 1020,
+  "speaker": "醍醐",
+  "text": "ああ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0449",
+  "kind": "dialog",
+  "first": 1021,
+  "last": 1021,
+  "speaker": "如月",
+  "text": "・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0450",
+  "kind": "dialog",
+  "first": 1024,
+  "last": 1025,
+  "speaker": "如月",
+  "text": "いや・・・、やはり、僕は、\nひとりで行かせてもらうよ。",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0451",
+  "kind": "dialog",
+  "first": 1026,
+  "last": 1027,
+  "speaker": "如月",
+  "text": "それが、君たちのため\nでもある。",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0452",
+  "kind": "dialog",
+  "first": 1030,
+  "last": 1030,
+  "speaker": "如月",
+  "text": "・・・・・・。",
+  "end": "_",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0453",
+  "kind": "dialog",
+  "first": 1033,
+  "last": 1034,
+  "speaker": "如月",
+  "text": "ふッ・・・。\n馬鹿にしているのかい？",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0454",
+  "kind": "dialog",
+  "first": 1035,
+  "last": 1035,
+  "speaker": "如月",
+  "text": "まあ、いいさ。",
+  "end": "_",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0455",
+  "kind": "dialog",
+  "first": 1038,
+  "last": 1038,
+  "speaker": "如月",
+  "text": "わかってくれればいい。",
+  "end": "_",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0456",
+  "kind": "dialog",
+  "first": 1040,
+  "last": 1041,
+  "speaker": "如月",
+  "text": "答えは出ていると\nおもうがね・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0457",
+  "kind": "dialog",
+  "first": 1042,
+  "last": 1043,
+  "speaker": "如月",
+  "text": "まあ、どう思おうと\n君の勝手さ。",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0458",
+  "kind": "dialog",
+  "first": 1045,
+  "last": 1045,
+  "speaker": "如月",
+  "text": "僕は、事実をいったまでさ。",
+  "end": "_",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0459",
+  "kind": "dialog",
+  "first": 1047,
+  "last": 1048,
+  "speaker": "如月",
+  "text": "わかってもらえない\nようだね・・・。",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0460",
+  "kind": "dialog",
+  "first": 1050,
+  "last": 1050,
+  "speaker": "如月",
+  "text": "・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0461",
+  "kind": "dialog",
+  "first": 1051,
+  "last": 1051,
+  "speaker": "如月",
+  "text": "君は変わってるな。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0462",
+  "kind": "dialog",
+  "first": 1052,
+  "last": 1053,
+  "speaker": "如月",
+  "text": "危険かもしれないって\nいうのに・・・。",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0463",
+  "kind": "dialog",
+  "first": 1056,
+  "last": 1056,
+  "speaker": "如月",
+  "text": "・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0464",
+  "kind": "dialog",
+  "first": 1058,
+  "last": 1058,
+  "speaker": "如月",
+  "text": "仕方ない・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0465",
+  "kind": "dialog",
+  "first": 1059,
+  "last": 1060,
+  "speaker": "如月",
+  "text": "これ以上、無駄な犠牲者を\n出す訳にはいかない。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0466",
+  "kind": "dialog",
+  "first": 1061,
+  "last": 1062,
+  "speaker": "如月",
+  "text": "君たちと行動するしか\nないか・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0467",
+  "kind": "dialog",
+  "first": 1063,
+  "last": 1063,
+  "speaker": "美里",
+  "text": "ありがとう、如月くん・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0468",
+  "kind": "dialog",
+  "first": 1064,
+  "last": 1064,
+  "speaker": "如月",
+  "text": "別に、礼をいう事はない。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0469",
+  "kind": "dialog",
+  "first": 1065,
+  "last": 1066,
+  "speaker": "如月",
+  "text": "僕の進む道と君たちの進む道が\nたまたま、一緒なだけだ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0470",
+  "kind": "dialog",
+  "first": 1067,
+  "last": 1067,
+  "speaker": "美里",
+  "text": "でも・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0471",
+  "kind": "dialog",
+  "first": 1068,
+  "last": 1068,
+  "speaker": "醍醐",
+  "text": "まあ、いいさ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0472",
+  "kind": "dialog",
+  "first": 1071,
+  "last": 1072,
+  "speaker": "醍醐",
+  "text": "よしッ、それじゃ\n地下へ降りるぞ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0473",
+  "kind": "dialog",
+  "first": 1080,
+  "last": 1080,
+  "speaker": "京一",
+  "text": "まァ、¦堅«かて»ェコトいうなよ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0474",
+  "kind": "dialog",
+  "first": 1081,
+  "last": 1082,
+  "speaker": "京一",
+  "text": "旅は道連れ、って\nいうじゃねェか。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0475",
+  "kind": "dialog",
+  "first": 1083,
+  "last": 1083,
+  "speaker": "如月",
+  "text": "・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0476",
+  "kind": "dialog",
+  "first": 1084,
+  "last": 1085,
+  "speaker": "如月",
+  "text": "ふう・・・。\n仕方ないな。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0477",
+  "kind": "dialog",
+  "first": 1086,
+  "last": 1086,
+  "speaker": "京一",
+  "text": "へへへッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0478",
+  "kind": "dialog",
+  "first": 1087,
+  "last": 1088,
+  "speaker": "小蒔",
+  "text": "よろしくねッ。\n如月クンッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0479",
+  "kind": "dialog",
+  "first": 1089,
+  "last": 1089,
+  "speaker": "如月",
+  "text": "あ、ああ・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0480",
+  "kind": "dialog",
+  "first": 1092,
+  "last": 1093,
+  "speaker": "醍醐",
+  "text": "よしッ、それじゃ\n地下へ降りるぞ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0481",
+  "kind": "caption",
+  "first": 1101,
+  "last": 1101,
+  "speaker": null,
+  "text": "青山霊園地下",
+  "end": "",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0482",
+  "kind": "dialog",
+  "first": 1105,
+  "last": 1105,
+  "speaker": "美里",
+  "text": "鍾乳洞のようね・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0483",
+  "kind": "dialog",
+  "first": 1107,
+  "last": 1108,
+  "speaker": "小蒔",
+  "text": "うん・・・。\nなんか、ひんやりとする。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0484",
+  "kind": "dialog",
+  "first": 1109,
+  "last": 1110,
+  "speaker": "美里",
+  "text": "この先に、水岐くんが\nいるのかしら・・・？",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0485",
+  "kind": "dialog",
+  "first": 1111,
+  "last": 1111,
+  "speaker": "醍醐",
+  "text": "ああ・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0486",
+  "kind": "dialog",
+  "first": 1113,
+  "last": 1114,
+  "speaker": "醍醐",
+  "text": "奴は、《門》が開くと\nいっていた。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0487",
+  "kind": "dialog",
+  "first": 1115,
+  "last": 1116,
+  "speaker": "醍醐",
+  "text": "そこで、神だか悪魔だかを\n復活させようってわけか。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0488",
+  "kind": "dialog",
+  "first": 1117,
+  "last": 1117,
+  "speaker": "美里",
+  "text": "・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0489",
+  "kind": "dialog",
+  "first": 1118,
+  "last": 1118,
+  "speaker": "小蒔",
+  "text": "あれッ？京一は？",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0490",
+  "kind": "dialog",
+  "first": 1120,
+  "last": 1120,
+  "speaker": "醍醐",
+  "text": "ん？そういえば・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0491",
+  "kind": "dialog",
+  "first": 1123,
+  "last": 1123,
+  "speaker": "小蒔",
+  "text": "あッ、あんなトコにいるッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0492",
+  "kind": "dialog",
+  "first": 1125,
+  "last": 1126,
+  "speaker": "小蒔",
+  "text": "京一ィ！！\n早く来ないと、追いてくぞッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0493",
+  "kind": "dialog",
+  "first": 1129,
+  "last": 1130,
+  "speaker": "京一",
+  "text": "へへへッ、\nわりィわりィ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0494",
+  "kind": "dialog",
+  "first": 1131,
+  "last": 1131,
+  "speaker": "小蒔",
+  "text": "なにやってんだよッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0495",
+  "kind": "dialog",
+  "first": 1133,
+  "last": 1134,
+  "speaker": "京一",
+  "text": "いや、なんか落ちてねェかな\n・・・とおもってよ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0496",
+  "kind": "dialog",
+  "first": 1135,
+  "last": 1136,
+  "speaker": "小蒔",
+  "text": "なにが落ちてるって\nいうんだよ・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0497",
+  "kind": "dialog",
+  "first": 1138,
+  "last": 1139,
+  "speaker": "京一",
+  "text": "食い物とか・・・、\n金とか・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0498",
+  "kind": "dialog",
+  "first": 1140,
+  "last": 1140,
+  "speaker": "小蒔",
+  "text": "・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0499",
+  "kind": "dialog",
+  "first": 1143,
+  "last": 1144,
+  "speaker": "醍醐",
+  "text": "馬鹿な事いってないで、\n先へ進むぞ―――。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0500",
+  "kind": "dialog",
+  "first": 1148,
+  "last": 1148,
+  "speaker": "美里",
+  "text": "―――きゃッ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0501",
+  "kind": "dialog",
+  "first": 1149,
+  "last": 1149,
+  "speaker": "小蒔",
+  "text": "あッ、葵！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0502",
+  "kind": "dialog",
+  "first": 1152,
+  "last": 1152,
+  "speaker": "美里",
+  "text": "あッ・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0503",
+  "kind": "dialog",
+  "first": 1153,
+  "last": 1153,
+  "speaker": "美里",
+  "text": "{pr01}・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0504",
+  "kind": "dialog",
+  "first": 1158,
+  "last": 1159,
+  "speaker": "美里",
+  "text": "ごめんなさい。\nあの、足元が濡れていて、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0505",
+  "kind": "dialog",
+  "first": 1161,
+  "last": 1161,
+  "speaker": "美里",
+  "text": "私、滑ってしまって・・・、",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0506",
+  "kind": "dialog",
+  "first": 1162,
+  "last": 1162,
+  "speaker": "美里",
+  "text": "・・・・・・。",
+  "end": "_",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0507",
+  "kind": "dialog",
+  "first": 1164,
+  "last": 1164,
+  "speaker": "美里",
+  "text": "ありがとう・・・。",
+  "end": "_",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0508",
+  "kind": "dialog",
+  "first": 1167,
+  "last": 1167,
+  "speaker": "美里",
+  "text": "{pr01}・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0509",
+  "kind": "dialog",
+  "first": 1168,
+  "last": 1168,
+  "speaker": "美里",
+  "text": "わたし・・・、",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0510",
+  "kind": "dialog",
+  "first": 1169,
+  "last": 1169,
+  "speaker": "美里",
+  "text": "・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0511",
+  "kind": "dialog",
+  "first": 1170,
+  "last": 1170,
+  "speaker": "美里",
+  "text": "ううん。何でもないの。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0512",
+  "kind": "dialog",
+  "first": 1171,
+  "last": 1171,
+  "speaker": "美里",
+  "text": "行きましょう。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0513",
+  "kind": "dialog",
+  "first": 1177,
+  "last": 1177,
+  "speaker": "美里",
+  "text": "うふふ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0514",
+  "kind": "dialog",
+  "first": 1178,
+  "last": 1179,
+  "speaker": "美里",
+  "text": "{pr01}って、\n本当に優しいのね・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0515",
+  "kind": "dialog",
+  "first": 1181,
+  "last": 1181,
+  "speaker": "美里",
+  "text": "行きましょう。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0516",
+  "kind": "dialog",
+  "first": 1187,
+  "last": 1187,
+  "speaker": "美里",
+  "text": "うふふ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0517",
+  "kind": "dialog",
+  "first": 1188,
+  "last": 1188,
+  "speaker": "美里",
+  "text": "ありがとう、{pr01}。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0518",
+  "kind": "dialog",
+  "first": 1190,
+  "last": 1190,
+  "speaker": "美里",
+  "text": "行きましょう。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0519",
+  "kind": "dialog",
+  "first": 1196,
+  "last": 1196,
+  "speaker": "美里",
+  "text": "・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0520",
+  "kind": "dialog",
+  "first": 1197,
+  "last": 1198,
+  "speaker": "美里",
+  "text": "ありがとう・・・、\n{pr01}。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0521",
+  "kind": "dialog",
+  "first": 1199,
+  "last": 1200,
+  "speaker": "美里",
+  "text": "それじゃ、\n行きましょう・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0522",
+  "kind": "dialog",
+  "first": 1206,
+  "last": 1206,
+  "speaker": "美里",
+  "text": "{pr01}・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0523",
+  "kind": "dialog",
+  "first": 1207,
+  "last": 1208,
+  "speaker": "美里",
+  "text": "迷惑をかけて、\n本当にごめんなさい。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0524",
+  "kind": "dialog",
+  "first": 1210,
+  "last": 1211,
+  "speaker": "美里",
+  "text": "もう、\nひとりで大丈夫だから・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0525",
+  "kind": "dialog",
+  "first": 1212,
+  "last": 1213,
+  "speaker": "美里",
+  "text": "それじゃ、\n行きましょう・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0526",
+  "kind": "dialog",
+  "first": 1222,
+  "last": 1223,
+  "speaker": "小蒔",
+  "text": "いったい、ドコまで\n続いてるんだろう？",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0527",
+  "kind": "dialog",
+  "first": 1224,
+  "last": 1224,
+  "speaker": "醍醐",
+  "text": "かなり深いな・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0528",
+  "kind": "dialog",
+  "first": 1225,
+  "last": 1226,
+  "speaker": "美里",
+  "text": "まるで、地の底まで\n続いてそう・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0529",
+  "kind": "dialog",
+  "first": 1227,
+  "last": 1227,
+  "speaker": "醍醐",
+  "text": "・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0530",
+  "kind": "dialog",
+  "first": 1228,
+  "last": 1228,
+  "speaker": "京一",
+  "text": "おッ―――！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0531",
+  "kind": "dialog",
+  "first": 1229,
+  "last": 1229,
+  "speaker": "京一",
+  "text": "なんか落ちてるぞッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0532",
+  "kind": "dialog",
+  "first": 1231,
+  "last": 1231,
+  "speaker": "醍醐",
+  "text": "お前は犬か・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0533",
+  "kind": "dialog",
+  "first": 1233,
+  "last": 1233,
+  "speaker": "京一",
+  "text": "へへへッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0534",
+  "kind": "dialog",
+  "first": 1236,
+  "last": 1237,
+  "speaker": "小蒔",
+  "text": "まったく、緊張感に\n欠けるなァ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0535",
+  "kind": "dialog",
+  "first": 1241,
+  "last": 1242,
+  "speaker": "小蒔",
+  "text": "いったい、ドコまで\n続いてるんだろう？",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0536",
+  "kind": "dialog",
+  "first": 1243,
+  "last": 1243,
+  "speaker": "醍醐",
+  "text": "かなり深いな・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0537",
+  "kind": "dialog",
+  "first": 1244,
+  "last": 1245,
+  "speaker": "美里",
+  "text": "まるで、地の底まで\n続いてそう・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0538",
+  "kind": "dialog",
+  "first": 1246,
+  "last": 1246,
+  "speaker": "醍醐",
+  "text": "・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0539",
+  "kind": "dialog",
+  "first": 1248,
+  "last": 1248,
+  "speaker": "京一",
+  "text": "な、なんだ、この音は・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0540",
+  "kind": "dialog",
+  "first": 1249,
+  "last": 1250,
+  "speaker": "小蒔",
+  "text": "{pr03}！！\n{pr03}の上の天井がッ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0541",
+  "kind": "dialog",
+  "first": 1251,
+  "last": 1251,
+  "speaker": "醍醐",
+  "text": "崩れるぞッ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0542",
+  "kind": "dialog",
+  "first": 1252,
+  "last": 1252,
+  "speaker": "醍醐",
+  "text": "危ない、{pr02}ッ―――！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0543",
+  "kind": "dialog",
+  "first": 1253,
+  "last": 1253,
+  "speaker": "如月",
+  "text": "―――ッ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0544",
+  "kind": "dialog",
+  "first": 1260,
+  "last": 1260,
+  "speaker": "如月",
+  "text": "ふう・・・。",
+  "end": "_",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0545",
+  "kind": "dialog",
+  "first": 1264,
+  "last": 1264,
+  "speaker": "如月",
+  "text": "怪我はないか？",
+  "end": "_",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0546",
+  "kind": "dialog",
+  "first": 1267,
+  "last": 1268,
+  "speaker": "如月",
+  "text": "い、いや・・・。\n君が、危なかったから・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0547",
+  "kind": "dialog",
+  "first": 1269,
+  "last": 1269,
+  "speaker": "如月",
+  "text": "その・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0548",
+  "kind": "dialog",
+  "first": 1271,
+  "last": 1272,
+  "speaker": "如月",
+  "text": "ともかく、\n無事でよかった。",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0549",
+  "kind": "dialog",
+  "first": 1275,
+  "last": 1276,
+  "speaker": "如月",
+  "text": "僕は、当然の事を\nしたまでだ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0550",
+  "kind": "dialog",
+  "first": 1277,
+  "last": 1277,
+  "speaker": "如月",
+  "text": "そんなに喜ばれても困る。",
+  "end": "_",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0551",
+  "kind": "dialog",
+  "first": 1280,
+  "last": 1281,
+  "speaker": "如月",
+  "text": "君が無事なら、\nそれでいい。",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0552",
+  "kind": "dialog",
+  "first": 1283,
+  "last": 1283,
+  "speaker": "如月",
+  "text": "そうか・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0553",
+  "kind": "dialog",
+  "first": 1284,
+  "last": 1284,
+  "speaker": "如月",
+  "text": "無事でよかったよ。",
+  "end": "_",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0554",
+  "kind": "dialog",
+  "first": 1287,
+  "last": 1287,
+  "speaker": "如月",
+  "text": "どこか、怪我をしたのか？",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0555",
+  "kind": "dialog",
+  "first": 1288,
+  "last": 1289,
+  "speaker": "如月",
+  "text": "ちょっと、服を脱いで・・・、\nいや・・・、その・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0556",
+  "kind": "dialog",
+  "first": 1291,
+  "last": 1291,
+  "speaker": "如月",
+  "text": "・・・・・・。",
+  "end": "_",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0557",
+  "kind": "dialog",
+  "first": 1292,
+  "last": 1292,
+  "speaker": "如月",
+  "text": "・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0558",
+  "kind": "dialog",
+  "first": 1294,
+  "last": 1295,
+  "speaker": "如月",
+  "text": "どうやら、\n余計な世話だったようだな。",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0559",
+  "kind": "dialog",
+  "first": 1298,
+  "last": 1298,
+  "speaker": "小蒔",
+  "text": "すごいよ、如月クンッ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0560",
+  "kind": "dialog",
+  "first": 1299,
+  "last": 1300,
+  "speaker": "小蒔",
+  "text": "水が竜巻みたいに\n吹き上げて・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0561",
+  "kind": "dialog",
+  "first": 1303,
+  "last": 1304,
+  "speaker": "如月",
+  "text": "大した事じゃないさ。\nほんの少し、水の力を借りたんだ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0562",
+  "kind": "dialog",
+  "first": 1305,
+  "last": 1305,
+  "speaker": "美里",
+  "text": "水の力？",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0563",
+  "kind": "dialog",
+  "first": 1307,
+  "last": 1308,
+  "speaker": "如月",
+  "text": "飛水流は水に¦纏«まつ»わる\n術を最も得意とする。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0564",
+  "kind": "dialog",
+  "first": 1309,
+  "last": 1310,
+  "speaker": "如月",
+  "text": "¦四神«しし゛ん»のひとつで、水を司る¦玄武«け゛んふ゛»を\n守護神として¦崇«あか゛»めているのさ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0565",
+  "kind": "dialog",
+  "first": 1311,
+  "last": 1312,
+  "speaker": "如月",
+  "text": "そして、《飛水》の姓を\n受け継ぐものには、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0566",
+  "kind": "dialog",
+  "first": 1313,
+  "last": 1314,
+  "speaker": "如月",
+  "text": "元来その血筋として、水を自在に\n操る能力が備わっていたという。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0567",
+  "kind": "dialog",
+  "first": 1315,
+  "last": 1315,
+  "speaker": "如月",
+  "text": "僕も、例外ではない。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0568",
+  "kind": "dialog",
+  "first": 1316,
+  "last": 1316,
+  "speaker": "美里",
+  "text": "・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0569",
+  "kind": "dialog",
+  "first": 1319,
+  "last": 1320,
+  "speaker": "小蒔",
+  "text": "いったい、ドコまで\n続いてるんだろう？",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0570",
+  "kind": "dialog",
+  "first": 1321,
+  "last": 1321,
+  "speaker": "醍醐",
+  "text": "かなり深いな・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0571",
+  "kind": "dialog",
+  "first": 1322,
+  "last": 1323,
+  "speaker": "美里",
+  "text": "まるで、地の底まで\n続いてそう・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0572",
+  "kind": "dialog",
+  "first": 1324,
+  "last": 1324,
+  "speaker": "醍醐",
+  "text": "・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0573",
+  "kind": "dialog",
+  "first": 1327,
+  "last": 1327,
+  "speaker": "京一",
+  "text": "おいッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0574",
+  "kind": "dialog",
+  "first": 1330,
+  "last": 1331,
+  "speaker": "京一",
+  "text": "向こうに明かりが\n見えるぜッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0575",
+  "kind": "dialog",
+  "first": 1332,
+  "last": 1333,
+  "speaker": "醍醐",
+  "text": "どうやら、着いた\nらしいな・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0576",
+  "kind": "dialog",
+  "first": 1334,
+  "last": 1335,
+  "speaker": "京一",
+  "text": "深き者だか、浅き者だか\n知らねェが、待ってろよッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0577",
+  "kind": "dialog",
+  "first": 1338,
+  "last": 1338,
+  "speaker": "醍醐",
+  "text": "よし、行くぞッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0578",
+  "kind": "dialog",
+  "first": 1343,
+  "last": 1343,
+  "speaker": "小蒔",
+  "text": "・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0579",
+  "kind": "dialog",
+  "first": 1344,
+  "last": 1345,
+  "speaker": "小蒔",
+  "text": "ここが、水岐クンの\nいっていた場所？",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0580",
+  "kind": "dialog",
+  "first": 1346,
+  "last": 1346,
+  "speaker": "美里",
+  "text": "・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0581",
+  "kind": "dialog",
+  "first": 1347,
+  "last": 1348,
+  "speaker": "美里",
+  "text": "熱い・・・。\n体が・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0582",
+  "kind": "dialog",
+  "first": 1354,
+  "last": 1354,
+  "speaker": "小蒔",
+  "text": "葵ッ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0583",
+  "kind": "dialog",
+  "first": 1355,
+  "last": 1356,
+  "speaker": "美里",
+  "text": "何かが、\n流れ込んでくる・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0584",
+  "kind": "dialog",
+  "first": 1357,
+  "last": 1358,
+  "speaker": "美里",
+  "text": "苦しみ・・・、悲しみ・・・、\n憎悪・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0585",
+  "kind": "dialog",
+  "first": 1359,
+  "last": 1359,
+  "speaker": "美里",
+  "text": "ああ・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0586",
+  "kind": "dialog",
+  "first": 1360,
+  "last": 1361,
+  "speaker": "醍醐",
+  "text": "美里ッ！！\nしっかりしろッ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0587",
+  "kind": "dialog",
+  "first": 1366,
+  "last": 1367,
+  "speaker": "醍醐",
+  "text": "糞ッ。どうなって\nいるんだ、ここは―――。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0588",
+  "kind": "dialog",
+  "first": 1368,
+  "last": 1368,
+  "speaker": "京一",
+  "text": "見ろッ、醍醐ッ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0589",
+  "kind": "dialog",
+  "first": 1369,
+  "last": 1369,
+  "speaker": "醍醐",
+  "text": "あれは・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0590",
+  "kind": "dialog",
+  "first": 1373,
+  "last": 1373,
+  "speaker": "水岐",
+  "text": "―――罪深き邪教の申し子よ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0591",
+  "kind": "dialog",
+  "first": 1374,
+  "last": 1375,
+  "speaker": "水岐",
+  "text": "¦汝等«なんし゛ら»の¦慟哭«と゛うこく»の歌声と\n噴き上げる泉の如き¦鮮血«せんけつ»が、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0592",
+  "kind": "dialog",
+  "first": 1376,
+  "last": 1377,
+  "speaker": "水岐",
+  "text": "破壊の神―――¦汝等«なんし゛ら»の父たる者を\n¦蘇«よみか゛え»らせる・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0593",
+  "kind": "dialog",
+  "first": 1378,
+  "last": 1378,
+  "speaker": "水岐",
+  "text": "その時こそ世界は変わるであろう。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0594",
+  "kind": "dialog",
+  "first": 1379,
+  "last": 1380,
+  "speaker": "水岐",
+  "text": "目を閉じて、\n大いなる父の姿を思い浮かべよ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0595",
+  "kind": "dialog",
+  "first": 1381,
+  "last": 1381,
+  "speaker": "水岐",
+  "text": "さあ、今こそ迎えよう・・・、",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0596",
+  "kind": "dialog",
+  "first": 1382,
+  "last": 1383,
+  "speaker": "水岐",
+  "text": "¦大変容«た゛いへんよう»の、\n時を――――――！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0597",
+  "kind": "dialog",
+  "first": 1385,
+  "last": 1385,
+  "speaker": "深き者たち",
+  "text": "ぐげげげッ―――！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0598",
+  "kind": "dialog",
+  "first": 1387,
+  "last": 1387,
+  "speaker": "深き者たち",
+  "text": "げげげげッ―――！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0599",
+  "kind": "dialog",
+  "first": 1388,
+  "last": 1388,
+  "speaker": "小蒔",
+  "text": "・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0600",
+  "kind": "dialog",
+  "first": 1389,
+  "last": 1389,
+  "speaker": "京一",
+  "text": "すげェ化け物の数だぜ・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0601",
+  "kind": "dialog",
+  "first": 1390,
+  "last": 1391,
+  "speaker": "小蒔",
+  "text": "これ全部、行方不明になった\n人たちなの・・・？",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0602",
+  "kind": "dialog",
+  "first": 1392,
+  "last": 1392,
+  "speaker": "醍醐",
+  "text": "水岐の話が本当ならな・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0603",
+  "kind": "dialog",
+  "first": 1393,
+  "last": 1393,
+  "speaker": "小蒔",
+  "text": "・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0604",
+  "kind": "dialog",
+  "first": 1398,
+  "last": 1399,
+  "speaker": "如月",
+  "text": "膨大な量の¦瘴気«しょうき»が\n¦溢«あふ»れ出している。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0605",
+  "kind": "dialog",
+  "first": 1400,
+  "last": 1401,
+  "speaker": "如月",
+  "text": "《門》が開きかけて、\nいるのかもしれない。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0606",
+  "kind": "dialog",
+  "first": 1402,
+  "last": 1402,
+  "speaker": "小蒔",
+  "text": "そッ、そんな・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0607",
+  "kind": "dialog",
+  "first": 1404,
+  "last": 1405,
+  "speaker": "如月",
+  "text": "あの化け物たちの¦気«・»が、水岐とか\nいう男の近くに吸い込まれていく。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0608",
+  "kind": "dialog",
+  "first": 1406,
+  "last": 1407,
+  "speaker": "如月",
+  "text": "どうやら、あそこが、\n異界への入り口らしい。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0609",
+  "kind": "dialog",
+  "first": 1411,
+  "last": 1411,
+  "speaker": "水岐",
+  "text": "―――さあ、使徒たちよ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0610",
+  "kind": "dialog",
+  "first": 1412,
+  "last": 1413,
+  "speaker": "水岐",
+  "text": "新たなる同志と共に、\n大いなる父を呼ぶのだ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0611",
+  "kind": "dialog",
+  "first": 1414,
+  "last": 1414,
+  "speaker": "水岐",
+  "text": "その呼び声で―――、",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0612",
+  "kind": "dialog",
+  "first": 1415,
+  "last": 1416,
+  "speaker": "水岐",
+  "text": "異界の地に捕らわれた、\n我らの神―――、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0613",
+  "kind": "dialog",
+  "first": 1417,
+  "last": 1418,
+  "speaker": "水岐",
+  "text": "父なるダゴンを、\n呼び戻すのだ―――！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0614",
+  "kind": "dialog",
+  "first": 1419,
+  "last": 1419,
+  "speaker": "深き者たち",
+  "text": "ががががががががが、",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0615",
+  "kind": "dialog",
+  "first": 1420,
+  "last": 1421,
+  "speaker": "深き者たち",
+  "text": "ががががぎぎぎいいが\nがぎいいいい・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   7
+  ],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0616",
+  "kind": "dialog",
+  "first": 1422,
+  "last": 1422,
+  "speaker": "如月",
+  "text": "―――いけないッ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0617",
+  "kind": "dialog",
+  "first": 1423,
+  "last": 1424,
+  "speaker": "如月",
+  "text": "さっきよりも、\n¦瘴気«しょうき»が濃くなっている！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0618",
+  "kind": "dialog",
+  "first": 1430,
+  "last": 1431,
+  "speaker": "美里",
+  "text": "ああ・・・、\n止めて・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0619",
+  "kind": "dialog",
+  "first": 1432,
+  "last": 1433,
+  "speaker": "美里",
+  "text": "そんなことを\nしては、だめ・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0620",
+  "kind": "dialog",
+  "first": 1440,
+  "last": 1441,
+  "speaker": "小蒔",
+  "text": "はッ、早くなんとか\nしないとッ！！",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0621",
+  "kind": "dialog",
+  "first": 1447,
+  "last": 1447,
+  "speaker": "女の声",
+  "text": "ほほほほほほほ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0622",
+  "kind": "dialog",
+  "first": 1448,
+  "last": 1449,
+  "speaker": "女の声",
+  "text": "このような¦処«ところ»に、大きな\n¦鼠«ねす゛み»がおるわ・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   5
+  ],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0623",
+  "kind": "dialog",
+  "first": 1450,
+  "last": 1450,
+  "speaker": "小蒔",
+  "text": "あッ―――！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0624",
+  "kind": "dialog",
+  "first": 1451,
+  "last": 1451,
+  "speaker": "京一",
+  "text": "てめェは・・・、",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0625",
+  "kind": "dialog",
+  "first": 1452,
+  "last": 1452,
+  "speaker": "醍醐",
+  "text": "¦鬼道衆«きと゛うしゅう»ッ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0626",
+  "kind": "dialog",
+  "first": 1455,
+  "last": 1455,
+  "speaker": "鬼面の女",
+  "text": "ほほほほほほほ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0627",
+  "kind": "dialog",
+  "first": 1457,
+  "last": 1457,
+  "speaker": "鬼面の女",
+  "text": "鬼道五人衆がひとり―――、",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0628",
+  "kind": "dialog",
+  "first": 1459,
+  "last": 1459,
+  "speaker": "鬼面の女",
+  "text": "我が名は、¦水角«すいかく»。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0629",
+  "kind": "dialog",
+  "first": 1460,
+  "last": 1460,
+  "speaker": "醍醐",
+  "text": "やはり貴様らが―――、",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0630",
+  "kind": "dialog",
+  "first": 1461,
+  "last": 1462,
+  "speaker": "醍醐",
+  "text": "貴様らの目的は何だッ！！\nやはり、水岐のいう神を―――、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0631",
+  "kind": "dialog",
+  "first": 1463,
+  "last": 1463,
+  "speaker": "水角",
+  "text": "神？",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0632",
+  "kind": "dialog",
+  "first": 1464,
+  "last": 1465,
+  "speaker": "水角",
+  "text": "ほほほほッ。そのようなもの\nどうでも良いわ・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0633",
+  "kind": "dialog",
+  "first": 1466,
+  "last": 1467,
+  "speaker": "水角",
+  "text": "我ら、鬼道衆の目的は、\nあの《¦鬼道門«きと゛うもん»》を開く事じゃ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0634",
+  "kind": "dialog",
+  "first": 1468,
+  "last": 1469,
+  "speaker": "水角",
+  "text": "あの男は、そのために役に立って\nもらっただけよ・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0635",
+  "kind": "dialog",
+  "first": 1470,
+  "last": 1470,
+  "speaker": "醍醐",
+  "text": "何だと・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0636",
+  "kind": "dialog",
+  "first": 1471,
+  "last": 1472,
+  "speaker": "水角",
+  "text": "あの《門》より、\n¦魑魅魍魎«ちみもうりょう»共が¦溢«あふ»れ出し、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0637",
+  "kind": "dialog",
+  "first": 1473,
+  "last": 1474,
+  "speaker": "水角",
+  "text": "この憎き江戸の地を焼き払う事こそ\n我らが¦悲願«ひか゛ん»・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0638",
+  "kind": "dialog",
+  "first": 1475,
+  "last": 1475,
+  "speaker": "京一",
+  "text": "てめェ・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0639",
+  "kind": "dialog",
+  "first": 1478,
+  "last": 1479,
+  "speaker": "如月",
+  "text": "鬼道衆・・・、¦何処«と゛　こ»かで\n聞いた名だと思っていたが―――、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0640",
+  "kind": "dialog",
+  "first": 1480,
+  "last": 1481,
+  "speaker": "如月",
+  "text": "そうか・・・、\n貴様らが―――。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0641",
+  "kind": "dialog",
+  "first": 1484,
+  "last": 1484,
+  "speaker": "水角",
+  "text": "・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0642",
+  "kind": "dialog",
+  "first": 1485,
+  "last": 1485,
+  "speaker": "水角",
+  "text": "¦忌々«いまいま»しき¦飛水«ひすい»の¦末裔«まつえい»よ・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0643",
+  "kind": "dialog",
+  "first": 1486,
+  "last": 1487,
+  "speaker": "水角",
+  "text": "あの時、¦あ«・»¦の«・»¦者«・»たちと貴様ら\n一族に受けた屈辱―――、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0644",
+  "kind": "dialog",
+  "first": 1488,
+  "last": 1489,
+  "speaker": "水角",
+  "text": "ひとときたりとも、\n忘れた事はないぞえ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0645",
+  "kind": "dialog",
+  "first": 1490,
+  "last": 1490,
+  "speaker": "如月",
+  "text": "・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0646",
+  "kind": "dialog",
+  "first": 1491,
+  "last": 1491,
+  "speaker": "水角",
+  "text": "ほほほほ・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0647",
+  "kind": "dialog",
+  "first": 1492,
+  "last": 1493,
+  "speaker": "水角",
+  "text": "この真上は、徳川共の眠る、\n増上寺・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0648",
+  "kind": "dialog",
+  "first": 1494,
+  "last": 1495,
+  "speaker": "水角",
+  "text": "そして《鬼道門》を封じておるのは\n徳川の残した霊力じゃ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0649",
+  "kind": "dialog",
+  "first": 1496,
+  "last": 1497,
+  "speaker": "水角",
+  "text": "じゃが、それももう\nいくばくも保ちはしまい。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0650",
+  "kind": "dialog",
+  "first": 1501,
+  "last": 1501,
+  "speaker": "水岐",
+  "text": "ううッ・・・、",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0651",
+  "kind": "dialog",
+  "first": 1502,
+  "last": 1502,
+  "speaker": "小蒔",
+  "text": "水岐クンッ！？",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0652",
+  "kind": "dialog",
+  "first": 1503,
+  "last": 1504,
+  "speaker": "醍醐",
+  "text": "む・・・、\n水岐の身体が・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0653",
+  "kind": "dialog",
+  "first": 1506,
+  "last": 1506,
+  "speaker": "水角",
+  "text": "ほほほほ・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0654",
+  "kind": "dialog",
+  "first": 1507,
+  "last": 1507,
+  "speaker": "醍醐",
+  "text": "貴様・・・、水岐に何を！？",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0655",
+  "kind": "dialog",
+  "first": 1508,
+  "last": 1508,
+  "speaker": "水角",
+  "text": "もう、あやつは用済みじゃ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0656",
+  "kind": "dialog",
+  "first": 1509,
+  "last": 1510,
+  "speaker": "水角",
+  "text": "じゃが、もう少し役に\n立ってもらわねばのお。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0657",
+  "kind": "dialog",
+  "first": 1512,
+  "last": 1512,
+  "speaker": "水岐",
+  "text": "ううッ・・・、",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0658",
+  "kind": "dialog",
+  "first": 1513,
+  "last": 1513,
+  "speaker": "水角",
+  "text": "邪魔者を殺すために・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0659",
+  "kind": "dialog",
+  "first": 1514,
+  "last": 1514,
+  "speaker": "水岐",
+  "text": "うううう・・・うああッ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0660",
+  "kind": "dialog",
+  "first": 1525,
+  "last": 1525,
+  "speaker": "水岐",
+  "text": "す・・・水角様・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0661",
+  "kind": "dialog",
+  "first": 1526,
+  "last": 1526,
+  "speaker": "水角",
+  "text": "おーほほほほほ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0662",
+  "kind": "dialog",
+  "first": 1527,
+  "last": 1527,
+  "speaker": "醍醐",
+  "text": "水岐ッ―――！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0663",
+  "kind": "dialog",
+  "first": 1528,
+  "last": 1529,
+  "speaker": "水岐",
+  "text": "僕は、彼らを導き・・・、\nこの腐敗した世界を・・・、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0664",
+  "kind": "dialog",
+  "first": 1530,
+  "last": 1530,
+  "speaker": "水岐",
+  "text": "うッ、海に・・・海に・・・、",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0665",
+  "kind": "dialog",
+  "first": 1531,
+  "last": 1532,
+  "speaker": "水岐",
+  "text": "海に・・・海・・・に、\nう・・・み・・・に・・・",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0666",
+  "kind": "dialog",
+  "first": 1533,
+  "last": 1533,
+  "speaker": "水岐",
+  "text": "う・・・ぐぐぐぐぐぐぐ、",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0667",
+  "kind": "dialog",
+  "first": 1534,
+  "last": 1534,
+  "speaker": "水岐",
+  "text": "ぐががががががいいいいいッ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0668",
+  "kind": "dialog",
+  "first": 1535,
+  "last": 1535,
+  "speaker": "小蒔",
+  "text": "水岐クンッ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0669",
+  "kind": "dialog",
+  "first": 1536,
+  "last": 1536,
+  "speaker": "水角",
+  "text": "ほほほほほほほッ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0670",
+  "kind": "dialog",
+  "first": 1537,
+  "last": 1538,
+  "speaker": "水角",
+  "text": "我らが、¦外法«け゛ほう»の力、\nとくと見るがいいッ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0671",
+  "kind": "dialog",
+  "first": 1539,
+  "last": 1539,
+  "speaker": "醍醐",
+  "text": "水岐が―――変わる！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0672",
+  "kind": "dialog",
+  "first": 1540,
+  "last": 1540,
+  "speaker": "水岐",
+  "text": "ぐげえええええ―――ッ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0673",
+  "kind": "dialog",
+  "first": 1550,
+  "last": 1550,
+  "speaker": "小蒔",
+  "text": "―――ッ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0674",
+  "kind": "dialog",
+  "first": 1551,
+  "last": 1551,
+  "speaker": "水岐",
+  "text": "ぐげげげげげげッ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0675",
+  "kind": "dialog",
+  "first": 1554,
+  "last": 1554,
+  "speaker": "京一",
+  "text": "くそォッ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S08_2-0676",
+  "kind": "dialog",
+  "first": 1555,
+  "last": 1556,
+  "speaker": "京一",
+  "text": "こうなったら・・・、\n―――やるしかねェッ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ }
+]

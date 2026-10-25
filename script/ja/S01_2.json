@@ -1,0 +1,1284 @@
+[
+ {
+  "id": "S01_2-0001",
+  "kind": "dialog",
+  "first": 3,
+  "last": 3,
+  "speaker": "佐久間",
+  "text": "クッ・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S01_2-0002",
+  "kind": "dialog",
+  "first": 4,
+  "last": 4,
+  "speaker": "京一",
+  "text": "もう、やめときな・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S01_2-0003",
+  "kind": "dialog",
+  "first": 6,
+  "last": 7,
+  "speaker": "京一",
+  "text": "これ以上やるってんなら\n俺も¦容赦«ようしゃ»しないぜ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S01_2-0004",
+  "kind": "dialog",
+  "first": 8,
+  "last": 8,
+  "speaker": "佐久間",
+  "text": "うるせェ・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S01_2-0005",
+  "kind": "dialog",
+  "first": 9,
+  "last": 10,
+  "speaker": "佐久間",
+  "text": "ぶっ・・・殺して・・・、\nや・・・るッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   5
+  ],
+  "code": ""
+ },
+ {
+  "id": "S01_2-0006",
+  "kind": "dialog",
+  "first": 11,
+  "last": 11,
+  "speaker": "京一",
+  "text": "・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S01_2-0007",
+  "kind": "dialog",
+  "first": 13,
+  "last": 13,
+  "speaker": "佐久間",
+  "text": "ま・・・まちやがれ・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S01_2-0008",
+  "kind": "dialog",
+  "first": 14,
+  "last": 14,
+  "speaker": "佐久間",
+  "text": "クソッ・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S01_2-0009",
+  "kind": "dialog",
+  "first": 15,
+  "last": 15,
+  "speaker": "男生徒",
+  "text": "そこまでだ、佐久間ッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S01_2-0010",
+  "kind": "dialog",
+  "first": 17,
+  "last": 17,
+  "speaker": "佐久間",
+  "text": "¦醍醐«た゛いこ゛»――――！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S01_2-0011",
+  "kind": "dialog",
+  "first": 18,
+  "last": 19,
+  "speaker": "醍醐",
+  "text": "そのぐらいでやめとけ、\n佐久間・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S01_2-0012",
+  "kind": "dialog",
+  "first": 23,
+  "last": 23,
+  "speaker": "美里",
+  "text": "佐久間くん・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S01_2-0013",
+  "kind": "dialog",
+  "first": 24,
+  "last": 24,
+  "speaker": "佐久間",
+  "text": "みさ・・・と・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S01_2-0014",
+  "kind": "dialog",
+  "first": 25,
+  "last": 25,
+  "speaker": "美里",
+  "text": "もう止めて、佐久間くん・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S01_2-0015",
+  "kind": "dialog",
+  "first": 26,
+  "last": 26,
+  "speaker": "佐久間",
+  "text": "クッ、クソ・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S01_2-0016",
+  "kind": "dialog",
+  "first": 27,
+  "last": 27,
+  "speaker": "美里",
+  "text": "・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S01_2-0017",
+  "kind": "dialog",
+  "first": 28,
+  "last": 28,
+  "speaker": "美里",
+  "text": "・・・佐久間くん。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S01_2-0018",
+  "kind": "dialog",
+  "first": 29,
+  "last": 29,
+  "speaker": "佐久間",
+  "text": "うゥ・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S01_2-0019",
+  "kind": "dialog",
+  "first": 30,
+  "last": 30,
+  "speaker": "醍醐",
+  "text": "・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S01_2-0020",
+  "kind": "dialog",
+  "first": 33,
+  "last": 34,
+  "speaker": "醍醐",
+  "text": "今やめれば、¦私刑«リンチ»の事は\n目をつぶってやろう。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S01_2-0021",
+  "kind": "dialog",
+  "first": 35,
+  "last": 35,
+  "speaker": "佐久間",
+  "text": "クッ・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S01_2-0022",
+  "kind": "dialog",
+  "first": 36,
+  "last": 36,
+  "speaker": "醍醐",
+  "text": "佐久間ッ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S01_2-0023",
+  "kind": "dialog",
+  "first": 39,
+  "last": 39,
+  "speaker": "佐久間",
+  "text": "わ・・・わかった・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S01_2-0024",
+  "kind": "dialog",
+  "first": 40,
+  "last": 41,
+  "speaker": "京一",
+  "text": "そうそう、¦良«よ»いコは\n聞き分けがイイのに限るぜ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S01_2-0025",
+  "kind": "dialog",
+  "first": 42,
+  "last": 42,
+  "speaker": "佐久間",
+  "text": "て、てめえッ・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S01_2-0026",
+  "kind": "dialog",
+  "first": 44,
+  "last": 44,
+  "speaker": "醍醐",
+  "text": "よさないかッ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S01_2-0027",
+  "kind": "dialog",
+  "first": 45,
+  "last": 46,
+  "speaker": "醍醐",
+  "text": "京一ッ、\nお前も佐久間を¦挑発«ちょうはつ»するなッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S01_2-0028",
+  "kind": "dialog",
+  "first": 47,
+  "last": 47,
+  "speaker": "京一",
+  "text": "へいへいッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S01_2-0029",
+  "kind": "dialog",
+  "first": 49,
+  "last": 49,
+  "speaker": "醍醐",
+  "text": "まったく・・・、",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S01_2-0030",
+  "kind": "dialog",
+  "first": 50,
+  "last": 51,
+  "speaker": "醍醐",
+  "text": "俺が、学校にいない時に、\n問題を起こしてくれるな。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S01_2-0031",
+  "kind": "dialog",
+  "first": 52,
+  "last": 53,
+  "speaker": "京一",
+  "text": "ふんッ。そういや、今日は\n姿が見えなかったな。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S01_2-0032",
+  "kind": "dialog",
+  "first": 55,
+  "last": 56,
+  "speaker": "醍醐",
+  "text": "トレーニングジムに\n¦篭«こも»りっきりだったのさ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S01_2-0033",
+  "kind": "dialog",
+  "first": 57,
+  "last": 57,
+  "speaker": "京一",
+  "text": "格闘技オタクが・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S01_2-0034",
+  "kind": "dialog",
+  "first": 59,
+  "last": 59,
+  "speaker": "醍醐",
+  "text": "ははは。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S01_2-0035",
+  "kind": "dialog",
+  "first": 63,
+  "last": 64,
+  "speaker": "醍醐",
+  "text": "転校生―――、\n{pr02}とかいったか。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S01_2-0036",
+  "kind": "dialog",
+  "first": 65,
+  "last": 66,
+  "speaker": "醍醐",
+  "text": "¦レスリング部«う　　　　ち»の部員がいいがかりを\nつけたようであやまるよ。",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S01_2-0037",
+  "kind": "dialog",
+  "first": 68,
+  "last": 68,
+  "speaker": "醍醐",
+  "text": "――――――すまん。",
+  "end": "_",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S01_2-0038",
+  "kind": "dialog",
+  "first": 71,
+  "last": 71,
+  "speaker": "醍醐",
+  "text": "はははッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S01_2-0039",
+  "kind": "dialog",
+  "first": 73,
+  "last": 74,
+  "speaker": "醍醐",
+  "text": "どこまで本気でいってるのか\nわからんが、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S01_2-0040",
+  "kind": "dialog",
+  "first": 75,
+  "last": 76,
+  "speaker": "醍醐",
+  "text": "そういってもらえると\n助かるよ。",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S01_2-0041",
+  "kind": "dialog",
+  "first": 79,
+  "last": 80,
+  "speaker": "醍醐",
+  "text": "いや、先に¦喧嘩«けんか»を売ったのは\nこっちだからな。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S01_2-0042",
+  "kind": "dialog",
+  "first": 82,
+  "last": 83,
+  "speaker": "醍醐",
+  "text": "だが・・・、そういって\nもらえると助かるよ。",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S01_2-0043",
+  "kind": "dialog",
+  "first": 86,
+  "last": 87,
+  "speaker": "醍醐",
+  "text": "いや、先に¦喧嘩«けんか»を売ったのは\nこっちだからな。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S01_2-0044",
+  "kind": "dialog",
+  "first": 88,
+  "last": 88,
+  "speaker": "醍醐",
+  "text": "謝るのは、当然さ。",
+  "end": "_",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S01_2-0045",
+  "kind": "dialog",
+  "first": 91,
+  "last": 92,
+  "speaker": "醍醐",
+  "text": "さっき、佐久間相手に立ち回りを\n見せた男とは別人だな。",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S01_2-0046",
+  "kind": "dialog",
+  "first": 94,
+  "last": 94,
+  "speaker": "醍醐",
+  "text": "案外、¦執念«しゅうねん»深いんだな。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S01_2-0047",
+  "kind": "dialog",
+  "first": 96,
+  "last": 97,
+  "speaker": "醍醐",
+  "text": "いや・・・、先に喧嘩を\n売ったのはこっちだからな。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S01_2-0048",
+  "kind": "dialog",
+  "first": 98,
+  "last": 98,
+  "speaker": "醍醐",
+  "text": "謝るのは、当然か。",
+  "end": "_",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S01_2-0049",
+  "kind": "dialog",
+  "first": 101,
+  "last": 101,
+  "speaker": "醍醐",
+  "text": "俺は、¦醍醐«た゛いこ゛»　¦雄矢«ゆうや»。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S01_2-0050",
+  "kind": "dialog",
+  "first": 102,
+  "last": 103,
+  "speaker": "醍醐",
+  "text": "お前と同じＣ組の生徒だ。\nレスリング部の部長をしている。",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S01_2-0051",
+  "kind": "dialog",
+  "first": 104,
+  "last": 104,
+  "speaker": "醍醐",
+  "text": "よろしく。",
+  "end": "_",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S01_2-0052",
+  "kind": "dialog",
+  "first": 107,
+  "last": 108,
+  "speaker": "醍醐",
+  "text": "人の趣味をどうこういうつもりは\nないが、俺はその・・・、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S01_2-0053",
+  "kind": "dialog",
+  "first": 109,
+  "last": 109,
+  "speaker": "醍醐",
+  "text": "まァ、なんだ・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S01_2-0054",
+  "kind": "dialog",
+  "first": 110,
+  "last": 111,
+  "speaker": "京一",
+  "text": "シャレの通じねェヤツだな。\nんな事マジメに考えんなよ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S01_2-0055",
+  "kind": "dialog",
+  "first": 112,
+  "last": 112,
+  "speaker": "醍醐",
+  "text": "・・・・・・。",
+  "end": "_",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S01_2-0056",
+  "kind": "dialog",
+  "first": 115,
+  "last": 115,
+  "speaker": "醍醐",
+  "text": "はははッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S01_2-0057",
+  "kind": "dialog",
+  "first": 116,
+  "last": 117,
+  "speaker": "醍醐",
+  "text": "佐久間も、その¦雰囲気«ふんいき»に\nだまされたって訳か。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S01_2-0058",
+  "kind": "dialog",
+  "first": 119,
+  "last": 119,
+  "speaker": "醍醐",
+  "text": "それにしても・・・、",
+  "end": "_",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S01_2-0059",
+  "kind": "dialog",
+  "first": 122,
+  "last": 122,
+  "speaker": "醍醐",
+  "text": "はははッ。おもしろい奴だな。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S01_2-0060",
+  "kind": "dialog",
+  "first": 124,
+  "last": 124,
+  "speaker": "醍醐",
+  "text": "それにしても・・・、",
+  "end": "_",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S01_2-0061",
+  "kind": "dialog",
+  "first": 127,
+  "last": 127,
+  "speaker": "醍醐",
+  "text": "あァ、こっちこそ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S01_2-0062",
+  "kind": "dialog",
+  "first": 128,
+  "last": 128,
+  "speaker": "醍醐",
+  "text": "それにしても・・・、",
+  "end": "_",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S01_2-0063",
+  "kind": "dialog",
+  "first": 131,
+  "last": 132,
+  "speaker": "醍醐",
+  "text": "ははははッ。\nそんな顔すんな。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S01_2-0064",
+  "kind": "dialog",
+  "first": 134,
+  "last": 135,
+  "speaker": "醍醐",
+  "text": "こう見えても、俺は\nやさしいんだぜ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S01_2-0065",
+  "kind": "dialog",
+  "first": 137,
+  "last": 137,
+  "speaker": "醍醐",
+  "text": "しかし、お前も無茶するなァ。",
+  "end": "_",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S01_2-0066",
+  "kind": "dialog",
+  "first": 140,
+  "last": 141,
+  "speaker": "醍醐",
+  "text": "ははははッ。\nだんまりか。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S01_2-0067",
+  "kind": "dialog",
+  "first": 143,
+  "last": 144,
+  "speaker": "醍醐",
+  "text": "まァ、最近は、¦口数«くちかす゛»の多い男が\n多いから、貴重な存在だな。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S01_2-0068",
+  "kind": "dialog",
+  "first": 146,
+  "last": 146,
+  "speaker": "醍醐",
+  "text": "しかし・・・、",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S01_2-0069",
+  "kind": "dialog",
+  "first": 147,
+  "last": 148,
+  "speaker": "醍醐",
+  "text": "その調子でやられたんじゃ、\n佐久間が怒るのも無理ないな。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S01_2-0070",
+  "kind": "dialog",
+  "first": 149,
+  "last": 150,
+  "speaker": "醍醐",
+  "text": "まァ、そうでなくてもウチの\n部員は、血の気が多いからな。",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S01_2-0071",
+  "kind": "dialog",
+  "first": 153,
+  "last": 153,
+  "speaker": "醍醐",
+  "text": "ははははッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S01_2-0072",
+  "kind": "dialog",
+  "first": 154,
+  "last": 155,
+  "speaker": "醍醐",
+  "text": "その調子でやられたんじゃ、\n佐久間が怒るのも無理ないな。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S01_2-0073",
+  "kind": "dialog",
+  "first": 157,
+  "last": 158,
+  "speaker": "醍醐",
+  "text": "まァ、そうでなくてもウチの\n部員は、血の気が多いからな。",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S01_2-0074",
+  "kind": "dialog",
+  "first": 161,
+  "last": 162,
+  "speaker": "醍醐",
+  "text": "俺が駆けつけたから\nいいようなものの、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S01_2-0075",
+  "kind": "dialog",
+  "first": 163,
+  "last": 163,
+  "speaker": "醍醐",
+  "text": "君もあんまり¦粋«いき»がらない事だ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S01_2-0076",
+  "kind": "dialog",
+  "first": 164,
+  "last": 165,
+  "speaker": "京一",
+  "text": "まァまァ。\nいいじゃねェか、醍醐。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S01_2-0077",
+  "kind": "dialog",
+  "first": 167,
+  "last": 167,
+  "speaker": "醍醐",
+  "text": "お前なァ・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S01_2-0078",
+  "kind": "dialog",
+  "first": 168,
+  "last": 169,
+  "speaker": "京一",
+  "text": "それにしても、\nよくここがわかったな。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S01_2-0079",
+  "kind": "dialog",
+  "first": 171,
+  "last": 171,
+  "speaker": "醍醐",
+  "text": "あァ、それなんだが・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S01_2-0080",
+  "kind": "dialog",
+  "first": 172,
+  "last": 172,
+  "speaker": "醍醐",
+  "text": "美里に感謝するんだな。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S01_2-0081",
+  "kind": "dialog",
+  "first": 173,
+  "last": 174,
+  "speaker": "醍醐",
+  "text": "彼女が、¦真«ま»っ¦先«さき»に俺に\n知らせてくれたんだ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S01_2-0082",
+  "kind": "dialog",
+  "first": 177,
+  "last": 177,
+  "speaker": "美里",
+  "text": "あ・・・あの、私・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S01_2-0083",
+  "kind": "dialog",
+  "first": 178,
+  "last": 179,
+  "speaker": "醍醐",
+  "text": "あの¦慌«あわ»て方は、¦尋常«し゛んし゛ょう»じゃ\nなかったぜ―――。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S01_2-0084",
+  "kind": "dialog",
+  "first": 180,
+  "last": 180,
+  "speaker": "醍醐",
+  "text": "{pm}くんが危ない、ってな。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S01_2-0085",
+  "kind": "dialog",
+  "first": 182,
+  "last": 182,
+  "speaker": "美里",
+  "text": "もうッ、醍醐くん。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S01_2-0086",
+  "kind": "dialog",
+  "first": 183,
+  "last": 183,
+  "speaker": "醍醐",
+  "text": "はははははッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S01_2-0087",
+  "kind": "dialog",
+  "first": 186,
+  "last": 187,
+  "speaker": "醍醐",
+  "text": "まァ、いらぬ心配だった\nみたいだな・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S01_2-0088",
+  "kind": "dialog",
+  "first": 188,
+  "last": 188,
+  "speaker": "醍醐",
+  "text": "それにしても、¦凄«すこ゛»い技だな。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S01_2-0089",
+  "kind": "dialog",
+  "first": 189,
+  "last": 190,
+  "speaker": "醍醐",
+  "text": "昔、¦古武道«こふ゛と゛う»で似たような技を\n見たことがあるが・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S01_2-0090",
+  "kind": "dialog",
+  "first": 191,
+  "last": 192,
+  "speaker": "京一",
+  "text": "醍醐―――、お前も\n¦手合«て　あ»わせしてみるか？",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S01_2-0091",
+  "kind": "dialog",
+  "first": 194,
+  "last": 194,
+  "speaker": "醍醐",
+  "text": "さあ・・・な。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S01_2-0092",
+  "kind": "dialog",
+  "first": 195,
+  "last": 195,
+  "speaker": "京一",
+  "text": "ふんッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S01_2-0093",
+  "kind": "dialog",
+  "first": 197,
+  "last": 198,
+  "speaker": "醍醐",
+  "text": "まァ、いずれにせよ、\nよく来たな。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S01_2-0094",
+  "kind": "dialog",
+  "first": 199,
+  "last": 199,
+  "speaker": "醍醐",
+  "text": "我が¦真神«まか゛み»―――、",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S01_2-0095",
+  "kind": "dialog",
+  "first": 201,
+  "last": 201,
+  "speaker": "醍醐",
+  "text": "いや・・・、",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S01_2-0096",
+  "kind": "dialog",
+  "first": 202,
+  "last": 203,
+  "speaker": "醍醐",
+  "text": "もうひとつの呼び名を\n教えておいた方がいいかな。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S01_2-0097",
+  "kind": "dialog",
+  "first": 204,
+  "last": 204,
+  "speaker": "京一",
+  "text": "・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S01_2-0098",
+  "kind": "dialog",
+  "first": 205,
+  "last": 205,
+  "speaker": "醍醐",
+  "text": "誰がいいだしたかは知らんが、",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S01_2-0099",
+  "kind": "dialog",
+  "first": 208,
+  "last": 209,
+  "speaker": "醍醐",
+  "text": "いつの頃からか、この¦真神学園«か゛　く　え　ん»は\nこう呼ばれている・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S01_2-0100",
+  "kind": "dialog",
+  "first": 211,
+  "last": 211,
+  "speaker": "醍醐",
+  "text": "¦魔人«まし゛ん»¦学園«か゛くえん»―――とな。",
+  "end": "w60c",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ }
+]

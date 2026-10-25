@@ -1,0 +1,1224 @@
+[
+ {
+  "id": "S12_3-0001",
+  "kind": "dialog",
+  "first": 3,
+  "last": 3,
+  "speaker": "ジル",
+  "text": "うおォ・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S12_3-0002",
+  "kind": "dialog",
+  "first": 13,
+  "last": 13,
+  "speaker": "ジル",
+  "text": "うおォォォォッ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S12_3-0003",
+  "kind": "dialog",
+  "first": 28,
+  "last": 28,
+  "speaker": "ジル",
+  "text": "ぎゃァァァァ―――ッ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S12_3-0004",
+  "kind": "dialog",
+  "first": 41,
+  "last": 41,
+  "speaker": "マリィ",
+  "text": "・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S12_3-0005",
+  "kind": "dialog",
+  "first": 42,
+  "last": 42,
+  "speaker": "醍醐",
+  "text": "・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S12_3-0006",
+  "kind": "dialog",
+  "first": 43,
+  "last": 43,
+  "speaker": "京一",
+  "text": "どうやら、ケリがついたな。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S12_3-0007",
+  "kind": "dialog",
+  "first": 48,
+  "last": 48,
+  "speaker": "美里",
+  "text": "きゃッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S12_3-0008",
+  "kind": "dialog",
+  "first": 49,
+  "last": 49,
+  "speaker": "小蒔",
+  "text": "なッ、なにこれッ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S12_3-0009",
+  "kind": "dialog",
+  "first": 50,
+  "last": 50,
+  "speaker": "醍醐",
+  "text": "この臭いッ―――。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S12_3-0010",
+  "kind": "dialog",
+  "first": 56,
+  "last": 56,
+  "speaker": "京一",
+  "text": "やべェぜ、醍醐ッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S12_3-0011",
+  "kind": "dialog",
+  "first": 57,
+  "last": 57,
+  "speaker": "醍醐",
+  "text": "まさか―――。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S12_3-0012",
+  "kind": "dialog",
+  "first": 63,
+  "last": 63,
+  "speaker": "京一",
+  "text": "クッ、クソッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S12_3-0013",
+  "kind": "dialog",
+  "first": 64,
+  "last": 65,
+  "speaker": "マリア",
+  "text": "いけないッ、\n建物が崩れるわッ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   5
+  ],
+  "code": ""
+ },
+ {
+  "id": "S12_3-0014",
+  "kind": "dialog",
+  "first": 68,
+  "last": 69,
+  "speaker": "マリア",
+  "text": "みんなッ！！\n早く外へッ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   5
+  ],
+  "code": ""
+ },
+ {
+  "id": "S12_3-0015",
+  "kind": "dialog",
+  "first": 70,
+  "last": 70,
+  "speaker": "醍醐",
+  "text": "みんなッ、行くぞッ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S12_3-0016",
+  "kind": "dialog",
+  "first": 73,
+  "last": 74,
+  "speaker": "小蒔",
+  "text": "あッ、葵ッ！！\n早く逃げようッ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S12_3-0017",
+  "kind": "dialog",
+  "first": 76,
+  "last": 76,
+  "speaker": "美里",
+  "text": "えッ、えェ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S12_3-0018",
+  "kind": "dialog",
+  "first": 81,
+  "last": 81,
+  "speaker": "雷角",
+  "text": "美里・・・葵・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S12_3-0019",
+  "kind": "dialog",
+  "first": 82,
+  "last": 82,
+  "speaker": "美里",
+  "text": "――――――ッ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S12_3-0020",
+  "kind": "dialog",
+  "first": 85,
+  "last": 86,
+  "speaker": "雷角",
+  "text": "そ・・・うか、\nお前が・・・、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S12_3-0021",
+  "kind": "dialog",
+  "first": 87,
+  "last": 87,
+  "speaker": "雷角",
+  "text": "そうだったか・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S12_3-0022",
+  "kind": "dialog",
+  "first": 88,
+  "last": 88,
+  "speaker": "美里",
+  "text": "え・・・？",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S12_3-0023",
+  "kind": "dialog",
+  "first": 89,
+  "last": 90,
+  "speaker": "雷角",
+  "text": "クククッ・・・。\nお前はもう逃げられぬ・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S12_3-0024",
+  "kind": "dialog",
+  "first": 91,
+  "last": 91,
+  "speaker": "美里",
+  "text": "・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S12_3-0025",
+  "kind": "dialog",
+  "first": 92,
+  "last": 92,
+  "speaker": "雷角",
+  "text": "我々の手からはな・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S12_3-0026",
+  "kind": "dialog",
+  "first": 93,
+  "last": 94,
+  "speaker": "雷角",
+  "text": "九角様が・・・、\nお前を待っておるぞ――――。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S12_3-0027",
+  "kind": "dialog",
+  "first": 95,
+  "last": 95,
+  "speaker": "美里",
+  "text": "こづぬ・・・さま？",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S12_3-0028",
+  "kind": "dialog",
+  "first": 96,
+  "last": 96,
+  "speaker": "雷角",
+  "text": "あーははははッ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S12_3-0029",
+  "kind": "dialog",
+  "first": 119,
+  "last": 119,
+  "speaker": "美里",
+  "text": "・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S12_3-0030",
+  "kind": "dialog",
+  "first": 122,
+  "last": 122,
+  "speaker": "美里",
+  "text": "・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S12_3-0031",
+  "kind": "dialog",
+  "first": 128,
+  "last": 129,
+  "speaker": "醍醐",
+  "text": "美里ッ！！\n何してるんだ、急げッ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S12_3-0032",
+  "kind": "dialog",
+  "first": 133,
+  "last": 133,
+  "speaker": "醍醐",
+  "text": "さあ、行くぞッ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S12_3-0033",
+  "kind": "dialog",
+  "first": 136,
+  "last": 136,
+  "speaker": "美里",
+  "text": "えッ、えェ・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S12_3-0034",
+  "kind": "dialog",
+  "first": 137,
+  "last": 138,
+  "speaker": "京一",
+  "text": "こらチビッ！！お前も\nボンヤリしてんじゃねェッ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S12_3-0035",
+  "kind": "dialog",
+  "first": 140,
+  "last": 140,
+  "speaker": "マリィ",
+  "text": "・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S12_3-0036",
+  "kind": "dialog",
+  "first": 142,
+  "last": 143,
+  "speaker": "マリィ",
+  "text": "サヨナラ・・・、\nワタシノ¦故郷«ホーム»・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   5
+  ],
+  "code": ""
+ },
+ {
+  "id": "S12_3-0037",
+  "kind": "dialog",
+  "first": 144,
+  "last": 145,
+  "speaker": "マリィ",
+  "text": "サヨナラ・・・、\nワタシノ仲間タチ・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   5
+  ],
+  "code": ""
+ },
+ {
+  "id": "S12_3-0038",
+  "kind": "dialog",
+  "first": 151,
+  "last": 152,
+  "speaker": "マリィ",
+  "text": "サヨナラ・・・、\nジル様―――。",
+  "end": "w100c",
+  "eol": "",
+  "indent": [
+   5
+  ],
+  "code": ""
+ },
+ {
+  "id": "S12_3-0039",
+  "kind": "dialog",
+  "first": 158,
+  "last": 158,
+  "speaker": "京一",
+  "text": "ふゥー。間一髪だな。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S12_3-0040",
+  "kind": "dialog",
+  "first": 160,
+  "last": 160,
+  "speaker": "醍醐",
+  "text": "ああ、みんな無事か？",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S12_3-0041",
+  "kind": "dialog",
+  "first": 161,
+  "last": 161,
+  "speaker": "小蒔",
+  "text": "なんとかね。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S12_3-0042",
+  "kind": "dialog",
+  "first": 162,
+  "last": 162,
+  "speaker": "美里",
+  "text": "・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S12_3-0043",
+  "kind": "dialog",
+  "first": 165,
+  "last": 166,
+  "speaker": "京一",
+  "text": "エリちゃん、無事に\n逃げ出せたかな。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S12_3-0044",
+  "kind": "dialog",
+  "first": 167,
+  "last": 167,
+  "speaker": "醍醐",
+  "text": "・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S12_3-0045",
+  "kind": "dialog",
+  "first": 171,
+  "last": 172,
+  "speaker": "マリア",
+  "text": "みんな・・・、\nありがとう。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   5
+  ],
+  "code": ""
+ },
+ {
+  "id": "S12_3-0046",
+  "kind": "dialog",
+  "first": 173,
+  "last": 173,
+  "speaker": "マリア",
+  "text": "助けに来てくれて。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S12_3-0047",
+  "kind": "dialog",
+  "first": 174,
+  "last": 174,
+  "speaker": "京一",
+  "text": "へへへッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S12_3-0048",
+  "kind": "dialog",
+  "first": 175,
+  "last": 176,
+  "speaker": "京一",
+  "text": "美人のためなら、\nたとえ火の中・・・さ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S12_3-0049",
+  "kind": "dialog",
+  "first": 178,
+  "last": 178,
+  "speaker": "マリア",
+  "text": "フフフッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S12_3-0050",
+  "kind": "dialog",
+  "first": 181,
+  "last": 181,
+  "speaker": "醍醐",
+  "text": "表が騒がしくなってきたな・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S12_3-0051",
+  "kind": "dialog",
+  "first": 182,
+  "last": 182,
+  "speaker": "小蒔",
+  "text": "そうだね。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S12_3-0052",
+  "kind": "dialog",
+  "first": 184,
+  "last": 185,
+  "speaker": "醍醐",
+  "text": "みんなッ。人が集まる前に、\n逃げるぞッ―――。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S12_3-0053",
+  "kind": "dialog",
+  "first": 186,
+  "last": 186,
+  "speaker": "小蒔",
+  "text": "でも、¦マリィ«このコ»が・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S12_3-0054",
+  "kind": "dialog",
+  "first": 191,
+  "last": 191,
+  "speaker": "マリィ",
+  "text": "・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S12_3-0055",
+  "kind": "dialog",
+  "first": 192,
+  "last": 192,
+  "speaker": "醍醐",
+  "text": "そうだな・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S12_3-0056",
+  "kind": "dialog",
+  "first": 193,
+  "last": 193,
+  "speaker": "美里",
+  "text": "マリィ・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S12_3-0057",
+  "kind": "dialog",
+  "first": 197,
+  "last": 197,
+  "speaker": "美里",
+  "text": "こっちにいらっしゃい。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S12_3-0058",
+  "kind": "dialog",
+  "first": 198,
+  "last": 198,
+  "speaker": "マリィ",
+  "text": "アオイ・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S12_3-0059",
+  "kind": "dialog",
+  "first": 199,
+  "last": 199,
+  "speaker": "美里",
+  "text": "一緒に帰りましょう。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S12_3-0060",
+  "kind": "dialog",
+  "first": 200,
+  "last": 200,
+  "speaker": "マリィ",
+  "text": "・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S12_3-0061",
+  "kind": "dialog",
+  "first": 201,
+  "last": 201,
+  "speaker": "小蒔",
+  "text": "葵・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S12_3-0062",
+  "kind": "dialog",
+  "first": 202,
+  "last": 203,
+  "speaker": "美里",
+  "text": "マリィ・・・。\n私の家へいらっしゃい。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S12_3-0063",
+  "kind": "dialog",
+  "first": 206,
+  "last": 206,
+  "speaker": "マリィ",
+  "text": "エ・・・？",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S12_3-0064",
+  "kind": "dialog",
+  "first": 207,
+  "last": 207,
+  "speaker": "醍醐",
+  "text": "美里・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S12_3-0065",
+  "kind": "dialog",
+  "first": 208,
+  "last": 208,
+  "speaker": "美里",
+  "text": "私と一緒に暮らすのは、いや？",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S12_3-0066",
+  "kind": "dialog",
+  "first": 210,
+  "last": 210,
+  "speaker": "マリィ",
+  "text": "・・・ウウン。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S12_3-0067",
+  "kind": "dialog",
+  "first": 213,
+  "last": 214,
+  "speaker": "美里",
+  "text": "これからは、私の家が\nマリィのお¦家«うち»になるの。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S12_3-0068",
+  "kind": "dialog",
+  "first": 215,
+  "last": 216,
+  "speaker": "美里",
+  "text": "ねッ。一緒に暮らしましょう。\n私が、お姉さんになってあげる。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S12_3-0069",
+  "kind": "dialog",
+  "first": 219,
+  "last": 219,
+  "speaker": "マリィ",
+  "text": "オネエサン・・・？",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S12_3-0070",
+  "kind": "dialog",
+  "first": 220,
+  "last": 220,
+  "speaker": "美里",
+  "text": "そう。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S12_3-0071",
+  "kind": "dialog",
+  "first": 221,
+  "last": 221,
+  "speaker": "京一",
+  "text": "美里、お前・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S12_3-0072",
+  "kind": "dialog",
+  "first": 224,
+  "last": 225,
+  "speaker": "美里",
+  "text": "この娘は、今まで、ずっと\nこの牢獄の中にいた・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S12_3-0073",
+  "kind": "dialog",
+  "first": 226,
+  "last": 227,
+  "speaker": "美里",
+  "text": "同じ年の女の子の楽しみを\n何ひとつ知らないで・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S12_3-0074",
+  "kind": "dialog",
+  "first": 228,
+  "last": 228,
+  "speaker": "京一",
+  "text": "・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S12_3-0075",
+  "kind": "dialog",
+  "first": 230,
+  "last": 230,
+  "speaker": "美里",
+  "text": "父も母も許してくれるわ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S12_3-0076",
+  "kind": "dialog",
+  "first": 231,
+  "last": 231,
+  "speaker": "醍醐",
+  "text": "・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S12_3-0077",
+  "kind": "dialog",
+  "first": 232,
+  "last": 232,
+  "speaker": "美里",
+  "text": "妹ができたんだもの・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S12_3-0078",
+  "kind": "dialog",
+  "first": 233,
+  "last": 233,
+  "speaker": "マリィ",
+  "text": "イモウト・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S12_3-0079",
+  "kind": "dialog",
+  "first": 234,
+  "last": 234,
+  "speaker": "美里",
+  "text": "そうよ・・・マリィ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S12_3-0080",
+  "kind": "dialog",
+  "first": 235,
+  "last": 235,
+  "speaker": "マリィ",
+  "text": "・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S12_3-0081",
+  "kind": "dialog",
+  "first": 236,
+  "last": 237,
+  "speaker": "美里",
+  "text": "マリィは、私が\nお姉さんじゃ・・・いや？",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S12_3-0082",
+  "kind": "dialog",
+  "first": 240,
+  "last": 240,
+  "speaker": "マリィ",
+  "text": "ソッ、ソンナ事ナイッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S12_3-0083",
+  "kind": "dialog",
+  "first": 241,
+  "last": 242,
+  "speaker": "マリィ",
+  "text": "ダッテ、マリィ、\nアオイノ事、好キダモンッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   5
+  ],
+  "code": ""
+ },
+ {
+  "id": "S12_3-0084",
+  "kind": "dialog",
+  "first": 245,
+  "last": 245,
+  "speaker": "美里",
+  "text": "うふふ。ありがとう、マリィ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S12_3-0085",
+  "kind": "dialog",
+  "first": 246,
+  "last": 246,
+  "speaker": "マリィ",
+  "text": "・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S12_3-0086",
+  "kind": "dialog",
+  "first": 248,
+  "last": 248,
+  "speaker": "美里",
+  "text": "それじゃ、行きましょう。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S12_3-0087",
+  "kind": "dialog",
+  "first": 249,
+  "last": 249,
+  "speaker": "マリィ",
+  "text": "・・・ウン。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S12_3-0088",
+  "kind": "dialog",
+  "first": 251,
+  "last": 251,
+  "speaker": "美里",
+  "text": "うふふ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S12_3-0089",
+  "kind": "dialog",
+  "first": 252,
+  "last": 252,
+  "speaker": "小蒔",
+  "text": "良かったね、マリィ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S12_3-0090",
+  "kind": "dialog",
+  "first": 255,
+  "last": 255,
+  "speaker": "マリィ",
+  "text": "ウンッ・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S12_3-0091",
+  "kind": "dialog",
+  "first": 256,
+  "last": 256,
+  "speaker": "マリィ",
+  "text": "・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S12_3-0092",
+  "kind": "dialog",
+  "first": 258,
+  "last": 258,
+  "speaker": "マリィ",
+  "text": "アノ・・・ミサト。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S12_3-0093",
+  "kind": "dialog",
+  "first": 259,
+  "last": 259,
+  "speaker": "美里",
+  "text": "ん？",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S12_3-0094",
+  "kind": "dialog",
+  "first": 261,
+  "last": 261,
+  "speaker": "マリィ",
+  "text": "アリガトウ・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S12_3-0095",
+  "kind": "dialog",
+  "first": 262,
+  "last": 263,
+  "speaker": "マリィ",
+  "text": "アリガトウ・・・、\nミサト・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   5
+  ],
+  "code": ""
+ },
+ {
+  "id": "S12_3-0096",
+  "kind": "dialog",
+  "first": 264,
+  "last": 264,
+  "speaker": "美里",
+  "text": "うふふ・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S12_3-0097",
+  "kind": "dialog",
+  "first": 267,
+  "last": 267,
+  "speaker": "美里",
+  "text": "さあ、帰りましょう・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S12_3-0098",
+  "kind": "dialog",
+  "first": 271,
+  "last": 271,
+  "speaker": "美里",
+  "text": "私たちの¦家«ホーム»へ―――。",
+  "end": "_",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ }
+]

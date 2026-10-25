@@ -1,0 +1,2146 @@
+[
+ {
+  "id": "S09_3-0001",
+  "kind": "dialog",
+  "first": 4,
+  "last": 4,
+  "speaker": "頭に響く声",
+  "text": "ウオオオオッ―――。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S09_3-0002",
+  "kind": "dialog",
+  "first": 10,
+  "last": 10,
+  "speaker": "頭に響く声",
+  "text": "門ガ閉ジル・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S09_3-0003",
+  "kind": "dialog",
+  "first": 16,
+  "last": 17,
+  "speaker": "頭に響く声",
+  "text": "イヤ・・・ダ、アノ暗闇ニ\nモドルノハ―――。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   7
+  ],
+  "code": ""
+ },
+ {
+  "id": "S09_3-0004",
+  "kind": "dialog",
+  "first": 18,
+  "last": 18,
+  "speaker": "頭に響く声",
+  "text": "暗ク寒イ世界ハイヤダ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S09_3-0005",
+  "kind": "dialog",
+  "first": 29,
+  "last": 30,
+  "speaker": "頭に響く声",
+  "text": "ウオオオオッ。\n門ガ閉ジル、ジル、ジル。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   7
+  ],
+  "code": ""
+ },
+ {
+  "id": "S09_3-0006",
+  "kind": "dialog",
+  "first": 36,
+  "last": 37,
+  "speaker": "頭に響く声",
+  "text": "クライ、クラ―――、\nクラクラクラ―――ッ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   7
+  ],
+  "code": ""
+ },
+ {
+  "id": "S09_3-0007",
+  "kind": "dialog",
+  "first": 45,
+  "last": 46,
+  "speaker": "醍醐",
+  "text": "崩れるぞッ！！\n早く、脱出するんだッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S09_3-0008",
+  "kind": "dialog",
+  "first": 47,
+  "last": 47,
+  "speaker": "小蒔",
+  "text": "うん――――――あッ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S09_3-0009",
+  "kind": "dialog",
+  "first": 51,
+  "last": 52,
+  "speaker": "風角",
+  "text": "う・・・うう・・・、\n逃がさぬ・・・ぞ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S09_3-0010",
+  "kind": "dialog",
+  "first": 53,
+  "last": 54,
+  "speaker": "風角",
+  "text": "このままでは・・・、九角様に\n申し訳が・・・たたぬ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S09_3-0011",
+  "kind": "dialog",
+  "first": 55,
+  "last": 56,
+  "speaker": "風角",
+  "text": "せめて、誰か道連れに\nしてやる・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S09_3-0012",
+  "kind": "dialog",
+  "first": 57,
+  "last": 57,
+  "speaker": "風角",
+  "text": "風よ――――――ッ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S09_3-0013",
+  "kind": "dialog",
+  "first": 59,
+  "last": 59,
+  "speaker": "醍醐",
+  "text": "何ッ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S09_3-0014",
+  "kind": "dialog",
+  "first": 60,
+  "last": 61,
+  "speaker": "風角",
+  "text": "斬り刻めッ、斬り刻めッ\n死ね死ね死ね死ね死―――ッ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S09_3-0015",
+  "kind": "dialog",
+  "first": 69,
+  "last": 69,
+  "speaker": "風角",
+  "text": "うォッ―――！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S09_3-0016",
+  "kind": "dialog",
+  "first": 74,
+  "last": 74,
+  "speaker": "アラン",
+  "text": "¦Ｔｈｒｏｗ　ｕｐ«ふ゛　き　を　　す　て　ろ»．",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S09_3-0017",
+  "kind": "dialog",
+  "first": 75,
+  "last": 75,
+  "speaker": "アラン",
+  "text": "¦Ｎｏｗ　ｙｏｕ　ｄｉｅ«き　さ　ま　は　　も　う　　お　わ　り　た゛»．",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S09_3-0018",
+  "kind": "dialog",
+  "first": 76,
+  "last": 76,
+  "speaker": "風角",
+  "text": "き・・・貴様ァ・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S09_3-0019",
+  "kind": "dialog",
+  "first": 77,
+  "last": 77,
+  "speaker": "アラン",
+  "text": "¦Ｇｏ　ｔｏ　Ｈｅｌｌ«し゛　こ゛　く　へ　お　ち　ろ»．",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S09_3-0020",
+  "kind": "dialog",
+  "first": 84,
+  "last": 84,
+  "speaker": "風角",
+  "text": "う・・・、ぐおぉぉぉッ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S09_3-0021",
+  "kind": "dialog",
+  "first": 85,
+  "last": 85,
+  "speaker": "アラン",
+  "text": "・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S09_3-0022",
+  "kind": "dialog",
+  "first": 87,
+  "last": 88,
+  "speaker": "風角",
+  "text": "九角様ぁぁぁぁぁッ、\n御許しをぉぉぉぉぉッ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S09_3-0023",
+  "kind": "dialog",
+  "first": 105,
+  "last": 105,
+  "speaker": "小蒔",
+  "text": "あッ・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S09_3-0024",
+  "kind": "dialog",
+  "first": 110,
+  "last": 110,
+  "speaker": "小蒔",
+  "text": "また、¦珠«たま»に・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S09_3-0025",
+  "kind": "dialog",
+  "first": 111,
+  "last": 111,
+  "speaker": "醍醐",
+  "text": "・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S09_3-0026",
+  "kind": "dialog",
+  "first": 116,
+  "last": 116,
+  "speaker": "京一",
+  "text": "やべェッ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S09_3-0027",
+  "kind": "dialog",
+  "first": 119,
+  "last": 119,
+  "speaker": "京一",
+  "text": "早くずらかろうぜッ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S09_3-0028",
+  "kind": "dialog",
+  "first": 120,
+  "last": 120,
+  "speaker": "醍醐",
+  "text": "ああ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S09_3-0029",
+  "kind": "dialog",
+  "first": 123,
+  "last": 124,
+  "speaker": "醍醐",
+  "text": "行くぞ、みんなッ。\n地上まで走れッ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S09_3-0030",
+  "kind": "dialog",
+  "first": 134,
+  "last": 135,
+  "speaker": "京一",
+  "text": "あの化け物・・・、\n¦斃«たお»したのか・・・？",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S09_3-0031",
+  "kind": "dialog",
+  "first": 136,
+  "last": 136,
+  "speaker": "天野",
+  "text": "・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S09_3-0032",
+  "kind": "dialog",
+  "first": 137,
+  "last": 137,
+  "speaker": "天野",
+  "text": "いいえ・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S09_3-0033",
+  "kind": "dialog",
+  "first": 138,
+  "last": 139,
+  "speaker": "天野",
+  "text": "もとの場所へと\n¦還«かえ»っただけよ・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S09_3-0034",
+  "kind": "dialog",
+  "first": 140,
+  "last": 140,
+  "speaker": "小蒔",
+  "text": "それじゃあ、また―――。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S09_3-0035",
+  "kind": "dialog",
+  "first": 141,
+  "last": 141,
+  "speaker": "天野",
+  "text": "・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S09_3-0036",
+  "kind": "dialog",
+  "first": 142,
+  "last": 142,
+  "speaker": "アラン",
+  "text": "ダイジョーブネ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S09_3-0037",
+  "kind": "dialog",
+  "first": 143,
+  "last": 143,
+  "speaker": "小蒔",
+  "text": "え？",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S09_3-0038",
+  "kind": "dialog",
+  "first": 146,
+  "last": 147,
+  "speaker": "アラン",
+  "text": "あの門はもう、\n開くコトはナイよ・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   5
+  ],
+  "code": ""
+ },
+ {
+  "id": "S09_3-0039",
+  "kind": "dialog",
+  "first": 148,
+  "last": 148,
+  "speaker": "天野",
+  "text": "・・・・・・？",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S09_3-0040",
+  "kind": "dialog",
+  "first": 149,
+  "last": 150,
+  "speaker": "アラン",
+  "text": "あの真上には、チョウド\n樹が立ってイルんダ・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   5
+  ],
+  "code": ""
+ },
+ {
+  "id": "S09_3-0041",
+  "kind": "dialog",
+  "first": 151,
+  "last": 152,
+  "speaker": "アラン",
+  "text": "６００年の間、タクサンの\nヒトの死を¦看取«み　と»ってきた、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   5
+  ],
+  "code": ""
+ },
+ {
+  "id": "S09_3-0042",
+  "kind": "dialog",
+  "first": 153,
+  "last": 153,
+  "speaker": "アラン",
+  "text": "偉大な樹がネ・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S09_3-0043",
+  "kind": "dialog",
+  "first": 154,
+  "last": 154,
+  "speaker": "天野",
+  "text": "それって、まさか―――。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S09_3-0044",
+  "kind": "dialog",
+  "first": 155,
+  "last": 155,
+  "speaker": "アラン",
+  "text": "Ｙｅｓ・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S09_3-0045",
+  "kind": "dialog",
+  "first": 156,
+  "last": 156,
+  "speaker": "天野",
+  "text": "・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S09_3-0046",
+  "kind": "dialog",
+  "first": 157,
+  "last": 158,
+  "speaker": "京一",
+  "text": "なんだよ、エリちゃん。\nなんのコトだよッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S09_3-0047",
+  "kind": "dialog",
+  "first": 159,
+  "last": 159,
+  "speaker": "天野",
+  "text": "¦影向«ようこ゛う»の松よ・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S09_3-0048",
+  "kind": "dialog",
+  "first": 160,
+  "last": 160,
+  "speaker": "京一",
+  "text": "松ゥ？",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S09_3-0049",
+  "kind": "dialog",
+  "first": 161,
+  "last": 162,
+  "speaker": "天野",
+  "text": "¦影向«ようこ゛う»の松がある¦善養寺«せ゛んようし゛»にはね、\n¦浅間山«あさまやま»噴火横死者供養碑があるの。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S09_3-0050",
+  "kind": "dialog",
+  "first": 166,
+  "last": 166,
+  "speaker": "天野",
+  "text": "あの辺りはね―――、",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S09_3-0051",
+  "kind": "dialog",
+  "first": 169,
+  "last": 170,
+  "speaker": "天野",
+  "text": "１７８６年に浅間山の\n大噴火が起こって、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S09_3-0052",
+  "kind": "dialog",
+  "first": 171,
+  "last": 172,
+  "speaker": "天野",
+  "text": "二千人以上の人が\n亡くなった場所なの・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S09_3-0053",
+  "kind": "dialog",
+  "first": 173,
+  "last": 174,
+  "speaker": "天野",
+  "text": "当時、それはすごい惨状\nだったっていうわ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S09_3-0054",
+  "kind": "dialog",
+  "first": 175,
+  "last": 176,
+  "speaker": "天野",
+  "text": "今みたいに、消防施設も医療施設も\n発達していなかったんだからね。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S09_3-0055",
+  "kind": "dialog",
+  "first": 178,
+  "last": 179,
+  "speaker": "天野",
+  "text": "直後に起こった、¦天明«てんめい»の¦大飢饉«た゛いききん»の\n影響もあって、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S09_3-0056",
+  "kind": "dialog",
+  "first": 180,
+  "last": 181,
+  "speaker": "天野",
+  "text": "¦併«あわ»せて、何十万という人々が、\n次々と死んでいったというわ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S09_3-0057",
+  "kind": "dialog",
+  "first": 183,
+  "last": 184,
+  "speaker": "天野",
+  "text": "その時、亡くなった人々や牛馬が\n¦利根川«とねか゛わ»や¦江戸川«えと゛か゛わ»を流れ、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S09_3-0058",
+  "kind": "dialog",
+  "first": 186,
+  "last": 187,
+  "speaker": "天野",
+  "text": "この地に集まったのを、村人たちが\n¦手厚«てあつ»く¦葬«ほうむ»り、供養したの。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S09_3-0059",
+  "kind": "dialog",
+  "first": 188,
+  "last": 188,
+  "speaker": "天野",
+  "text": "それが、今の善養寺・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S09_3-0060",
+  "kind": "dialog",
+  "first": 190,
+  "last": 190,
+  "speaker": "小蒔",
+  "text": "・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S09_3-0061",
+  "kind": "dialog",
+  "first": 194,
+  "last": 194,
+  "speaker": "アラン",
+  "text": "樹は、いってマス。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S09_3-0062",
+  "kind": "dialog",
+  "first": 195,
+  "last": 196,
+  "speaker": "アラン",
+  "text": "ヒトが死ぬのを見るのは、\nＭａｎｙＭａｎｙ悲しいと。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   5
+  ],
+  "code": ""
+ },
+ {
+  "id": "S09_3-0063",
+  "kind": "dialog",
+  "first": 199,
+  "last": 200,
+  "speaker": "小蒔",
+  "text": "ボク、なにかで\n読んだコトがある・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S09_3-0064",
+  "kind": "dialog",
+  "first": 201,
+  "last": 202,
+  "speaker": "小蒔",
+  "text": "植物や動物や、命のないモノも\n長い年月を経ると、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S09_3-0065",
+  "kind": "dialog",
+  "first": 203,
+  "last": 204,
+  "speaker": "小蒔",
+  "text": "魂や強い霊力を\n得ることがあるんだ・・・って。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S09_3-0066",
+  "kind": "dialog",
+  "first": 207,
+  "last": 208,
+  "speaker": "アラン",
+  "text": "松の木の想い・・・、\nボクにはわかりマース。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   5
+  ],
+  "code": ""
+ },
+ {
+  "id": "S09_3-0067",
+  "kind": "dialog",
+  "first": 211,
+  "last": 212,
+  "speaker": "アラン",
+  "text": "ボクも、メキシコの\nボクの村、大好きデシタ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   5
+  ],
+  "code": ""
+ },
+ {
+  "id": "S09_3-0068",
+  "kind": "dialog",
+  "first": 213,
+  "last": 214,
+  "speaker": "アラン",
+  "text": "大好きなヒト、大切なヒト、\nいっぱいいたネ・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   5
+  ],
+  "code": ""
+ },
+ {
+  "id": "S09_3-0069",
+  "kind": "dialog",
+  "first": 215,
+  "last": 216,
+  "speaker": "アラン",
+  "text": "デモ、あの化け物現れて、\nなにもかも失いマシタ・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   5
+  ],
+  "code": ""
+ },
+ {
+  "id": "S09_3-0070",
+  "kind": "dialog",
+  "first": 219,
+  "last": 220,
+  "speaker": "アラン",
+  "text": "そんな想い、\nもう二度としたくナイ。",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   5
+  ],
+  "code": ""
+ },
+ {
+  "id": "S09_3-0071",
+  "kind": "dialog",
+  "first": 223,
+  "last": 224,
+  "speaker": "アラン",
+  "text": "そんな想い、\n誰にもさせたくナイ・・・。",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   5
+  ],
+  "code": ""
+ },
+ {
+  "id": "S09_3-0072",
+  "kind": "dialog",
+  "first": 227,
+  "last": 228,
+  "speaker": "アラン",
+  "text": "ダケド、ミンナのおかげで\n目的は果たせたネ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   5
+  ],
+  "code": ""
+ },
+ {
+  "id": "S09_3-0073",
+  "kind": "dialog",
+  "first": 229,
+  "last": 230,
+  "speaker": "アラン",
+  "text": "ボクがこの《力》を使うコトは\nもうないかもしれナイ・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   5
+  ],
+  "code": ""
+ },
+ {
+  "id": "S09_3-0074",
+  "kind": "dialog",
+  "first": 236,
+  "last": 236,
+  "speaker": "アラン",
+  "text": "ありがーと、ミンナ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S09_3-0075",
+  "kind": "dialog",
+  "first": 237,
+  "last": 237,
+  "speaker": "アラン",
+  "text": "ありがーと、{pr10}。",
+  "end": "_",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S09_3-0076",
+  "kind": "dialog",
+  "first": 239,
+  "last": 239,
+  "speaker": "アラン",
+  "text": "{pr10}・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S09_3-0077",
+  "kind": "dialog",
+  "first": 240,
+  "last": 241,
+  "speaker": "アラン",
+  "text": "ボクは今、\nとってもＨａｐｐｙネ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   5
+  ],
+  "code": ""
+ },
+ {
+  "id": "S09_3-0078",
+  "kind": "dialog",
+  "first": 243,
+  "last": 244,
+  "speaker": "アラン",
+  "text": "ミンナに・・・、\n{pr10}に会えたコト、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   5
+  ],
+  "code": ""
+ },
+ {
+  "id": "S09_3-0079",
+  "kind": "dialog",
+  "first": 245,
+  "last": 246,
+  "speaker": "アラン",
+  "text": "神サマに、とってもとっても\n感謝しマース。",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   5
+  ],
+  "code": ""
+ },
+ {
+  "id": "S09_3-0080",
+  "kind": "dialog",
+  "first": 249,
+  "last": 250,
+  "speaker": "アラン",
+  "text": "ボク、ニポン来て、\nホントによかったおもいマース。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   5
+  ],
+  "code": ""
+ },
+ {
+  "id": "S09_3-0081",
+  "kind": "dialog",
+  "first": 251,
+  "last": 252,
+  "speaker": "アラン",
+  "text": "ミンナや{pr10}に\n会えた・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   5
+  ],
+  "code": ""
+ },
+ {
+  "id": "S09_3-0082",
+  "kind": "dialog",
+  "first": 253,
+  "last": 253,
+  "speaker": "アラン",
+  "text": "すごくＨａｐｐｙデース。",
+  "end": "_",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S09_3-0083",
+  "kind": "dialog",
+  "first": 256,
+  "last": 257,
+  "speaker": "アラン",
+  "text": "{pr10}は・・・、\nやっぱりボクが嫌いデースか。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   5
+  ],
+  "code": ""
+ },
+ {
+  "id": "S09_3-0084",
+  "kind": "dialog",
+  "first": 258,
+  "last": 259,
+  "speaker": "アラン",
+  "text": "デモ、ボクはミンナに会えて\nすごくＨａｐｐｙデーシタ。",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   5
+  ],
+  "code": ""
+ },
+ {
+  "id": "S09_3-0085",
+  "kind": "dialog",
+  "first": 261,
+  "last": 262,
+  "speaker": "アラン",
+  "text": "どうしてそんな顔、\nするデースか・・・？",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   5
+  ],
+  "code": ""
+ },
+ {
+  "id": "S09_3-0086",
+  "kind": "dialog",
+  "first": 263,
+  "last": 264,
+  "speaker": "アラン",
+  "text": "{pr10}は・・・、\nボクのこと、嫌いデースネ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   5
+  ],
+  "code": ""
+ },
+ {
+  "id": "S09_3-0087",
+  "kind": "dialog",
+  "first": 265,
+  "last": 265,
+  "speaker": "アラン",
+  "text": "Ｓｏｒｒｙ、{pr10}。",
+  "end": "_",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S09_3-0088",
+  "kind": "dialog",
+  "first": 268,
+  "last": 268,
+  "speaker": "美里",
+  "text": "アランくん・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S09_3-0089",
+  "kind": "dialog",
+  "first": 269,
+  "last": 270,
+  "speaker": "美里",
+  "text": "これから・・・、\nどうするの？",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S09_3-0090",
+  "kind": "dialog",
+  "first": 274,
+  "last": 274,
+  "speaker": "アラン",
+  "text": "アオーイ・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S09_3-0091",
+  "kind": "dialog",
+  "first": 275,
+  "last": 276,
+  "speaker": "アラン",
+  "text": "ボク・・・ホントはずっと\n考えてマシータ。",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   5
+  ],
+  "code": ""
+ },
+ {
+  "id": "S09_3-0092",
+  "kind": "dialog",
+  "first": 278,
+  "last": 278,
+  "speaker": "アラン",
+  "text": "アオーイ・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S09_3-0093",
+  "kind": "dialog",
+  "first": 279,
+  "last": 279,
+  "speaker": "アラン",
+  "text": "ボクは、もう帰りマース。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S09_3-0094",
+  "kind": "dialog",
+  "first": 280,
+  "last": 281,
+  "speaker": "アラン",
+  "text": "遅くなると、伯父サン伯母サン\n心配するネ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   5
+  ],
+  "code": ""
+ },
+ {
+  "id": "S09_3-0095",
+  "kind": "dialog",
+  "first": 282,
+  "last": 283,
+  "speaker": "アラン",
+  "text": "それに夏休みももうすぐ終わり。\n学校も始まりマース・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   5
+  ],
+  "code": ""
+ },
+ {
+  "id": "S09_3-0096",
+  "kind": "dialog",
+  "first": 284,
+  "last": 284,
+  "speaker": "美里",
+  "text": "・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S09_3-0097",
+  "kind": "dialog",
+  "first": 287,
+  "last": 287,
+  "speaker": "小蒔",
+  "text": "そっか・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S09_3-0098",
+  "kind": "dialog",
+  "first": 290,
+  "last": 290,
+  "speaker": "アラン",
+  "text": "そんなカオしないで、コマーキ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S09_3-0099",
+  "kind": "dialog",
+  "first": 291,
+  "last": 292,
+  "speaker": "アラン",
+  "text": "ボクたちはもう、\nＧｏｏｄ　Ｆｒｉｅｎｄｓネ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   5
+  ],
+  "code": ""
+ },
+ {
+  "id": "S09_3-0100",
+  "kind": "dialog",
+  "first": 294,
+  "last": 295,
+  "speaker": "アラン",
+  "text": "きっとまた、\nどこかで会えマース！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   5
+  ],
+  "code": ""
+ },
+ {
+  "id": "S09_3-0101",
+  "kind": "dialog",
+  "first": 296,
+  "last": 296,
+  "speaker": "アラン",
+  "text": "その時まで・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S09_3-0102",
+  "kind": "dialog",
+  "first": 297,
+  "last": 297,
+  "speaker": "小蒔",
+  "text": "うん・・・、そうだね。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S09_3-0103",
+  "kind": "dialog",
+  "first": 298,
+  "last": 298,
+  "speaker": "アラン",
+  "text": "それじゃッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S09_3-0104",
+  "kind": "dialog",
+  "first": 301,
+  "last": 301,
+  "speaker": "京一",
+  "text": "おいッ、アラン―――ッ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S09_3-0105",
+  "kind": "dialog",
+  "first": 304,
+  "last": 304,
+  "speaker": "京一",
+  "text": "行っちまったぜ・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S09_3-0106",
+  "kind": "dialog",
+  "first": 305,
+  "last": 306,
+  "speaker": "京一",
+  "text": "ちッ、\nやけにあっさりしてやがる。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S09_3-0107",
+  "kind": "dialog",
+  "first": 309,
+  "last": 310,
+  "speaker": "小蒔",
+  "text": "なに、京一ィ。もしかして\n京一も寂しいの？",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S09_3-0108",
+  "kind": "dialog",
+  "first": 313,
+  "last": 314,
+  "speaker": "京一",
+  "text": "ばッ、バカ野郎ッ。\nんなコトあるかッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S09_3-0109",
+  "kind": "dialog",
+  "first": 315,
+  "last": 316,
+  "speaker": "小蒔",
+  "text": "ムキになるトコが\n怪しいなァ・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S09_3-0110",
+  "kind": "dialog",
+  "first": 317,
+  "last": 317,
+  "speaker": "醍醐",
+  "text": "はははッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S09_3-0111",
+  "kind": "dialog",
+  "first": 318,
+  "last": 318,
+  "speaker": "小蒔",
+  "text": "あッ、戻って来るよッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S09_3-0112",
+  "kind": "dialog",
+  "first": 320,
+  "last": 321,
+  "speaker": "京一",
+  "text": "違うっていってんだろーがッ！！\nしつけェヤツだな・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S09_3-0113",
+  "kind": "dialog",
+  "first": 322,
+  "last": 322,
+  "speaker": "小蒔",
+  "text": "いや、ホントに―――、",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S09_3-0114",
+  "kind": "dialog",
+  "first": 323,
+  "last": 323,
+  "speaker": "アラン",
+  "text": "アオーイッ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S09_3-0115",
+  "kind": "dialog",
+  "first": 329,
+  "last": 329,
+  "speaker": "アラン",
+  "text": "アオーイッ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S09_3-0116",
+  "kind": "dialog",
+  "first": 330,
+  "last": 330,
+  "speaker": "京一",
+  "text": "げッ・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S09_3-0117",
+  "kind": "dialog",
+  "first": 331,
+  "last": 331,
+  "speaker": "京一",
+  "text": "なッ、なんだよ、アラン。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S09_3-0118",
+  "kind": "dialog",
+  "first": 333,
+  "last": 334,
+  "speaker": "アラン",
+  "text": "ボク、葵の¦Ｔｅｌ«テ　ル»ナンバー、\nきくの忘れてマシータッ！！",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   5
+  ],
+  "code": ""
+ },
+ {
+  "id": "S09_3-0119",
+  "kind": "dialog",
+  "first": 336,
+  "last": 337,
+  "speaker": "アラン",
+  "text": "ミンナのおかげで、\nボクの目的、果たせたネ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   5
+  ],
+  "code": ""
+ },
+ {
+  "id": "S09_3-0120",
+  "kind": "dialog",
+  "first": 338,
+  "last": 338,
+  "speaker": "アラン",
+  "text": "だから―――、",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S09_3-0121",
+  "kind": "dialog",
+  "first": 339,
+  "last": 340,
+  "speaker": "アラン",
+  "text": "だから、今度はボクがミンナの\nヘルプする番デース。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   5
+  ],
+  "code": ""
+ },
+ {
+  "id": "S09_3-0122",
+  "kind": "dialog",
+  "first": 341,
+  "last": 341,
+  "speaker": "アラン",
+  "text": "ボクも・・・、",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S09_3-0123",
+  "kind": "dialog",
+  "first": 342,
+  "last": 343,
+  "speaker": "アラン",
+  "text": "{pr10}たちと\n一緒に闘いたいネ。",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   5
+  ],
+  "code": ""
+ },
+ {
+  "id": "S09_3-0124",
+  "kind": "dialog",
+  "first": 345,
+  "last": 346,
+  "speaker": "アラン",
+  "text": "{pr10}―――。\nＹｅｓ、いってくれマースか？",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   5
+  ],
+  "code": ""
+ },
+ {
+  "id": "S09_3-0125",
+  "kind": "dialog",
+  "first": 348,
+  "last": 349,
+  "speaker": "アラン",
+  "text": "ＯＨッ、{pr10}ッ！！\nＴｈａｎｘネッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   5
+  ],
+  "code": ""
+ },
+ {
+  "id": "S09_3-0126",
+  "kind": "dialog",
+  "first": 350,
+  "last": 351,
+  "speaker": "アラン",
+  "text": "この¦銃«カ゛ン»にかけて、\nボクは誓いマース。",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   5
+  ],
+  "code": ""
+ },
+ {
+  "id": "S09_3-0127",
+  "kind": "dialog",
+  "first": 353,
+  "last": 353,
+  "speaker": "アラン",
+  "text": "{pr10}・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S09_3-0128",
+  "kind": "dialog",
+  "first": 354,
+  "last": 355,
+  "speaker": "アラン",
+  "text": "ボクと{pr10}、\nグッドフレンズネ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   5
+  ],
+  "code": ""
+ },
+ {
+  "id": "S09_3-0129",
+  "kind": "dialog",
+  "first": 356,
+  "last": 357,
+  "speaker": "アラン",
+  "text": "お互いのために、\nミンナのために、",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   5
+  ],
+  "code": ""
+ },
+ {
+  "id": "S09_3-0130",
+  "kind": "dialog",
+  "first": 359,
+  "last": 360,
+  "speaker": "アラン",
+  "text": "Ｔｈａｎｘ、{pr10}ッ。\nボク、ガンバルネ。",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   5
+  ],
+  "code": ""
+ },
+ {
+  "id": "S09_3-0131",
+  "kind": "dialog",
+  "first": 363,
+  "last": 363,
+  "speaker": "アラン",
+  "text": "{pr10}・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S09_3-0132",
+  "kind": "dialog",
+  "first": 364,
+  "last": 365,
+  "speaker": "アラン",
+  "text": "どうしてそんな顔、\nするデースか・・・？",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   5
+  ],
+  "code": ""
+ },
+ {
+  "id": "S09_3-0133",
+  "kind": "dialog",
+  "first": 367,
+  "last": 368,
+  "speaker": "アラン",
+  "text": "{pr10}は・・・、\nボクのこと、嫌いデースネ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   5
+  ],
+  "code": ""
+ },
+ {
+  "id": "S09_3-0134",
+  "kind": "dialog",
+  "first": 369,
+  "last": 369,
+  "speaker": "アラン",
+  "text": "Ｓｏｒｒｙ・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S09_3-0135",
+  "kind": "dialog",
+  "first": 370,
+  "last": 370,
+  "speaker": "美里",
+  "text": "アランくん・・・。",
+  "end": "_",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S09_3-0136",
+  "kind": "dialog",
+  "first": 372,
+  "last": 373,
+  "speaker": "アラン",
+  "text": "ミンナでＨａｐｐｙになるために\nボクも一緒に闘うネッ！！",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   5
+  ],
+  "code": ""
+ },
+ {
+  "id": "S09_3-0137",
+  "kind": "dialog",
+  "first": 376,
+  "last": 377,
+  "speaker": "アラン",
+  "text": "ＯＨッ、そうだッ。\nこれを受け取ってくださーい。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   5
+  ],
+  "code": ""
+ },
+ {
+  "id": "S09_3-0138",
+  "kind": "dialog",
+  "first": 380,
+  "last": 380,
+  "speaker": "アラン",
+  "text": "これはボクの友情の証ネッ！！",
+  "end": "_",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S09_3-0139",
+  "kind": "dialog",
+  "first": 382,
+  "last": 383,
+  "speaker": "京一",
+  "text": "まッ、ちょいと不安だが、\nこれから頼むぜ、アラン―――、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S09_3-0140",
+  "kind": "dialog",
+  "first": 385,
+  "last": 385,
+  "speaker": "アラン",
+  "text": "アオーイッ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S09_3-0141",
+  "kind": "dialog",
+  "first": 386,
+  "last": 387,
+  "speaker": "アラン",
+  "text": "葵のＴｅｌナンバー、\nボクに教えてくださーいネ！！",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   5
+  ],
+  "code": ""
+ },
+ {
+  "id": "S09_3-0142",
+  "kind": "dialog",
+  "first": 390,
+  "last": 390,
+  "speaker": "京一",
+  "text": "お前なァ・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S09_3-0143",
+  "kind": "dialog",
+  "first": 391,
+  "last": 392,
+  "speaker": "アラン",
+  "text": "会えなくてもボクのこと\n忘れてしまわナーイように、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   5
+  ],
+  "code": ""
+ },
+ {
+  "id": "S09_3-0144",
+  "kind": "dialog",
+  "first": 393,
+  "last": 393,
+  "speaker": "アラン",
+  "text": "ボク、毎日Ｔｅｌしマースッ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S09_3-0145",
+  "kind": "dialog",
+  "first": 394,
+  "last": 394,
+  "speaker": "アラン",
+  "text": "だから、教えてくださーいッ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S09_3-0146",
+  "kind": "dialog",
+  "first": 397,
+  "last": 397,
+  "speaker": "美里",
+  "text": "えッ・・・？",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S09_3-0147",
+  "kind": "dialog",
+  "first": 398,
+  "last": 398,
+  "speaker": "美里",
+  "text": "で、でも・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S09_3-0148",
+  "kind": "dialog",
+  "first": 401,
+  "last": 401,
+  "speaker": "京一",
+  "text": "このクソ外人ッ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S09_3-0149",
+  "kind": "dialog",
+  "first": 402,
+  "last": 403,
+  "speaker": "京一",
+  "text": "てめェ、図々しいにも\nほどがあるぜッ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S09_3-0150",
+  "kind": "dialog",
+  "first": 406,
+  "last": 407,
+  "speaker": "アラン",
+  "text": "ＯＨッ、キョーチ、\nすぐ怒る、良くナイデース。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   5
+  ],
+  "code": ""
+ },
+ {
+  "id": "S09_3-0151",
+  "kind": "dialog",
+  "first": 409,
+  "last": 409,
+  "speaker": "アラン",
+  "text": "ＳｍｉｌｅＳｍｉｌｅネ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S09_3-0152",
+  "kind": "dialog",
+  "first": 412,
+  "last": 412,
+  "speaker": "京一",
+  "text": "やかましいッ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S09_3-0153",
+  "kind": "dialog",
+  "first": 413,
+  "last": 414,
+  "speaker": "京一",
+  "text": "それに、俺はキョーチじゃねェッ。\nキョ・ウ・イ・チだッ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S09_3-0154",
+  "kind": "dialog",
+  "first": 417,
+  "last": 418,
+  "speaker": "アラン",
+  "text": "ＯＨ―――ッ、\nＳｏｒｒｙ、キョウチ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   5
+  ],
+  "code": ""
+ },
+ {
+  "id": "S09_3-0155",
+  "kind": "dialog",
+  "first": 419,
+  "last": 420,
+  "speaker": "京一",
+  "text": "だーッ、てめェ、わざと\nやってんだろッ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S09_3-0156",
+  "kind": "dialog",
+  "first": 421,
+  "last": 421,
+  "speaker": "アラン",
+  "text": "じゃ、ボクはもう行くネ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S09_3-0157",
+  "kind": "dialog",
+  "first": 423,
+  "last": 423,
+  "speaker": "アラン",
+  "text": "Ａｄｉｏｓッ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S09_3-0158",
+  "kind": "dialog",
+  "first": 427,
+  "last": 427,
+  "speaker": "京一",
+  "text": "あッ、ちょっと待て、てめェ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S09_3-0159",
+  "kind": "dialog",
+  "first": 430,
+  "last": 430,
+  "speaker": "醍醐",
+  "text": "やれやれ・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S09_3-0160",
+  "kind": "dialog",
+  "first": 431,
+  "last": 432,
+  "speaker": "小蒔",
+  "text": "似た者同士とは\nこのコトだね・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S09_3-0161",
+  "kind": "dialog",
+  "first": 433,
+  "last": 433,
+  "speaker": "醍醐",
+  "text": "はははッ、まったくだ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S09_3-0162",
+  "kind": "dialog",
+  "first": 434,
+  "last": 434,
+  "speaker": "美里",
+  "text": "うふふ・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S09_3-0163",
+  "kind": "dialog",
+  "first": 436,
+  "last": 437,
+  "speaker": "醍醐",
+  "text": "それじゃ、俺たちも\n帰るとするか。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S09_3-0164",
+  "kind": "dialog",
+  "first": 438,
+  "last": 439,
+  "speaker": "小蒔",
+  "text": "うんッ。\n夏も、もう終わりだね・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S09_3-0165",
+  "kind": "dialog",
+  "first": 440,
+  "last": 440,
+  "speaker": "醍醐",
+  "text": "ああ。",
+  "end": "_",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ }
+]

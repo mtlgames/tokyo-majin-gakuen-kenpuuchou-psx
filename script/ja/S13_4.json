@@ -1,0 +1,1362 @@
+[
+ {
+  "id": "S13_4-0001",
+  "kind": "dialog",
+  "first": 2,
+  "last": 2,
+  "speaker": "九角",
+  "text": "見事・・・だ・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S13_4-0002",
+  "kind": "dialog",
+  "first": 3,
+  "last": 4,
+  "speaker": "九角",
+  "text": "人の《力》―――、\n見せてもらったぞ・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S13_4-0003",
+  "kind": "dialog",
+  "first": 5,
+  "last": 5,
+  "speaker": "醍醐",
+  "text": "・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S13_4-0004",
+  "kind": "dialog",
+  "first": 7,
+  "last": 8,
+  "speaker": "九角",
+  "text": "これで・・・、ようやく俺も\n長き呪縛から解放される・・・",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S13_4-0005",
+  "kind": "dialog",
+  "first": 10,
+  "last": 10,
+  "speaker": "小蒔",
+  "text": "・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S13_4-0006",
+  "kind": "dialog",
+  "first": 11,
+  "last": 12,
+  "speaker": "九角",
+  "text": "俺は、ただ欲しかったのだ・・・。\n我が一族の安息の地が。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S13_4-0007",
+  "kind": "dialog",
+  "first": 13,
+  "last": 13,
+  "speaker": "美里",
+  "text": "・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S13_4-0008",
+  "kind": "dialog",
+  "first": 14,
+  "last": 15,
+  "speaker": "九角",
+  "text": "お前らも―――、\n覚えておくがいい。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S13_4-0009",
+  "kind": "dialog",
+  "first": 16,
+  "last": 17,
+  "speaker": "九角",
+  "text": "人の世に、復讐の念が絶えぬ限り\n争いが終わる事はない・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S13_4-0010",
+  "kind": "dialog",
+  "first": 18,
+  "last": 19,
+  "speaker": "九角",
+  "text": "人の世に、¦陽«ひかり»が照らす限り、\n¦陰«かけ゛»もまた、消える事はないのだと。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S13_4-0011",
+  "kind": "dialog",
+  "first": 29,
+  "last": 29,
+  "speaker": "九角",
+  "text": "¦努努«ゆめゆめ»忘れるな・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S13_4-0012",
+  "kind": "dialog",
+  "first": 44,
+  "last": 45,
+  "speaker": "九角",
+  "text": "¦陽«ひかり»と¦陰«かけ゛»の闘いに\n終わりはない事を―――。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S13_4-0013",
+  "kind": "dialog",
+  "first": 59,
+  "last": 59,
+  "speaker": "醍醐",
+  "text": "・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S13_4-0014",
+  "kind": "dialog",
+  "first": 60,
+  "last": 60,
+  "speaker": "京一",
+  "text": "終わったな・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S13_4-0015",
+  "kind": "dialog",
+  "first": 61,
+  "last": 62,
+  "speaker": "京一",
+  "text": "長い鬼道衆との\n闘いが・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S13_4-0016",
+  "kind": "dialog",
+  "first": 64,
+  "last": 64,
+  "speaker": "醍醐",
+  "text": "ああ・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S13_4-0017",
+  "kind": "dialog",
+  "first": 65,
+  "last": 66,
+  "speaker": "小蒔",
+  "text": "ホントに、ボクたちが\n¦斃«たお»したんだね。",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S13_4-0018",
+  "kind": "dialog",
+  "first": 67,
+  "last": 67,
+  "speaker": "美里",
+  "text": "終わったのね・・・。",
+  "end": "_",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S13_4-0019",
+  "kind": "dialog",
+  "first": 68,
+  "last": 68,
+  "speaker": "醍醐",
+  "text": "・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S13_4-0020",
+  "kind": "dialog",
+  "first": 70,
+  "last": 70,
+  "speaker": "京一",
+  "text": "・・・さあって、",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S13_4-0021",
+  "kind": "dialog",
+  "first": 71,
+  "last": 72,
+  "speaker": "京一",
+  "text": "それじゃ、\nそろそろ帰ろうぜッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S13_4-0022",
+  "kind": "dialog",
+  "first": 75,
+  "last": 75,
+  "speaker": "小蒔",
+  "text": "うん・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S13_4-0023",
+  "kind": "dialog",
+  "first": 76,
+  "last": 77,
+  "speaker": "小蒔",
+  "text": "みんなが・・・、\n待ってるもんね。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S13_4-0024",
+  "kind": "dialog",
+  "first": 80,
+  "last": 80,
+  "speaker": "醍醐",
+  "text": "そうだな。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S13_4-0025",
+  "kind": "dialog",
+  "first": 81,
+  "last": 81,
+  "speaker": "醍醐",
+  "text": "よしッ、帰るとするか。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S13_4-0026",
+  "kind": "dialog",
+  "first": 84,
+  "last": 84,
+  "speaker": "美里",
+  "text": "・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S13_4-0027",
+  "kind": "dialog",
+  "first": 86,
+  "last": 86,
+  "speaker": "美里",
+  "text": "{pr01}・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S13_4-0028",
+  "kind": "dialog",
+  "first": 87,
+  "last": 87,
+  "speaker": "美里",
+  "text": "・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S13_4-0029",
+  "kind": "dialog",
+  "first": 88,
+  "last": 89,
+  "speaker": "美里",
+  "text": "今まで・・・、\nありがとう。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S13_4-0030",
+  "kind": "dialog",
+  "first": 90,
+  "last": 90,
+  "speaker": "美里",
+  "text": "{pr01}がいなかったら、",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S13_4-0031",
+  "kind": "dialog",
+  "first": 91,
+  "last": 92,
+  "speaker": "美里",
+  "text": "私きっと、どうなっていたか\nわからない・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S13_4-0032",
+  "kind": "dialog",
+  "first": 93,
+  "last": 93,
+  "speaker": "美里",
+  "text": "・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S13_4-0033",
+  "kind": "dialog",
+  "first": 95,
+  "last": 95,
+  "speaker": "美里",
+  "text": "私・・・、",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S13_4-0034",
+  "kind": "dialog",
+  "first": 96,
+  "last": 97,
+  "speaker": "美里",
+  "text": "{pr01}に会えて、\n本当によかった・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S13_4-0035",
+  "kind": "dialog",
+  "first": 98,
+  "last": 98,
+  "speaker": "美里",
+  "text": "・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S13_4-0036",
+  "kind": "dialog",
+  "first": 101,
+  "last": 101,
+  "speaker": "美里",
+  "text": "うふふッ・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S13_4-0037",
+  "kind": "dialog",
+  "first": 103,
+  "last": 103,
+  "speaker": "美里",
+  "text": "さあ、帰りましょう。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S13_4-0038",
+  "kind": "dialog",
+  "first": 104,
+  "last": 105,
+  "speaker": "美里",
+  "text": "私たちの\n真神学園へ――――――。",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S13_4-0039",
+  "kind": "dialog",
+  "first": 106,
+  "last": 106,
+  "speaker": "醍醐",
+  "text": "・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S13_4-0040",
+  "kind": "dialog",
+  "first": 108,
+  "last": 108,
+  "speaker": "京一",
+  "text": "・・・さあって、",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S13_4-0041",
+  "kind": "dialog",
+  "first": 109,
+  "last": 110,
+  "speaker": "京一",
+  "text": "それじゃ、\nそろそろ帰ろうぜッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S13_4-0042",
+  "kind": "dialog",
+  "first": 113,
+  "last": 113,
+  "speaker": "小蒔",
+  "text": "うん・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S13_4-0043",
+  "kind": "dialog",
+  "first": 114,
+  "last": 115,
+  "speaker": "小蒔",
+  "text": "みんなが・・・、\n待ってるもんね。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S13_4-0044",
+  "kind": "dialog",
+  "first": 118,
+  "last": 118,
+  "speaker": "醍醐",
+  "text": "そうだな。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S13_4-0045",
+  "kind": "dialog",
+  "first": 119,
+  "last": 119,
+  "speaker": "醍醐",
+  "text": "よしッ、帰るとするか。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S13_4-0046",
+  "kind": "dialog",
+  "first": 122,
+  "last": 122,
+  "speaker": "小蒔",
+  "text": "・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S13_4-0047",
+  "kind": "dialog",
+  "first": 124,
+  "last": 124,
+  "speaker": "小蒔",
+  "text": "{pr03}・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S13_4-0048",
+  "kind": "dialog",
+  "first": 125,
+  "last": 125,
+  "speaker": "小蒔",
+  "text": "・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S13_4-0049",
+  "kind": "dialog",
+  "first": 126,
+  "last": 126,
+  "speaker": "小蒔",
+  "text": "今まで、ありがと。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S13_4-0050",
+  "kind": "dialog",
+  "first": 127,
+  "last": 128,
+  "speaker": "小蒔",
+  "text": "ボク、{pr03}に会えて\n良かったよッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S13_4-0051",
+  "kind": "dialog",
+  "first": 129,
+  "last": 129,
+  "speaker": "小蒔",
+  "text": "・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S13_4-0052",
+  "kind": "dialog",
+  "first": 131,
+  "last": 131,
+  "speaker": "小蒔",
+  "text": "えへへッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S13_4-0053",
+  "kind": "dialog",
+  "first": 133,
+  "last": 133,
+  "speaker": "小蒔",
+  "text": "さッ、それじゃ帰ろう。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S13_4-0054",
+  "kind": "dialog",
+  "first": 134,
+  "last": 135,
+  "speaker": "小蒔",
+  "text": "ボクたちの\n真神学園へ――――――。",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S13_4-0055",
+  "kind": "dialog",
+  "first": 136,
+  "last": 136,
+  "speaker": "醍醐",
+  "text": "・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S13_4-0056",
+  "kind": "dialog",
+  "first": 138,
+  "last": 138,
+  "speaker": "京一",
+  "text": "・・・さあって、",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S13_4-0057",
+  "kind": "dialog",
+  "first": 139,
+  "last": 140,
+  "speaker": "京一",
+  "text": "それじゃ、\nそろそろ帰ろうぜッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S13_4-0058",
+  "kind": "dialog",
+  "first": 143,
+  "last": 143,
+  "speaker": "小蒔",
+  "text": "うん・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S13_4-0059",
+  "kind": "dialog",
+  "first": 144,
+  "last": 145,
+  "speaker": "小蒔",
+  "text": "みんなが・・・、\n待ってるもんね。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S13_4-0060",
+  "kind": "dialog",
+  "first": 148,
+  "last": 148,
+  "speaker": "醍醐",
+  "text": "そうだな。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S13_4-0061",
+  "kind": "dialog",
+  "first": 149,
+  "last": 149,
+  "speaker": "醍醐",
+  "text": "よしッ、帰るとするか。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S13_4-0062",
+  "kind": "dialog",
+  "first": 152,
+  "last": 152,
+  "speaker": "京一",
+  "text": "・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S13_4-0063",
+  "kind": "dialog",
+  "first": 153,
+  "last": 153,
+  "speaker": "京一",
+  "text": "{pr00}―――。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S13_4-0064",
+  "kind": "dialog",
+  "first": 155,
+  "last": 155,
+  "speaker": "京一",
+  "text": "その・・・なんだ、",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S13_4-0065",
+  "kind": "dialog",
+  "first": 156,
+  "last": 156,
+  "speaker": "京一",
+  "text": "今まで、ありがとよッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S13_4-0066",
+  "kind": "dialog",
+  "first": 157,
+  "last": 157,
+  "speaker": "京一",
+  "text": "・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S13_4-0067",
+  "kind": "dialog",
+  "first": 160,
+  "last": 160,
+  "speaker": "京一",
+  "text": "へへへッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S13_4-0068",
+  "kind": "dialog",
+  "first": 161,
+  "last": 161,
+  "speaker": "京一",
+  "text": "それじゃ、帰るとすっか。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S13_4-0069",
+  "kind": "dialog",
+  "first": 162,
+  "last": 163,
+  "speaker": "京一",
+  "text": "俺たちの\n真神学園へ――――――。",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S13_4-0070",
+  "kind": "dialog",
+  "first": 164,
+  "last": 164,
+  "speaker": "醍醐",
+  "text": "・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S13_4-0071",
+  "kind": "dialog",
+  "first": 166,
+  "last": 166,
+  "speaker": "京一",
+  "text": "・・・さあって、",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S13_4-0072",
+  "kind": "dialog",
+  "first": 167,
+  "last": 168,
+  "speaker": "京一",
+  "text": "それじゃ、\nそろそろ帰ろうぜッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S13_4-0073",
+  "kind": "dialog",
+  "first": 171,
+  "last": 171,
+  "speaker": "小蒔",
+  "text": "うん・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S13_4-0074",
+  "kind": "dialog",
+  "first": 172,
+  "last": 173,
+  "speaker": "小蒔",
+  "text": "みんなが・・・、\n待ってるもんね。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S13_4-0075",
+  "kind": "dialog",
+  "first": 176,
+  "last": 176,
+  "speaker": "醍醐",
+  "text": "そうだな。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S13_4-0076",
+  "kind": "dialog",
+  "first": 177,
+  "last": 177,
+  "speaker": "醍醐",
+  "text": "よしッ、帰るとするか。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S13_4-0077",
+  "kind": "dialog",
+  "first": 178,
+  "last": 178,
+  "speaker": "醍醐",
+  "text": "・・・{pr02}。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S13_4-0078",
+  "kind": "dialog",
+  "first": 180,
+  "last": 181,
+  "speaker": "醍醐",
+  "text": "その・・・、\n今まで、ありがとう。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S13_4-0079",
+  "kind": "dialog",
+  "first": 182,
+  "last": 183,
+  "speaker": "醍醐",
+  "text": "俺は、お前に会えて\n良かったよ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S13_4-0080",
+  "kind": "dialog",
+  "first": 184,
+  "last": 184,
+  "speaker": "醍醐",
+  "text": "・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S13_4-0081",
+  "kind": "dialog",
+  "first": 186,
+  "last": 186,
+  "speaker": "醍醐",
+  "text": "はははッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S13_4-0082",
+  "kind": "dialog",
+  "first": 187,
+  "last": 188,
+  "speaker": "醍醐",
+  "text": "柄にもない事を\nいってしまったな。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S13_4-0083",
+  "kind": "dialog",
+  "first": 189,
+  "last": 189,
+  "speaker": "醍醐",
+  "text": "よしッ、帰るか。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S13_4-0084",
+  "kind": "dialog",
+  "first": 190,
+  "last": 191,
+  "speaker": "醍醐",
+  "text": "俺たちの\n真神学園へ――――――。",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S13_4-0085",
+  "kind": "dialog",
+  "first": 197,
+  "last": 197,
+  "speaker": "天野",
+  "text": "かくして―――。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S13_4-0086",
+  "kind": "dialog",
+  "first": 198,
+  "last": 199,
+  "speaker": "天野",
+  "text": "少年たちは、三百¦余年«よねん»に渡る\n九角家の¦怨念«おんねん»が生み出した",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S13_4-0087",
+  "kind": "dialog",
+  "first": 200,
+  "last": 201,
+  "speaker": "天野",
+  "text": "鬼との戦いに¦終止符«しゅうしふ»を打ち、\nこの東京の地を護り抜いた。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S13_4-0088",
+  "kind": "dialog",
+  "first": 202,
+  "last": 203,
+  "speaker": "天野",
+  "text": "¦家人«かし゛ん»の¦失踪«しっそう»に¦伴«ともな»い、\nそれに関係する世田谷区等々力の",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S13_4-0089",
+  "kind": "dialog",
+  "first": 204,
+  "last": 205,
+  "speaker": "天野",
+  "text": "¦柳生新陰流«やき゛ゅうしんかけ゛りゅう»の道場を\n警察が¦家宅捜索«かたくそうさく»した結果、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S13_4-0090",
+  "kind": "dialog",
+  "first": 206,
+  "last": 207,
+  "speaker": "天野",
+  "text": "多数の白骨化した人骨が庭先から、\n¦家長«かちょう»の¦変死体«へんしたい»が道場から、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S13_4-0091",
+  "kind": "dialog",
+  "first": 208,
+  "last": 208,
+  "speaker": "天野",
+  "text": "それぞれ発見された。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S13_4-0092",
+  "kind": "dialog",
+  "first": 209,
+  "last": 210,
+  "speaker": "天野",
+  "text": "家長の孫の高校生の少年は、\n¦依然«いせ゛ん»、行方不明のままである。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S13_4-0093",
+  "kind": "dialog",
+  "first": 211,
+  "last": 212,
+  "speaker": "天野",
+  "text": "江戸初期に¦断絶«たんせ゛つ»したはずの\n九角家が、なぜ、柳生家と",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S13_4-0094",
+  "kind": "dialog",
+  "first": 213,
+  "last": 214,
+  "speaker": "天野",
+  "text": "関わりをもっていたかは\nまだ、解明されていない。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S13_4-0095",
+  "kind": "dialog",
+  "first": 215,
+  "last": 215,
+  "speaker": "天野",
+  "text": "ただひとつ、いえる事は―――、",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S13_4-0096",
+  "kind": "dialog",
+  "first": 217,
+  "last": 218,
+  "speaker": "天野",
+  "text": "我々に、九角　天童と\n名乗ったあの少年も、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S13_4-0097",
+  "kind": "dialog",
+  "first": 219,
+  "last": 220,
+  "speaker": "天野",
+  "text": "時代の流れに¦翻弄«ほんろう»され\n祖先の¦怨念«おんねん»に縛られた",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S13_4-0098",
+  "kind": "dialog",
+  "first": 221,
+  "last": 222,
+  "speaker": "天野",
+  "text": "被害者だったのではないか\nということである―――。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S13_4-0099",
+  "kind": "dialog",
+  "first": 223,
+  "last": 224,
+  "speaker": "天野",
+  "text": "こうして、長きに渡り東京を覆い、\n人々を恐怖に¦陥«おとしい»れた¦猟奇«りょうき»事件は",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S13_4-0100",
+  "kind": "dialog",
+  "first": 225,
+  "last": 225,
+  "speaker": "天野",
+  "text": "ここに幕を閉じた―――。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S13_4-0101",
+  "kind": "dialog",
+  "first": 227,
+  "last": 227,
+  "speaker": "天野",
+  "text": "今はただ・・・、",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S13_4-0102",
+  "kind": "dialog",
+  "first": 228,
+  "last": 229,
+  "speaker": "天野",
+  "text": "この東京という街と、\nそれを護るために闘った若者たちが",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S13_4-0103",
+  "kind": "dialog",
+  "first": 230,
+  "last": 231,
+  "speaker": "天野",
+  "text": "¦平穏«へいおん»な日々へと\n戻れる事を、祈るだけである。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S13_4-0104",
+  "kind": "dialog",
+  "first": 233,
+  "last": 233,
+  "speaker": "天野",
+  "text": "そう――――――。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S13_4-0105",
+  "kind": "dialog",
+  "first": 235,
+  "last": 236,
+  "speaker": "天野",
+  "text": "今はただ、静かに\n見守る事にしよう・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S13_4-0106",
+  "kind": "dialog",
+  "first": 238,
+  "last": 239,
+  "speaker": "天野",
+  "text": "時代に選ばれた若者たちの、\nその後ろ姿を――――――。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ }
+]

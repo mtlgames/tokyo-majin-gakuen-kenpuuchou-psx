@@ -1,0 +1,932 @@
+[
+ {
+  "id": "S24_2-0001",
+  "kind": "dialog",
+  "first": 2,
+  "last": 2,
+  "speaker": "チンピラたち",
+  "text": "うぅ・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S24_2-0002",
+  "kind": "dialog",
+  "first": 3,
+  "last": 3,
+  "speaker": "京一",
+  "text": "てめェら・・・、よく聞け。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S24_2-0003",
+  "kind": "dialog",
+  "first": 4,
+  "last": 5,
+  "speaker": "京一",
+  "text": "この先、このふたりに手を出すなら\nこんなもんじゃ済まねェぜ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S24_2-0004",
+  "kind": "dialog",
+  "first": 6,
+  "last": 7,
+  "speaker": "チンピラたち",
+  "text": "くッ・・・、\nくそッ・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   8
+  ],
+  "code": ""
+ },
+ {
+  "id": "S24_2-0005",
+  "kind": "dialog",
+  "first": 8,
+  "last": 9,
+  "speaker": "京一",
+  "text": "復讐したきゃ、\n新宿の真神学園に来な。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S24_2-0006",
+  "kind": "dialog",
+  "first": 10,
+  "last": 10,
+  "speaker": "京一",
+  "text": "いつでも、相手になってやるぜ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S24_2-0007",
+  "kind": "dialog",
+  "first": 11,
+  "last": 11,
+  "speaker": "チンピラたち",
+  "text": "・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S24_2-0008",
+  "kind": "dialog",
+  "first": 13,
+  "last": 13,
+  "speaker": "摩紀",
+  "text": "京一くん・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S24_2-0009",
+  "kind": "dialog",
+  "first": 14,
+  "last": 15,
+  "speaker": "京一",
+  "text": "摩紀ちゃん・・・。\n傷は痛むか？",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S24_2-0010",
+  "kind": "dialog",
+  "first": 17,
+  "last": 17,
+  "speaker": "摩紀",
+  "text": "ううん・・・。大丈夫。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S24_2-0011",
+  "kind": "dialog",
+  "first": 18,
+  "last": 18,
+  "speaker": "京一",
+  "text": "そうか。明は―――？",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S24_2-0012",
+  "kind": "dialog",
+  "first": 21,
+  "last": 21,
+  "speaker": "明",
+  "text": "・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S24_2-0013",
+  "kind": "dialog",
+  "first": 22,
+  "last": 22,
+  "speaker": "摩紀",
+  "text": "明ッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S24_2-0014",
+  "kind": "dialog",
+  "first": 23,
+  "last": 23,
+  "speaker": "明",
+  "text": "・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S24_2-0015",
+  "kind": "dialog",
+  "first": 24,
+  "last": 24,
+  "speaker": "京一",
+  "text": "・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S24_2-0016",
+  "kind": "dialog",
+  "first": 25,
+  "last": 25,
+  "speaker": "京一",
+  "text": "よしッ、帰るとするか。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S24_2-0017",
+  "kind": "dialog",
+  "first": 28,
+  "last": 28,
+  "speaker": "摩紀",
+  "text": "うん。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S24_2-0018",
+  "kind": "dialog",
+  "first": 30,
+  "last": 30,
+  "speaker": "京一",
+  "text": "じゃあなッ、おっさん。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S24_2-0019",
+  "kind": "dialog",
+  "first": 37,
+  "last": 37,
+  "speaker": "チンピラたち",
+  "text": "ぐおッ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S24_2-0020",
+  "kind": "dialog",
+  "first": 52,
+  "last": 52,
+  "speaker": "京一",
+  "text": "・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S24_2-0021",
+  "kind": "dialog",
+  "first": 53,
+  "last": 54,
+  "speaker": "京一",
+  "text": "隠れてないで、\n出てこいよ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S24_2-0022",
+  "kind": "dialog",
+  "first": 57,
+  "last": 57,
+  "speaker": "明",
+  "text": "・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S24_2-0023",
+  "kind": "dialog",
+  "first": 59,
+  "last": 60,
+  "speaker": "明",
+  "text": "姉ちゃんに黙って\n行くつもりかよ・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   3
+  ],
+  "code": ""
+ },
+ {
+  "id": "S24_2-0024",
+  "kind": "dialog",
+  "first": 61,
+  "last": 61,
+  "speaker": "京一",
+  "text": "・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S24_2-0025",
+  "kind": "dialog",
+  "first": 63,
+  "last": 63,
+  "speaker": "明",
+  "text": "なんとかいえよッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S24_2-0026",
+  "kind": "dialog",
+  "first": 64,
+  "last": 65,
+  "speaker": "京一",
+  "text": "摩紀ちゃんに、よろしくな。\n料理¦旨«うま»かったぜ―――って。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S24_2-0027",
+  "kind": "dialog",
+  "first": 66,
+  "last": 67,
+  "speaker": "明",
+  "text": "じッ、自分でいえば\nいいじゃねェかッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   3
+  ],
+  "code": ""
+ },
+ {
+  "id": "S24_2-0028",
+  "kind": "dialog",
+  "first": 68,
+  "last": 68,
+  "speaker": "京一",
+  "text": "・・・わりィな。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S24_2-0029",
+  "kind": "dialog",
+  "first": 69,
+  "last": 70,
+  "speaker": "京一",
+  "text": "会えば、ぜったい別れづらく\nなりそうだからよ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S24_2-0030",
+  "kind": "dialog",
+  "first": 72,
+  "last": 72,
+  "speaker": "明",
+  "text": "・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S24_2-0031",
+  "kind": "dialog",
+  "first": 73,
+  "last": 73,
+  "speaker": "京一",
+  "text": "¦湿«しめ»っぽいのは、苦手なんだ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S24_2-0032",
+  "kind": "dialog",
+  "first": 74,
+  "last": 74,
+  "speaker": "明",
+  "text": "・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S24_2-0033",
+  "kind": "dialog",
+  "first": 75,
+  "last": 75,
+  "speaker": "京一",
+  "text": "じゃあな・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S24_2-0034",
+  "kind": "dialog",
+  "first": 77,
+  "last": 77,
+  "speaker": "明",
+  "text": "・・・行くなよ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S24_2-0035",
+  "kind": "dialog",
+  "first": 78,
+  "last": 78,
+  "speaker": "京一",
+  "text": "・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S24_2-0036",
+  "kind": "dialog",
+  "first": 80,
+  "last": 80,
+  "speaker": "明",
+  "text": "行くなよ、京一ッ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S24_2-0037",
+  "kind": "dialog",
+  "first": 81,
+  "last": 81,
+  "speaker": "京一",
+  "text": "・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S24_2-0038",
+  "kind": "dialog",
+  "first": 82,
+  "last": 82,
+  "speaker": "明",
+  "text": "行かないでくれよッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S24_2-0039",
+  "kind": "dialog",
+  "first": 83,
+  "last": 83,
+  "speaker": "京一",
+  "text": "・・・すまん、明。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S24_2-0040",
+  "kind": "dialog",
+  "first": 84,
+  "last": 85,
+  "speaker": "明",
+  "text": "なんでだよォ・・・、\nなんで行っちゃうんだよォ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   3
+  ],
+  "code": ""
+ },
+ {
+  "id": "S24_2-0041",
+  "kind": "dialog",
+  "first": 86,
+  "last": 86,
+  "speaker": "京一",
+  "text": "・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S24_2-0042",
+  "kind": "dialog",
+  "first": 87,
+  "last": 88,
+  "speaker": "京一",
+  "text": "俺には、やらなきゃならねェ\nコトがある―――。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S24_2-0043",
+  "kind": "dialog",
+  "first": 89,
+  "last": 90,
+  "speaker": "京一",
+  "text": "俺のコトを待っている\n仲間がいる―――。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S24_2-0044",
+  "kind": "dialog",
+  "first": 91,
+  "last": 92,
+  "speaker": "京一",
+  "text": "俺は、そいつらを護るために\n闘わなきゃならねェ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S24_2-0045",
+  "kind": "dialog",
+  "first": 93,
+  "last": 93,
+  "speaker": "明",
+  "text": "・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S24_2-0046",
+  "kind": "dialog",
+  "first": 95,
+  "last": 95,
+  "speaker": "京一",
+  "text": "そんな顔すんなッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S24_2-0047",
+  "kind": "dialog",
+  "first": 96,
+  "last": 96,
+  "speaker": "京一",
+  "text": "また、会えるさ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S24_2-0048",
+  "kind": "dialog",
+  "first": 98,
+  "last": 98,
+  "speaker": "明",
+  "text": "ホントか？",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S24_2-0049",
+  "kind": "dialog",
+  "first": 99,
+  "last": 99,
+  "speaker": "京一",
+  "text": "あァ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S24_2-0050",
+  "kind": "dialog",
+  "first": 100,
+  "last": 101,
+  "speaker": "京一",
+  "text": "それまで、お前が、姉ちゃんを\n護るんだ、いいな。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S24_2-0051",
+  "kind": "dialog",
+  "first": 103,
+  "last": 103,
+  "speaker": "明",
+  "text": "うんッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S24_2-0052",
+  "kind": "dialog",
+  "first": 104,
+  "last": 104,
+  "speaker": "京一",
+  "text": "忘れるな、明。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S24_2-0053",
+  "kind": "dialog",
+  "first": 105,
+  "last": 106,
+  "speaker": "京一",
+  "text": "お前が、ここで見た\nこの風景を―――。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S24_2-0054",
+  "kind": "dialog",
+  "first": 107,
+  "last": 107,
+  "speaker": "明",
+  "text": "うん・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S24_2-0055",
+  "kind": "dialog",
+  "first": 108,
+  "last": 108,
+  "speaker": "京一",
+  "text": "忘れるなよ、明・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S24_2-0056",
+  "kind": "dialog",
+  "first": 109,
+  "last": 110,
+  "speaker": "京一",
+  "text": "お前の心に宿る\nその輝きを―――。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S24_2-0057",
+  "kind": "dialog",
+  "first": 112,
+  "last": 112,
+  "speaker": "明",
+  "text": "・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S24_2-0058",
+  "kind": "dialog",
+  "first": 113,
+  "last": 114,
+  "speaker": "京一",
+  "text": "じゃあなッ、明ッ。\n姉ちゃんを大事にすんだぞッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S24_2-0059",
+  "kind": "dialog",
+  "first": 118,
+  "last": 118,
+  "speaker": "明",
+  "text": "京一・・・京一¦兄«にい»ちゃんッ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S24_2-0060",
+  "kind": "dialog",
+  "first": 119,
+  "last": 120,
+  "speaker": "明",
+  "text": "俺、強くなるよッ！！\n京一兄ちゃんみたいに―――。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   3
+  ],
+  "code": ""
+ },
+ {
+  "id": "S24_2-0061",
+  "kind": "dialog",
+  "first": 122,
+  "last": 122,
+  "speaker": "明",
+  "text": "・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S24_2-0062",
+  "kind": "dialog",
+  "first": 125,
+  "last": 125,
+  "speaker": "明",
+  "text": "あッ・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S24_2-0063",
+  "kind": "dialog",
+  "first": 127,
+  "last": 127,
+  "speaker": "摩紀",
+  "text": "行っちゃったのね・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S24_2-0064",
+  "kind": "dialog",
+  "first": 128,
+  "last": 128,
+  "speaker": "明",
+  "text": "・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S24_2-0065",
+  "kind": "dialog",
+  "first": 129,
+  "last": 130,
+  "speaker": "摩紀",
+  "text": "あの¦男«ひと»の行く先には\n何が、あるのかしら。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S24_2-0066",
+  "kind": "dialog",
+  "first": 131,
+  "last": 131,
+  "speaker": "明",
+  "text": "・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S24_2-0067",
+  "kind": "dialog",
+  "first": 133,
+  "last": 134,
+  "speaker": "摩紀",
+  "text": "きっと、また会えるわよね、\n京一くん・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S24_2-0068",
+  "kind": "dialog",
+  "first": 135,
+  "last": 135,
+  "speaker": "摩紀",
+  "text": "きっと・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S24_2-0069",
+  "kind": "dialog",
+  "first": 136,
+  "last": 136,
+  "speaker": "明",
+  "text": "あァ・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S24_2-0070",
+  "kind": "dialog",
+  "first": 137,
+  "last": 137,
+  "speaker": "摩紀",
+  "text": "・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S24_2-0071",
+  "kind": "dialog",
+  "first": 138,
+  "last": 138,
+  "speaker": "摩紀",
+  "text": "（ありがとう・・・）",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S24_2-0072",
+  "kind": "dialog",
+  "first": 139,
+  "last": 139,
+  "speaker": "摩紀",
+  "text": "（京一くん・・・）",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S24_2-0073",
+  "kind": "dialog",
+  "first": 144,
+  "last": 144,
+  "speaker": "京一",
+  "text": "待ってろよ、みんなッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S24_2-0074",
+  "kind": "dialog",
+  "first": 146,
+  "last": 147,
+  "speaker": "京一",
+  "text": "待ってろ、\nいま行くぜ――――――。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ }
+]

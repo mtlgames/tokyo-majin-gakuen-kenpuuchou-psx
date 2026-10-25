@@ -1,0 +1,4396 @@
+[
+ {
+  "id": "S18_2-0001",
+  "kind": "dialog",
+  "first": 2,
+  "last": 2,
+  "speaker": "壬生",
+  "text": "僕は―――、",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S18_2-0002",
+  "kind": "dialog",
+  "first": 3,
+  "last": 3,
+  "speaker": "壬生",
+  "text": "負けたのか―――？",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S18_2-0003",
+  "kind": "dialog",
+  "first": 4,
+  "last": 4,
+  "speaker": "壬生",
+  "text": "そうか・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S18_2-0004",
+  "kind": "dialog",
+  "first": 8,
+  "last": 8,
+  "speaker": "藤咲",
+  "text": "壬生、大丈夫かい？",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S18_2-0005",
+  "kind": "dialog",
+  "first": 9,
+  "last": 10,
+  "speaker": "小蒔",
+  "text": "ボクたちも、ちょっと\nやり過ぎちゃったかもね。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S18_2-0006",
+  "kind": "dialog",
+  "first": 13,
+  "last": 13,
+  "speaker": "醍醐",
+  "text": "うむ・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S18_2-0007",
+  "kind": "dialog",
+  "first": 14,
+  "last": 14,
+  "speaker": "醍醐",
+  "text": "どうだ？立てるか？",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S18_2-0008",
+  "kind": "dialog",
+  "first": 16,
+  "last": 16,
+  "speaker": "壬生",
+  "text": "あァ・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S18_2-0009",
+  "kind": "dialog",
+  "first": 19,
+  "last": 20,
+  "speaker": "壬生",
+  "text": "君たちは・・・、\nおかしな人たちだな。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S18_2-0010",
+  "kind": "dialog",
+  "first": 21,
+  "last": 22,
+  "speaker": "壬生",
+  "text": "僕はついさっきまで、\n君たちを殺そうとしていた。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S18_2-0011",
+  "kind": "dialog",
+  "first": 23,
+  "last": 24,
+  "speaker": "壬生",
+  "text": "それを、こんな風に\n¦気遣«きつ゛か»うなんて・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S18_2-0012",
+  "kind": "dialog",
+  "first": 27,
+  "last": 27,
+  "speaker": "美里",
+  "text": "でも、あなたは、",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S18_2-0013",
+  "kind": "dialog",
+  "first": 28,
+  "last": 29,
+  "speaker": "美里",
+  "text": "今はもう、私たちを\n殺す気はない・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S18_2-0014",
+  "kind": "dialog",
+  "first": 30,
+  "last": 30,
+  "speaker": "美里",
+  "text": "そうじゃないかしら・・・？",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S18_2-0015",
+  "kind": "dialog",
+  "first": 31,
+  "last": 32,
+  "speaker": "壬生",
+  "text": "フッ。\nお見通しってわけか。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S18_2-0016",
+  "kind": "dialog",
+  "first": 35,
+  "last": 36,
+  "speaker": "壬生",
+  "text": "だけど僕は、\n君たちの仲間を―――、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S18_2-0017",
+  "kind": "dialog",
+  "first": 37,
+  "last": 38,
+  "speaker": "壬生",
+  "text": "蓬莱寺京一を\n手に掛けた奴の仲間だ。",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S18_2-0018",
+  "kind": "dialog",
+  "first": 40,
+  "last": 41,
+  "speaker": "壬生",
+  "text": "それを・・・、\n許すことができるのかい？",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S18_2-0019",
+  "kind": "dialog",
+  "first": 43,
+  "last": 44,
+  "speaker": "壬生",
+  "text": "どうして、\nそんな目で僕を見れるんだ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S18_2-0020",
+  "kind": "dialog",
+  "first": 46,
+  "last": 47,
+  "speaker": "壬生",
+  "text": "フッ・・・。完全に、\n僕の負けというわけか。",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S18_2-0021",
+  "kind": "dialog",
+  "first": 49,
+  "last": 50,
+  "speaker": "壬生",
+  "text": "君は・・・、\n広い¦器«うつわ»の持ち主だな。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S18_2-0022",
+  "kind": "dialog",
+  "first": 51,
+  "last": 52,
+  "speaker": "壬生",
+  "text": "君の周りに、こうして人が集まる\nのも、わかるような気がするよ。",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S18_2-0023",
+  "kind": "dialog",
+  "first": 54,
+  "last": 54,
+  "speaker": "壬生",
+  "text": "気にすることはない。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S18_2-0024",
+  "kind": "dialog",
+  "first": 55,
+  "last": 56,
+  "speaker": "壬生",
+  "text": "何をいわれようと僕は、\n言い¦逃«のか゛»れる気はないよ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S18_2-0025",
+  "kind": "dialog",
+  "first": 57,
+  "last": 58,
+  "speaker": "壬生",
+  "text": "君には僕を\n憎む権利があるからね。",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S18_2-0026",
+  "kind": "dialog",
+  "first": 60,
+  "last": 60,
+  "speaker": "壬生",
+  "text": "当然だろうな。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S18_2-0027",
+  "kind": "dialog",
+  "first": 61,
+  "last": 62,
+  "speaker": "壬生",
+  "text": "それで構わない。\n君たちには僕を―――、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S18_2-0028",
+  "kind": "dialog",
+  "first": 63,
+  "last": 63,
+  "speaker": "壬生",
+  "text": "憎む権利があるからね。",
+  "end": "_",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S18_2-0029",
+  "kind": "dialog",
+  "first": 65,
+  "last": 66,
+  "speaker": "壬生",
+  "text": "どうして\nそんな顔をする・・・？",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S18_2-0030",
+  "kind": "dialog",
+  "first": 68,
+  "last": 68,
+  "speaker": "壬生",
+  "text": "君は・・・、",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S18_2-0031",
+  "kind": "dialog",
+  "first": 69,
+  "last": 69,
+  "speaker": "壬生",
+  "text": "優しい人なんだな・・・。",
+  "end": "_",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S18_2-0032",
+  "kind": "dialog",
+  "first": 71,
+  "last": 71,
+  "speaker": "壬生",
+  "text": "それにしても―――、",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S18_2-0033",
+  "kind": "dialog",
+  "first": 72,
+  "last": 73,
+  "speaker": "壬生",
+  "text": "君たちを試すつもりが\nここまで完敗とは・・・、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S18_2-0034",
+  "kind": "dialog",
+  "first": 74,
+  "last": 75,
+  "speaker": "壬生",
+  "text": "かえって、\n気分がいいくらいだよ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S18_2-0035",
+  "kind": "dialog",
+  "first": 76,
+  "last": 77,
+  "speaker": "醍醐",
+  "text": "試す・・・？\n一体、どういうことなんだ？",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S18_2-0036",
+  "kind": "dialog",
+  "first": 79,
+  "last": 80,
+  "speaker": "壬生",
+  "text": "¦拳武館«けんふ゛かん»が\n暗殺の依頼を受けるのは、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S18_2-0037",
+  "kind": "dialog",
+  "first": 81,
+  "last": 82,
+  "speaker": "壬生",
+  "text": "法を通して¦裁«さは゛»かれることのない\n真の悪を裁くため―――。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S18_2-0038",
+  "kind": "dialog",
+  "first": 83,
+  "last": 84,
+  "speaker": "壬生",
+  "text": "たしかに君たちは、\n普通の高校生ではないようだけど、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S18_2-0039",
+  "kind": "dialog",
+  "first": 85,
+  "last": 86,
+  "speaker": "壬生",
+  "text": "¦到底«とうてい»、裁かれるべき\n存在じゃない。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S18_2-0040",
+  "kind": "dialog",
+  "first": 87,
+  "last": 88,
+  "speaker": "壬生",
+  "text": "この仕事はやはり、館長の\n¦請«う»け¦負«お»われたものではないな。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S18_2-0041",
+  "kind": "dialog",
+  "first": 90,
+  "last": 90,
+  "speaker": "壬生",
+  "text": "君たち――――――、",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S18_2-0042",
+  "kind": "dialog",
+  "first": 91,
+  "last": 92,
+  "speaker": "壬生",
+  "text": "早くここから\n立ち去った方がいい。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S18_2-0043",
+  "kind": "dialog",
+  "first": 93,
+  "last": 93,
+  "speaker": "小蒔",
+  "text": "えッ・・・？",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S18_2-0044",
+  "kind": "dialog",
+  "first": 96,
+  "last": 96,
+  "speaker": "醍醐",
+  "text": "―――！？",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S18_2-0045",
+  "kind": "dialog",
+  "first": 97,
+  "last": 98,
+  "speaker": "醍醐",
+  "text": "他にも誰か、\n人がいるのか・・・？",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S18_2-0046",
+  "kind": "dialog",
+  "first": 99,
+  "last": 99,
+  "speaker": "美里",
+  "text": "・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S18_2-0047",
+  "kind": "dialog",
+  "first": 101,
+  "last": 101,
+  "speaker": "壬生",
+  "text": "どうやら、",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S18_2-0048",
+  "kind": "dialog",
+  "first": 103,
+  "last": 104,
+  "speaker": "壬生",
+  "text": "罠に¦填«はま»ったのは、\n僕の方だったらしい―――。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S18_2-0049",
+  "kind": "dialog",
+  "first": 108,
+  "last": 109,
+  "speaker": "男の声",
+  "text": "クックックッ、\nハーッハッハッハッ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   5
+  ],
+  "code": ""
+ },
+ {
+  "id": "S18_2-0050",
+  "kind": "dialog",
+  "first": 110,
+  "last": 110,
+  "speaker": "醍醐",
+  "text": "誰だ―――！？",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S18_2-0051",
+  "kind": "dialog",
+  "first": 113,
+  "last": 114,
+  "speaker": "男の声",
+  "text": "これが拳武館最強の格闘家かッ。\n・・・ザマはねェなァ、壬生。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   5
+  ],
+  "code": ""
+ },
+ {
+  "id": "S18_2-0052",
+  "kind": "dialog",
+  "first": 115,
+  "last": 115,
+  "speaker": "壬生",
+  "text": "八剣・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S18_2-0053",
+  "kind": "dialog",
+  "first": 116,
+  "last": 116,
+  "speaker": "藤咲",
+  "text": "アイツ―――！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S18_2-0054",
+  "kind": "dialog",
+  "first": 119,
+  "last": 120,
+  "speaker": "藤咲",
+  "text": "アイツだよッ！！\n京一をやったのは！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S18_2-0055",
+  "kind": "dialog",
+  "first": 121,
+  "last": 121,
+  "speaker": "小蒔",
+  "text": "なんだってッ！？",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S18_2-0056",
+  "kind": "dialog",
+  "first": 124,
+  "last": 125,
+  "speaker": "醍醐",
+  "text": "貴様が、\n京一を・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S18_2-0057",
+  "kind": "dialog",
+  "first": 126,
+  "last": 126,
+  "speaker": "醍醐",
+  "text": "貴様らも拳武館だなッ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S18_2-0058",
+  "kind": "dialog",
+  "first": 129,
+  "last": 130,
+  "speaker": "八剣",
+  "text": "おうよ。俺様が蓬莱寺京一を\n仕留めた、¦八剣«やつるき゛»　¦右近«うこん»様よッ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S18_2-0059",
+  "kind": "dialog",
+  "first": 131,
+  "last": 132,
+  "speaker": "八剣",
+  "text": "ククク、あの¦ボ«・»¦ー«・»¦ヤ«・»には、\n楽しませてもらったぜェ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S18_2-0060",
+  "kind": "dialog",
+  "first": 133,
+  "last": 133,
+  "speaker": "醍醐",
+  "text": "くッ・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S18_2-0061",
+  "kind": "dialog",
+  "first": 136,
+  "last": 137,
+  "speaker": "大男",
+  "text": "同じくおでは\n拳武館の¦武蔵山«むさしやま»　¦太一«たいち»でごわす。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S18_2-0062",
+  "kind": "dialog",
+  "first": 139,
+  "last": 140,
+  "speaker": "武蔵山",
+  "text": "ぐへへ・・・、\n情けないでごわすよ、壬生。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   5
+  ],
+  "code": ""
+ },
+ {
+  "id": "S18_2-0063",
+  "kind": "dialog",
+  "first": 141,
+  "last": 142,
+  "speaker": "武蔵山",
+  "text": "たかが普通の高校生如きに\n拳武館が敗れるなど・・・、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   5
+  ],
+  "code": ""
+ },
+ {
+  "id": "S18_2-0064",
+  "kind": "dialog",
+  "first": 143,
+  "last": 143,
+  "speaker": "武蔵山",
+  "text": "恥さらしもいいトコでごわす。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S18_2-0065",
+  "kind": "dialog",
+  "first": 146,
+  "last": 147,
+  "speaker": "八剣",
+  "text": "それに・・・、\nてめェ、一体どういうつもりよ？",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S18_2-0066",
+  "kind": "dialog",
+  "first": 148,
+  "last": 149,
+  "speaker": "八剣",
+  "text": "奴らを殺す気が失せた、だと？\n早く逃げろ、だと？",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S18_2-0067",
+  "kind": "dialog",
+  "first": 150,
+  "last": 150,
+  "speaker": "八剣",
+  "text": "てめェ、任務を¦放棄«ほうき»する気かよ？",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S18_2-0068",
+  "kind": "dialog",
+  "first": 153,
+  "last": 154,
+  "speaker": "壬生",
+  "text": "お前たちこそ\nどういうつもりだ？",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S18_2-0069",
+  "kind": "dialog",
+  "first": 155,
+  "last": 156,
+  "speaker": "壬生",
+  "text": "この仕事は明らかに\n館長の意志に¦反«はん»するものだ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S18_2-0070",
+  "kind": "dialog",
+  "first": 157,
+  "last": 158,
+  "speaker": "壬生",
+  "text": "何を¦企«たくら»んでいるかは\n知らないが、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S18_2-0071",
+  "kind": "dialog",
+  "first": 159,
+  "last": 160,
+  "speaker": "壬生",
+  "text": "今回のことは全て、僕から\n館長に報告させてもらう。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S18_2-0072",
+  "kind": "dialog",
+  "first": 161,
+  "last": 162,
+  "speaker": "八剣",
+  "text": "クックック・・・、\nそいつは無理ってもんだぜ、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S18_2-0073",
+  "kind": "dialog",
+  "first": 165,
+  "last": 166,
+  "speaker": "八剣",
+  "text": "てめェは今、ここで死ぬんだぜ？\nなァ―――、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S18_2-0074",
+  "kind": "dialog",
+  "first": 167,
+  "last": 167,
+  "speaker": "八剣",
+  "text": "裏切り者の壬生ちゃんよォ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S18_2-0075",
+  "kind": "dialog",
+  "first": 168,
+  "last": 168,
+  "speaker": "壬生",
+  "text": "何―――！？",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S18_2-0076",
+  "kind": "dialog",
+  "first": 171,
+  "last": 172,
+  "speaker": "武蔵山",
+  "text": "あんたは、八剣さんの部下を倒し\n作戦のための¦人質«ひとし゛ち»を勝手に解放。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   5
+  ],
+  "code": ""
+ },
+ {
+  "id": "S18_2-0077",
+  "kind": "dialog",
+  "first": 173,
+  "last": 174,
+  "speaker": "武蔵山",
+  "text": "その上、仕事を放棄し\n標的を逃がそうとしたでごわす。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   5
+  ],
+  "code": ""
+ },
+ {
+  "id": "S18_2-0078",
+  "kind": "dialog",
+  "first": 177,
+  "last": 178,
+  "speaker": "八剣",
+  "text": "拳武館の鉄の¦掟«おきて»、\n¦局中法度«きょくちゅうはっと»を犯した者には、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S18_2-0079",
+  "kind": "dialog",
+  "first": 179,
+  "last": 180,
+  "speaker": "八剣",
+  "text": "これ、最優先をもって、\n¦制裁«せいさい»を与えん―――。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S18_2-0080",
+  "kind": "dialog",
+  "first": 181,
+  "last": 182,
+  "speaker": "八剣",
+  "text": "制裁、¦即«すなわ»ち\n――――――死だ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S18_2-0081",
+  "kind": "dialog",
+  "first": 183,
+  "last": 183,
+  "speaker": "壬生",
+  "text": "・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S18_2-0082",
+  "kind": "dialog",
+  "first": 185,
+  "last": 185,
+  "speaker": "藤咲",
+  "text": "壬生が・・・裏切り者？",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S18_2-0083",
+  "kind": "dialog",
+  "first": 186,
+  "last": 186,
+  "speaker": "美里",
+  "text": "そんな・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S18_2-0084",
+  "kind": "dialog",
+  "first": 187,
+  "last": 188,
+  "speaker": "美里",
+  "text": "どうしてそこまでして\n私たちを？",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S18_2-0085",
+  "kind": "dialog",
+  "first": 191,
+  "last": 192,
+  "speaker": "壬生",
+  "text": "たとえ\nどんな理由があろうとも、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S18_2-0086",
+  "kind": "dialog",
+  "first": 193,
+  "last": 194,
+  "speaker": "壬生",
+  "text": "僕の信念に反する形で、\nひとりの命を失ってしまった。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S18_2-0087",
+  "kind": "dialog",
+  "first": 195,
+  "last": 196,
+  "speaker": "壬生",
+  "text": "その¦償«つく゛な»いは・・・、\nしなくちゃならない。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S18_2-0088",
+  "kind": "dialog",
+  "first": 197,
+  "last": 198,
+  "speaker": "壬生",
+  "text": "{pm}{pn}・・・いや、\n{pr20}―――。",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S18_2-0089",
+  "kind": "dialog",
+  "first": 199,
+  "last": 200,
+  "speaker": "壬生",
+  "text": "この場は僕に任せて、\n君たちは行ってくれ。",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S18_2-0090",
+  "kind": "dialog",
+  "first": 202,
+  "last": 202,
+  "speaker": "壬生",
+  "text": "・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S18_2-0091",
+  "kind": "dialog",
+  "first": 204,
+  "last": 205,
+  "speaker": "壬生",
+  "text": "フッ、\n君にはかなわないな。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S18_2-0092",
+  "kind": "dialog",
+  "first": 206,
+  "last": 207,
+  "speaker": "壬生",
+  "text": "蓬莱寺は君たちにとって、\nよほど大切な存在だったんだな。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S18_2-0093",
+  "kind": "dialog",
+  "first": 208,
+  "last": 208,
+  "speaker": "醍醐",
+  "text": "当然だ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S18_2-0094",
+  "kind": "dialog",
+  "first": 211,
+  "last": 212,
+  "speaker": "醍醐",
+  "text": "それに、京一を手に掛けた奴が、\nこうして目の前にいるのに、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S18_2-0095",
+  "kind": "dialog",
+  "first": 213,
+  "last": 214,
+  "speaker": "醍醐",
+  "text": "背を向けることなど、\nできるはずがないッ！！",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S18_2-0096",
+  "kind": "dialog",
+  "first": 216,
+  "last": 216,
+  "speaker": "壬生",
+  "text": "君たち・・・、",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S18_2-0097",
+  "kind": "dialog",
+  "first": 217,
+  "last": 217,
+  "speaker": "壬生",
+  "text": "死にたいのかい？",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S18_2-0098",
+  "kind": "dialog",
+  "first": 220,
+  "last": 220,
+  "speaker": "小蒔",
+  "text": "ボクたちは・・・死なないよ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S18_2-0099",
+  "kind": "dialog",
+  "first": 221,
+  "last": 222,
+  "speaker": "小蒔",
+  "text": "京一の¦仇«カタキ»を討つまでは、\n―――絶対にね！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S18_2-0100",
+  "kind": "dialog",
+  "first": 225,
+  "last": 225,
+  "speaker": "醍醐",
+  "text": "桜井のいう通りだ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S18_2-0101",
+  "kind": "dialog",
+  "first": 226,
+  "last": 227,
+  "speaker": "醍醐",
+  "text": "俺たちは今、そのためだけに\nここにいるんだからな。",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S18_2-0102",
+  "kind": "dialog",
+  "first": 229,
+  "last": 229,
+  "speaker": "壬生",
+  "text": "あァ、それでいい。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S18_2-0103",
+  "kind": "dialog",
+  "first": 230,
+  "last": 231,
+  "speaker": "壬生",
+  "text": "ここは、\n僕が¦始末«カ　タ»をつける。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S18_2-0104",
+  "kind": "dialog",
+  "first": 234,
+  "last": 235,
+  "speaker": "藤咲",
+  "text": "なッ・・・何いってんだよ、\n{pr06}！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S18_2-0105",
+  "kind": "dialog",
+  "first": 236,
+  "last": 237,
+  "speaker": "藤咲",
+  "text": "アイツが京一を\nやったヤツなんだよッ！？",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S18_2-0106",
+  "kind": "dialog",
+  "first": 238,
+  "last": 238,
+  "speaker": "藤咲",
+  "text": "憎くないのかよッ！？",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S18_2-0107",
+  "kind": "dialog",
+  "first": 241,
+  "last": 241,
+  "speaker": "小蒔",
+  "text": "藤咲サンのいう通りだよ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S18_2-0108",
+  "kind": "dialog",
+  "first": 242,
+  "last": 243,
+  "speaker": "小蒔",
+  "text": "{pr03}が何考えてるか\n知らないけど、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S18_2-0109",
+  "kind": "dialog",
+  "first": 244,
+  "last": 244,
+  "speaker": "小蒔",
+  "text": "ボクたちもここに残るッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S18_2-0110",
+  "kind": "dialog",
+  "first": 247,
+  "last": 247,
+  "speaker": "醍醐",
+  "text": "あァ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S18_2-0111",
+  "kind": "dialog",
+  "first": 248,
+  "last": 249,
+  "speaker": "醍醐",
+  "text": "俺たちは、そのために\nここへ来たんだからな。",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S18_2-0112",
+  "kind": "dialog",
+  "first": 251,
+  "last": 251,
+  "speaker": "壬生",
+  "text": "意外と¦強情«こ゛うし゛ょう»なんだな。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S18_2-0113",
+  "kind": "dialog",
+  "first": 252,
+  "last": 253,
+  "speaker": "壬生",
+  "text": "だが、悪いことはいわない。\n死にたくなければ、去ることだ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S18_2-0114",
+  "kind": "dialog",
+  "first": 256,
+  "last": 256,
+  "speaker": "小蒔",
+  "text": "ボクたちは死なないよ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S18_2-0115",
+  "kind": "dialog",
+  "first": 257,
+  "last": 258,
+  "speaker": "小蒔",
+  "text": "京一の¦仇«カタキ»を討つまでは、\n―――絶対にね！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S18_2-0116",
+  "kind": "dialog",
+  "first": 261,
+  "last": 261,
+  "speaker": "醍醐",
+  "text": "桜井のいう通りだ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S18_2-0117",
+  "kind": "dialog",
+  "first": 262,
+  "last": 263,
+  "speaker": "醍醐",
+  "text": "俺たちは今、そのためだけに\nここにいるんだからな。",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S18_2-0118",
+  "kind": "dialog",
+  "first": 265,
+  "last": 266,
+  "speaker": "壬生",
+  "text": "僕の事なら\n気にすることはない。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S18_2-0119",
+  "kind": "dialog",
+  "first": 267,
+  "last": 268,
+  "speaker": "壬生",
+  "text": "このぐらいの傷、あいつらには\n丁度良いハンデさ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S18_2-0120",
+  "kind": "dialog",
+  "first": 271,
+  "last": 272,
+  "speaker": "美里",
+  "text": "あなたをひとり\nおいていくなんて・・・、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S18_2-0121",
+  "kind": "dialog",
+  "first": 273,
+  "last": 273,
+  "speaker": "美里",
+  "text": "そんなこと、できるはずないわ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S18_2-0122",
+  "kind": "dialog",
+  "first": 274,
+  "last": 274,
+  "speaker": "醍醐",
+  "text": "あァ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S18_2-0123",
+  "kind": "dialog",
+  "first": 277,
+  "last": 278,
+  "speaker": "醍醐",
+  "text": "それに、京一を手に掛けた奴が\nこうして目の前にいるんだ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S18_2-0124",
+  "kind": "dialog",
+  "first": 279,
+  "last": 280,
+  "speaker": "醍醐",
+  "text": "背を向けることなど、\nできるはずがないッ！！",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S18_2-0125",
+  "kind": "dialog",
+  "first": 284,
+  "last": 285,
+  "speaker": "八剣",
+  "text": "クククッ、\n勇ましいこったなァ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S18_2-0126",
+  "kind": "dialog",
+  "first": 286,
+  "last": 287,
+  "speaker": "八剣",
+  "text": "まァ、こっちとしても\n逃がすつもりはねえけどな。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S18_2-0127",
+  "kind": "dialog",
+  "first": 288,
+  "last": 289,
+  "speaker": "八剣",
+  "text": "俺たちの任務は、残りの標的四人と\n裏切り者一名の抹殺だ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S18_2-0128",
+  "kind": "dialog",
+  "first": 292,
+  "last": 293,
+  "speaker": "武蔵山",
+  "text": "グヒヒヒヒッ。\nここで壬生を¦殺«ヤ»れば、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   5
+  ],
+  "code": ""
+ },
+ {
+  "id": "S18_2-0129",
+  "kind": "dialog",
+  "first": 294,
+  "last": 295,
+  "speaker": "武蔵山",
+  "text": "副館長のおでらに対する\n株も上がるでごわす。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   5
+  ],
+  "code": ""
+ },
+ {
+  "id": "S18_2-0130",
+  "kind": "dialog",
+  "first": 298,
+  "last": 298,
+  "speaker": "壬生",
+  "text": "貴様ら・・・、",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S18_2-0131",
+  "kind": "dialog",
+  "first": 299,
+  "last": 299,
+  "speaker": "壬生",
+  "text": "館長の¦義«き゛»に¦背«そむ»く気か！？",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S18_2-0132",
+  "kind": "dialog",
+  "first": 300,
+  "last": 301,
+  "speaker": "八剣",
+  "text": "ケッ、仁義だ忠義だって、\n・・・くだらねェんだよッ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S18_2-0133",
+  "kind": "dialog",
+  "first": 304,
+  "last": 305,
+  "speaker": "八剣",
+  "text": "俺様はなァ、\n血が見れりゃそれでいいのさ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S18_2-0134",
+  "kind": "dialog",
+  "first": 306,
+  "last": 307,
+  "speaker": "八剣",
+  "text": "泣き叫び、助けを¦請«こ»う奴らを\n¦嬲«なふ゛»り殺すのがたまんねェのよ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S18_2-0135",
+  "kind": "dialog",
+  "first": 308,
+  "last": 309,
+  "speaker": "八剣",
+  "text": "それに、副館長の方が、\n待遇も金払いもいいしな。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S18_2-0136",
+  "kind": "dialog",
+  "first": 310,
+  "last": 311,
+  "speaker": "八剣",
+  "text": "人間、誰だって、くだらねェもんに\n縛られてくより、",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S18_2-0137",
+  "kind": "dialog",
+  "first": 313,
+  "last": 314,
+  "speaker": "八剣",
+  "text": "楽しい方がいいに決まってる。\nなァ、そうだろ？",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S18_2-0138",
+  "kind": "dialog",
+  "first": 316,
+  "last": 317,
+  "speaker": "八剣",
+  "text": "クククッ、てめェ、\n{pm}{pn}っていったか？",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S18_2-0139",
+  "kind": "dialog",
+  "first": 318,
+  "last": 318,
+  "speaker": "八剣",
+  "text": "なかなかおもしれェ野郎だな。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S18_2-0140",
+  "kind": "dialog",
+  "first": 319,
+  "last": 319,
+  "speaker": "武蔵山",
+  "text": "グヒッ、グヒヒヒヒッ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S18_2-0141",
+  "kind": "dialog",
+  "first": 320,
+  "last": 321,
+  "speaker": "武蔵山",
+  "text": "おでらと気の合いそうな\n奴でごわすね。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   5
+  ],
+  "code": ""
+ },
+ {
+  "id": "S18_2-0142",
+  "kind": "dialog",
+  "first": 324,
+  "last": 324,
+  "speaker": "醍醐",
+  "text": "{pr02}・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S18_2-0143",
+  "kind": "dialog",
+  "first": 325,
+  "last": 326,
+  "speaker": "醍醐",
+  "text": "¦質«たち»の悪い冗談は、\nそのくらいにしておけ。",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S18_2-0144",
+  "kind": "dialog",
+  "first": 328,
+  "last": 329,
+  "speaker": "八剣",
+  "text": "ハーッハッハッハッ！！\n正直な野郎だぜッ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S18_2-0145",
+  "kind": "dialog",
+  "first": 330,
+  "last": 331,
+  "speaker": "八剣",
+  "text": "やっぱ人間、\nこうじゃなくっちゃなァ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S18_2-0146",
+  "kind": "dialog",
+  "first": 332,
+  "last": 333,
+  "speaker": "武蔵山",
+  "text": "グヒヒヒヒッ、\n全ては本能のおもむくまま。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   5
+  ],
+  "code": ""
+ },
+ {
+  "id": "S18_2-0147",
+  "kind": "dialog",
+  "first": 334,
+  "last": 335,
+  "speaker": "武蔵山",
+  "text": "それが人間の\n在るべき姿でごわす。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   5
+  ],
+  "code": ""
+ },
+ {
+  "id": "S18_2-0148",
+  "kind": "dialog",
+  "first": 338,
+  "last": 338,
+  "speaker": "美里",
+  "text": "それは、違うわ―――。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S18_2-0149",
+  "kind": "dialog",
+  "first": 339,
+  "last": 340,
+  "speaker": "美里",
+  "text": "人には、欲望と本能を\n抑えるための理性がある・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S18_2-0150",
+  "kind": "dialog",
+  "first": 341,
+  "last": 341,
+  "speaker": "美里",
+  "text": "それを失ったら――――――、",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S18_2-0151",
+  "kind": "dialog",
+  "first": 344,
+  "last": 344,
+  "speaker": "醍醐",
+  "text": "それは最早、人間ではない。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S18_2-0152",
+  "kind": "dialog",
+  "first": 345,
+  "last": 346,
+  "speaker": "醍醐",
+  "text": "{pr02}も、\nよく覚えておけ。",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S18_2-0153",
+  "kind": "dialog",
+  "first": 348,
+  "last": 349,
+  "speaker": "八剣",
+  "text": "ケッ、\nカッコつけやがって。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S18_2-0154",
+  "kind": "dialog",
+  "first": 350,
+  "last": 351,
+  "speaker": "八剣",
+  "text": "てめェみてェな奴をみてると\n¦虫酸«むしす゛»が走るぜッ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S18_2-0155",
+  "kind": "dialog",
+  "first": 354,
+  "last": 355,
+  "speaker": "藤咲",
+  "text": "フンッ、\nこっちこそ、虫酸が走るね。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S18_2-0156",
+  "kind": "dialog",
+  "first": 356,
+  "last": 357,
+  "speaker": "藤咲",
+  "text": "アンタみたいなクズが、\n偉そうに語るんじゃないよッ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S18_2-0157",
+  "kind": "dialog",
+  "first": 359,
+  "last": 360,
+  "speaker": "藤咲",
+  "text": "アンタのせいで・・・、\nアンタのせいで――――――！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S18_2-0158",
+  "kind": "dialog",
+  "first": 363,
+  "last": 363,
+  "speaker": "醍醐",
+  "text": "落ち着くんだ、藤咲。",
+  "end": "_",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S18_2-0159",
+  "kind": "dialog",
+  "first": 365,
+  "last": 366,
+  "speaker": "八剣",
+  "text": "ケッ、\n意気地のねェ野郎だなァ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S18_2-0160",
+  "kind": "dialog",
+  "first": 367,
+  "last": 368,
+  "speaker": "八剣",
+  "text": "ようはてめェのやりたいように\nやりゃァいいのよッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S18_2-0161",
+  "kind": "dialog",
+  "first": 369,
+  "last": 370,
+  "speaker": "八剣",
+  "text": "他人の事なんか\n知ったこっちゃねェぜッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S18_2-0162",
+  "kind": "dialog",
+  "first": 373,
+  "last": 374,
+  "speaker": "小蒔",
+  "text": "そういう自分勝手なヤツが\n世の中をめちゃくちゃにするんだ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S18_2-0163",
+  "kind": "dialog",
+  "first": 375,
+  "last": 376,
+  "speaker": "小蒔",
+  "text": "みんな・・・一生懸命、\n毎日を生きてるんだ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S18_2-0164",
+  "kind": "dialog",
+  "first": 377,
+  "last": 378,
+  "speaker": "小蒔",
+  "text": "お前なんかに\nそれを壊す資格があるもんかッ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S18_2-0165",
+  "kind": "dialog",
+  "first": 381,
+  "last": 381,
+  "speaker": "醍醐",
+  "text": "その通りだ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S18_2-0166",
+  "kind": "dialog",
+  "first": 382,
+  "last": 383,
+  "speaker": "醍醐",
+  "text": "{pr02}、\nお前もよく覚えておけ。",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S18_2-0167",
+  "kind": "dialog",
+  "first": 385,
+  "last": 386,
+  "speaker": "八剣",
+  "text": "ケッ、\nいい子ぶってんじゃねェよッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S18_2-0168",
+  "kind": "dialog",
+  "first": 387,
+  "last": 388,
+  "speaker": "八剣",
+  "text": "てめェみてェな奴を見てると、\n無性にブチ殺したくなるぜッ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S18_2-0169",
+  "kind": "dialog",
+  "first": 391,
+  "last": 391,
+  "speaker": "醍醐",
+  "text": "それは―――、",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S18_2-0170",
+  "kind": "dialog",
+  "first": 392,
+  "last": 392,
+  "speaker": "醍醐",
+  "text": "こっちの台詞だ！！",
+  "end": "_",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S18_2-0171",
+  "kind": "dialog",
+  "first": 394,
+  "last": 394,
+  "speaker": "醍醐",
+  "text": "八剣、といったな？",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S18_2-0172",
+  "kind": "dialog",
+  "first": 395,
+  "last": 396,
+  "speaker": "醍醐",
+  "text": "貴様のような外道は、\nただではおかんッ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S18_2-0173",
+  "kind": "dialog",
+  "first": 397,
+  "last": 398,
+  "speaker": "八剣",
+  "text": "ケッ、\nまァ、¦精々«せいせ゛い»ほざいてなッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S18_2-0174",
+  "kind": "dialog",
+  "first": 401,
+  "last": 402,
+  "speaker": "八剣",
+  "text": "大体、今回の件はなァ、\n始めから仕組まれてたんだよ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S18_2-0175",
+  "kind": "dialog",
+  "first": 403,
+  "last": 404,
+  "speaker": "八剣",
+  "text": "全ては―――目¦障«さ゛わ»りな、\n壬生を¦潰«つふ゛»す為の口実さッ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S18_2-0176",
+  "kind": "dialog",
+  "first": 405,
+  "last": 406,
+  "speaker": "八剣",
+  "text": "いつか、ブッ殺してやろうと\nおもってた俺様には、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S18_2-0177",
+  "kind": "dialog",
+  "first": 407,
+  "last": 408,
+  "speaker": "八剣",
+  "text": "またとない、\n絶好のチャンスだったがな。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S18_2-0178",
+  "kind": "dialog",
+  "first": 409,
+  "last": 409,
+  "speaker": "壬生",
+  "text": "・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S18_2-0179",
+  "kind": "dialog",
+  "first": 410,
+  "last": 411,
+  "speaker": "小蒔",
+  "text": "それじゃあ、\nもしかしてボクたちのことも、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S18_2-0180",
+  "kind": "dialog",
+  "first": 412,
+  "last": 412,
+  "speaker": "小蒔",
+  "text": "その、副館長が・・・？",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S18_2-0181",
+  "kind": "dialog",
+  "first": 413,
+  "last": 413,
+  "speaker": "八剣",
+  "text": "いいや、それは違うぜ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S18_2-0182",
+  "kind": "dialog",
+  "first": 414,
+  "last": 415,
+  "speaker": "八剣",
+  "text": "何をやったかしらねえが、\n法外な金額を払って、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S18_2-0183",
+  "kind": "dialog",
+  "first": 416,
+  "last": 417,
+  "speaker": "八剣",
+  "text": "てめェらの始末を依頼しに来た\n奴がいることは事実だぜ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S18_2-0184",
+  "kind": "dialog",
+  "first": 420,
+  "last": 421,
+  "speaker": "武蔵山",
+  "text": "依頼の最優先事項は、\n{pm}{pn}の抹殺でごわす。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   5
+  ],
+  "code": ""
+ },
+ {
+  "id": "S18_2-0185",
+  "kind": "dialog",
+  "first": 422,
+  "last": 422,
+  "speaker": "武蔵山",
+  "text": "おでも驚いたでごわすよ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S18_2-0186",
+  "kind": "dialog",
+  "first": 423,
+  "last": 424,
+  "speaker": "武蔵山",
+  "text": "妙な色の\n学生服を着た男が――――――、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   5
+  ],
+  "code": ""
+ },
+ {
+  "id": "S18_2-0187",
+  "kind": "dialog",
+  "first": 425,
+  "last": 425,
+  "speaker": "八剣",
+  "text": "武蔵山―――ッ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S18_2-0188",
+  "kind": "dialog",
+  "first": 426,
+  "last": 427,
+  "speaker": "八剣",
+  "text": "依頼主の秘密厳守は、\n基本だろうがッ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S18_2-0189",
+  "kind": "dialog",
+  "first": 429,
+  "last": 429,
+  "speaker": "武蔵山",
+  "text": "うッ・・・！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S18_2-0190",
+  "kind": "dialog",
+  "first": 430,
+  "last": 430,
+  "speaker": "武蔵山",
+  "text": "そ・・・そうでごわす。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S18_2-0191",
+  "kind": "dialog",
+  "first": 431,
+  "last": 431,
+  "speaker": "壬生",
+  "text": "フッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S18_2-0192",
+  "kind": "dialog",
+  "first": 434,
+  "last": 435,
+  "speaker": "壬生",
+  "text": "こんな無能な奴を\n重要な任務につけるとは―――、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S18_2-0193",
+  "kind": "dialog",
+  "first": 436,
+  "last": 437,
+  "speaker": "壬生",
+  "text": "副館長の無能ぶりが、\n手に取るようにわかるな。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S18_2-0194",
+  "kind": "dialog",
+  "first": 438,
+  "last": 438,
+  "speaker": "八剣",
+  "text": "だ・・・黙れ、壬生ッ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S18_2-0195",
+  "kind": "dialog",
+  "first": 441,
+  "last": 442,
+  "speaker": "八剣",
+  "text": "こっちは、任務を果たさなけりゃ\n金が入らねえからな。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S18_2-0196",
+  "kind": "dialog",
+  "first": 443,
+  "last": 444,
+  "speaker": "八剣",
+  "text": "{pm}{pn}の抹殺を、\n優先させてもらうぜッ！！",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S18_2-0197",
+  "kind": "dialog",
+  "first": 446,
+  "last": 447,
+  "speaker": "八剣",
+  "text": "まずは、\nてめェから死にな。",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S18_2-0198",
+  "kind": "dialog",
+  "first": 450,
+  "last": 451,
+  "speaker": "八剣",
+  "text": "蓬莱寺京一を殺したこの技・・・、\nこの俺様の¦鬼剄«きけい»でなッ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S18_2-0199",
+  "kind": "dialog",
+  "first": 452,
+  "last": 453,
+  "speaker": "醍醐",
+  "text": "なんだ、\nこの氣は―――！？",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S18_2-0200",
+  "kind": "dialog",
+  "first": 460,
+  "last": 461,
+  "speaker": "八剣",
+  "text": "ククク・・・、\nおらあああああッ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S18_2-0201",
+  "kind": "dialog",
+  "first": 465,
+  "last": 465,
+  "speaker": "美里",
+  "text": "{pr01}―――！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S18_2-0202",
+  "kind": "dialog",
+  "first": 466,
+  "last": 466,
+  "speaker": "壬生",
+  "text": "いけない―――！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S18_2-0203",
+  "kind": "dialog",
+  "first": 467,
+  "last": 467,
+  "speaker": "小蒔",
+  "text": "あッ！！壬生クン！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S18_2-0204",
+  "kind": "dialog",
+  "first": 480,
+  "last": 480,
+  "speaker": "八剣",
+  "text": "―――！？",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S18_2-0205",
+  "kind": "dialog",
+  "first": 481,
+  "last": 482,
+  "speaker": "八剣",
+  "text": "壬生・・・、そうか今のが、\nてめェの¦剄«けい»か・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S18_2-0206",
+  "kind": "dialog",
+  "first": 484,
+  "last": 485,
+  "speaker": "壬生",
+  "text": "あまり、\n図に乗らないことだ、八剣。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S18_2-0207",
+  "kind": "dialog",
+  "first": 486,
+  "last": 487,
+  "speaker": "壬生",
+  "text": "鬼剄といえど、\n¦発剄«はっけい»は発剄――――――。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S18_2-0208",
+  "kind": "dialog",
+  "first": 488,
+  "last": 489,
+  "speaker": "壬生",
+  "text": "同じ剄を持って¦相克«そうこく»するくらい、\n造作もない。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S18_2-0209",
+  "kind": "dialog",
+  "first": 490,
+  "last": 491,
+  "speaker": "八剣",
+  "text": "ククク・・・、\nさァて、それはどうかな―――？",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S18_2-0210",
+  "kind": "dialog",
+  "first": 492,
+  "last": 492,
+  "speaker": "壬生",
+  "text": "何―――？",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S18_2-0211",
+  "kind": "dialog",
+  "first": 507,
+  "last": 507,
+  "speaker": "壬生",
+  "text": "うッ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S18_2-0212",
+  "kind": "dialog",
+  "first": 508,
+  "last": 508,
+  "speaker": "藤咲",
+  "text": "壬生！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S18_2-0213",
+  "kind": "dialog",
+  "first": 513,
+  "last": 514,
+  "speaker": "八剣",
+  "text": "クククッ、てめェこそ\n図に乗るなよ、壬生。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S18_2-0214",
+  "kind": "dialog",
+  "first": 515,
+  "last": 516,
+  "speaker": "八剣",
+  "text": "俺様の鬼剄は\nただの発剄じゃねェんだぜェ？",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S18_2-0215",
+  "kind": "dialog",
+  "first": 517,
+  "last": 517,
+  "speaker": "藤咲",
+  "text": "この技だよ・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S18_2-0216",
+  "kind": "dialog",
+  "first": 518,
+  "last": 519,
+  "speaker": "藤咲",
+  "text": "この技で、\n京一は・・・！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S18_2-0217",
+  "kind": "dialog",
+  "first": 522,
+  "last": 522,
+  "speaker": "壬生",
+  "text": "クッ・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S18_2-0218",
+  "kind": "dialog",
+  "first": 523,
+  "last": 523,
+  "speaker": "小蒔",
+  "text": "み・・・壬生クン！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S18_2-0219",
+  "kind": "dialog",
+  "first": 524,
+  "last": 524,
+  "speaker": "美里",
+  "text": "無理をしてはだめよ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S18_2-0220",
+  "kind": "dialog",
+  "first": 525,
+  "last": 526,
+  "speaker": "壬生",
+  "text": "僕なら・・・、\n大丈夫だ・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S18_2-0221",
+  "kind": "dialog",
+  "first": 528,
+  "last": 528,
+  "speaker": "壬生",
+  "text": "{pr20}・・・、",
+  "end": "_",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S18_2-0222",
+  "kind": "dialog",
+  "first": 530,
+  "last": 530,
+  "speaker": "壬生",
+  "text": "怪我は・・・ないか？",
+  "end": "_",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S18_2-0223",
+  "kind": "dialog",
+  "first": 532,
+  "last": 533,
+  "speaker": "壬生",
+  "text": "フッ・・・、\nそんなに心配しなくても、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S18_2-0224",
+  "kind": "dialog",
+  "first": 534,
+  "last": 534,
+  "speaker": "壬生",
+  "text": "これくらい・・・・・・、",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S18_2-0225",
+  "kind": "dialog",
+  "first": 535,
+  "last": 535,
+  "speaker": "壬生",
+  "text": "かすり傷さ・・・。",
+  "end": "_",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S18_2-0226",
+  "kind": "dialog",
+  "first": 537,
+  "last": 538,
+  "speaker": "壬生",
+  "text": "そうか・・・。\nそれなら、よかった。",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S18_2-0227",
+  "kind": "dialog",
+  "first": 540,
+  "last": 540,
+  "speaker": "壬生",
+  "text": "そうか。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S18_2-0228",
+  "kind": "dialog",
+  "first": 541,
+  "last": 541,
+  "speaker": "壬生",
+  "text": "よかった・・・。",
+  "end": "_",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S18_2-0229",
+  "kind": "dialog",
+  "first": 543,
+  "last": 544,
+  "speaker": "壬生",
+  "text": "フッ。\nなんともなさそうだね。",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S18_2-0230",
+  "kind": "dialog",
+  "first": 546,
+  "last": 547,
+  "speaker": "壬生",
+  "text": "そんな顔を\nすることはないよ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S18_2-0231",
+  "kind": "dialog",
+  "first": 548,
+  "last": 549,
+  "speaker": "壬生",
+  "text": "僕が、\n勝手にしたことだからね。",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S18_2-0232",
+  "kind": "dialog",
+  "first": 552,
+  "last": 553,
+  "speaker": "壬生",
+  "text": "僕は・・・、\nたとえ、この命に代えても、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S18_2-0233",
+  "kind": "dialog",
+  "first": 554,
+  "last": 554,
+  "speaker": "壬生",
+  "text": "君たちを護る―――。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S18_2-0234",
+  "kind": "dialog",
+  "first": 555,
+  "last": 556,
+  "speaker": "壬生",
+  "text": "それが僕の・・・、\nあの方への忠義だ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S18_2-0235",
+  "kind": "dialog",
+  "first": 557,
+  "last": 557,
+  "speaker": "醍醐",
+  "text": "壬生・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S18_2-0236",
+  "kind": "dialog",
+  "first": 558,
+  "last": 559,
+  "speaker": "藤咲",
+  "text": "そんな・・・、\nこんなことするなんて、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S18_2-0237",
+  "kind": "dialog",
+  "first": 562,
+  "last": 562,
+  "speaker": "藤咲",
+  "text": "アンタ、馬鹿だよ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S18_2-0238",
+  "kind": "dialog",
+  "first": 563,
+  "last": 563,
+  "speaker": "藤咲",
+  "text": "なんだか・・・、",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S18_2-0239",
+  "kind": "dialog",
+  "first": 564,
+  "last": 564,
+  "speaker": "藤咲",
+  "text": "京一みたいじゃないか・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S18_2-0240",
+  "kind": "dialog",
+  "first": 565,
+  "last": 565,
+  "speaker": "壬生",
+  "text": "フッ・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S18_2-0241",
+  "kind": "dialog",
+  "first": 568,
+  "last": 569,
+  "speaker": "壬生",
+  "text": "もしも、できることなら・・・、\nその馬鹿な君たちの仲間に、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S18_2-0242",
+  "kind": "dialog",
+  "first": 570,
+  "last": 571,
+  "speaker": "壬生",
+  "text": "僕も・・・、\n会ってみたかったよ・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S18_2-0243",
+  "kind": "dialog",
+  "first": 574,
+  "last": 574,
+  "speaker": "壬生",
+  "text": "うッ・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S18_2-0244",
+  "kind": "dialog",
+  "first": 578,
+  "last": 578,
+  "speaker": "小蒔",
+  "text": "壬生クン！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S18_2-0245",
+  "kind": "dialog",
+  "first": 579,
+  "last": 579,
+  "speaker": "美里",
+  "text": "しっかりして！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S18_2-0246",
+  "kind": "dialog",
+  "first": 580,
+  "last": 581,
+  "speaker": "八剣",
+  "text": "ケッ、\n気にいらねェな・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S18_2-0247",
+  "kind": "dialog",
+  "first": 585,
+  "last": 586,
+  "speaker": "八剣",
+  "text": "どこまでも、\n良い子ぶりやがって！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S18_2-0248",
+  "kind": "dialog",
+  "first": 587,
+  "last": 588,
+  "speaker": "八剣",
+  "text": "いいぜ、望み通り、\nてめェからぶっ殺してやる！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S18_2-0249",
+  "kind": "dialog",
+  "first": 589,
+  "last": 589,
+  "speaker": "醍醐",
+  "text": "壬生！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S18_2-0250",
+  "kind": "dialog",
+  "first": 590,
+  "last": 590,
+  "speaker": "美里",
+  "text": "やめて―――ッ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S18_2-0251",
+  "kind": "dialog",
+  "first": 591,
+  "last": 592,
+  "speaker": "八剣",
+  "text": "ケケケッ、\n喰らえ―――ッ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S18_2-0252",
+  "kind": "dialog",
+  "first": 593,
+  "last": 593,
+  "speaker": "壬生",
+  "text": "―――ッ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S18_2-0253",
+  "kind": "dialog",
+  "first": 603,
+  "last": 603,
+  "speaker": "八剣",
+  "text": "―――！？",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S18_2-0254",
+  "kind": "dialog",
+  "first": 613,
+  "last": 614,
+  "speaker": "八剣",
+  "text": "この氣は・・・。\n鬼剄・・・なのか！？",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S18_2-0255",
+  "kind": "dialog",
+  "first": 615,
+  "last": 616,
+  "speaker": "八剣",
+  "text": "俺様の他に、\n一体、誰が―――！？",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S18_2-0256",
+  "kind": "dialog",
+  "first": 618,
+  "last": 618,
+  "speaker": "声",
+  "text": "鬼剄とは―――、",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S18_2-0257",
+  "kind": "dialog",
+  "first": 619,
+  "last": 619,
+  "speaker": "声",
+  "text": "殺意より成る¦陰«いん»の発剄―――。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S18_2-0258",
+  "kind": "dialog",
+  "first": 620,
+  "last": 620,
+  "speaker": "武蔵山",
+  "text": "誰でごわすかッ！？",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S18_2-0259",
+  "kind": "dialog",
+  "first": 621,
+  "last": 621,
+  "speaker": "武蔵山",
+  "text": "姿を見せるでごわす！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S18_2-0260",
+  "kind": "dialog",
+  "first": 624,
+  "last": 625,
+  "speaker": "声",
+  "text": "うるせェんだよ、デブ！！\n黙って聞いてろッ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   3
+  ],
+  "code": ""
+ },
+ {
+  "id": "S18_2-0261",
+  "kind": "dialog",
+  "first": 626,
+  "last": 627,
+  "speaker": "声",
+  "text": "いいかァ？八剣。てめェの鬼剄って\n技は、腰の¦捻«ひね»りに¦畜剄«ちくけい»した殺意を、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   3
+  ],
+  "code": ""
+ },
+ {
+  "id": "S18_2-0262",
+  "kind": "dialog",
+  "first": 628,
+  "last": 629,
+  "speaker": "声",
+  "text": "¦順停止法«し゛ゅんていしほう»から¦円転合速法«えんてんこ゛うそくほう»へと繋ぎ、\n一度に数発以上・・・それも、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   3
+  ],
+  "code": ""
+ },
+ {
+  "id": "S18_2-0263",
+  "kind": "dialog",
+  "first": 630,
+  "last": 631,
+  "speaker": "声",
+  "text": "回転によるカーブをかけて\n相手の死角へと放つ技だ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   3
+  ],
+  "code": ""
+ },
+ {
+  "id": "S18_2-0264",
+  "kind": "dialog",
+  "first": 632,
+  "last": 632,
+  "speaker": "声",
+  "text": "よッ・・・と。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S18_2-0265",
+  "kind": "dialog",
+  "first": 635,
+  "last": 636,
+  "speaker": "八剣",
+  "text": "てめェ・・・、\nどうしてそこまで・・・！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S18_2-0266",
+  "kind": "dialog",
+  "first": 638,
+  "last": 639,
+  "speaker": "声",
+  "text": "へッ、\nてめェの技はもう見切ったぜ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   3
+  ],
+  "code": ""
+ },
+ {
+  "id": "S18_2-0267",
+  "kind": "dialog",
+  "first": 640,
+  "last": 640,
+  "speaker": "醍醐",
+  "text": "この声・・・、",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S18_2-0268",
+  "kind": "dialog",
+  "first": 642,
+  "last": 642,
+  "speaker": "小蒔",
+  "text": "まさか――――――！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S18_2-0269",
+  "kind": "dialog",
+  "first": 643,
+  "last": 644,
+  "speaker": "美里",
+  "text": "本当に・・・？\n本当なのね・・・！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S18_2-0270",
+  "kind": "dialog",
+  "first": 645,
+  "last": 645,
+  "speaker": "藤咲",
+  "text": "京一――――――！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S18_2-0271",
+  "kind": "dialog",
+  "first": 653,
+  "last": 654,
+  "speaker": "京一",
+  "text": "へへッ、\n遅くなってわりィな。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S18_2-0272",
+  "kind": "dialog",
+  "first": 657,
+  "last": 658,
+  "speaker": "京一",
+  "text": "ッたく、人がいねェのをいいことに\nバカバカ、いいやがってよッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S18_2-0273",
+  "kind": "dialog",
+  "first": 659,
+  "last": 660,
+  "speaker": "壬生",
+  "text": "君が・・・、\n蓬莱寺京一・・・？",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S18_2-0274",
+  "kind": "dialog",
+  "first": 662,
+  "last": 663,
+  "speaker": "京一",
+  "text": "あァ、そうさ。\n誰だか知らねェけど―――、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S18_2-0275",
+  "kind": "dialog",
+  "first": 664,
+  "last": 665,
+  "speaker": "京一",
+  "text": "俺の代わりに\n俺の大切なもんを護ってくれて、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S18_2-0276",
+  "kind": "dialog",
+  "first": 666,
+  "last": 666,
+  "speaker": "京一",
+  "text": "ありがとよ・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S18_2-0277",
+  "kind": "dialog",
+  "first": 667,
+  "last": 667,
+  "speaker": "壬生",
+  "text": "・・・・・・。",
+  "end": "_",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S18_2-0278",
+  "kind": "dialog",
+  "first": 671,
+  "last": 672,
+  "speaker": "八剣",
+  "text": "蓬莱寺京一を殺したこの技・・・、\nこの俺様の鬼剄でなッ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S18_2-0279",
+  "kind": "dialog",
+  "first": 673,
+  "last": 674,
+  "speaker": "醍醐",
+  "text": "なんだ、\nこの氣は！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S18_2-0280",
+  "kind": "dialog",
+  "first": 675,
+  "last": 675,
+  "speaker": "八剣",
+  "text": "ククク・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S18_2-0281",
+  "kind": "dialog",
+  "first": 683,
+  "last": 683,
+  "speaker": "藤咲",
+  "text": "この技だよ・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S18_2-0282",
+  "kind": "dialog",
+  "first": 684,
+  "last": 685,
+  "speaker": "藤咲",
+  "text": "この技で、\n京一は・・・！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S18_2-0283",
+  "kind": "dialog",
+  "first": 686,
+  "last": 686,
+  "speaker": "小蒔",
+  "text": "そんなッ―――！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S18_2-0284",
+  "kind": "dialog",
+  "first": 687,
+  "last": 687,
+  "speaker": "美里",
+  "text": "{pr01}―――！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S18_2-0285",
+  "kind": "dialog",
+  "first": 688,
+  "last": 689,
+  "speaker": "八剣",
+  "text": "ククク・・・、\nおらあああああッ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S18_2-0286",
+  "kind": "dialog",
+  "first": 699,
+  "last": 699,
+  "speaker": "八剣",
+  "text": "―――！？",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S18_2-0287",
+  "kind": "dialog",
+  "first": 709,
+  "last": 710,
+  "speaker": "八剣",
+  "text": "この氣は・・・。\n鬼剄・・・なのか！？",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S18_2-0288",
+  "kind": "dialog",
+  "first": 711,
+  "last": 712,
+  "speaker": "八剣",
+  "text": "俺様の他に、\n一体、誰が―――！？",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S18_2-0289",
+  "kind": "dialog",
+  "first": 714,
+  "last": 714,
+  "speaker": "声",
+  "text": "鬼剄とは―――、",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S18_2-0290",
+  "kind": "dialog",
+  "first": 715,
+  "last": 715,
+  "speaker": "声",
+  "text": "殺意より成る¦陰«いん»の発剄―――。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S18_2-0291",
+  "kind": "dialog",
+  "first": 716,
+  "last": 716,
+  "speaker": "武蔵山",
+  "text": "誰でごわすかッ！？",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S18_2-0292",
+  "kind": "dialog",
+  "first": 717,
+  "last": 717,
+  "speaker": "武蔵山",
+  "text": "姿を見せるでごわす！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S18_2-0293",
+  "kind": "dialog",
+  "first": 720,
+  "last": 721,
+  "speaker": "声",
+  "text": "うるせェんだよ、デブ！！\n黙って聞いてろッ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   3
+  ],
+  "code": ""
+ },
+ {
+  "id": "S18_2-0294",
+  "kind": "dialog",
+  "first": 722,
+  "last": 723,
+  "speaker": "声",
+  "text": "いいかァ？八剣。てめェの鬼剄って\n技は、腰の¦捻«ひね»りに¦畜剄«ちくけい»した殺意を、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   3
+  ],
+  "code": ""
+ },
+ {
+  "id": "S18_2-0295",
+  "kind": "dialog",
+  "first": 724,
+  "last": 725,
+  "speaker": "声",
+  "text": "¦順停止法«し゛ゅんていしほう»から¦円転合速法«えんてんこ゛うそくほう»へと繋ぎ、\n一度に数発以上・・・それも、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   3
+  ],
+  "code": ""
+ },
+ {
+  "id": "S18_2-0296",
+  "kind": "dialog",
+  "first": 726,
+  "last": 727,
+  "speaker": "声",
+  "text": "回転によるカーブをかけて\n相手の死角へと放つ技だ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   3
+  ],
+  "code": ""
+ },
+ {
+  "id": "S18_2-0297",
+  "kind": "dialog",
+  "first": 728,
+  "last": 728,
+  "speaker": "声",
+  "text": "よッ・・・と。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S18_2-0298",
+  "kind": "dialog",
+  "first": 731,
+  "last": 732,
+  "speaker": "八剣",
+  "text": "てめえ・・・、\nどうしてそこまで・・・！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S18_2-0299",
+  "kind": "dialog",
+  "first": 734,
+  "last": 735,
+  "speaker": "声",
+  "text": "へッ、\nてめェの技はもう見切ったぜ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   3
+  ],
+  "code": ""
+ },
+ {
+  "id": "S18_2-0300",
+  "kind": "dialog",
+  "first": 736,
+  "last": 736,
+  "speaker": "醍醐",
+  "text": "この声・・・、",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S18_2-0301",
+  "kind": "dialog",
+  "first": 738,
+  "last": 738,
+  "speaker": "小蒔",
+  "text": "まさか――――――！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S18_2-0302",
+  "kind": "dialog",
+  "first": 739,
+  "last": 740,
+  "speaker": "美里",
+  "text": "本当に・・・？\n本当なのね・・・！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S18_2-0303",
+  "kind": "dialog",
+  "first": 741,
+  "last": 741,
+  "speaker": "藤咲",
+  "text": "京一――――――！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S18_2-0304",
+  "kind": "dialog",
+  "first": 749,
+  "last": 750,
+  "speaker": "京一",
+  "text": "へへッ、\n遅くなってわりィな。",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S18_2-0305",
+  "kind": "dialog",
+  "first": 752,
+  "last": 753,
+  "speaker": "京一",
+  "text": "おいッ、\n大丈夫か？{pr00}。",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S18_2-0306",
+  "kind": "dialog",
+  "first": 755,
+  "last": 756,
+  "speaker": "京一",
+  "text": "へッ、\nお前のそんな顔見たらよ、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S18_2-0307",
+  "kind": "dialog",
+  "first": 757,
+  "last": 758,
+  "speaker": "京一",
+  "text": "疲れも痛みも、\n全部吹っ飛んだぜッ！！",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S18_2-0308",
+  "kind": "dialog",
+  "first": 760,
+  "last": 761,
+  "speaker": "京一",
+  "text": "へッ、\n間一髪、間に合ったなッ！！",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S18_2-0309",
+  "kind": "dialog",
+  "first": 764,
+  "last": 765,
+  "speaker": "京一",
+  "text": "ちッ、\nなにスねてんだよッ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S18_2-0310",
+  "kind": "dialog",
+  "first": 766,
+  "last": 767,
+  "speaker": "京一",
+  "text": "感動の再会だッ、\nちったァ嬉しそうな顔しろよッ！！",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S18_2-0311",
+  "kind": "dialog",
+  "first": 770,
+  "last": 771,
+  "speaker": "京一",
+  "text": "わかったから・・・、\nそう怒るなって！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S18_2-0312",
+  "kind": "dialog",
+  "first": 772,
+  "last": 773,
+  "speaker": "京一",
+  "text": "文句なら、\n後で聞いてやるからよッ！！",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S18_2-0313",
+  "kind": "dialog",
+  "first": 775,
+  "last": 776,
+  "speaker": "京一",
+  "text": "へッ、\nなんて顔してやがんだよッ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S18_2-0314",
+  "kind": "dialog",
+  "first": 777,
+  "last": 778,
+  "speaker": "京一",
+  "text": "心配しなくても、\nちゃんと足はついてるぜッ！！",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S18_2-0315",
+  "kind": "dialog",
+  "first": 780,
+  "last": 781,
+  "speaker": "八剣",
+  "text": "てめェ・・・てめェは、\nこの俺様の鬼剄を喰らって、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S18_2-0316",
+  "kind": "dialog",
+  "first": 782,
+  "last": 782,
+  "speaker": "八剣",
+  "text": "死んだはずじゃあ・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S18_2-0317",
+  "kind": "dialog",
+  "first": 784,
+  "last": 785,
+  "speaker": "京一",
+  "text": "ケッ、\n何いってやがる。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S18_2-0318",
+  "kind": "dialog",
+  "first": 786,
+  "last": 787,
+  "speaker": "京一",
+  "text": "暗殺者のくせに、とどめもささねェ\nなんて、間抜けもいいとこだぜ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S18_2-0319",
+  "kind": "dialog",
+  "first": 789,
+  "last": 790,
+  "speaker": "京一",
+  "text": "まァ、てめェが自信家の大バカ野郎\nだったお陰で、助かったけどな。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S18_2-0320",
+  "kind": "dialog",
+  "first": 793,
+  "last": 794,
+  "speaker": "壬生",
+  "text": "フッ・・・、\nもし、それが本当なら、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S18_2-0321",
+  "kind": "dialog",
+  "first": 795,
+  "last": 796,
+  "speaker": "壬生",
+  "text": "お前の方こそ、任務遂行の\n掟に反したことになるな、八剣。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S18_2-0322",
+  "kind": "dialog",
+  "first": 797,
+  "last": 797,
+  "speaker": "八剣",
+  "text": "クッ・・・クソッ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S18_2-0323",
+  "kind": "dialog",
+  "first": 800,
+  "last": 800,
+  "speaker": "八剣",
+  "text": "てめェら・・・、",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S18_2-0324",
+  "kind": "dialog",
+  "first": 802,
+  "last": 803,
+  "speaker": "八剣",
+  "text": "てめェら・・・、\n調子に乗るんじゃねェッ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S18_2-0325",
+  "kind": "dialog",
+  "first": 804,
+  "last": 805,
+  "speaker": "八剣",
+  "text": "ククク・・・。\nひとりも生かしちゃ帰さねェ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S18_2-0326",
+  "kind": "dialog",
+  "first": 806,
+  "last": 807,
+  "speaker": "八剣",
+  "text": "この俺が、\n皆殺しにしてやるッ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S18_2-0327",
+  "kind": "dialog",
+  "first": 811,
+  "last": 812,
+  "speaker": "武蔵山",
+  "text": "ぐひいッ！！\n皆殺しいィィィッ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   5
+  ],
+  "code": ""
+ },
+ {
+  "id": "S18_2-0328",
+  "kind": "dialog",
+  "first": 814,
+  "last": 815,
+  "speaker": "武蔵山",
+  "text": "おでらの邪魔をする奴は、\n許さんでごわすよォッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   5
+  ],
+  "code": ""
+ },
+ {
+  "id": "S18_2-0329",
+  "kind": "dialog",
+  "first": 816,
+  "last": 817,
+  "speaker": "武蔵山",
+  "text": "ぐひひひひ。\n貴様ら全員、死ぬでごわすッ！！",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   5
+  ],
+  "code": ""
+ },
+ {
+  "id": "S18_2-0330",
+  "kind": "dialog",
+  "first": 823,
+  "last": 824,
+  "speaker": "京一",
+  "text": "けッ・・・、\n上等だぜ、てめェらッ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S18_2-0331",
+  "kind": "dialog",
+  "first": 826,
+  "last": 827,
+  "speaker": "京一",
+  "text": "行くぜッ、\n{pr00}ッ―――！！",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S18_2-0332",
+  "kind": "dialog",
+  "first": 828,
+  "last": 829,
+  "speaker": "京一",
+  "text": "行くぜッ、\n{pr00}ッ―――！！",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ }
+]

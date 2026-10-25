@@ -1,0 +1,4464 @@
+[
+ {
+  "id": "S19_3-0001",
+  "kind": "dialog",
+  "first": 5,
+  "last": 6,
+  "speaker": "京一",
+  "text": "これで、当分は\nまともにゃ動けねェだろうぜ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S19_3-0002",
+  "kind": "dialog",
+  "first": 8,
+  "last": 9,
+  "speaker": "京一",
+  "text": "さて、それじゃあ\n聞かせてもらおうか。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S19_3-0003",
+  "kind": "dialog",
+  "first": 10,
+  "last": 11,
+  "speaker": "京一",
+  "text": "俺たちや・・・{pr00}を\nつけ狙ってる奴の正体をな。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S19_3-0004",
+  "kind": "dialog",
+  "first": 14,
+  "last": 14,
+  "speaker": "伊周",
+  "text": "じょ・・・冗談じゃないわよッ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S19_3-0005",
+  "kind": "dialog",
+  "first": 15,
+  "last": 15,
+  "speaker": "伊周",
+  "text": "誰があんたたちなんかに・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S19_3-0006",
+  "kind": "dialog",
+  "first": 16,
+  "last": 16,
+  "speaker": "導摩",
+  "text": "うッ・・・ぐふッ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S19_3-0007",
+  "kind": "dialog",
+  "first": 19,
+  "last": 19,
+  "speaker": "伊周",
+  "text": "えッ・・・？パパッ！？",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S19_3-0008",
+  "kind": "dialog",
+  "first": 20,
+  "last": 20,
+  "speaker": "京一",
+  "text": "おい・・・どうしたんだよ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S19_3-0009",
+  "kind": "dialog",
+  "first": 21,
+  "last": 21,
+  "speaker": "美里",
+  "text": "おじいさん・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S19_3-0010",
+  "kind": "dialog",
+  "first": 23,
+  "last": 24,
+  "speaker": "導摩",
+  "text": "そんな・・・、\nそんなはずはああああああァッ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S19_3-0011",
+  "kind": "dialog",
+  "first": 40,
+  "last": 40,
+  "speaker": "伊周",
+  "text": "パパ―――ッ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S19_3-0012",
+  "kind": "dialog",
+  "first": 42,
+  "last": 42,
+  "speaker": "美里",
+  "text": "そ・・・そんな！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S19_3-0013",
+  "kind": "dialog",
+  "first": 43,
+  "last": 43,
+  "speaker": "小蒔",
+  "text": "何これ・・・どういうことッ！？",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S19_3-0014",
+  "kind": "dialog",
+  "first": 44,
+  "last": 45,
+  "speaker": "醍醐",
+  "text": "一体、\n何が起こったっていうんだ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S19_3-0015",
+  "kind": "dialog",
+  "first": 47,
+  "last": 48,
+  "speaker": "伊周",
+  "text": "パパ、パパ！！\nしっかりしてッ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S19_3-0016",
+  "kind": "dialog",
+  "first": 49,
+  "last": 50,
+  "speaker": "伊周",
+  "text": "あの方なら・・・、\nきっと助けてくれるから！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S19_3-0017",
+  "kind": "dialog",
+  "first": 52,
+  "last": 52,
+  "speaker": "伊周",
+  "text": "パパ・・・死なないで！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S19_3-0018",
+  "kind": "dialog",
+  "first": 53,
+  "last": 53,
+  "speaker": "小蒔",
+  "text": "あッ・・・ちょっと！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S19_3-0019",
+  "kind": "dialog",
+  "first": 83,
+  "last": 83,
+  "speaker": "小蒔",
+  "text": "あ・・・、",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S19_3-0020",
+  "kind": "dialog",
+  "first": 85,
+  "last": 85,
+  "speaker": "小蒔",
+  "text": "消えちゃった・・・。",
+  "end": "_",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S19_3-0021",
+  "kind": "dialog",
+  "first": 88,
+  "last": 89,
+  "speaker": "醍醐",
+  "text": "わざわざ送ってもらって、\n済まなかったな、村雨。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S19_3-0022",
+  "kind": "dialog",
+  "first": 92,
+  "last": 92,
+  "speaker": "村雨",
+  "text": "なに、いいってことよ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S19_3-0023",
+  "kind": "dialog",
+  "first": 93,
+  "last": 94,
+  "speaker": "村雨",
+  "text": "それにしても、結局謎は\n解けずじまいだったな。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S19_3-0024",
+  "kind": "dialog",
+  "first": 97,
+  "last": 98,
+  "speaker": "美里",
+  "text": "えェ・・・。\nなんだか、不安ね。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S19_3-0025",
+  "kind": "dialog",
+  "first": 99,
+  "last": 100,
+  "speaker": "美里",
+  "text": "一体、私たちを狙っているのは\n誰なの・・・？",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S19_3-0026",
+  "kind": "dialog",
+  "first": 103,
+  "last": 103,
+  "speaker": "京一",
+  "text": "・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S19_3-0027",
+  "kind": "dialog",
+  "first": 104,
+  "last": 105,
+  "speaker": "京一",
+  "text": "龍山のジジイに\n話を聞くしかねェか・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S19_3-0028",
+  "kind": "dialog",
+  "first": 108,
+  "last": 109,
+  "speaker": "醍醐",
+  "text": "ああ、そうだな。\nところで、村雨―――。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S19_3-0029",
+  "kind": "dialog",
+  "first": 110,
+  "last": 110,
+  "speaker": "醍醐",
+  "text": "お前はこれからどうするんだ？",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S19_3-0030",
+  "kind": "dialog",
+  "first": 113,
+  "last": 113,
+  "speaker": "村雨",
+  "text": "そうだなァ・・・、",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S19_3-0031",
+  "kind": "dialog",
+  "first": 114,
+  "last": 115,
+  "speaker": "村雨",
+  "text": "俺と¦賭を«しょうふ゛»しねェか？\n{pr21}。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S19_3-0032",
+  "kind": "dialog",
+  "first": 117,
+  "last": 118,
+  "speaker": "村雨",
+  "text": "ここに一枚のコインがある。\n表か裏か―――、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S19_3-0033",
+  "kind": "dialog",
+  "first": 119,
+  "last": 120,
+  "speaker": "村雨",
+  "text": "あんたが勝ったら、俺も\nあんたたちに手を貸すとしよう。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S19_3-0034",
+  "kind": "dialog",
+  "first": 121,
+  "last": 122,
+  "speaker": "村雨",
+  "text": "あんたが負けりゃあ、\n―――ここでサヨナラだ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S19_3-0035",
+  "kind": "dialog",
+  "first": 124,
+  "last": 124,
+  "speaker": "村雨",
+  "text": "それじゃ、いくぜ・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S19_3-0036",
+  "kind": "dialog",
+  "first": 130,
+  "last": 130,
+  "speaker": "村雨",
+  "text": "よッ―――、",
+  "end": "_",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S19_3-0037",
+  "kind": "dialog",
+  "first": 136,
+  "last": 136,
+  "speaker": "村雨",
+  "text": "さァ、どっちだ？",
+  "end": "_",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S19_3-0038",
+  "kind": "dialog",
+  "first": 139,
+  "last": 140,
+  "speaker": "村雨",
+  "text": "やられたな・・・。\nあんたの勝ちだぜ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S19_3-0039",
+  "kind": "dialog",
+  "first": 141,
+  "last": 142,
+  "speaker": "村雨",
+  "text": "この俺に勝つほどの運の持ち主だ。\n安心して俺の命、預けられる。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S19_3-0040",
+  "kind": "dialog",
+  "first": 143,
+  "last": 143,
+  "speaker": "村雨",
+  "text": "これから・・・よろしくな。",
+  "end": "_",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S19_3-0041",
+  "kind": "dialog",
+  "first": 145,
+  "last": 145,
+  "speaker": "村雨",
+  "text": "あッ―――！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S19_3-0042",
+  "kind": "dialog",
+  "first": 146,
+  "last": 146,
+  "speaker": "小蒔",
+  "text": "えッ、何ッ！？",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S19_3-0043",
+  "kind": "dialog",
+  "first": 147,
+  "last": 148,
+  "speaker": "京一",
+  "text": "なんだよ、\n急に大声だしやがってッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S19_3-0044",
+  "kind": "dialog",
+  "first": 150,
+  "last": 151,
+  "speaker": "村雨",
+  "text": "ははッ、なんでもねェよ。\nそれより―――、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S19_3-0045",
+  "kind": "dialog",
+  "first": 152,
+  "last": 152,
+  "speaker": "村雨",
+  "text": "この勝負、あんたの勝ちだな。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S19_3-0046",
+  "kind": "dialog",
+  "first": 153,
+  "last": 154,
+  "speaker": "村雨",
+  "text": "約束通り、この先俺も\nあんたらに付き合ってやるよ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S19_3-0047",
+  "kind": "dialog",
+  "first": 155,
+  "last": 156,
+  "speaker": "醍醐",
+  "text": "村雨、\nお前、今なにか・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S19_3-0048",
+  "kind": "dialog",
+  "first": 158,
+  "last": 159,
+  "speaker": "村雨",
+  "text": "はァ？\n気のせいだろ、気のせいッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S19_3-0049",
+  "kind": "dialog",
+  "first": 160,
+  "last": 161,
+  "speaker": "村雨",
+  "text": "俺は生まれてこの方、\nイカサマは―――、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S19_3-0050",
+  "kind": "dialog",
+  "first": 163,
+  "last": 164,
+  "speaker": "村雨",
+  "text": "たった一度しか\nしたことねェよ。",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S19_3-0051",
+  "kind": "dialog",
+  "first": 168,
+  "last": 168,
+  "speaker": "京一",
+  "text": "ちッ、都合のいいヤローだぜッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S19_3-0052",
+  "kind": "dialog",
+  "first": 170,
+  "last": 171,
+  "speaker": "京一",
+  "text": "まあ、いねェよりはマシってことに\nしといてやらァ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S19_3-0053",
+  "kind": "dialog",
+  "first": 172,
+  "last": 173,
+  "speaker": "小蒔",
+  "text": "もうッ、\n素直じゃないんだからッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S19_3-0054",
+  "kind": "dialog",
+  "first": 174,
+  "last": 175,
+  "speaker": "小蒔",
+  "text": "さッ、ボクたちはおじいちゃんの\n所に行こうッ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S19_3-0055",
+  "kind": "dialog",
+  "first": 178,
+  "last": 179,
+  "speaker": "村雨",
+  "text": "なら、俺は¦一旦«いったん»帰るとするか。\nどうせもう知ってるだろうが、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S19_3-0056",
+  "kind": "dialog",
+  "first": 180,
+  "last": 181,
+  "speaker": "村雨",
+  "text": "一応あいつらにも、¦戦果«と゛うなったか»を報告\nしなきゃならねェしな。",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S19_3-0057",
+  "kind": "dialog",
+  "first": 183,
+  "last": 184,
+  "speaker": "村雨",
+  "text": "もしも何かあったら、\nすぐに俺も呼べよ、{pr21}。",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S19_3-0058",
+  "kind": "dialog",
+  "first": 187,
+  "last": 188,
+  "speaker": "村雨",
+  "text": "くくッ、\nおもしれェ野郎だな、あんたは。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S19_3-0059",
+  "kind": "dialog",
+  "first": 189,
+  "last": 190,
+  "speaker": "村雨",
+  "text": "まッ、何かあったら、\nまず俺を頼ってきな。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S19_3-0060",
+  "kind": "dialog",
+  "first": 191,
+  "last": 192,
+  "speaker": "村雨",
+  "text": "俺の強運は、\nいつでもあんたの味方だぜ。",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S19_3-0061",
+  "kind": "dialog",
+  "first": 193,
+  "last": 194,
+  "speaker": "村雨",
+  "text": "あァ。俺にはこの強運が\nついてるからな。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S19_3-0062",
+  "kind": "dialog",
+  "first": 195,
+  "last": 196,
+  "speaker": "村雨",
+  "text": "一緒に連れてきゃ、あんたらにも\n運が向いてくるかもな。",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S19_3-0063",
+  "kind": "dialog",
+  "first": 198,
+  "last": 198,
+  "speaker": "村雨",
+  "text": "なァに、¦湿気«シケ»た面してんだよ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S19_3-0064",
+  "kind": "dialog",
+  "first": 199,
+  "last": 200,
+  "speaker": "村雨",
+  "text": "そんな面ァしてると、\nツキが逃げちまうぜ。",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S19_3-0065",
+  "kind": "dialog",
+  "first": 203,
+  "last": 204,
+  "speaker": "村雨",
+  "text": "まッ、余計な\n世話だってんならそれもいいさ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S19_3-0066",
+  "kind": "dialog",
+  "first": 205,
+  "last": 206,
+  "speaker": "村雨",
+  "text": "気が向いた時にでも\n呼んでくれや。",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S19_3-0067",
+  "kind": "dialog",
+  "first": 209,
+  "last": 209,
+  "speaker": "村雨",
+  "text": "それじゃあ、またな。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S19_3-0068",
+  "kind": "dialog",
+  "first": 210,
+  "last": 211,
+  "speaker": "醍醐",
+  "text": "あァ、\nじゃあな、村雨。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S19_3-0069",
+  "kind": "dialog",
+  "first": 212,
+  "last": 212,
+  "speaker": "小蒔",
+  "text": "またねッ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S19_3-0070",
+  "kind": "dialog",
+  "first": 216,
+  "last": 216,
+  "speaker": "京一",
+  "text": "さてと―――、",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S19_3-0071",
+  "kind": "dialog",
+  "first": 217,
+  "last": 218,
+  "speaker": "京一",
+  "text": "そんじゃ、\n俺たちはジジイの所に行くか。",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S19_3-0072",
+  "kind": "dialog",
+  "first": 221,
+  "last": 221,
+  "speaker": "村雨",
+  "text": "ヘッ・・・残念だったな。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S19_3-0073",
+  "kind": "dialog",
+  "first": 222,
+  "last": 223,
+  "speaker": "村雨",
+  "text": "まッ、¦所詮«しょせん»あんたも\n俺の強運にはかなわない、か。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S19_3-0074",
+  "kind": "dialog",
+  "first": 225,
+  "last": 225,
+  "speaker": "村雨",
+  "text": "それじゃ・・・またな。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S19_3-0075",
+  "kind": "dialog",
+  "first": 226,
+  "last": 226,
+  "speaker": "小蒔",
+  "text": "あッ、村雨クン・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S19_3-0076",
+  "kind": "dialog",
+  "first": 227,
+  "last": 227,
+  "speaker": "醍醐",
+  "text": "あのふたりにも、よろしくな。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S19_3-0077",
+  "kind": "dialog",
+  "first": 228,
+  "last": 228,
+  "speaker": "村雨",
+  "text": "あァ。あんたらもしっかりな。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S19_3-0078",
+  "kind": "dialog",
+  "first": 232,
+  "last": 232,
+  "speaker": "美里",
+  "text": "行ってしまったわね・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S19_3-0079",
+  "kind": "dialog",
+  "first": 234,
+  "last": 235,
+  "speaker": "京一",
+  "text": "しょうがねェさ。\nあいつらにゃあ―――、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S19_3-0080",
+  "kind": "dialog",
+  "first": 236,
+  "last": 237,
+  "speaker": "京一",
+  "text": "この世界よりも、もっと\n大事なもんがあんだからよッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S19_3-0081",
+  "kind": "dialog",
+  "first": 238,
+  "last": 238,
+  "speaker": "京一",
+  "text": "さッ、行こうぜ―――。",
+  "end": "_",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S19_3-0082",
+  "kind": "dialog",
+  "first": 241,
+  "last": 242,
+  "speaker": "醍醐",
+  "text": "わざわざ送ってもらって、\n済まなかったな、御門。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S19_3-0083",
+  "kind": "dialog",
+  "first": 245,
+  "last": 245,
+  "speaker": "御門",
+  "text": "いえ。ほんのついでですから。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S19_3-0084",
+  "kind": "dialog",
+  "first": 246,
+  "last": 246,
+  "speaker": "御門",
+  "text": "それにしても・・・、",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S19_3-0085",
+  "kind": "dialog",
+  "first": 247,
+  "last": 248,
+  "speaker": "御門",
+  "text": "結局、重要な事は何も\nわからずじまいでしたね。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S19_3-0086",
+  "kind": "dialog",
+  "first": 251,
+  "last": 252,
+  "speaker": "美里",
+  "text": "そうね・・・。\nなんだか、不安だわ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S19_3-0087",
+  "kind": "dialog",
+  "first": 253,
+  "last": 254,
+  "speaker": "美里",
+  "text": "一体、私たちを狙っているのは\n誰なのか・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S19_3-0088",
+  "kind": "dialog",
+  "first": 257,
+  "last": 257,
+  "speaker": "京一",
+  "text": "・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S19_3-0089",
+  "kind": "dialog",
+  "first": 258,
+  "last": 259,
+  "speaker": "京一",
+  "text": "龍山のジジイに\n話を聞くしかねェか・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S19_3-0090",
+  "kind": "dialog",
+  "first": 262,
+  "last": 262,
+  "speaker": "御門",
+  "text": "えェ。それがよいでしょう。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S19_3-0091",
+  "kind": "dialog",
+  "first": 263,
+  "last": 264,
+  "speaker": "御門",
+  "text": "では、龍山老師にも\nよろしくお伝えください。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S19_3-0092",
+  "kind": "dialog",
+  "first": 265,
+  "last": 266,
+  "speaker": "小蒔",
+  "text": "御門クン・・・。\nもう帰っちゃうの？",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S19_3-0093",
+  "kind": "dialog",
+  "first": 267,
+  "last": 268,
+  "speaker": "京一",
+  "text": "よせよせ、小蒔。\nこいつは引き¦留«と»めるだけ無駄だぜ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S19_3-0094",
+  "kind": "dialog",
+  "first": 269,
+  "last": 270,
+  "speaker": "京一",
+  "text": "こいつにゃ、この世界よりもっと\n大事なもんがあんだからよッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S19_3-0095",
+  "kind": "dialog",
+  "first": 273,
+  "last": 273,
+  "speaker": "御門",
+  "text": "そうですね。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S19_3-0096",
+  "kind": "dialog",
+  "first": 274,
+  "last": 275,
+  "speaker": "御門",
+  "text": "たとえこの東京がどうなろうと、\nあの方さえ無事なら、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S19_3-0097",
+  "kind": "dialog",
+  "first": 276,
+  "last": 276,
+  "speaker": "御門",
+  "text": "私はそれでいいのですよ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S19_3-0098",
+  "kind": "dialog",
+  "first": 278,
+  "last": 279,
+  "speaker": "御門",
+  "text": "私の目的とあなた方の目的は\n相反するものでしかない・・・。",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S19_3-0099",
+  "kind": "dialog",
+  "first": 281,
+  "last": 282,
+  "speaker": "御門",
+  "text": "あなたもそうおもわれませんか？\n{pr22}。",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S19_3-0100",
+  "kind": "dialog",
+  "first": 284,
+  "last": 284,
+  "speaker": "御門",
+  "text": "・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S19_3-0101",
+  "kind": "dialog",
+  "first": 285,
+  "last": 286,
+  "speaker": "御門",
+  "text": "余程器が広いのか、\nそれともただの考え無しか。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S19_3-0102",
+  "kind": "dialog",
+  "first": 287,
+  "last": 288,
+  "speaker": "御門",
+  "text": "フッ。わたし如きに計ること\nなどできぬのかもしれませんね。",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S19_3-0103",
+  "kind": "dialog",
+  "first": 290,
+  "last": 291,
+  "speaker": "御門",
+  "text": "それでもなお、と\nいわれますか？",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S19_3-0104",
+  "kind": "dialog",
+  "first": 292,
+  "last": 293,
+  "speaker": "御門",
+  "text": "フッ・・・。\n欲張りな方だ。",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S19_3-0105",
+  "kind": "dialog",
+  "first": 295,
+  "last": 295,
+  "speaker": "御門",
+  "text": "そんなことはない、と？",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S19_3-0106",
+  "kind": "dialog",
+  "first": 296,
+  "last": 297,
+  "speaker": "御門",
+  "text": "あなたは・・・わたしの理解を\n越えた方のようですね。",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S19_3-0107",
+  "kind": "dialog",
+  "first": 299,
+  "last": 299,
+  "speaker": "御門",
+  "text": "わたしたちには、それぞれ、",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S19_3-0108",
+  "kind": "dialog",
+  "first": 300,
+  "last": 301,
+  "speaker": "御門",
+  "text": "命を¦賭«と»しても果たさねばならない\n目的があるはずです。",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S19_3-0109",
+  "kind": "dialog",
+  "first": 303,
+  "last": 304,
+  "speaker": "御門",
+  "text": "そしてそれが異なる以上、\n足引き合うのが関の山ですよ。",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S19_3-0110",
+  "kind": "dialog",
+  "first": 308,
+  "last": 309,
+  "speaker": "芙蓉",
+  "text": "ですが、晴明様・・・。\nこの方たちならば、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S19_3-0111",
+  "kind": "dialog",
+  "first": 310,
+  "last": 311,
+  "speaker": "芙蓉",
+  "text": "¦蚩尤旗«しゆうき»の位置を変えることすら\nできるかもしれませぬ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S19_3-0112",
+  "kind": "dialog",
+  "first": 312,
+  "last": 313,
+  "speaker": "芙蓉",
+  "text": "ひいては、秋月様の\n¦御足«おみあし»の呪いも・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S19_3-0113",
+  "kind": "dialog",
+  "first": 314,
+  "last": 314,
+  "speaker": "御門",
+  "text": "芙蓉・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S19_3-0114",
+  "kind": "dialog",
+  "first": 315,
+  "last": 316,
+  "speaker": "御門",
+  "text": "そんな事を・・・お前にいわれる\nとはおもいませんでしたよ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S19_3-0115",
+  "kind": "dialog",
+  "first": 317,
+  "last": 317,
+  "speaker": "芙蓉",
+  "text": "申し訳ありません・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S19_3-0116",
+  "kind": "dialog",
+  "first": 320,
+  "last": 320,
+  "speaker": "小蒔",
+  "text": "でも、御門クン！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S19_3-0117",
+  "kind": "dialog",
+  "first": 321,
+  "last": 322,
+  "speaker": "小蒔",
+  "text": "ボクたちきっと、\n協力しあえるとおもうよ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S19_3-0118",
+  "kind": "dialog",
+  "first": 325,
+  "last": 325,
+  "speaker": "美里",
+  "text": "私も・・・そうおもいます。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S19_3-0119",
+  "kind": "dialog",
+  "first": 326,
+  "last": 327,
+  "speaker": "美里",
+  "text": "もしも、龍脈を¦鎮«しす゛»めることが\nできれば・・・、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S19_3-0120",
+  "kind": "dialog",
+  "first": 328,
+  "last": 329,
+  "speaker": "美里",
+  "text": "¦星の位置«う　ん　め　い»もまた、\n変わるものではないのですか？",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S19_3-0121",
+  "kind": "dialog",
+  "first": 332,
+  "last": 332,
+  "speaker": "御門",
+  "text": "・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S19_3-0122",
+  "kind": "dialog",
+  "first": 333,
+  "last": 334,
+  "speaker": "御門",
+  "text": "あの方は、あなた方を信じて\n全てを託したのです。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S19_3-0123",
+  "kind": "dialog",
+  "first": 335,
+  "last": 336,
+  "speaker": "御門",
+  "text": "ならばわたしも・・・信じてみる\nべきなのかもしれませんね。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S19_3-0124",
+  "kind": "dialog",
+  "first": 337,
+  "last": 337,
+  "speaker": "醍醐",
+  "text": "それじゃあ、",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S19_3-0125",
+  "kind": "dialog",
+  "first": 338,
+  "last": 339,
+  "speaker": "醍醐",
+  "text": "俺たちに\n手を貸してくれるのか？",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S19_3-0126",
+  "kind": "dialog",
+  "first": 340,
+  "last": 341,
+  "speaker": "御門",
+  "text": "えェ・・・。\n今後、また何か問題があれば、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S19_3-0127",
+  "kind": "dialog",
+  "first": 342,
+  "last": 343,
+  "speaker": "御門",
+  "text": "わたしも芙蓉と共に、\nみなさんの元へ参りましょう。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S19_3-0128",
+  "kind": "dialog",
+  "first": 344,
+  "last": 345,
+  "speaker": "御門",
+  "text": "では、\nわたしは¦一旦«いったん»戻りますので。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S19_3-0129",
+  "kind": "dialog",
+  "first": 346,
+  "last": 347,
+  "speaker": "小蒔",
+  "text": "うんッ。秋月クンと\n村雨クンにもよろしくねッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S19_3-0130",
+  "kind": "dialog",
+  "first": 348,
+  "last": 348,
+  "speaker": "美里",
+  "text": "ありがとう、御門さん。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S19_3-0131",
+  "kind": "dialog",
+  "first": 350,
+  "last": 350,
+  "speaker": "御門",
+  "text": "また、お会いしましょう。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S19_3-0132",
+  "kind": "dialog",
+  "first": 354,
+  "last": 354,
+  "speaker": "芙蓉",
+  "text": "さようなら。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S19_3-0133",
+  "kind": "dialog",
+  "first": 358,
+  "last": 358,
+  "speaker": "京一",
+  "text": "―――さてと。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S19_3-0134",
+  "kind": "dialog",
+  "first": 359,
+  "last": 360,
+  "speaker": "京一",
+  "text": "それじゃ、俺たちは\nジジイの所へ行くとしようぜッ。",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S19_3-0135",
+  "kind": "dialog",
+  "first": 362,
+  "last": 362,
+  "speaker": "御門",
+  "text": "えェ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S19_3-0136",
+  "kind": "dialog",
+  "first": 363,
+  "last": 364,
+  "speaker": "御門",
+  "text": "全ては、初めからわかっていた\n事ですから。",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S19_3-0137",
+  "kind": "dialog",
+  "first": 366,
+  "last": 367,
+  "speaker": "御門",
+  "text": "わざわざ、お気を使われる\nほどの事でもありませんよ。",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S19_3-0138",
+  "kind": "dialog",
+  "first": 369,
+  "last": 369,
+  "speaker": "醍醐",
+  "text": "そうか・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S19_3-0139",
+  "kind": "dialog",
+  "first": 370,
+  "last": 371,
+  "speaker": "醍醐",
+  "text": "それも、\n仕方のない事かもしれんな。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S19_3-0140",
+  "kind": "dialog",
+  "first": 372,
+  "last": 373,
+  "speaker": "美里",
+  "text": "おふたりとも・・・、\n今日は本当にありがとう。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S19_3-0141",
+  "kind": "dialog",
+  "first": 374,
+  "last": 375,
+  "speaker": "小蒔",
+  "text": "秋月クンや、村雨クンにも\nよろしくねッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S19_3-0142",
+  "kind": "dialog",
+  "first": 377,
+  "last": 378,
+  "speaker": "御門",
+  "text": "えェ・・・。\nでは、私はこれで。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S19_3-0143",
+  "kind": "dialog",
+  "first": 381,
+  "last": 381,
+  "speaker": "芙蓉",
+  "text": "さようなら。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S19_3-0144",
+  "kind": "dialog",
+  "first": 385,
+  "last": 385,
+  "speaker": "京一",
+  "text": "行っちまったか・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S19_3-0145",
+  "kind": "dialog",
+  "first": 386,
+  "last": 387,
+  "speaker": "京一",
+  "text": "まァ、しょうがねェよな。\nあいつらにはあいつらの、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S19_3-0146",
+  "kind": "dialog",
+  "first": 388,
+  "last": 389,
+  "speaker": "京一",
+  "text": "選んだ道ってヤツが\nあるんだからよ・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S19_3-0147",
+  "kind": "dialog",
+  "first": 390,
+  "last": 391,
+  "speaker": "京一",
+  "text": "それじゃ俺たちは\nジジイの所へ行くとしようぜッ。",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S19_3-0148",
+  "kind": "dialog",
+  "first": 394,
+  "last": 395,
+  "speaker": "醍醐",
+  "text": "わざわざ送ってもらって、\n済まなかったな。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S19_3-0149",
+  "kind": "dialog",
+  "first": 398,
+  "last": 398,
+  "speaker": "御門",
+  "text": "いえ。ほんのついでですから。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S19_3-0150",
+  "kind": "dialog",
+  "first": 399,
+  "last": 399,
+  "speaker": "御門",
+  "text": "それにしても・・・、",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S19_3-0151",
+  "kind": "dialog",
+  "first": 400,
+  "last": 401,
+  "speaker": "御門",
+  "text": "結局、重要な事は何も\nわからずじまいでしたね。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S19_3-0152",
+  "kind": "dialog",
+  "first": 404,
+  "last": 405,
+  "speaker": "美里",
+  "text": "えェ・・・。\nなんだか、不安ね。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S19_3-0153",
+  "kind": "dialog",
+  "first": 406,
+  "last": 407,
+  "speaker": "美里",
+  "text": "一体、私たちを狙っているのは\n誰なのか・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S19_3-0154",
+  "kind": "dialog",
+  "first": 410,
+  "last": 410,
+  "speaker": "京一",
+  "text": "・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S19_3-0155",
+  "kind": "dialog",
+  "first": 411,
+  "last": 412,
+  "speaker": "京一",
+  "text": "龍山のジジイに\n話を聞くしかねェか・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S19_3-0156",
+  "kind": "dialog",
+  "first": 415,
+  "last": 416,
+  "speaker": "小蒔",
+  "text": "そうだね。\nところで―――、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S19_3-0157",
+  "kind": "dialog",
+  "first": 417,
+  "last": 418,
+  "speaker": "小蒔",
+  "text": "御門クンと村雨クンは、\nこれから・・・どうするの？",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S19_3-0158",
+  "kind": "dialog",
+  "first": 421,
+  "last": 421,
+  "speaker": "村雨",
+  "text": "ん？俺は・・・そうだな。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S19_3-0159",
+  "kind": "dialog",
+  "first": 422,
+  "last": 423,
+  "speaker": "村雨",
+  "text": "せっかく新宿まで出てきたんだ、\nちょいと¦稼«かせ»いでから帰るとするぜ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S19_3-0160",
+  "kind": "dialog",
+  "first": 426,
+  "last": 427,
+  "speaker": "御門",
+  "text": "フッ・・・、まァ、\n好きにするといいでしょう。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S19_3-0161",
+  "kind": "dialog",
+  "first": 429,
+  "last": 429,
+  "speaker": "御門",
+  "text": "では、わたしはこれで。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S19_3-0162",
+  "kind": "dialog",
+  "first": 430,
+  "last": 431,
+  "speaker": "御門",
+  "text": "龍山老師にも\nよろしくお伝えください。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S19_3-0163",
+  "kind": "dialog",
+  "first": 432,
+  "last": 433,
+  "speaker": "小蒔",
+  "text": "御門クン・・・。\nもう帰っちゃうの？",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S19_3-0164",
+  "kind": "dialog",
+  "first": 434,
+  "last": 435,
+  "speaker": "京一",
+  "text": "よせよせ、小蒔。\nこいつは引き¦留«と»めるだけ無駄だぜ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S19_3-0165",
+  "kind": "dialog",
+  "first": 436,
+  "last": 437,
+  "speaker": "京一",
+  "text": "こいつにゃ、この世界よりもっと\n大事なもんがあんだからよッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S19_3-0166",
+  "kind": "dialog",
+  "first": 439,
+  "last": 439,
+  "speaker": "御門",
+  "text": "そうですね。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S19_3-0167",
+  "kind": "dialog",
+  "first": 440,
+  "last": 441,
+  "speaker": "御門",
+  "text": "たとえこの東京がどうなろうと、\nあの方さえ無事なら、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S19_3-0168",
+  "kind": "dialog",
+  "first": 442,
+  "last": 442,
+  "speaker": "御門",
+  "text": "わたしはそれでいいのですよ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S19_3-0169",
+  "kind": "dialog",
+  "first": 443,
+  "last": 444,
+  "speaker": "御門",
+  "text": "わたしの目的とあなた方の目的は\n相反するものでしかない・・・。",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S19_3-0170",
+  "kind": "dialog",
+  "first": 446,
+  "last": 447,
+  "speaker": "御門",
+  "text": "あなたもそう\nおもわれませんか？{pr22}。",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S19_3-0171",
+  "kind": "dialog",
+  "first": 449,
+  "last": 449,
+  "speaker": "御門",
+  "text": "・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S19_3-0172",
+  "kind": "dialog",
+  "first": 451,
+  "last": 452,
+  "speaker": "御門",
+  "text": "¦余程器«よほと゛うつわ»が広いのか、\nそれともただの考え無しか。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S19_3-0173",
+  "kind": "dialog",
+  "first": 453,
+  "last": 454,
+  "speaker": "御門",
+  "text": "フッ。わたし¦如«こ゛と»きに計ること\nなどできぬのかもしれませんね。",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S19_3-0174",
+  "kind": "dialog",
+  "first": 456,
+  "last": 457,
+  "speaker": "御門",
+  "text": "それでもなお、と\nいわれますか？",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S19_3-0175",
+  "kind": "dialog",
+  "first": 459,
+  "last": 460,
+  "speaker": "御門",
+  "text": "フッ・・・。\n欲張りな方だ。",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S19_3-0176",
+  "kind": "dialog",
+  "first": 462,
+  "last": 462,
+  "speaker": "御門",
+  "text": "そんなことはない、と？",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S19_3-0177",
+  "kind": "dialog",
+  "first": 463,
+  "last": 464,
+  "speaker": "御門",
+  "text": "あなたは・・・わたしの理解を\n越えた方のようですね。",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S19_3-0178",
+  "kind": "dialog",
+  "first": 466,
+  "last": 466,
+  "speaker": "御門",
+  "text": "わたしたちには、それぞれ、",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S19_3-0179",
+  "kind": "dialog",
+  "first": 467,
+  "last": 468,
+  "speaker": "御門",
+  "text": "命を¦賭«と»しても果たさねばならない\n目的があるはずです。",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S19_3-0180",
+  "kind": "dialog",
+  "first": 470,
+  "last": 471,
+  "speaker": "御門",
+  "text": "そしてそれが異なる以上、\n足引き合うのが関の山ですよ。",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S19_3-0181",
+  "kind": "dialog",
+  "first": 475,
+  "last": 476,
+  "speaker": "芙蓉",
+  "text": "ですが、晴明様・・・。\nこの方たちならば、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S19_3-0182",
+  "kind": "dialog",
+  "first": 477,
+  "last": 478,
+  "speaker": "芙蓉",
+  "text": "¦蚩尤旗«しゆうき»の位置を変えることすら\nできるかもしれませぬ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S19_3-0183",
+  "kind": "dialog",
+  "first": 479,
+  "last": 480,
+  "speaker": "芙蓉",
+  "text": "ひいては、秋月様の\n¦御足«おみあし»の呪いも・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S19_3-0184",
+  "kind": "dialog",
+  "first": 481,
+  "last": 481,
+  "speaker": "御門",
+  "text": "芙蓉・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S19_3-0185",
+  "kind": "dialog",
+  "first": 482,
+  "last": 483,
+  "speaker": "御門",
+  "text": "そんな事を・・・お前にいわれる\nとはおもいませんでしたよ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S19_3-0186",
+  "kind": "dialog",
+  "first": 484,
+  "last": 484,
+  "speaker": "芙蓉",
+  "text": "申し訳ありません・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S19_3-0187",
+  "kind": "dialog",
+  "first": 487,
+  "last": 487,
+  "speaker": "小蒔",
+  "text": "でも、御門クン！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S19_3-0188",
+  "kind": "dialog",
+  "first": 488,
+  "last": 489,
+  "speaker": "小蒔",
+  "text": "ボクたちきっと、\n協力しあえるとおもうよ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S19_3-0189",
+  "kind": "dialog",
+  "first": 492,
+  "last": 492,
+  "speaker": "美里",
+  "text": "私も・・・そうおもいます。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S19_3-0190",
+  "kind": "dialog",
+  "first": 493,
+  "last": 494,
+  "speaker": "美里",
+  "text": "もしも、龍脈を¦鎮«しす゛»めることが\nできれば・・・、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S19_3-0191",
+  "kind": "dialog",
+  "first": 495,
+  "last": 496,
+  "speaker": "美里",
+  "text": "¦星の位置«う　ん　め　い»もまた、\n変わるものではないのですか？",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S19_3-0192",
+  "kind": "dialog",
+  "first": 499,
+  "last": 499,
+  "speaker": "御門",
+  "text": "・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S19_3-0193",
+  "kind": "dialog",
+  "first": 500,
+  "last": 501,
+  "speaker": "御門",
+  "text": "あの方は、あなた方を信じて\n全てを託したのです。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S19_3-0194",
+  "kind": "dialog",
+  "first": 503,
+  "last": 504,
+  "speaker": "御門",
+  "text": "ならばわたしも・・・信じてみる\nべきなのかもしれませんね。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S19_3-0195",
+  "kind": "dialog",
+  "first": 505,
+  "last": 505,
+  "speaker": "醍醐",
+  "text": "それじゃあ、",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S19_3-0196",
+  "kind": "dialog",
+  "first": 506,
+  "last": 507,
+  "speaker": "醍醐",
+  "text": "俺たちに\n手を貸してくれるのか？",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S19_3-0197",
+  "kind": "dialog",
+  "first": 509,
+  "last": 510,
+  "speaker": "御門",
+  "text": "えェ。\n今後、また何か問題があれば、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S19_3-0198",
+  "kind": "dialog",
+  "first": 511,
+  "last": 512,
+  "speaker": "御門",
+  "text": "わたしも芙蓉と共に、\nみなさんの元へ参りましょう。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S19_3-0199",
+  "kind": "dialog",
+  "first": 513,
+  "last": 514,
+  "speaker": "御門",
+  "text": "では、\nわたしは¦一旦«いったん»戻りますので。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S19_3-0200",
+  "kind": "dialog",
+  "first": 515,
+  "last": 516,
+  "speaker": "小蒔",
+  "text": "うんッ。\n秋月クンによろしくねッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S19_3-0201",
+  "kind": "dialog",
+  "first": 517,
+  "last": 517,
+  "speaker": "美里",
+  "text": "ありがとう、御門さん。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S19_3-0202",
+  "kind": "dialog",
+  "first": 519,
+  "last": 519,
+  "speaker": "御門",
+  "text": "では、私はこれで。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S19_3-0203",
+  "kind": "dialog",
+  "first": 522,
+  "last": 522,
+  "speaker": "芙蓉",
+  "text": "さようなら。",
+  "end": "_",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S19_3-0204",
+  "kind": "dialog",
+  "first": 524,
+  "last": 524,
+  "speaker": "御門",
+  "text": "えェ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S19_3-0205",
+  "kind": "dialog",
+  "first": 525,
+  "last": 526,
+  "speaker": "御門",
+  "text": "全ては、初めからわかっていた\n事ですから。",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S19_3-0206",
+  "kind": "dialog",
+  "first": 528,
+  "last": 529,
+  "speaker": "御門",
+  "text": "わざわざ、お気を使われる\nほどのことでもありませんよ。",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S19_3-0207",
+  "kind": "dialog",
+  "first": 531,
+  "last": 531,
+  "speaker": "醍醐",
+  "text": "そうか・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S19_3-0208",
+  "kind": "dialog",
+  "first": 532,
+  "last": 533,
+  "speaker": "醍醐",
+  "text": "それも、\n仕方のない事かもしれんな。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S19_3-0209",
+  "kind": "dialog",
+  "first": 534,
+  "last": 535,
+  "speaker": "美里",
+  "text": "おふたりとも・・・、\n今日は本当にありがとう。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S19_3-0210",
+  "kind": "dialog",
+  "first": 536,
+  "last": 536,
+  "speaker": "小蒔",
+  "text": "秋月クンによろしくねッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S19_3-0211",
+  "kind": "dialog",
+  "first": 538,
+  "last": 539,
+  "speaker": "御門",
+  "text": "えェ・・・。\nでは、わたしはこれで。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S19_3-0212",
+  "kind": "dialog",
+  "first": 542,
+  "last": 542,
+  "speaker": "芙蓉",
+  "text": "さようなら。",
+  "end": "_",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S19_3-0213",
+  "kind": "dialog",
+  "first": 548,
+  "last": 549,
+  "speaker": "村雨",
+  "text": "相変わらず、\nクソ真面目な男だなァ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S19_3-0214",
+  "kind": "dialog",
+  "first": 551,
+  "last": 552,
+  "speaker": "村雨",
+  "text": "まッ、あいつの生き方に\n口を¦挟«はさ»む気はねェけどな。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S19_3-0215",
+  "kind": "dialog",
+  "first": 553,
+  "last": 553,
+  "speaker": "醍醐",
+  "text": "ところで、村雨―――。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S19_3-0216",
+  "kind": "dialog",
+  "first": 554,
+  "last": 554,
+  "speaker": "醍醐",
+  "text": "お前はどうするつもりだ？",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S19_3-0217",
+  "kind": "dialog",
+  "first": 556,
+  "last": 556,
+  "speaker": "村雨",
+  "text": "そうだなァ・・・、",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S19_3-0218",
+  "kind": "dialog",
+  "first": 557,
+  "last": 558,
+  "speaker": "村雨",
+  "text": "俺と¦賭を«しょうふ゛»しねェか？\n{pr21}。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S19_3-0219",
+  "kind": "dialog",
+  "first": 559,
+  "last": 560,
+  "speaker": "村雨",
+  "text": "ここに一枚のコインがある。\n表か裏か―――、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S19_3-0220",
+  "kind": "dialog",
+  "first": 561,
+  "last": 562,
+  "speaker": "村雨",
+  "text": "あんたが勝ったら、俺も\nあんたたちに手を貸すとしよう。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S19_3-0221",
+  "kind": "dialog",
+  "first": 563,
+  "last": 564,
+  "speaker": "村雨",
+  "text": "あんたが負けりゃあ、\n―――ここでサヨナラだ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S19_3-0222",
+  "kind": "dialog",
+  "first": 566,
+  "last": 566,
+  "speaker": "村雨",
+  "text": "それじゃ、いくぜ・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S19_3-0223",
+  "kind": "dialog",
+  "first": 572,
+  "last": 572,
+  "speaker": "村雨",
+  "text": "よッ―――、",
+  "end": "_",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S19_3-0224",
+  "kind": "dialog",
+  "first": 578,
+  "last": 578,
+  "speaker": "村雨",
+  "text": "さァ、どっちだ？",
+  "end": "_",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S19_3-0225",
+  "kind": "dialog",
+  "first": 580,
+  "last": 581,
+  "speaker": "村雨",
+  "text": "やられたな・・・。\nあんたの勝ちだぜ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S19_3-0226",
+  "kind": "dialog",
+  "first": 582,
+  "last": 583,
+  "speaker": "村雨",
+  "text": "この俺に勝つほどの運の持ち主だ。\n安心して俺の命、預けられる。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S19_3-0227",
+  "kind": "dialog",
+  "first": 584,
+  "last": 584,
+  "speaker": "村雨",
+  "text": "これから・・・よろしくな。",
+  "end": "_",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S19_3-0228",
+  "kind": "dialog",
+  "first": 586,
+  "last": 586,
+  "speaker": "村雨",
+  "text": "あッ―――！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S19_3-0229",
+  "kind": "dialog",
+  "first": 587,
+  "last": 587,
+  "speaker": "小蒔",
+  "text": "えッ、何ッ！？",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S19_3-0230",
+  "kind": "dialog",
+  "first": 588,
+  "last": 589,
+  "speaker": "京一",
+  "text": "なんだよ、\n急に大声だしやがってッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S19_3-0231",
+  "kind": "dialog",
+  "first": 591,
+  "last": 592,
+  "speaker": "村雨",
+  "text": "ははッ、なんでもねェよ。\nそれより―――、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S19_3-0232",
+  "kind": "dialog",
+  "first": 593,
+  "last": 593,
+  "speaker": "村雨",
+  "text": "この勝負、あんたの勝ちだな。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S19_3-0233",
+  "kind": "dialog",
+  "first": 594,
+  "last": 595,
+  "speaker": "村雨",
+  "text": "約束通り、この先俺も\nあんたらに付き合ってやるよ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S19_3-0234",
+  "kind": "dialog",
+  "first": 596,
+  "last": 597,
+  "speaker": "醍醐",
+  "text": "村雨、\nお前、今何か・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S19_3-0235",
+  "kind": "dialog",
+  "first": 599,
+  "last": 600,
+  "speaker": "村雨",
+  "text": "はァ？\n気のせいだろ、気のせいッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S19_3-0236",
+  "kind": "dialog",
+  "first": 601,
+  "last": 602,
+  "speaker": "村雨",
+  "text": "俺は生まれてこの方、\nイカサマは―――、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S19_3-0237",
+  "kind": "dialog",
+  "first": 604,
+  "last": 605,
+  "speaker": "村雨",
+  "text": "たった一度しか\nしたことねェよ。",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S19_3-0238",
+  "kind": "dialog",
+  "first": 609,
+  "last": 609,
+  "speaker": "京一",
+  "text": "ちッ、都合のいいヤローだぜッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S19_3-0239",
+  "kind": "dialog",
+  "first": 611,
+  "last": 612,
+  "speaker": "京一",
+  "text": "まあ、いねェよりはマシってことに\nしといてやらァ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S19_3-0240",
+  "kind": "dialog",
+  "first": 615,
+  "last": 616,
+  "speaker": "村雨",
+  "text": "へッ。\nいってくれるじゃねェか。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S19_3-0241",
+  "kind": "dialog",
+  "first": 617,
+  "last": 617,
+  "speaker": "村雨",
+  "text": "なんならもう一度、勝負するか？",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S19_3-0242",
+  "kind": "dialog",
+  "first": 618,
+  "last": 619,
+  "speaker": "京一",
+  "text": "けッ、\n花札ならお断りだぜッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S19_3-0243",
+  "kind": "dialog",
+  "first": 622,
+  "last": 623,
+  "speaker": "小蒔",
+  "text": "もうッ、\n似たもの同士なんだから。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S19_3-0244",
+  "kind": "dialog",
+  "first": 624,
+  "last": 625,
+  "speaker": "小蒔",
+  "text": "それよりそろそろ、\nおじいちゃんの所へ行こう。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S19_3-0245",
+  "kind": "dialog",
+  "first": 628,
+  "last": 628,
+  "speaker": "醍醐",
+  "text": "あァ、そうだな。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S19_3-0246",
+  "kind": "dialog",
+  "first": 629,
+  "last": 630,
+  "speaker": "醍醐",
+  "text": "村雨、\nお前も程々にしておけよ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S19_3-0247",
+  "kind": "dialog",
+  "first": 633,
+  "last": 634,
+  "speaker": "村雨",
+  "text": "あァ、わかってるさ。\n―――いいか？{pr21}。",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S19_3-0248",
+  "kind": "dialog",
+  "first": 636,
+  "last": 637,
+  "speaker": "村雨",
+  "text": "もしも何かあったら、\nすぐに俺も呼べよな。",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S19_3-0249",
+  "kind": "dialog",
+  "first": 640,
+  "last": 641,
+  "speaker": "村雨",
+  "text": "くくッ、\nおもしれェ野郎だな、あんたは。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S19_3-0250",
+  "kind": "dialog",
+  "first": 643,
+  "last": 644,
+  "speaker": "村雨",
+  "text": "まッ、何かあったら、\nまず俺を頼ってきな。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S19_3-0251",
+  "kind": "dialog",
+  "first": 645,
+  "last": 646,
+  "speaker": "村雨",
+  "text": "俺の強運は、\nいつでもあんたの味方だぜ。",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S19_3-0252",
+  "kind": "dialog",
+  "first": 648,
+  "last": 649,
+  "speaker": "村雨",
+  "text": "あァ。俺にはこの強運が\nついてるからな。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S19_3-0253",
+  "kind": "dialog",
+  "first": 650,
+  "last": 651,
+  "speaker": "村雨",
+  "text": "一緒に連れてきゃ、あんたらにも\n運が向いてくるかもな。",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S19_3-0254",
+  "kind": "dialog",
+  "first": 654,
+  "last": 654,
+  "speaker": "村雨",
+  "text": "なァに、¦湿気«シケ»た面してんだよ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S19_3-0255",
+  "kind": "dialog",
+  "first": 655,
+  "last": 656,
+  "speaker": "村雨",
+  "text": "そんな面ァしてると、\nツキが逃げちまうぜ。",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S19_3-0256",
+  "kind": "dialog",
+  "first": 658,
+  "last": 659,
+  "speaker": "村雨",
+  "text": "まッ、余計な\n世話だってんならそれもいいさ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S19_3-0257",
+  "kind": "dialog",
+  "first": 660,
+  "last": 661,
+  "speaker": "村雨",
+  "text": "気が向いた時にでも\n呼んでくれや。",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S19_3-0258",
+  "kind": "dialog",
+  "first": 663,
+  "last": 663,
+  "speaker": "村雨",
+  "text": "それじゃあ、またな。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S19_3-0259",
+  "kind": "dialog",
+  "first": 664,
+  "last": 665,
+  "speaker": "醍醐",
+  "text": "あァ、\nじゃあな、村雨。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S19_3-0260",
+  "kind": "dialog",
+  "first": 666,
+  "last": 666,
+  "speaker": "小蒔",
+  "text": "またねッ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S19_3-0261",
+  "kind": "dialog",
+  "first": 671,
+  "last": 672,
+  "speaker": "京一",
+  "text": "そんじゃ、\n俺たちはジジイの所に行くか。",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S19_3-0262",
+  "kind": "dialog",
+  "first": 674,
+  "last": 674,
+  "speaker": "村雨",
+  "text": "残念だったな。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S19_3-0263",
+  "kind": "dialog",
+  "first": 676,
+  "last": 677,
+  "speaker": "村雨",
+  "text": "まッ、¦所詮«しょせん»あんたも\n俺の強運にはかなわない、か。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S19_3-0264",
+  "kind": "dialog",
+  "first": 678,
+  "last": 678,
+  "speaker": "村雨",
+  "text": "それじゃ・・・またな。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S19_3-0265",
+  "kind": "dialog",
+  "first": 679,
+  "last": 679,
+  "speaker": "小蒔",
+  "text": "あッ、村雨クン・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S19_3-0266",
+  "kind": "dialog",
+  "first": 680,
+  "last": 681,
+  "speaker": "美里",
+  "text": "村雨くん・・・。\n今日は、本当にありがとう。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S19_3-0267",
+  "kind": "dialog",
+  "first": 683,
+  "last": 683,
+  "speaker": "村雨",
+  "text": "あァ。あんたらもしっかりな。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S19_3-0268",
+  "kind": "dialog",
+  "first": 685,
+  "last": 685,
+  "speaker": "村雨",
+  "text": "じゃあ、またな―――。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S19_3-0269",
+  "kind": "dialog",
+  "first": 688,
+  "last": 688,
+  "speaker": "美里",
+  "text": "行ってしまったわね・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S19_3-0270",
+  "kind": "dialog",
+  "first": 690,
+  "last": 690,
+  "speaker": "京一",
+  "text": "あァ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S19_3-0271",
+  "kind": "dialog",
+  "first": 691,
+  "last": 692,
+  "speaker": "京一",
+  "text": "あんなに運がいいクセに、\n¦損«ソン»な生き方選ぶヤツだぜ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S19_3-0272",
+  "kind": "dialog",
+  "first": 694,
+  "last": 695,
+  "speaker": "京一",
+  "text": "まッ、本人が納得してんだ。\n¦外野«か゛いや»の口出すことじゃねェか。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S19_3-0273",
+  "kind": "dialog",
+  "first": 696,
+  "last": 696,
+  "speaker": "京一",
+  "text": "さッ、行こうぜ―――。",
+  "end": "_",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S19_3-0274",
+  "kind": "caption",
+  "first": 706,
+  "last": 706,
+  "speaker": null,
+  "text": "龍山邸",
+  "end": "",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S19_3-0275",
+  "kind": "dialog",
+  "first": 707,
+  "last": 707,
+  "speaker": "醍醐",
+  "text": "先生―――、",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S19_3-0276",
+  "kind": "dialog",
+  "first": 708,
+  "last": 708,
+  "speaker": "醍醐",
+  "text": "¦夜分«やふ゛ん»にすみませんが・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S19_3-0277",
+  "kind": "dialog",
+  "first": 711,
+  "last": 711,
+  "speaker": "龍山",
+  "text": "かまわぬよ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S19_3-0278",
+  "kind": "dialog",
+  "first": 712,
+  "last": 713,
+  "speaker": "龍山",
+  "text": "お¦主«ぬし»らが来る事は、\nあらかじめわかっておったわ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S19_3-0279",
+  "kind": "dialog",
+  "first": 714,
+  "last": 714,
+  "speaker": "京一",
+  "text": "それなら、",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S19_3-0280",
+  "kind": "dialog",
+  "first": 715,
+  "last": 716,
+  "speaker": "京一",
+  "text": "俺たちが\n聞きたいことも・・・だな？",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S19_3-0281",
+  "kind": "dialog",
+  "first": 717,
+  "last": 717,
+  "speaker": "龍山",
+  "text": "うむ・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S19_3-0282",
+  "kind": "dialog",
+  "first": 720,
+  "last": 720,
+  "speaker": "龍山",
+  "text": "{pr36}よ―――。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S19_3-0283",
+  "kind": "dialog",
+  "first": 721,
+  "last": 722,
+  "speaker": "龍山",
+  "text": "お¦主«ぬし»に、真実を話さねばならぬ時が\n来てしまったようじゃな・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S19_3-0284",
+  "kind": "dialog",
+  "first": 725,
+  "last": 725,
+  "speaker": "龍山",
+  "text": "１７年前―――、",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S19_3-0285",
+  "kind": "dialog",
+  "first": 731,
+  "last": 732,
+  "speaker": "龍山",
+  "text": "中国は¦福建省«ふっけんしょう»、¦客家«はっか»の村で\n繰り広げられた、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S19_3-0286",
+  "kind": "dialog",
+  "first": 734,
+  "last": 735,
+  "speaker": "龍山",
+  "text": "人の世の存続を¦賭«か»けた\n闘いの事を―――。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S19_3-0287",
+  "kind": "dialog",
+  "first": 737,
+  "last": 737,
+  "speaker": "龍山",
+  "text": "そして、お主の―――、",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S19_3-0288",
+  "kind": "dialog",
+  "first": 743,
+  "last": 744,
+  "speaker": "龍山",
+  "text": "¦因果«いんか゛»の輪から決して\n抜け出ることのできぬ、その、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S19_3-0289",
+  "kind": "dialog",
+  "first": 748,
+  "last": 748,
+  "speaker": "龍山",
+  "text": "¦出生«しゅっせい»の話を――――――。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S19_3-0290",
+  "kind": "dialog",
+  "first": 759,
+  "last": 759,
+  "speaker": "京一",
+  "text": "くそッ・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S19_3-0291",
+  "kind": "dialog",
+  "first": 760,
+  "last": 761,
+  "speaker": "京一",
+  "text": "結局、\n何もわからずじまい・・・か。",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S19_3-0292",
+  "kind": "dialog",
+  "first": 765,
+  "last": 765,
+  "speaker": "村雨",
+  "text": "あれだけの出血だ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S19_3-0293",
+  "kind": "dialog",
+  "first": 766,
+  "last": 767,
+  "speaker": "村雨",
+  "text": "あのジジイ・・・、\n多分、助からねェぜ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S19_3-0294",
+  "kind": "dialog",
+  "first": 768,
+  "last": 769,
+  "speaker": "村雨",
+  "text": "けど、¦あ«・»¦れ«・»は、俺たちが\nやったことじゃねェ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S19_3-0295",
+  "kind": "dialog",
+  "first": 772,
+  "last": 772,
+  "speaker": "美里",
+  "text": "・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S19_3-0296",
+  "kind": "dialog",
+  "first": 773,
+  "last": 774,
+  "speaker": "美里",
+  "text": "一体、\n誰があんなことを・・・。",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S19_3-0297",
+  "kind": "dialog",
+  "first": 778,
+  "last": 779,
+  "speaker": "御門",
+  "text": "あの傷と出血では、\n¦導摩«と゛うま»はもう助からないでしょう。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S19_3-0298",
+  "kind": "dialog",
+  "first": 780,
+  "last": 781,
+  "speaker": "御門",
+  "text": "ですが、あれは我々が手を下した\nものではない・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S19_3-0299",
+  "kind": "dialog",
+  "first": 782,
+  "last": 782,
+  "speaker": "御門",
+  "text": "一体、何者が・・・？",
+  "end": "_",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S19_3-0300",
+  "kind": "dialog",
+  "first": 786,
+  "last": 786,
+  "speaker": "村雨",
+  "text": "あれだけの出血だ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S19_3-0301",
+  "kind": "dialog",
+  "first": 787,
+  "last": 788,
+  "speaker": "村雨",
+  "text": "あのジジイ・・・、\n多分、助からねェぜ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S19_3-0302",
+  "kind": "dialog",
+  "first": 791,
+  "last": 792,
+  "speaker": "御門",
+  "text": "念のためいっておきますが、\nわたしは何もしていませんよ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S19_3-0303",
+  "kind": "dialog",
+  "first": 793,
+  "last": 794,
+  "speaker": "御門",
+  "text": "それに、さっきの戦いの影響とも\n考えにくい・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S19_3-0304",
+  "kind": "dialog",
+  "first": 797,
+  "last": 797,
+  "speaker": "美里",
+  "text": "それじゃあ・・・、",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S19_3-0305",
+  "kind": "dialog",
+  "first": 798,
+  "last": 799,
+  "speaker": "美里",
+  "text": "一体誰が、\nあんなことを・・・。",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S19_3-0306",
+  "kind": "dialog",
+  "first": 803,
+  "last": 804,
+  "speaker": "京一",
+  "text": "わからねェ。\nだが俺たちを、いや―――、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S19_3-0307",
+  "kind": "dialog",
+  "first": 805,
+  "last": 806,
+  "speaker": "京一",
+  "text": "{pr00}、お前を狙ってるのは\n相当な力の持ち主だってことだ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S19_3-0308",
+  "kind": "dialog",
+  "first": 807,
+  "last": 808,
+  "speaker": "京一",
+  "text": "これから・・・、\n¦厳«きひ゛»しくなりそうだな・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S19_3-0309",
+  "kind": "dialog",
+  "first": 816,
+  "last": 816,
+  "speaker": "伊周",
+  "text": "ハァ、ハァ・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S19_3-0310",
+  "kind": "dialog",
+  "first": 830,
+  "last": 831,
+  "speaker": "伊周",
+  "text": "パパ・・・今、あの方の所へ\n連れていってあげるからね・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S19_3-0311",
+  "kind": "dialog",
+  "first": 838,
+  "last": 838,
+  "speaker": "伊周",
+  "text": "―――！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S19_3-0312",
+  "kind": "dialog",
+  "first": 839,
+  "last": 839,
+  "speaker": "伊周",
+  "text": "アンタ・・・いつからそこに！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S19_3-0313",
+  "kind": "dialog",
+  "first": 840,
+  "last": 840,
+  "speaker": "男",
+  "text": "ふッ・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S19_3-0314",
+  "kind": "dialog",
+  "first": 841,
+  "last": 842,
+  "speaker": "男",
+  "text": "せっかく、与えてやった\n機会を逃すとは・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   3
+  ],
+  "code": ""
+ },
+ {
+  "id": "S19_3-0315",
+  "kind": "dialog",
+  "first": 843,
+  "last": 844,
+  "speaker": "男",
+  "text": "¦貴様等«きさまら»の¦怨恨«えんこん»、修羅と化するに\n¦相応«ふさわ»しいものとおもったが、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   3
+  ],
+  "code": ""
+ },
+ {
+  "id": "S19_3-0316",
+  "kind": "dialog",
+  "first": 853,
+  "last": 853,
+  "speaker": "男",
+  "text": "所詮は小物か―――。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S19_3-0317",
+  "kind": "dialog",
+  "first": 854,
+  "last": 855,
+  "speaker": "伊周",
+  "text": "そんなことより、\n早く・・・パパを助けてッ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S19_3-0318",
+  "kind": "dialog",
+  "first": 856,
+  "last": 857,
+  "speaker": "男",
+  "text": "死んだ者を生き返らせるなど\nそう¦容易«た　や　す»くないことは、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   3
+  ],
+  "code": ""
+ },
+ {
+  "id": "S19_3-0319",
+  "kind": "dialog",
+  "first": 858,
+  "last": 859,
+  "speaker": "男",
+  "text": "陰陽師である貴様等の方が\n¦周知«しゅうち»しておろう？",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   3
+  ],
+  "code": ""
+ },
+ {
+  "id": "S19_3-0320",
+  "kind": "dialog",
+  "first": 860,
+  "last": 861,
+  "speaker": "男",
+  "text": "ましてや貴様等如きに\nその価値はない―――。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   3
+  ],
+  "code": ""
+ },
+ {
+  "id": "S19_3-0321",
+  "kind": "dialog",
+  "first": 863,
+  "last": 863,
+  "speaker": "男",
+  "text": "失せろ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S19_3-0322",
+  "kind": "dialog",
+  "first": 864,
+  "last": 864,
+  "speaker": "伊周",
+  "text": "そんな・・・まさか、",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S19_3-0323",
+  "kind": "dialog",
+  "first": 873,
+  "last": 874,
+  "speaker": "伊周",
+  "text": "まさか、\nあんたがパパを・・・・・・？",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S19_3-0324",
+  "kind": "dialog",
+  "first": 876,
+  "last": 877,
+  "speaker": "男",
+  "text": "力なき者に、\n生きる資格はない。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   3
+  ],
+  "code": ""
+ },
+ {
+  "id": "S19_3-0325",
+  "kind": "dialog",
+  "first": 878,
+  "last": 879,
+  "speaker": "男",
+  "text": "ましてや、貴様のような\nクズは殺す価値もない。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   3
+  ],
+  "code": ""
+ },
+ {
+  "id": "S19_3-0326",
+  "kind": "dialog",
+  "first": 880,
+  "last": 881,
+  "speaker": "男",
+  "text": "もう一度だけいう。\n失せろ―――。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   3
+  ],
+  "code": ""
+ },
+ {
+  "id": "S19_3-0327",
+  "kind": "dialog",
+  "first": 883,
+  "last": 883,
+  "speaker": "伊周",
+  "text": "くッ・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S19_3-0328",
+  "kind": "dialog",
+  "first": 884,
+  "last": 885,
+  "speaker": "伊周",
+  "text": "てめェ、ブッ殺してやるッ！！\n式よッ――――――！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S19_3-0329",
+  "kind": "dialog",
+  "first": 901,
+  "last": 901,
+  "speaker": "男",
+  "text": "¦雑魚«さ゛こ»が・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S19_3-0330",
+  "kind": "dialog",
+  "first": 912,
+  "last": 912,
+  "speaker": "伊周",
+  "text": "―――ッ！？",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S19_3-0331",
+  "kind": "dialog",
+  "first": 917,
+  "last": 917,
+  "speaker": "伊周",
+  "text": "そ・・・、",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S19_3-0332",
+  "kind": "dialog",
+  "first": 920,
+  "last": 921,
+  "speaker": "伊周",
+  "text": "そん・・・な\n馬鹿な・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S19_3-0333",
+  "kind": "dialog",
+  "first": 929,
+  "last": 929,
+  "speaker": "男",
+  "text": "星は¦巡«めく゛»り―――、",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S19_3-0334",
+  "kind": "dialog",
+  "first": 931,
+  "last": 932,
+  "speaker": "男",
+  "text": "やがて・・・、\n時は満ちる―――。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   3
+  ],
+  "code": ""
+ },
+ {
+  "id": "S19_3-0335",
+  "kind": "dialog",
+  "first": 939,
+  "last": 940,
+  "speaker": "学生服の男",
+  "text": "そろそろ\n始末をつけるか・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   7
+  ],
+  "code": ""
+ },
+ {
+  "id": "S19_3-0336",
+  "kind": "dialog",
+  "first": 941,
+  "last": 942,
+  "speaker": "学生服の男",
+  "text": "待っているがよい。\n{pm}{pn}よ―――。",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   7
+  ],
+  "code": ""
+ },
+ {
+  "id": "S19_3-0337",
+  "kind": "caption",
+  "first": 949,
+  "last": 949,
+  "speaker": null,
+  "text": "龍山邸前｜｜｜夜",
+  "end": "",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S19_3-0338",
+  "kind": "dialog",
+  "first": 952,
+  "last": 953,
+  "speaker": "醍醐",
+  "text": "¦雨宿«あまやと゛»りをしていたら、すっかり\n遅くなってしまったな・・・。",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ }
+]

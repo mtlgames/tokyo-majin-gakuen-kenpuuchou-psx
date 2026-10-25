@@ -1,0 +1,163 @@
+r"""Scenario scripts: the last entry of each scenario ARC (docs/re/text.md). Shift-JIS, CRLF lines; same dialect as the
+NDS port, whose tools/scenario.py this follows (same Message fields, so NDS script JSON lines up).
+
+Dialogue:  '[ speaker ]row1r' CRLF '<full-width-space indent>row2wc'
+  a row ending in 'r' continues on the next line; the message ends with wc / wc_ / wNc.
+Narration: a line starting with a non-ASCII char and no tag.  Caption: 'fi<text>foc'.
+Inline codes: l<base>(<reading>) ruby; pm / pn / pa / prNN name variables.
+
+    python -X utf8 tools/scenario.py extract      # -> script/ja/Sxx_n.json (never touches script/en)
+    python -X utf8 tools/scenario.py roundtrip    # every script: re-encoding the Japanese gives the original bytes
+"""
+import json
+import re
+import sys
+from dataclasses import asdict, dataclass, field
+from pathlib import Path
+
+import arc
+
+ROOT = Path(__file__).resolve().parents[1]
+FW_SPACE = '　'
+TAG = re.compile(r'\[ (.*?) \]')
+END = re.compile(r'(wc_?|w\d+c|w|c|_)$')     # bare w / c / _ also occur (_ ends 6.5k lines before a choice)
+RUBY = re.compile(r'l([^(]+)\(([^)]*)\)')
+VAR = re.compile(r'pr\d+|pm|pn|pa')
+RECAP = re.compile(r'(ls\d\d)(.*)le$')       # Old School "story so far" lines (OL/), 13 cells each
+
+
+@dataclass
+class Message:
+    id: str
+    kind: str           # dialog | narration | caption
+    first: int          # line range [first, last]
+    last: int
+    speaker: str | None
+    text: str           # display form: ruby as ¦base«reading» (marks not in cp932, so never literal), vars as {pm}
+    end: str            # terminator code of the last row
+    eol: str            # '\r' if the last line ended in '\r\r\n'
+    indent: list = field(default_factory=list)   # leading full-width spaces of rows 2.. (layout, not text)
+    code: str = ''      # recap: its 'lsNN' line code
+
+
+def _display(s):
+    return VAR.sub(lambda m: '{%s}' % m.group(0), RUBY.sub(r'¦\1«\2»', s))
+
+
+def _raw(s):
+    return re.sub(r'\{(pr\d+|pm|pn|pa)\}', r'\1', re.sub(r'¦([^«]*)«([^»]*)»', r'l\1(\2)', s))
+
+
+def _lines(data):
+    out = []
+    for b in data.split(b'\r\n'):
+        eol = '\r' if b.endswith(b'\r') else ''
+        try:
+            out.append((b[:len(b) - len(eol)].decode('cp932'), eol))
+        except UnicodeDecodeError:
+            out.append((None, eol))
+    return out
+
+
+def parse(data: bytes, sid: str) -> list:
+    lines = _lines(data)
+    msgs = []
+    i = 0
+    while i < len(lines):
+        s, eol = lines[i]
+        mid = f'{sid}-{len(msgs) + 1:04d}'
+        recap = s and RECAP.match(s)
+        if s and s.startswith('fi') and s.endswith('foc') and not s.isascii():
+            msgs.append(Message(mid, 'caption', i, i, None, _display(s[2:-3]), '', eol))
+        elif recap:
+            msgs.append(Message(mid, 'recap', i, i, None, _display(recap.group(2)), 'le', eol, code=recap.group(1)))
+        elif s and (s.startswith('[ ') or s[0] > '\x7f' or (RUBY.match(s) and not s[1].isascii())):
+            tag = TAG.match(s)
+            rows = [s[tag.end():] if tag else s]
+            first, indent = i, []
+            while rows[-1].endswith('r') and i + 1 < len(lines) and lines[i + 1][0] is not None:
+                rows[-1] = rows[-1][:-1]
+                i += 1
+                row = lines[i][0].lstrip(FW_SPACE)
+                indent.append(len(lines[i][0]) - len(row))
+                rows.append(row)
+            e = END.search(rows[-1])
+            end = e.group(0) if e else ''
+            rows[-1] = rows[-1][:len(rows[-1]) - len(end)]
+            msgs.append(Message(mid, 'dialog' if tag else 'narration', first, i,
+                                tag.group(1) if tag else None, '\n'.join(map(_display, rows)),
+                                end, lines[i][1], indent))
+        i += 1
+    return msgs
+
+
+def encode_ja(m: Message) -> list:
+    """The original lines of a message, rebuilt from its fields (roundtrip check)."""
+    if m.kind == 'caption':
+        return [('fi' + _raw(m.text) + 'foc' + m.eol).encode('cp932')]
+    if m.kind == 'recap':
+        return [(m.code + _raw(m.text) + 'le' + m.eol).encode('cp932')]
+    rows = [_raw(r) for r in m.text.split('\n')]
+    out = []
+    for k, row in enumerate(rows):
+        head = (f'[ {m.speaker} ]' if m.kind == 'dialog' else '') if k == 0 else FW_SPACE * m.indent[k - 1]
+        tail = 'r' if k < len(rows) - 1 else m.end + m.eol
+        out.append((head + row + tail).encode('cp932'))
+    return out
+
+
+def rebuild(data: bytes, sid: str, encode) -> bytes:
+    lines = data.split(b'\r\n')
+    for m in reversed(parse(data, sid)):
+        new = encode(m)
+        if new is not None:
+            lines[m.first:m.last + 1] = new
+    return b'\r\n'.join(lines)
+
+
+def scripts(trees=(ROOT / 'work/disc1/tree', ROOT / 'work/disc2/tree')):
+    """(sid 'S01_1', disc path, arc entries, text index) for every scenario script; OL/ (Old School) included."""
+    seen = set()
+    for tree in trees:
+        for p in sorted((tree / 'DATA').rglob('S*_*.ARC')):
+            if p.name in seen or p.parent.name == 'DATA':          # DATA/S_SYS.ARC is not a scenario
+                continue
+            seen.add(p.name)
+            ents, _ = arc.parse(p.read_bytes())
+            yield p.stem, p.relative_to(tree).as_posix(), ents, len(ents) - 1
+
+
+def text_of(entry):
+    return entry.rstrip(b'\0')
+
+
+def _cli():
+    cmd = sys.argv[1]
+    if cmd == 'extract':
+        out = ROOT / 'script' / 'ja'
+        out.mkdir(parents=True, exist_ok=True)
+        n = 0
+        for sid, _, ents, ti in scripts():
+            msgs = [asdict(m) for m in parse(text_of(ents[ti]), sid)]
+            n += len(msgs)
+            (out / f'{sid}.json').write_text(json.dumps(msgs, ensure_ascii=False, indent=1), 'utf-8')
+        print('wrote', out, n, 'messages')
+    elif cmd == 'roundtrip':
+        bad = 0
+        for sid, _, ents, ti in scripts():
+            t = text_of(ents[ti])
+            if rebuild(t, sid, encode_ja) != t:
+                bad += 1
+                print('MISMATCH', sid)
+            covered = {k for m in parse(t, sid) for k in range(m.first, m.last + 1)}
+            for k, (s, _) in enumerate(_lines(t)):
+                # text the parser missed; '/N comment' labels and 'command/comment' lines are dev notes, not shown
+                if k not in covered and (s is None or not s.split('/')[0].isascii()):
+                    bad += 1
+                    print('UNCOVERED', sid, k, s)
+        print('roundtrip', 'ok' if not bad else f'{bad} bad')
+        sys.exit(1 if bad else 0)
+
+
+if __name__ == '__main__':
+    _cli()

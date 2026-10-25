@@ -1,0 +1,3544 @@
+[
+ {
+  "id": "S05_2-0001",
+  "kind": "dialog",
+  "first": 2,
+  "last": 2,
+  "speaker": "嵯峨野",
+  "text": "どうして・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S05_2-0002",
+  "kind": "dialog",
+  "first": 3,
+  "last": 4,
+  "speaker": "嵯峨野",
+  "text": "ここは、\nボクの世界なのに・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   5
+  ],
+  "code": ""
+ },
+ {
+  "id": "S05_2-0003",
+  "kind": "dialog",
+  "first": 5,
+  "last": 6,
+  "speaker": "嵯峨野",
+  "text": "・・・やっぱりダメなんだ。\nボクなんか・・・、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   5
+  ],
+  "code": ""
+ },
+ {
+  "id": "S05_2-0004",
+  "kind": "dialog",
+  "first": 7,
+  "last": 7,
+  "speaker": "嵯峨野",
+  "text": "生きていても・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S05_2-0005",
+  "kind": "dialog",
+  "first": 9,
+  "last": 9,
+  "speaker": "京一",
+  "text": "なッ、なんだ！？",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S05_2-0006",
+  "kind": "dialog",
+  "first": 10,
+  "last": 10,
+  "speaker": "小蒔",
+  "text": "くッ、崩れるよッ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S05_2-0007",
+  "kind": "dialog",
+  "first": 14,
+  "last": 15,
+  "speaker": "藤咲",
+  "text": "ダメ・・・、\n麗司ッ、やめてッ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S05_2-0008",
+  "kind": "dialog",
+  "first": 19,
+  "last": 20,
+  "speaker": "嵯峨野",
+  "text": "いいんだよ・・・もう、\nボクは疲れたんだ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   5
+  ],
+  "code": ""
+ },
+ {
+  "id": "S05_2-0009",
+  "kind": "dialog",
+  "first": 21,
+  "last": 21,
+  "speaker": "嵯峨野",
+  "text": "そう、生きることにね・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S05_2-0010",
+  "kind": "dialog",
+  "first": 25,
+  "last": 26,
+  "speaker": "藤咲",
+  "text": "ダメよッ、\nそんなこといわないで！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S05_2-0011",
+  "kind": "dialog",
+  "first": 27,
+  "last": 28,
+  "speaker": "藤咲",
+  "text": "生きて・・・生きて、あんたを\nいじめた奴らを見返してやるのッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S05_2-0012",
+  "kind": "dialog",
+  "first": 29,
+  "last": 30,
+  "speaker": "藤咲",
+  "text": "そのための《力》じゃないッ！！\n自信を持って！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S05_2-0013",
+  "kind": "dialog",
+  "first": 31,
+  "last": 32,
+  "speaker": "藤咲",
+  "text": "生きるのに疲れたなんて・・・、\nそんな―――、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S05_2-0014",
+  "kind": "dialog",
+  "first": 34,
+  "last": 35,
+  "speaker": "藤咲",
+  "text": "あの子みたいなこと、\nいわないで・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S05_2-0015",
+  "kind": "dialog",
+  "first": 36,
+  "last": 36,
+  "speaker": "京一",
+  "text": "藤咲、お前・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S05_2-0016",
+  "kind": "dialog",
+  "first": 37,
+  "last": 38,
+  "speaker": "小蒔",
+  "text": "見てッ、\n嵯峨野クンの姿が・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S05_2-0017",
+  "kind": "dialog",
+  "first": 42,
+  "last": 42,
+  "speaker": "小蒔",
+  "text": "消えてく・・・・・・。",
+  "end": "",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S05_2-0018",
+  "kind": "dialog",
+  "first": 53,
+  "last": 54,
+  "speaker": "小蒔",
+  "text": "砂漠が崩れるッ！！\n早く、ここから出ないと―――。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S05_2-0019",
+  "kind": "dialog",
+  "first": 57,
+  "last": 58,
+  "speaker": "京一",
+  "text": "出るったって、\nここは夢の中だろッ！？",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S05_2-0020",
+  "kind": "dialog",
+  "first": 59,
+  "last": 59,
+  "speaker": "京一",
+  "text": "一体どうすりゃ・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S05_2-0021",
+  "kind": "dialog",
+  "first": 62,
+  "last": 63,
+  "speaker": "小蒔",
+  "text": "ボクたち、\nどうなっちゃうの・・・？",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S05_2-0022",
+  "kind": "dialog",
+  "first": 64,
+  "last": 65,
+  "speaker": "小蒔",
+  "text": "どうやったら、この悪夢から、\n醒めることが―――。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S05_2-0023",
+  "kind": "dialog",
+  "first": 68,
+  "last": 68,
+  "speaker": "醍醐",
+  "text": "―――しッ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S05_2-0024",
+  "kind": "dialog",
+  "first": 69,
+  "last": 69,
+  "speaker": "醍醐",
+  "text": "なにか、聞こえる。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S05_2-0025",
+  "kind": "dialog",
+  "first": 73,
+  "last": 74,
+  "speaker": "犬の声",
+  "text": "ワン、ワンッ。\nワオオオ―――ンッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   5
+  ],
+  "code": ""
+ },
+ {
+  "id": "S05_2-0026",
+  "kind": "dialog",
+  "first": 81,
+  "last": 81,
+  "speaker": "藤咲",
+  "text": "エル・・・？",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S05_2-0027",
+  "kind": "dialog",
+  "first": 83,
+  "last": 84,
+  "speaker": "藤咲",
+  "text": "エルだわ・・・、\nあたしの犬よッ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S05_2-0028",
+  "kind": "dialog",
+  "first": 86,
+  "last": 86,
+  "speaker": "京一",
+  "text": "この鳴き声は・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S05_2-0029",
+  "kind": "dialog",
+  "first": 87,
+  "last": 87,
+  "speaker": "小蒔",
+  "text": "実際の世界から―――？",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S05_2-0030",
+  "kind": "dialog",
+  "first": 89,
+  "last": 89,
+  "speaker": "藤咲",
+  "text": "エルッ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S05_2-0031",
+  "kind": "dialog",
+  "first": 90,
+  "last": 90,
+  "speaker": "藤咲",
+  "text": "エル―――ッ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S05_2-0032",
+  "kind": "dialog",
+  "first": 97,
+  "last": 97,
+  "speaker": "小蒔",
+  "text": "ここは・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S05_2-0033",
+  "kind": "dialog",
+  "first": 98,
+  "last": 99,
+  "speaker": "小蒔",
+  "text": "この部屋は・・・、\nボクたちが閉じ込められた所だね。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S05_2-0034",
+  "kind": "dialog",
+  "first": 100,
+  "last": 100,
+  "speaker": "醍醐",
+  "text": "うむ・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S05_2-0035",
+  "kind": "dialog",
+  "first": 104,
+  "last": 104,
+  "speaker": "藤咲",
+  "text": "エル・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S05_2-0036",
+  "kind": "dialog",
+  "first": 106,
+  "last": 107,
+  "speaker": "藤咲",
+  "text": "・・・よしよし。\nやっぱり、あんただったのね。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S05_2-0037",
+  "kind": "dialog",
+  "first": 109,
+  "last": 109,
+  "speaker": "エル",
+  "text": "クウウーン・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S05_2-0038",
+  "kind": "dialog",
+  "first": 110,
+  "last": 111,
+  "speaker": "藤咲",
+  "text": "ありがとう・・・。\nありがとう、エル・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S05_2-0039",
+  "kind": "dialog",
+  "first": 114,
+  "last": 114,
+  "speaker": "醍醐",
+  "text": "嵯峨野は・・・？",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S05_2-0040",
+  "kind": "dialog",
+  "first": 115,
+  "last": 116,
+  "speaker": "京一",
+  "text": "向こうに倒れてるぜ。\nもしかして・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S05_2-0041",
+  "kind": "dialog",
+  "first": 119,
+  "last": 120,
+  "speaker": "藤咲",
+  "text": "大丈夫・・・。\n死んではいないわ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S05_2-0042",
+  "kind": "dialog",
+  "first": 121,
+  "last": 121,
+  "speaker": "醍醐",
+  "text": "そうか・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S05_2-0043",
+  "kind": "dialog",
+  "first": 123,
+  "last": 123,
+  "speaker": "藤咲",
+  "text": "でも・・・、",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S05_2-0044",
+  "kind": "dialog",
+  "first": 124,
+  "last": 125,
+  "speaker": "藤咲",
+  "text": "もう・・・、意識は、\n戻らないかも知れない。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S05_2-0045",
+  "kind": "dialog",
+  "first": 127,
+  "last": 127,
+  "speaker": "京一",
+  "text": "どういうことだよ？",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S05_2-0046",
+  "kind": "dialog",
+  "first": 128,
+  "last": 129,
+  "speaker": "藤咲",
+  "text": "麗司の心は、夢の世界に\n閉じこもってしまったから・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S05_2-0047",
+  "kind": "dialog",
+  "first": 130,
+  "last": 131,
+  "speaker": "藤咲",
+  "text": "現実から・・・、\nいじめられる毎日から逃げて、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S05_2-0048",
+  "kind": "dialog",
+  "first": 132,
+  "last": 133,
+  "speaker": "藤咲",
+  "text": "自分だけの¦楽園«く　に»へ、\n行ってしまったのよ・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S05_2-0049",
+  "kind": "dialog",
+  "first": 134,
+  "last": 134,
+  "speaker": "藤咲",
+  "text": "あの子と・・・、",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S05_2-0050",
+  "kind": "dialog",
+  "first": 135,
+  "last": 135,
+  "speaker": "藤咲",
+  "text": "あたしの弟と、同じように・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S05_2-0051",
+  "kind": "dialog",
+  "first": 138,
+  "last": 138,
+  "speaker": "小蒔",
+  "text": "キミの弟って―――。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S05_2-0052",
+  "kind": "dialog",
+  "first": 141,
+  "last": 141,
+  "speaker": "藤咲",
+  "text": "・・・死んだよ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S05_2-0053",
+  "kind": "dialog",
+  "first": 142,
+  "last": 142,
+  "speaker": "小蒔",
+  "text": "え？",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S05_2-0054",
+  "kind": "dialog",
+  "first": 143,
+  "last": 144,
+  "speaker": "藤咲",
+  "text": "この廃ビルの屋上から\n飛び降りて・・・ね。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S05_2-0055",
+  "kind": "dialog",
+  "first": 145,
+  "last": 145,
+  "speaker": "小蒔",
+  "text": "そッ、そんな・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S05_2-0056",
+  "kind": "dialog",
+  "first": 147,
+  "last": 148,
+  "speaker": "藤咲",
+  "text": "学校でのイジメが\n原因だった・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S05_2-0057",
+  "kind": "dialog",
+  "first": 149,
+  "last": 149,
+  "speaker": "醍醐",
+  "text": "・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S05_2-0058",
+  "kind": "dialog",
+  "first": 150,
+  "last": 151,
+  "speaker": "藤咲",
+  "text": "メモ書きみたいな、\n遺書には―――、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S05_2-0059",
+  "kind": "dialog",
+  "first": 152,
+  "last": 153,
+  "speaker": "藤咲",
+  "text": "生きていくのに、疲れました。\nお姉ちゃんごめんなさい―――て。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S05_2-0060",
+  "kind": "dialog",
+  "first": 154,
+  "last": 154,
+  "speaker": "藤咲",
+  "text": "ただそれだけが、書いてあった。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S05_2-0061",
+  "kind": "dialog",
+  "first": 156,
+  "last": 157,
+  "speaker": "藤咲",
+  "text": "そのあと、あたしは弟をいじめた\n奴らを捜し出して、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S05_2-0062",
+  "kind": "dialog",
+  "first": 158,
+  "last": 159,
+  "speaker": "藤咲",
+  "text": "ひとりずつ、\n半殺しにしてやった。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S05_2-0063",
+  "kind": "dialog",
+  "first": 160,
+  "last": 161,
+  "speaker": "藤咲",
+  "text": "けど、あの子が受けた心の痛みは\nそんなもんじゃないッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S05_2-0064",
+  "kind": "dialog",
+  "first": 162,
+  "last": 163,
+  "speaker": "藤咲",
+  "text": "１０歳そこらの子供に、生よりも\n死を選ばせるくらいだからね。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S05_2-0065",
+  "kind": "dialog",
+  "first": 165,
+  "last": 165,
+  "speaker": "藤咲",
+  "text": "だから・・・、",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S05_2-0066",
+  "kind": "dialog",
+  "first": 166,
+  "last": 166,
+  "speaker": "藤咲",
+  "text": "だから、あたしは―――。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S05_2-0067",
+  "kind": "dialog",
+  "first": 167,
+  "last": 167,
+  "speaker": "醍醐",
+  "text": "嵯峨野にいったのか・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S05_2-0068",
+  "kind": "dialog",
+  "first": 168,
+  "last": 168,
+  "speaker": "藤咲",
+  "text": "あァ・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S05_2-0069",
+  "kind": "dialog",
+  "first": 170,
+  "last": 170,
+  "speaker": "藤咲",
+  "text": "どんな手を使ってもいい。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S05_2-0070",
+  "kind": "dialog",
+  "first": 171,
+  "last": 172,
+  "speaker": "藤咲",
+  "text": "やられたことは、\n倍以上にして返してやれッ、てね。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S05_2-0071",
+  "kind": "dialog",
+  "first": 173,
+  "last": 173,
+  "speaker": "醍醐",
+  "text": "・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S05_2-0072",
+  "kind": "dialog",
+  "first": 175,
+  "last": 175,
+  "speaker": "藤咲",
+  "text": "だって、そうじゃないかッ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S05_2-0073",
+  "kind": "dialog",
+  "first": 176,
+  "last": 177,
+  "speaker": "藤咲",
+  "text": "自分を殺すくらいの\n勇気と¦強さ«ちから»があるなら、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S05_2-0074",
+  "kind": "dialog",
+  "first": 178,
+  "last": 179,
+  "speaker": "藤咲",
+  "text": "それを、やった奴に\n向けてやればいいッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S05_2-0075",
+  "kind": "dialog",
+  "first": 181,
+  "last": 181,
+  "speaker": "藤咲",
+  "text": "・・・そうじゃないかッ。",
+  "end": "_",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S05_2-0076",
+  "kind": "dialog",
+  "first": 182,
+  "last": 183,
+  "speaker": "藤咲",
+  "text": "・・・わかったようなこと、\nいわないでよ・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S05_2-0077",
+  "kind": "dialog",
+  "first": 184,
+  "last": 185,
+  "speaker": "藤咲",
+  "text": "あの子の痛みも、麗司の痛みも、\nきっと本人にしか、わからない。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S05_2-0078",
+  "kind": "dialog",
+  "first": 187,
+  "last": 187,
+  "speaker": "藤咲",
+  "text": "あたしだって、本当は・・・、",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S05_2-0079",
+  "kind": "dialog",
+  "first": 188,
+  "last": 189,
+  "speaker": "藤咲",
+  "text": "きっと、その半分だって、わかって\nあげられなかったよ・・・。",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S05_2-0080",
+  "kind": "dialog",
+  "first": 190,
+  "last": 190,
+  "speaker": "藤咲",
+  "text": "そうだろ！？",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S05_2-0081",
+  "kind": "dialog",
+  "first": 191,
+  "last": 192,
+  "speaker": "藤咲",
+  "text": "イジメをする奴なんて、\n死ねばいいッ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S05_2-0082",
+  "kind": "dialog",
+  "first": 194,
+  "last": 195,
+  "speaker": "藤咲",
+  "text": "奴らの方が、よっぽど、\n生きてる資格なんかない・・・。",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S05_2-0083",
+  "kind": "dialog",
+  "first": 196,
+  "last": 196,
+  "speaker": "藤咲",
+  "text": "なんで・・・なんでだよッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S05_2-0084",
+  "kind": "dialog",
+  "first": 197,
+  "last": 198,
+  "speaker": "藤咲",
+  "text": "どうしてそんなことが、\nあんたにいえる！？",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S05_2-0085",
+  "kind": "dialog",
+  "first": 200,
+  "last": 201,
+  "speaker": "藤咲",
+  "text": "あんたに、あの子や麗司の痛みが\nどうしてわかるのさッ！？",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S05_2-0086",
+  "kind": "dialog",
+  "first": 203,
+  "last": 204,
+  "speaker": "藤咲",
+  "text": "・・・フンッ。\nあんたのいいたいことはわかるよ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S05_2-0087",
+  "kind": "dialog",
+  "first": 205,
+  "last": 206,
+  "speaker": "藤咲",
+  "text": "でも、そんなこと、\nもう聞き飽きたんだよ・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S05_2-0088",
+  "kind": "dialog",
+  "first": 208,
+  "last": 209,
+  "speaker": "藤咲",
+  "text": "イジメを苦にしての自殺なら、\nいじめた奴は裁かれるべきだッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S05_2-0089",
+  "kind": "dialog",
+  "first": 210,
+  "last": 211,
+  "speaker": "藤咲",
+  "text": "奴らのせいで、\nあの子は死んだんだ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S05_2-0090",
+  "kind": "dialog",
+  "first": 213,
+  "last": 214,
+  "speaker": "藤咲",
+  "text": "だったら、立派な\n殺人罪じゃないか・・・。",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S05_2-0091",
+  "kind": "dialog",
+  "first": 215,
+  "last": 216,
+  "speaker": "藤咲",
+  "text": "・・・同情なんか、\nまっぴらだよッ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S05_2-0092",
+  "kind": "dialog",
+  "first": 217,
+  "last": 218,
+  "speaker": "藤咲",
+  "text": "あの子の痛みも、麗司の痛みも、\n本人にしか、わからない。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S05_2-0093",
+  "kind": "dialog",
+  "first": 220,
+  "last": 221,
+  "speaker": "藤咲",
+  "text": "あたしたちには・・・、\nわかってやれない・・・。",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S05_2-0094",
+  "kind": "dialog",
+  "first": 223,
+  "last": 224,
+  "speaker": "藤咲",
+  "text": "・・・フン。\nなにも答えられないかい？",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S05_2-0095",
+  "kind": "dialog",
+  "first": 226,
+  "last": 226,
+  "speaker": "藤咲",
+  "text": "そうだろうね・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S05_2-0096",
+  "kind": "dialog",
+  "first": 227,
+  "last": 228,
+  "speaker": "藤咲",
+  "text": "どうせ、あんたたちには\n関係のない話さ・・・。",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S05_2-0097",
+  "kind": "dialog",
+  "first": 229,
+  "last": 229,
+  "speaker": "小蒔",
+  "text": "・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S05_2-0098",
+  "kind": "dialog",
+  "first": 230,
+  "last": 230,
+  "speaker": "醍醐",
+  "text": "・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S05_2-0099",
+  "kind": "dialog",
+  "first": 233,
+  "last": 233,
+  "speaker": "醍醐",
+  "text": "俺は―――、",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S05_2-0100",
+  "kind": "dialog",
+  "first": 234,
+  "last": 235,
+  "speaker": "醍醐",
+  "text": "いじめられたこともないし、\n誰かをいじめたこともない。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S05_2-0101",
+  "kind": "dialog",
+  "first": 236,
+  "last": 237,
+  "speaker": "醍醐",
+  "text": "だから俺には、こんなことを\nいう資格はないかもしれない。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S05_2-0102",
+  "kind": "dialog",
+  "first": 238,
+  "last": 238,
+  "speaker": "藤咲",
+  "text": "・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S05_2-0103",
+  "kind": "dialog",
+  "first": 239,
+  "last": 240,
+  "speaker": "醍醐",
+  "text": "だが・・・、\nひとつだけいえることは―――、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S05_2-0104",
+  "kind": "dialog",
+  "first": 241,
+  "last": 242,
+  "speaker": "醍醐",
+  "text": "自分を殺すことに、\n力の強さは必要ないってことだ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S05_2-0105",
+  "kind": "dialog",
+  "first": 243,
+  "last": 244,
+  "speaker": "醍醐",
+  "text": "お前も、嵯峨野も、\n強さってもんを誤解してる。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S05_2-0106",
+  "kind": "dialog",
+  "first": 245,
+  "last": 246,
+  "speaker": "醍醐",
+  "text": "本当の強さは、自分の心に\n負けない勇気なんじゃないのか？",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S05_2-0107",
+  "kind": "dialog",
+  "first": 247,
+  "last": 248,
+  "speaker": "醍醐",
+  "text": "自分の心に負けて、\n何で他人に勝つ事ができるんだ？",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S05_2-0108",
+  "kind": "dialog",
+  "first": 253,
+  "last": 253,
+  "speaker": "唐栖",
+  "text": "クックックッ・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S05_2-0109",
+  "kind": "dialog",
+  "first": 254,
+  "last": 255,
+  "speaker": "唐栖",
+  "text": "この¦東京«ま　ち»で、何を信じろって\nいうんだい・・・？",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S05_2-0110",
+  "kind": "dialog",
+  "first": 256,
+  "last": 256,
+  "speaker": "唐栖",
+  "text": "日々おこる、殺人、¦恐喝«きょうかつ»、¦強盗«こ゛うとう»。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S05_2-0111",
+  "kind": "dialog",
+  "first": 257,
+  "last": 258,
+  "speaker": "唐栖",
+  "text": "犯罪の芽は\n¦摘«つ»んでも¦摘«つ»みきれないほど、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S05_2-0112",
+  "kind": "dialog",
+  "first": 259,
+  "last": 259,
+  "speaker": "唐栖",
+  "text": "この世に、¦溢«あふ»れている・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S05_2-0113",
+  "kind": "dialog",
+  "first": 261,
+  "last": 262,
+  "speaker": "唐栖",
+  "text": "¦粛正«しゅくせい»が必要なんだよ・・・、\nこの¦東京«ま　ち»は・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S05_2-0114",
+  "kind": "dialog",
+  "first": 266,
+  "last": 266,
+  "speaker": "醍醐",
+  "text": "違うッ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S05_2-0115",
+  "kind": "dialog",
+  "first": 267,
+  "last": 267,
+  "speaker": "小蒔",
+  "text": "醍醐・・・クン？",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S05_2-0116",
+  "kind": "dialog",
+  "first": 268,
+  "last": 268,
+  "speaker": "醍醐",
+  "text": "違う・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S05_2-0117",
+  "kind": "dialog",
+  "first": 269,
+  "last": 270,
+  "speaker": "醍醐",
+  "text": "《力》は、そのために\nあるんじゃないッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S05_2-0118",
+  "kind": "dialog",
+  "first": 271,
+  "last": 271,
+  "speaker": "醍醐",
+  "text": "嵯峨野は、負けてしまったんだ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S05_2-0119",
+  "kind": "dialog",
+  "first": 272,
+  "last": 272,
+  "speaker": "醍醐",
+  "text": "自分の・・・心に。",
+  "end": "_",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S05_2-0120",
+  "kind": "dialog",
+  "first": 273,
+  "last": 273,
+  "speaker": "藤咲",
+  "text": "・・・・・・。",
+  "end": "_",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S05_2-0121",
+  "kind": "dialog",
+  "first": 276,
+  "last": 276,
+  "speaker": "高見沢",
+  "text": "ああ、そうか～ッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S05_2-0122",
+  "kind": "dialog",
+  "first": 277,
+  "last": 278,
+  "speaker": "高見沢",
+  "text": "あなたの後ろにいたのって、\n弟さんだったのねッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   5
+  ],
+  "code": ""
+ },
+ {
+  "id": "S05_2-0123",
+  "kind": "dialog",
+  "first": 279,
+  "last": 279,
+  "speaker": "藤咲",
+  "text": "え・・・ッ？",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S05_2-0124",
+  "kind": "dialog",
+  "first": 280,
+  "last": 281,
+  "speaker": "高見沢",
+  "text": "ずっと、あなたのこと\n心配してたよォ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   5
+  ],
+  "code": ""
+ },
+ {
+  "id": "S05_2-0125",
+  "kind": "dialog",
+  "first": 284,
+  "last": 284,
+  "speaker": "藤咲",
+  "text": "なッ、なに、いってんだッ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S05_2-0126",
+  "kind": "dialog",
+  "first": 285,
+  "last": 286,
+  "speaker": "藤咲",
+  "text": "テキトーなこと\nいってんじゃないよッ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S05_2-0127",
+  "kind": "dialog",
+  "first": 289,
+  "last": 289,
+  "speaker": "高見沢",
+  "text": "あッ・・・、もう行くって。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S05_2-0128",
+  "kind": "dialog",
+  "first": 290,
+  "last": 291,
+  "speaker": "高見沢",
+  "text": "{pr05}たちに、\nありがとうっていってるゥ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   5
+  ],
+  "code": ""
+ },
+ {
+  "id": "S05_2-0129",
+  "kind": "dialog",
+  "first": 293,
+  "last": 293,
+  "speaker": "高見沢",
+  "text": "それから、あなたには―――、",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S05_2-0130",
+  "kind": "dialog",
+  "first": 294,
+  "last": 294,
+  "speaker": "高見沢",
+  "text": "ごめんね、ッて・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S05_2-0131",
+  "kind": "dialog",
+  "first": 295,
+  "last": 296,
+  "speaker": "高見沢",
+  "text": "もう、僕のために\n苦しまないで・・・ッて。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   5
+  ],
+  "code": ""
+ },
+ {
+  "id": "S05_2-0132",
+  "kind": "dialog",
+  "first": 299,
+  "last": 299,
+  "speaker": "藤咲",
+  "text": "ふッ、ふざけるなッ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S05_2-0133",
+  "kind": "dialog",
+  "first": 301,
+  "last": 302,
+  "speaker": "藤咲",
+  "text": "そういえばあたしが、¦改心«かいしん»する\nとでも、おもってんのかいッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S05_2-0134",
+  "kind": "dialog",
+  "first": 303,
+  "last": 303,
+  "speaker": "藤咲",
+  "text": "ふざけ―――！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S05_2-0135",
+  "kind": "dialog",
+  "first": 308,
+  "last": 308,
+  "speaker": "藤咲",
+  "text": "え？",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S05_2-0136",
+  "kind": "dialog",
+  "first": 309,
+  "last": 309,
+  "speaker": "高見沢",
+  "text": "ふふふッ・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S05_2-0137",
+  "kind": "dialog",
+  "first": 313,
+  "last": 313,
+  "speaker": "藤咲",
+  "text": "¦弘司«こうし゛»・・・？",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S05_2-0138",
+  "kind": "dialog",
+  "first": 320,
+  "last": 320,
+  "speaker": "藤咲",
+  "text": "どッ、どうして・・・？",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S05_2-0139",
+  "kind": "dialog",
+  "first": 321,
+  "last": 322,
+  "speaker": "藤咲",
+  "text": "どッ、どうして、\nあんたの声が―――。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S05_2-0140",
+  "kind": "dialog",
+  "first": 323,
+  "last": 323,
+  "speaker": "藤咲",
+  "text": "まさか―――、",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S05_2-0141",
+  "kind": "dialog",
+  "first": 326,
+  "last": 326,
+  "speaker": "高見沢",
+  "text": "あなたは、¦可愛«かわい»そうな人・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S05_2-0142",
+  "kind": "dialog",
+  "first": 327,
+  "last": 328,
+  "speaker": "高見沢",
+  "text": "自分を傷つける事でしか\n人を愛する事ができない。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   5
+  ],
+  "code": ""
+ },
+ {
+  "id": "S05_2-0143",
+  "kind": "dialog",
+  "first": 329,
+  "last": 329,
+  "speaker": "高見沢",
+  "text": "だから、教えてあげる・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S05_2-0144",
+  "kind": "dialog",
+  "first": 330,
+  "last": 330,
+  "speaker": "高見沢",
+  "text": "わたしの《力》で―――。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S05_2-0145",
+  "kind": "dialog",
+  "first": 331,
+  "last": 331,
+  "speaker": "高見沢",
+  "text": "聞かせてあげる・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S05_2-0146",
+  "kind": "dialog",
+  "first": 332,
+  "last": 333,
+  "speaker": "高見沢",
+  "text": "誰もに等しく\n愛が降り注いでいる事を―――。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   5
+  ],
+  "code": ""
+ },
+ {
+  "id": "S05_2-0147",
+  "kind": "dialog",
+  "first": 339,
+  "last": 339,
+  "speaker": "藤咲",
+  "text": "弘司・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S05_2-0148",
+  "kind": "dialog",
+  "first": 340,
+  "last": 340,
+  "speaker": "藤咲",
+  "text": "ごめん・・・、ごめんね。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S05_2-0149",
+  "kind": "dialog",
+  "first": 341,
+  "last": 341,
+  "speaker": "藤咲",
+  "text": "あたし・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S05_2-0150",
+  "kind": "dialog",
+  "first": 345,
+  "last": 345,
+  "speaker": "藤咲",
+  "text": "あたし・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S05_2-0151",
+  "kind": "dialog",
+  "first": 346,
+  "last": 346,
+  "speaker": "高見沢",
+  "text": "・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S05_2-0152",
+  "kind": "dialog",
+  "first": 347,
+  "last": 347,
+  "speaker": "藤咲",
+  "text": "あッ・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S05_2-0153",
+  "kind": "dialog",
+  "first": 351,
+  "last": 351,
+  "speaker": "藤咲",
+  "text": "ちょっと、待ってッ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S05_2-0154",
+  "kind": "dialog",
+  "first": 352,
+  "last": 352,
+  "speaker": "藤咲",
+  "text": "まだ、話したいことが―――ッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S05_2-0155",
+  "kind": "dialog",
+  "first": 359,
+  "last": 359,
+  "speaker": "藤咲",
+  "text": "・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S05_2-0156",
+  "kind": "dialog",
+  "first": 360,
+  "last": 361,
+  "speaker": "藤咲",
+  "text": "あたしの方こそ、\nありがとう・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S05_2-0157",
+  "kind": "dialog",
+  "first": 362,
+  "last": 362,
+  "speaker": "藤咲",
+  "text": "さようなら・・・。",
+  "end": "_",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S05_2-0158",
+  "kind": "dialog",
+  "first": 366,
+  "last": 366,
+  "speaker": "藤咲",
+  "text": "そんなこと・・・、",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S05_2-0159",
+  "kind": "dialog",
+  "first": 367,
+  "last": 368,
+  "speaker": "藤咲",
+  "text": "誰も・・・、\n教えてはくれなかった・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S05_2-0160",
+  "kind": "dialog",
+  "first": 369,
+  "last": 369,
+  "speaker": "藤咲",
+  "text": "・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S05_2-0161",
+  "kind": "dialog",
+  "first": 370,
+  "last": 370,
+  "speaker": "藤咲",
+  "text": "あたし・・・、待つよ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S05_2-0162",
+  "kind": "dialog",
+  "first": 371,
+  "last": 372,
+  "speaker": "藤咲",
+  "text": "いつか・・・、\n麗司が¦還«かえ»って来る日を・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S05_2-0163",
+  "kind": "dialog",
+  "first": 373,
+  "last": 373,
+  "speaker": "小蒔",
+  "text": "藤咲サン・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S05_2-0164",
+  "kind": "dialog",
+  "first": 375,
+  "last": 376,
+  "speaker": "藤咲",
+  "text": "あたし、麗司が\n¦現実«こっち»に戻ってこれるように、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S05_2-0165",
+  "kind": "dialog",
+  "first": 377,
+  "last": 377,
+  "speaker": "藤咲",
+  "text": "毎日、励ますよ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S05_2-0166",
+  "kind": "dialog",
+  "first": 378,
+  "last": 378,
+  "speaker": "藤咲",
+  "text": "そして、もし戻ってきたら―――、",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S05_2-0167",
+  "kind": "dialog",
+  "first": 381,
+  "last": 381,
+  "speaker": "醍醐",
+  "text": "あァ・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S05_2-0168",
+  "kind": "dialog",
+  "first": 382,
+  "last": 383,
+  "speaker": "醍醐",
+  "text": "いつかきっと、\n・・・戻ってくるさ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S05_2-0169",
+  "kind": "dialog",
+  "first": 392,
+  "last": 392,
+  "speaker": "小蒔",
+  "text": "なんだかさ・・・、",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S05_2-0170",
+  "kind": "dialog",
+  "first": 393,
+  "last": 393,
+  "speaker": "小蒔",
+  "text": "大変な一日だったね。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S05_2-0171",
+  "kind": "dialog",
+  "first": 395,
+  "last": 396,
+  "speaker": "小蒔",
+  "text": "結局、誰が悪いのか、\nよくわかんなくなっちゃった。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S05_2-0172",
+  "kind": "dialog",
+  "first": 399,
+  "last": 399,
+  "speaker": "醍醐",
+  "text": "・・・そうだな。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S05_2-0173",
+  "kind": "dialog",
+  "first": 400,
+  "last": 401,
+  "speaker": "醍醐",
+  "text": "だが、時として、\nそういう事はよくある事さ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S05_2-0174",
+  "kind": "dialog",
+  "first": 402,
+  "last": 403,
+  "speaker": "醍醐",
+  "text": "いろんな小さな事が\n積み重なって、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S05_2-0175",
+  "kind": "dialog",
+  "first": 404,
+  "last": 405,
+  "speaker": "醍醐",
+  "text": "やがて、取り返しのつかない\n事になってしまう。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S05_2-0176",
+  "kind": "dialog",
+  "first": 406,
+  "last": 407,
+  "speaker": "醍醐",
+  "text": "{pr02}にも、\nそういう経験はないか？",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S05_2-0177",
+  "kind": "dialog",
+  "first": 409,
+  "last": 410,
+  "speaker": "醍醐",
+  "text": "・・・ふむ。\nそれは、いい想い出なのか？",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S05_2-0178",
+  "kind": "dialog",
+  "first": 411,
+  "last": 412,
+  "speaker": "醍醐",
+  "text": "まったく、つかみ所の\nない男だな、お前は。",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S05_2-0179",
+  "kind": "dialog",
+  "first": 413,
+  "last": 413,
+  "speaker": "醍醐",
+  "text": "そうか・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S05_2-0180",
+  "kind": "dialog",
+  "first": 414,
+  "last": 415,
+  "speaker": "醍醐",
+  "text": "もしも、\nもう済んでしまったことなら、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S05_2-0181",
+  "kind": "dialog",
+  "first": 416,
+  "last": 416,
+  "speaker": "醍醐",
+  "text": "あまり気にしないことだ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S05_2-0182",
+  "kind": "dialog",
+  "first": 417,
+  "last": 417,
+  "speaker": "醍醐",
+  "text": "お互いに・・・、",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S05_2-0183",
+  "kind": "dialog",
+  "first": 418,
+  "last": 419,
+  "speaker": "醍醐",
+  "text": "過去に捕らわれて、¦未来«ま　え»に\n進めなくならないように、な。",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S05_2-0184",
+  "kind": "dialog",
+  "first": 420,
+  "last": 420,
+  "speaker": "醍醐",
+  "text": "そうか・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S05_2-0185",
+  "kind": "dialog",
+  "first": 421,
+  "last": 421,
+  "speaker": "醍醐",
+  "text": "ないなら、いいんだ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S05_2-0186",
+  "kind": "dialog",
+  "first": 422,
+  "last": 423,
+  "speaker": "醍醐",
+  "text": "余計なことをいったようで、\nすまなかったな。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S05_2-0187",
+  "kind": "dialog",
+  "first": 424,
+  "last": 424,
+  "speaker": "醍醐",
+  "text": "気にしないでくれ。",
+  "end": "_",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S05_2-0188",
+  "kind": "dialog",
+  "first": 426,
+  "last": 426,
+  "speaker": "醍醐",
+  "text": "・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S05_2-0189",
+  "kind": "dialog",
+  "first": 427,
+  "last": 428,
+  "speaker": "醍醐",
+  "text": "もしも、嫌なことを\nおもいださせてしまったのなら、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S05_2-0190",
+  "kind": "dialog",
+  "first": 429,
+  "last": 429,
+  "speaker": "醍醐",
+  "text": "すまなかったな。",
+  "end": "_",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S05_2-0191",
+  "kind": "dialog",
+  "first": 430,
+  "last": 431,
+  "speaker": "醍醐",
+  "text": "お前には、余り関係のない\n話だったか。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S05_2-0192",
+  "kind": "dialog",
+  "first": 432,
+  "last": 433,
+  "speaker": "醍醐",
+  "text": "すまんな。\n・・・気にしないでくれ。",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S05_2-0193",
+  "kind": "dialog",
+  "first": 436,
+  "last": 436,
+  "speaker": "京一",
+  "text": "なんだよ、醍醐？",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S05_2-0194",
+  "kind": "dialog",
+  "first": 437,
+  "last": 438,
+  "speaker": "京一",
+  "text": "そのデカい図体で\nウジウジしてても、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S05_2-0195",
+  "kind": "dialog",
+  "first": 439,
+  "last": 440,
+  "speaker": "京一",
+  "text": "暑苦しいだけだから、\nやめとけって。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S05_2-0196",
+  "kind": "dialog",
+  "first": 443,
+  "last": 443,
+  "speaker": "醍醐",
+  "text": "お前なァ。",
+  "end": "_",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S05_2-0197",
+  "kind": "dialog",
+  "first": 447,
+  "last": 447,
+  "speaker": "藤咲",
+  "text": "待って―――ッ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S05_2-0198",
+  "kind": "dialog",
+  "first": 448,
+  "last": 448,
+  "speaker": "小蒔",
+  "text": "あれ？",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S05_2-0199",
+  "kind": "dialog",
+  "first": 451,
+  "last": 451,
+  "speaker": "藤咲",
+  "text": "よかった、追いついて・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S05_2-0200",
+  "kind": "dialog",
+  "first": 453,
+  "last": 454,
+  "speaker": "藤咲",
+  "text": "ねェ・・・あたしもさ、\nあの・・・、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S05_2-0201",
+  "kind": "dialog",
+  "first": 455,
+  "last": 456,
+  "speaker": "藤咲",
+  "text": "あんたたちの仲間に\n入れてくれない？",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S05_2-0202",
+  "kind": "dialog",
+  "first": 457,
+  "last": 457,
+  "speaker": "京一",
+  "text": "はあァ？",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S05_2-0203",
+  "kind": "dialog",
+  "first": 459,
+  "last": 460,
+  "speaker": "藤咲",
+  "text": "別に、変な意味じゃないよッ。\nただ・・・、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S05_2-0204",
+  "kind": "dialog",
+  "first": 462,
+  "last": 463,
+  "speaker": "藤咲",
+  "text": "あんたたちといると、\nなんだか、楽しそうだし・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S05_2-0205",
+  "kind": "dialog",
+  "first": 464,
+  "last": 465,
+  "speaker": "藤咲",
+  "text": "ねッ、いいでしょ？\n{pr06}。",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S05_2-0206",
+  "kind": "dialog",
+  "first": 467,
+  "last": 468,
+  "speaker": "藤咲",
+  "text": "あたしたちって・・・、\nもしかして、お似合いかも。",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S05_2-0207",
+  "kind": "dialog",
+  "first": 469,
+  "last": 470,
+  "speaker": "藤咲",
+  "text": "・・・そうね。あたしはトモダチ\nからでも構わないわよ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S05_2-0208",
+  "kind": "dialog",
+  "first": 472,
+  "last": 473,
+  "speaker": "藤咲",
+  "text": "でも、いつか必ず\nあたしに夢中にさせてあげる。",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S05_2-0209",
+  "kind": "dialog",
+  "first": 475,
+  "last": 476,
+  "speaker": "藤咲",
+  "text": "・・・そのクールなところが、\nまた、たまんないッ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S05_2-0210",
+  "kind": "dialog",
+  "first": 478,
+  "last": 479,
+  "speaker": "藤咲",
+  "text": "ほかに女がいたっていいの。\nいつか奪ってやるから。",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S05_2-0211",
+  "kind": "dialog",
+  "first": 480,
+  "last": 481,
+  "speaker": "藤咲",
+  "text": "{pr06}って、すっごく強くて\nあたしの¦好み«タイフ゜»なのよ・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S05_2-0212",
+  "kind": "dialog",
+  "first": 482,
+  "last": 483,
+  "speaker": "藤咲",
+  "text": "あたし・・・、\n¦本気«マシ゛»になりそう・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S05_2-0213",
+  "kind": "dialog",
+  "first": 486,
+  "last": 487,
+  "speaker": "京一",
+  "text": "か―――ッ。\n¦逞«たくま»しいねェ、女ってのは。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S05_2-0214",
+  "kind": "dialog",
+  "first": 488,
+  "last": 489,
+  "speaker": "京一",
+  "text": "喰われちまわねェように、\n気をつけろよ、{pr00}。",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S05_2-0215",
+  "kind": "dialog",
+  "first": 491,
+  "last": 491,
+  "speaker": "藤咲",
+  "text": "そう・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S05_2-0216",
+  "kind": "dialog",
+  "first": 492,
+  "last": 492,
+  "speaker": "藤咲",
+  "text": "わかったわ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S05_2-0217",
+  "kind": "dialog",
+  "first": 493,
+  "last": 494,
+  "speaker": "藤咲",
+  "text": "みっともない女には、\nなりたくないからね。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S05_2-0218",
+  "kind": "dialog",
+  "first": 496,
+  "last": 497,
+  "speaker": "藤咲",
+  "text": "それじゃ・・・、\nあんたたちも元気でね。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S05_2-0219",
+  "kind": "dialog",
+  "first": 498,
+  "last": 498,
+  "speaker": "京一",
+  "text": "あァ、お前もな。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S05_2-0220",
+  "kind": "dialog",
+  "first": 501,
+  "last": 502,
+  "speaker": "高見沢",
+  "text": "くすん。せっかく、お友達が\nできるとおもったのにィ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   5
+  ],
+  "code": ""
+ },
+ {
+  "id": "S05_2-0221",
+  "kind": "dialog",
+  "first": 503,
+  "last": 503,
+  "speaker": "小蒔",
+  "text": "行っちゃった・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S05_2-0222",
+  "kind": "dialog",
+  "first": 504,
+  "last": 504,
+  "speaker": "小蒔",
+  "text": "ちょっと、可哀想だったかも。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S05_2-0223",
+  "kind": "dialog",
+  "first": 505,
+  "last": 505,
+  "speaker": "醍醐",
+  "text": "大丈夫さ。彼女はもう・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S05_2-0224",
+  "kind": "dialog",
+  "first": 506,
+  "last": 507,
+  "speaker": "京一",
+  "text": "そーそー、あいつ、\n結構いい根性してるしな。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S05_2-0225",
+  "kind": "dialog",
+  "first": 509,
+  "last": 510,
+  "speaker": "京一",
+  "text": "さァて、今日の所は\n帰るとしようぜ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S05_2-0226",
+  "kind": "dialog",
+  "first": 511,
+  "last": 512,
+  "speaker": "京一",
+  "text": "美里とアン子が病院で、\n首長くして待ってるからなッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S05_2-0227",
+  "kind": "dialog",
+  "first": 515,
+  "last": 516,
+  "speaker": "高見沢",
+  "text": "院長先生もォ、\nきっと心配してますゥ～ッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   5
+  ],
+  "code": ""
+ },
+ {
+  "id": "S05_2-0228",
+  "kind": "dialog",
+  "first": 517,
+  "last": 518,
+  "speaker": "高見沢",
+  "text": "それとも、怒ってるかなァ？\nわたし、今日サボっちゃったし。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   5
+  ],
+  "code": ""
+ },
+ {
+  "id": "S05_2-0229",
+  "kind": "dialog",
+  "first": 521,
+  "last": 522,
+  "speaker": "小蒔",
+  "text": "大丈夫だよッ。\n京一にまかせておけばねッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S05_2-0230",
+  "kind": "dialog",
+  "first": 523,
+  "last": 524,
+  "speaker": "京一",
+  "text": "うッ・・・、\n余計なこといいやがって。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S05_2-0231",
+  "kind": "dialog",
+  "first": 526,
+  "last": 527,
+  "speaker": "小蒔",
+  "text": "あははッ。\nいいじゃない。¦賑«にき゛や»やかでッ。",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S05_2-0232",
+  "kind": "dialog",
+  "first": 530,
+  "last": 531,
+  "speaker": "藤咲",
+  "text": "そういうことだから、\nこれから、よろしくねッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S05_2-0233",
+  "kind": "dialog",
+  "first": 532,
+  "last": 532,
+  "speaker": "京一",
+  "text": "強引な女だな。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S05_2-0234",
+  "kind": "dialog",
+  "first": 533,
+  "last": 534,
+  "speaker": "藤咲",
+  "text": "いいから、さ。\n¦堅«かた»いこといいっこなし。",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S05_2-0235",
+  "kind": "dialog",
+  "first": 537,
+  "last": 538,
+  "speaker": "高見沢",
+  "text": "わ～いッ。\nまたお友達が増えた～っ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   5
+  ],
+  "code": ""
+ },
+ {
+  "id": "S05_2-0236",
+  "kind": "dialog",
+  "first": 539,
+  "last": 540,
+  "speaker": "高見沢",
+  "text": "わ～い、わ～いッ\n嬉し～なッ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   5
+  ],
+  "code": ""
+ },
+ {
+  "id": "S05_2-0237",
+  "kind": "dialog",
+  "first": 541,
+  "last": 541,
+  "speaker": "京一",
+  "text": "なんか俺、具合い悪くなってきた。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S05_2-0238",
+  "kind": "dialog",
+  "first": 544,
+  "last": 545,
+  "speaker": "醍醐",
+  "text": "ははははッ。\nいいじゃないか、¦賑«にき゛や»やかで。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S05_2-0239",
+  "kind": "dialog",
+  "first": 546,
+  "last": 546,
+  "speaker": "京一",
+  "text": "ちぇッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S05_2-0240",
+  "kind": "dialog",
+  "first": 547,
+  "last": 547,
+  "speaker": "醍醐",
+  "text": "さァ、帰ろう。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S05_2-0241",
+  "kind": "dialog",
+  "first": 548,
+  "last": 549,
+  "speaker": "醍醐",
+  "text": "美里とアン子が病院で、\n首長くして待ってるぞッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S05_2-0242",
+  "kind": "dialog",
+  "first": 552,
+  "last": 553,
+  "speaker": "高見沢",
+  "text": "院長先生もォ、\nきっと心配してますゥ～ッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   5
+  ],
+  "code": ""
+ },
+ {
+  "id": "S05_2-0243",
+  "kind": "dialog",
+  "first": 554,
+  "last": 555,
+  "speaker": "高見沢",
+  "text": "それとも、怒ってるかなァ？\nわたし、今日サボちゃったしィ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   5
+  ],
+  "code": ""
+ },
+ {
+  "id": "S05_2-0244",
+  "kind": "dialog",
+  "first": 558,
+  "last": 559,
+  "speaker": "小蒔",
+  "text": "大丈夫だよッ。\n京一にまかせておけばねッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S05_2-0245",
+  "kind": "dialog",
+  "first": 560,
+  "last": 561,
+  "speaker": "京一",
+  "text": "うッ・・・、\n余計なこといいやがって。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S05_2-0246",
+  "kind": "dialog",
+  "first": 563,
+  "last": 563,
+  "speaker": "小蒔",
+  "text": "あははッ。",
+  "end": "_",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S05_2-0247",
+  "kind": "dialog",
+  "first": 567,
+  "last": 568,
+  "speaker": "京一",
+  "text": "・・・さって、今日の所は\n帰るとしようぜ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S05_2-0248",
+  "kind": "dialog",
+  "first": 569,
+  "last": 570,
+  "speaker": "京一",
+  "text": "美里とアン子が病院で、\n首長くして待ってるからなッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S05_2-0249",
+  "kind": "dialog",
+  "first": 573,
+  "last": 574,
+  "speaker": "小蒔",
+  "text": "それと、たか子センセーも\n―――でしょ？",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S05_2-0250",
+  "kind": "dialog",
+  "first": 575,
+  "last": 576,
+  "speaker": "京一",
+  "text": "うッ・・・、\n余計なこといいやがって。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S05_2-0251",
+  "kind": "dialog",
+  "first": 578,
+  "last": 578,
+  "speaker": "小蒔",
+  "text": "あははッ。",
+  "end": "_",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S05_2-0252",
+  "kind": "dialog",
+  "first": 581,
+  "last": 582,
+  "speaker": "京一",
+  "text": "さァて、今日の所は\n帰るとしようぜ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S05_2-0253",
+  "kind": "dialog",
+  "first": 583,
+  "last": 584,
+  "speaker": "京一",
+  "text": "美里とアン子が病院で、\n首長くして待ってるからなッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S05_2-0254",
+  "kind": "dialog",
+  "first": 587,
+  "last": 588,
+  "speaker": "高見沢",
+  "text": "院長先生もォ、\nきっと心配してますゥ～ッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   5
+  ],
+  "code": ""
+ },
+ {
+  "id": "S05_2-0255",
+  "kind": "dialog",
+  "first": 589,
+  "last": 590,
+  "speaker": "高見沢",
+  "text": "それとも、怒ってるかなァ？\nわたし、今日サボちゃったしィ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   5
+  ],
+  "code": ""
+ },
+ {
+  "id": "S05_2-0256",
+  "kind": "dialog",
+  "first": 593,
+  "last": 594,
+  "speaker": "小蒔",
+  "text": "大丈夫だよッ。\n京一にまかせておけばねッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S05_2-0257",
+  "kind": "dialog",
+  "first": 595,
+  "last": 596,
+  "speaker": "京一",
+  "text": "うッ・・・、\n余計なこといいやがって。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S05_2-0258",
+  "kind": "dialog",
+  "first": 598,
+  "last": 598,
+  "speaker": "小蒔",
+  "text": "あははッ。",
+  "end": "_",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S05_2-0259",
+  "kind": "dialog",
+  "first": 601,
+  "last": 602,
+  "speaker": "藤咲",
+  "text": "そういうことだから、\nこれから、よろしくねッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S05_2-0260",
+  "kind": "dialog",
+  "first": 603,
+  "last": 603,
+  "speaker": "京一",
+  "text": "強引な女だな。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S05_2-0261",
+  "kind": "dialog",
+  "first": 605,
+  "last": 606,
+  "speaker": "藤咲",
+  "text": "いいから、さ。\n¦堅«かた»いこといいっこなし。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S05_2-0262",
+  "kind": "dialog",
+  "first": 609,
+  "last": 610,
+  "speaker": "醍醐",
+  "text": "ははははッ。\nいいじゃないか、¦賑«にき゛や»やかで。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S05_2-0263",
+  "kind": "dialog",
+  "first": 611,
+  "last": 611,
+  "speaker": "京一",
+  "text": "ちぇッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S05_2-0264",
+  "kind": "dialog",
+  "first": 612,
+  "last": 612,
+  "speaker": "醍醐",
+  "text": "さァ、帰ろう。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S05_2-0265",
+  "kind": "dialog",
+  "first": 613,
+  "last": 614,
+  "speaker": "醍醐",
+  "text": "美里とアン子が病院で、\n首長くして待ってるぞッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S05_2-0266",
+  "kind": "dialog",
+  "first": 617,
+  "last": 618,
+  "speaker": "小蒔",
+  "text": "それと、たか子センセーも\n―――でしょ？",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S05_2-0267",
+  "kind": "dialog",
+  "first": 619,
+  "last": 620,
+  "speaker": "京一",
+  "text": "うッ・・・、\n余計なこといいやがって。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S05_2-0268",
+  "kind": "dialog",
+  "first": 622,
+  "last": 622,
+  "speaker": "小蒔",
+  "text": "あははッ。",
+  "end": "_",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S05_2-0269",
+  "kind": "dialog",
+  "first": 624,
+  "last": 624,
+  "speaker": "小蒔",
+  "text": "それじゃ、早く帰ろう。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S05_2-0270",
+  "kind": "dialog",
+  "first": 625,
+  "last": 626,
+  "speaker": "醍醐",
+  "text": "ああ―――。\n帰ろう・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S05_2-0271",
+  "kind": "dialog",
+  "first": 627,
+  "last": 627,
+  "speaker": "醍醐",
+  "text": "俺たちの¦新宿«ま　ち»へ・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ }
+]
