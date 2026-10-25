@@ -191,7 +191,7 @@ Speaker tags as the Japanese tag names them.
 | 若い女の声 | Young Woman's Voice |
 | 幼い声 | Small Voice |
 | 幼い子供 | Small Child |
-| 大家 | Landlord |
+| 大家 | Landlady |
 | 若い男教師 | Young Male Teacher |
 | 男教師 | Male Teacher |
 | 女教師 | Female Teacher |
@@ -563,6 +563,9 @@ Speaker tags as the Japanese tag names them.
   the Hakkenden." Japanese gods and people keep Japanese readings (Juroujin, Ame no Tajikarao). 羅刹女 = Luocha,
   張道陵 = Zhang Daoling, 饕餮 = the Taotie, 山海経 = Shanhaijing, 奇門遁甲 = Qimen Dunjia, 独角児大王 = the One-Horned
   Rhino King (Journey to the West kings by English title, as Golden Horn, Yellow Brow).
+- Polish pass (2026-10-26): 本立寺 = Honryuuji, 兵法家伝書 = Heihou Kadensho, 総合学園 = all-in-one academy,
+  守護天使«フラガ» (Urami) = Fraga, caption 裏通り = Back Alley, 3バカトリオ = the Idiot Trio, 押忍/オスッ = Osu!,
+  部長 (sports club) = captain, 母なる海 = the mother sea.
 
 ## Name variables
 
