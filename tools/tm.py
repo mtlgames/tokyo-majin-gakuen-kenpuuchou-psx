@@ -3,6 +3,7 @@
     python -X utf8 tools/tm.py pull     # NDS script/ja + script/en -> script/tm_nds.json (committed snapshot)
     python -X utf8 tools/tm.py fill     # add TM English to script/en/<sid>.json for ids without English (never overwrites)
     python -X utf8 tools/tm.py fill-event   # technique/unit names, nicknames from NDS skills/units.json -> EVENT
+    python -X utf8 tools/tm.py export       # PS1 English the NDS port lacks -> script/tm_ps1.json (NDS reads it)
     python -X utf8 tools/tm.py stats
 NDS repo: env NDS_REPO, default ../tokyo-majin-gakuen-kenpuuchou. Matching key: speaker + text with ruby readings,
 line breaks and spaces dropped and ・・・ written as … (the NDS port's form).
@@ -56,6 +57,19 @@ def fill():
         print(sid, n, 'added')
 
 
+def export():
+    """PS1 English the NDS port lacks -> script/tm_ps1.json (same key; the NDS repo reads it from here, D14)."""
+    tm, out = json.loads(TM.read_text('utf-8')), {}
+    for f in sorted((ROOT / 'script/ja').glob('S*.json')):
+        en = json.loads((ROOT / 'script/en' / f.name).read_text('utf-8'))
+        for m in json.loads(f.read_text('utf-8')):
+            k = key(m['speaker'], m['text'])
+            if m['id'] in en and k not in tm:
+                out.setdefault(k, {'en': en[m['id']], 'ps1': m['id']})
+    (ROOT / 'script/tm_ps1.json').write_text(json.dumps(out, ensure_ascii=False, indent=1), 'utf-8', newline='\n')
+    print(len(out), 'PS1 lines -> script/tm_ps1.json')
+
+
 def event_tm():
     """NDS skills.json / units.json English keyed by (EVENT field, Japanese): technique and unit names."""
     ja = {n: json.loads((NDS / 'script/ja' / f'{n}.json').read_text('utf-8')) for n in ('skills', 'units')}
@@ -86,6 +100,8 @@ if __name__ == '__main__':
         fill()
     elif cmd == 'fill-event':
         fill_event()
+    elif cmd == 'export':
+        export()
     elif cmd == 'stats':
         tot = hit = 0
         for _, m, h in matches():

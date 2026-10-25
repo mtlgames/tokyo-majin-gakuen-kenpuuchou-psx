@@ -2,14 +2,16 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 6 (translate) running. ALL scenario (47,106/47,108; the 2 others are empty JP), choice menus, TALK
-  chats, ITEM, COMBO English and merged (b001-b379, commit 82bb427). Left Japanese: EVENT (technique/unit/place
-  names, kana readings), EXE strings, graphics, disc-swap prompt (陽之盤(DISC 1)を入れて下さい, seen in 25_1 warp
-  on the wrong disc). Reviews: waves 1-4 done; b165-b204 dispatched 2026-10-26, b205-b379 still to review (pairs
-  files exist for all). `work/tl/`, `tools/batches.py split|check|merge|pairs|stats|unify`. After each merge run
-  `unify` (branch repeats + TALK chapter repeats -> first English; lines under 12 chars skipped except chat
-  choices). Flow: reviewer agents x 4 pairs files; Importants fixed in script/en, Minors to `docs/polish.md`.
-  Last build 2026-10-26: 1,666 of 2,892 letter pairs used; 25_1 warp (disc 1) shows English dialogue.
+- **Phase:** 6 (translate) nearly done. ALL scenario (47,106/47,108; the 2 others are empty JP), choice menus, TALK
+  chats, ITEM, COMBO, EVENT (battle goals/places/unit + technique names; 629 from NDS skills/units.json via
+  `tm.py fill-event`, 59 in b380) English and merged. Left Japanese: EVENT kana readings, EXE strings, graphics,
+  disc-swap prompt (陽之盤(DISC 1)を入れて下さい). Reviews: ALL batches b001-b379 reviewed (2026-10-26);
+  Importants fixed, Minors in `docs/polish.md` (big list: the polish pass). `work/tl/`,
+  `tools/batches.py split|check|merge|pairs|stats|unify`. After each merge run `unify`: branch repeats + TALK
+  chapter repeats -> first English (lines under 12 chars skipped; chat choices unify only under the same question),
+  plus house style (JP ！？ = "!?", captions "X -- Y" where they fit). `tm.py export` -> script/tm_ps1.json
+  (36,619 PS1 lines for the NDS repo, D14). Build warnings ("needs 4 rows", "holds 7 cells") = overflow: fix them.
+  Last build 2026-10-26: 1,681 of 2,892 letter pairs used.
 - **Done (2026-10-25):**
   - Step 0, recon (`docs/re/`), D1-D17.
   - Phase 2: `tools/debug/warp.py` reaches all 72 scenario parts from a cold boot (disc 2 for 14-23), shots checked.
@@ -39,8 +41,8 @@ Updated at the end of every session. Keep it to what the next session needs; his
   2. EXE strings (~1,000 runs at 0x80010000-0x80018FFF: save/menu messages, schedule help, technique
      descriptions; ~half reached by data pointers, the rest by code): needs pointer work + relocation.
      Name entry screens (hero name, reading, nickname) are graphics/EXE.
-  2. Phase 6 rest: finish reviews (b205-b379); EVENT batches (`split --source table` covers TALK/ITEM/COMBO
-     only); feed new English back to NDS (D14: write a PS1->NDS TM export).
+  2. Phase 6 rest: battle-screen widths for EVENT English (playtest 2026-10-26: see below); polish pass over
+     `docs/polish.md`; NDS repo to read script/tm_ps1.json (its side not written).
   3. Graphics survey with warps (`docs/re/graphics.md`); name entry screen (削除/取消/決定/終了 seen).
 - **Known limits:** odd-length speaker names leave a half-cell gap before `]` (fixed 12 px cells). Pair pool may run
   short for the full script (~2,892 codes): fallback = free level-1 kanji codes.
