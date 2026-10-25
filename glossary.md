@@ -109,7 +109,7 @@ Speaker tags as the Japanese tag names them.
 | 天狗 | Tengu |
 | 英司 | Eiji |
 | エル | El |
-| 晴明 | Haruaki |
+| 晴明 | Haruaki / Seimei |
 | さやか | Sayaka |
 | 若頭 | Underboss |
 | 男の声 | Man's Voice |
@@ -457,7 +457,7 @@ Speaker tags as the Japanese tag names them.
 | 荒川区 | Arakawa Ward |  |
 | 目黒区 | Meguro Ward |  |
 | 西新宿 | Nishi-Shinjuku | 西新宿署 = Nishi-Shinjuku Police |
-| 花園神社 | Hanazono Shrine |  |
+| 花園神社 | Hanazono Shrine / Hanazono | bare "Hanazono" only where a 14-letter chat choice can't hold more |
 | 白髭公園 | Shirahige Park |  |
 | 邪手 | Evil Hand | Magatsu's power |
 | 《器》 | <Vessel> | 黄龍の器 = Vessel of Kouryuu |
