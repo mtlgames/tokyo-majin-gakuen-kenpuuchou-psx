@@ -390,6 +390,29 @@ Speaker tags as the Japanese tag names them.
 | ルポライター | freelance reporter |  |
 | 未の方角 | the direction of the Sheep |  |
 | 大将 | Boss | Kyouichi's name for Daigo |
+| 鬼道五人衆 | Kidou Five | "the Kidou Five" |
+| 覚羅高 | Kagura High | 墨田覚羅高 = Sumida Kagura High |
+| 桜塚高校 | Sakurazuka High |  |
+| ゆきみヶ原高校 | Yukimigahara High |  |
+| 杉並桐生中 | Suginami Kiryuu Junior High | 桐生中 = Kiryuu Junior High |
+| 弦城高校 | Genjou High |  |
+| 鈴蘭看護学校 | Suzuran Nursing School |  |
+| 鎧扇寺学園 | Gaisenji | Gaisenji Academy when it fits |
+| 学院長 | Headmaster |  |
+| 院長先生 | Director | address "Director", else "the Director" |
+| 弘司 | Kouji | Fujisaki's late brother |
+| 紗夜 | Sayo | 紗夜ちゃん = Sayo-chan; Sayo to Shirou: 兄さん = Nii-san |
+| 品川 | Shinagawa | 品川区 = Shinagawa Ward; しながわ水族館 = Shinagawa Aquarium |
+| 杉並 | Suginami |  |
+| 港区 | Minato Ward | 芝プール = Shiba Pool |
+| 荒川区 | Arakawa Ward |  |
+| 目黒区 | Meguro Ward |  |
+| 西新宿 | Nishi-Shinjuku | 西新宿署 = Nishi-Shinjuku Police |
+| 花園神社 | Hanazono Shrine |  |
+| 白髭公園 | Shirahige Park |  |
+| 邪手 | Evil Hand | Magatsu's power |
+| 《器》 | <Vessel> | 黄龍の器 = Vessel of Kouryuu |
+| ファウスト | Faust | Ｄｒ．ファウスト = Dr. Faust |
 
 ## Decisions from earlier batches
 
@@ -402,6 +425,9 @@ Speaker tags as the Japanese tag names them.
   transfers {pn} {pm}.").
 - Captions over 28 letters may drop "Magami Academy" until the caption width is measured (docs/polish.md).
 - A ruby reading that replaces a name (天野さん«かのじょ» = "her") may say the reading; the check accepts it.
+- Clubs capitalised like 新聞部: 空手部 = Karate Club ("karate members" fine in running text). 主将 = Captain,
+  押忍 = Osu!, 隊長 (Kyouichi teasing Shigure) = Commander. 廃屋 = abandoned building/house; 死人«ゾンビ» = zombies.
+- Emphasis dots (傍点) = CAPS on the stressed word, or nothing; no asterisks.
 - 主人公 (the hero): menus only; in dialogue use {pm}/{pn} as the Japanese does.
 
 ## Name variables

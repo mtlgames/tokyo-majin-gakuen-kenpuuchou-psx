@@ -201,6 +201,8 @@ def check(name):
             errs.append(str(e))
         jp = re.sub(r'¦[^«]*«([^»]*)»', r'\1', m['jp'])     # ruby: the reading is what is said (学園«がっこう»)
         for a, e in names:
+            if a in jp and any(a != b and a in b and b in jp for b, _ in names):
+                continue        # 鬼道 inside 鬼道衆: the longer term is checked instead
             if a in jp and e.lower() not in en.lower() and term_in(a, jp):
                 # shortcut: captions/recaps are one 14-cell line until their real width is measured; terms may drop
                 (warn if m['form'] in sc.LIMIT else errs).append(f'{i}: glossary {a} = {e} missing')
