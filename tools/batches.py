@@ -2,7 +2,7 @@ r"""Translation batches for translator agents (docs/translator-brief.md): split,
 
     python -X utf8 tools/batches.py split [--source scenario] [--only S01_2,S02_1] [--max-chars 3500] [--max 150]
     python -X utf8 tools/batches.py check b001            # until it prints OK (translators run this)
-    python -X utf8 tools/batches.py merge b001 b002 ..     # checked batches -> script/en/<file>.json
+    python -X utf8 tools/batches.py merge b001 b002 .. [--partial]   # checked batches -> script/en/<file>.json
     python -X utf8 tools/batches.py pairs b001             # -> work/tl/b001.pairs.txt for the reviewer
     python -X utf8 tools/batches.py stats
     python -X utf8 tools/batches.py unify                  # branch repeats (same speaker + Japanese) -> same English
@@ -96,7 +96,9 @@ def table_msgs(only=None):
             if m['id'] in exe.PACKED:       # hand-written: labels joined by '|', each padded to its cells
                 continue
             n = m['text'].count('\r') + 1
-            yield {'id': m['id'], 'file': 'EXE', 'speaker': '-', 'form': 'exe', 'jp': m['text'].replace('\r', '\n'),
+            # short one-line fields (names, labels): a glossary term that can't fit is a warning, as in captions
+            form = 'exe-short' if n == 1 and exe.width(m) <= 8 else 'exe'
+            yield {'id': m['id'], 'file': 'EXE', 'speaker': '-', 'form': form, 'jp': m['text'].replace('\r', '\n'),
                    'limit': f'{exe.width(m) * 2} letters a row' + (f', <= {n} rows' if n > 1 else ', 1 line'),
                    'fit': lambda en, m=m: [exe.encode_en(m, en)]}
     for name, mod in (('TALK', talk), ('ITEM', item), ('COMBO', combo), ('EVENT', event)):
@@ -277,7 +279,8 @@ def check(name):
                 continue        # 鬼道 inside 鬼道衆: the longer term is checked instead
             if a in jp and not any(x.lower() in en.lower() for x in e.split(' / ')) and term_in(a, jp):
                 # shortcut: captions/recaps are one 14-cell line until their real width is measured; terms may drop
-                (warn if m['form'] in sc.LIMIT else errs).append(f'{i}: glossary {a} = {e} missing')
+                (warn if m['form'] in sc.LIMIT or m['form'] == 'exe-short' else errs).append(
+                    f'{i}: glossary {a} = {e} missing')
             for jh, eh in HONORIFIC:
                 if e in TITLES or not e[:1].isupper():
                     break       # 院長センセー = "the Director", ラーメン屋さん = "ramen shop": titles and common nouns take none
@@ -288,17 +291,22 @@ def check(name):
     for w in warn:
         print('note ', w)
     print('OK' if not errs else f'{len(errs)} errors', f'({len(ids)} ids, {len(warn)} multi-box)')
-    return not errs
+    return errs
 
 
 # ---- merge / pairs / stats ----
 
-def merge(names):
+def merge(names, partial=False):
+    """partial: merge the lines that pass and leave the failing ids without English (Japanese in the build)."""
+    bad = {}
     for name in names:
-        if not check(name):
+        errs = check(name)
+        if errs and not partial:
             raise SystemExit(f'{name}: fix the errors first')
+        bad[name] = {e.split(':')[0].split()[-1] for e in errs}
     for name in names:
         out, _ = read_out(name)
+        out = {i: en for i, en in out.items() if i not in bad[name]}
         files = collections.defaultdict(dict)
         for i, en in out.items():
             files[file_of(i)][i] = en.replace('\\n', '\n')
@@ -374,15 +382,16 @@ if __name__ == '__main__':
     ap.add_argument('batches', nargs='*')
     ap.add_argument('--source', default='scenario', choices=list(SOURCES))
     ap.add_argument('--only', type=lambda s: set(s.split(',')))
+    ap.add_argument('--partial', action='store_true', help='merge: skip failing ids instead of refusing')
     ap.add_argument('--max-chars', type=int, default=3500)
     ap.add_argument('--max', type=int, default=150)
     a = ap.parse_args()
     if a.cmd == 'split':
         split(a.source, a.only, a.max_chars, a.max)
     elif a.cmd == 'check':
-        sys.exit(0 if all([check(b) for b in a.batches]) else 1)
+        sys.exit(1 if any([check(b) for b in a.batches]) else 0)
     elif a.cmd == 'merge':
-        merge(a.batches)
+        merge(a.batches, a.partial)
     elif a.cmd == 'pairs':
         for b in a.batches:
             pairs(b)

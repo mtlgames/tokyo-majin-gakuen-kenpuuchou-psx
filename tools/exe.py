@@ -21,6 +21,15 @@ STR = re.compile(rb'[^\0]+\0')
 FULL = re.compile(r'[　-ヿ一-鿿！-～]')
 HALF_KANA = re.compile(r'[｡-ﾟ]')
 VAR = re.compile(r'pm|pn')                          # name variables, shown {pm} {pn} as in the scenario
+# item names (equipment box measured 7 cells, the widest Japanese name; status screen 2026-10-26)
+ITEMS = ((0x80015764, 0x800169F0), (0x80103E38, 0x8010474C))
+ITEM_CELLS = 7
+# one-line names that may become condensed strips: items, battle places, character name labels
+STRIPS = ITEMS + ((0x800169F0, 0x80016BFC), (0x80104C18, 0x80104D38))
+# stay Japanese whatever script/en holds: name-entry kana/A-Z grids (typing reads the code under the cursor), the
+# digit table, column grids laid out with full-width spaces (birthday, history headers) until each is traced
+KEEP_JP = ((0x8001778C, 0x80017AD8), (0x80018338, 0x8001833C), (0x80016FF0, 0x80016FF4), (0x800176FC, 0x80017700),
+           (0x80017D68, 0x80017E14))
 # label sets drawn whole into VRAM, then blitted in 12 px slices: {id: cells of each label}. English is the labels
 # joined by '|', each padded to its cells. Untraced ones (None) stay Japanese.
 PACKED = {'EXE-800112D4': (7, 4, 2),       # 敵味方切り替え 並び替え 終了 (unit list footer, 0x800379B0)
@@ -73,9 +82,10 @@ def code_refs(exe):
     return out
 
 
-def parse(exe):
+def parse(exe, debug=False):
     """[{id, text, slot, fixed}]: text strings (full-width Japanese, referenced, aligned); slot = bytes up to the
-    next one; fixed = code builds its address (lui/addiu), so it can't move."""
+    next one; fixed = code builds its address (lui/addiu), so it can't move. debug: the LF-terminated printf lines
+    instead (memory card TTY output, never on screen: their slots are free space)."""
     code, out = set(code_refs(exe)), []
     r = refs(exe)
     for lo, hi in POOLS:
@@ -87,8 +97,8 @@ def parse(exe):
                 s = m.group()[:-1].decode('cp932')
             except UnicodeDecodeError:
                 continue
-            # LF-terminated ones are printf debug lines (memory card), never on screen
-            if not FULL.search(s) or HALF_KANA.search(s) or re.search(r'[\0-\x0c\x0e-\x1f\x7f]', s):
+            if not FULL.search(s) or HALF_KANA.search(s) or re.search(r'[\0-\x09\x0b\x0c\x0e-\x1f\x7f]', s) \
+                    or ('\n' in s) != debug:
                 continue
             s = VAR.sub(r'{\g<0>}', s)
             # the slot stops at the next byte in use or the next referenced word (an empty string, a zero datum)
@@ -119,10 +129,25 @@ def encode_en(m, en):
         if cells is None or len(labels) != len(cells) or any(glyphs.cells(t) > c for t, c in zip(labels, cells)):
             raise ValueError(f'{m["id"]}: packed labels of {cells} cells, got {en!r}')
         return b''.join(glyphs.encode(t.ljust(2 * c)) for t, c in zip(labels, cells))
+    w, a = width(m), int(m['id'][4:], 16)
+    if any(lo <= a < hi for lo, hi in ITEMS):
+        w = max(w, ITEM_CELLS)
     try:
-        rows = glyphs.wrap(en, width(m))
+        # rows that already fit stay as written: spaces line labels up with numbers and icons the game draws
+        rows = en.split('\n') if all(glyphs.cells(r) <= w for r in en.split('\n')) else glyphs.wrap(en, w)
     except ValueError as e:
-        raise ValueError(f'{m["id"]}: {e}') from None
+        rows = [None, e]
+    if len(rows) > 1 and (w <= 4 or any(lo <= a < hi for lo, hi in STRIPS)) and '\r' not in m['text']:
+        # item / place name too wide for pairs: one condensed strip (unique codes per cell, so only these)
+        try:
+            b = glyphs.strip(en, w).encode('cp932')
+        except ValueError as e:
+            raise ValueError(f'{m["id"]}: {e}') from None
+        if len(b) >= m['slot'] and m['fixed']:
+            raise ValueError(f'{m["id"]}: {len(b) + 1} bytes, the slot holds {m["slot"]} (code-referenced)')
+        return b
+    if rows[0] is None:
+        raise ValueError(f'{m["id"]}: {rows[1]}')
     n = m['text'].count('\r') + 1
     if len(rows) > n:
         raise ValueError(f'{m["id"]}: needs {len(rows)} rows, holds {n}')
@@ -136,15 +161,32 @@ def marker(m):
     return m['id'][-min(4, 2 * width(m)):]
 
 
-def rebuild(exe, new):
+def rebuild(exe, new, pack=False):
     """new: {message id: bytes (no NUL)} -> the EXE bytes. Each string is written over its slot, NUL-padded; one
-    too long for it moves to the space the others freed (4-aligned, best fit) and its pointers are repointed."""
+    too long for it moves to the space the others freed (4-aligned, best fit) and its pointers are repointed.
+    When the freed tails are too fragmented, pack: every movable new string gives up its slot (adjacent free runs
+    merge) and all of them are placed again, largest first."""
+    try:
+        return _rebuild(exe, new, pack)
+    except ValueError:
+        if pack:
+            raise
+        return _rebuild(exe, new, True)
+
+
+def _rebuild(exe, new, pack):
     msgs = {m['id']: m for m in parse(exe)}
+    debug = parse(exe, debug=True)
     ptrs, exe = pointers(exe), bytearray(exe)
     free, moving = [], []
+    for m in debug if any(len(b) >= msgs[i]['slot'] for i, b in new.items()) else ():
+        # printf then prints whatever moved in (SJIS letter pairs, no '%'), only to the TTY
+        o = offset(m['id'])
+        exe[o:o + m['slot']] = bytes(m['slot'])
+        free.append([o, m['slot']])
     for mid, b in new.items():
         o, n = offset(mid), msgs[mid]['slot']
-        if len(b) < n:
+        if len(b) < n and (msgs[mid]['fixed'] or not pack):
             exe[o:o + n] = b.ljust(n, b'\0')
             used = (len(b) + 4) & ~3
         else:
@@ -154,6 +196,13 @@ def rebuild(exe, new):
             moving.append((mid, b))
         if n - used >= 4:
             free.append([o + used, n - used])
+    merged = []
+    for g in sorted(free):
+        if merged and merged[-1][0] + merged[-1][1] == g[0]:
+            merged[-1][1] += g[1]
+        else:
+            merged.append(g)
+    free = merged
     for mid, b in sorted(moving, key=lambda x: -len(x[1])):
         need = (len(b) + 4) & ~3
         gap = min((g for g in free if g[1] >= need), key=lambda g: g[1], default=None)
