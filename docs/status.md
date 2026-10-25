@@ -2,11 +2,14 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 6 (translate) running. Scenario 45,088/47,108 messages English after wave 9 (b001-b326 of 347 batches
-  merged; choice menus b348-b351 merged; waves 5-9 not yet reviewed; `work/tl/`, `tools/batches.py split|check|merge|pairs|stats|unify`). After each merge run
-  `unify` (branch repeats -> first English; lines under 12 chars skipped: their meaning shifts with context). Flow per wave: 10 translator agents x 4 batches ->
-  check -> merge -> pairs -> 10 reviewer agents; Importants fixed in script/en, Minors to `docs/polish.md`, translator
-  NEW TERM/UNSURE to glossary.md / `work/tl/reports.md`. Last build 2026-10-25: 1,154 of 2,892 letter pairs used.
+- **Phase:** 6 (translate) running. ALL scenario (47,106/47,108; the 2 others are empty JP), choice menus, TALK
+  chats, ITEM, COMBO English and merged (b001-b379, commit 82bb427). Left Japanese: EVENT (technique/unit/place
+  names, kana readings), EXE strings, graphics, disc-swap prompt (陽之盤(DISC 1)を入れて下さい, seen in 25_1 warp
+  on the wrong disc). Reviews: waves 1-4 done; b165-b204 dispatched 2026-10-26, b205-b379 still to review (pairs
+  files exist for all). `work/tl/`, `tools/batches.py split|check|merge|pairs|stats|unify`. After each merge run
+  `unify` (branch repeats + TALK chapter repeats -> first English; lines under 12 chars skipped except chat
+  choices). Flow: reviewer agents x 4 pairs files; Importants fixed in script/en, Minors to `docs/polish.md`.
+  Last build 2026-10-26: 1,666 of 2,892 letter pairs used; 25_1 warp (disc 1) shows English dialogue.
 - **Done (2026-10-25):**
   - Step 0, recon (`docs/re/`), D1-D17.
   - Phase 2: `tools/debug/warp.py` reaches all 72 scenario parts from a cold boot (disc 2 for 14-23), shots checked.
@@ -36,8 +39,8 @@ Updated at the end of every session. Keep it to what the next session needs; his
   2. EXE strings (~1,000 runs at 0x80010000-0x80018FFF: save/menu messages, schedule help, technique
      descriptions; ~half reached by data pointers, the rest by code): needs pointer work + relocation.
      Name entry screens (hero name, reading, nickname) are graphics/EXE.
-  2. Phase 6: translate the ~43.5k scenario messages without English (translator agents, `.claude/agents/`),
-     glossary from NDS; feed new English back to NDS (D14: write a PS1->NDS TM export).
+  2. Phase 6 rest: finish reviews (b205-b379); EVENT batches (`split --source table` covers TALK/ITEM/COMBO
+     only); feed new English back to NDS (D14: write a PS1->NDS TM export).
   3. Graphics survey with warps (`docs/re/graphics.md`); name entry screen (削除/取消/決定/終了 seen).
 - **Known limits:** odd-length speaker names leave a half-cell gap before `]` (fixed 12 px cells). Pair pool may run
   short for the full script (~2,892 codes): fallback = free level-1 kanji codes.
