@@ -12,7 +12,7 @@ Updated at the end of every session. Keep it to what the next session needs; his
   chapter repeats -> first English (lines under 12 chars skipped; chat choices unify only under the same question),
   plus house style (JP ！？ = "!?", captions "X -- Y" where they fit). `tm.py export` -> script/tm_ps1.json
   (36,619 PS1 lines for the NDS repo, D14). Build warnings ("needs 4 rows", "holds 7 cells") = overflow: fix them.
-  Last build 2026-10-26: 1,681 of 2,892 letter pairs used.
+  Last build 2026-10-26: 1,866 of 2,892 letter pairs used.
 - **Done (2026-10-25):**
   - Step 0, recon (`docs/re/`), D1-D17.
   - Phase 2: `tools/debug/warp.py` reaches all 72 scenario parts from a cold boot (disc 2 for 14-23), shots checked.
@@ -46,13 +46,14 @@ Updated at the end of every session. Keep it to what the next session needs; his
      crash on Kyouichi (EVENT names overflowed 7-byte record fields, docs/re/text.md) and clipped dialogue row
      ends (tag counted 2 short). Names over 6 letters are condensed strips; flagged short forms (D9 last resort)
      Takamiz. / Musashiy. (party / named-enemy surnames with no room). Still open from that playtest:
-     a) scene captions draw vertically (tategaki): English pairs read top to bottom; needs a horizontal caption
-        path (EXE) or short captions; b) battle-start banner (place + goal) is graphics, Japanese;
+     a) FIXED 2026-10-26: scene captions and OL recaps drew tategaki; EXE_PATCH (build.py) lays both out
+        horizontally (verified in emulator; docs/re/text.md). Captions now 19 cells (38 letters), all 171
+        retranslated in p28/p29; recaps still 15 cells (could go to 20). b) battle-start banner (place + goal) is graphics, Japanese;
      c) formation message "は強制参加です。", item-drop box (item name, <味方用> 効果力), status panel
         labels and kana readings, command menus: EXE strings / graphics; d) battle map ally info box empty
         (not compared with the original); e) FIXED stray 園 after the nickname (stale name-entry slot); f) name order on panels is surname first (JP), D13 wants given first: the list shows one
-        field, so swapping needs the readers traced. Opening poem (red vertical text) is not scenario text.
-     Captions that can't fit 28 letters with " -- " (docs/polish.md); NDS repo to read script/tm_ps1.json.
+        field, so swapping needs the readers traced. Opening narration (red vertical 風水―― text after New Game)
+        is not SJIS in RAM: likely the MAJINKOU.STR video (docs/re/graphics.md). NDS repo to read script/tm_ps1.json.
   3. Graphics survey with warps (`docs/re/graphics.md`); name entry screen (削除/取消/決定/終了 seen).
 - **Known limits:** odd-length speaker names leave a half-cell gap before `]` (fixed 12 px cells). Pair pool may run
   short for the full script (~2,892 codes): fallback = free level-1 kanji codes.
