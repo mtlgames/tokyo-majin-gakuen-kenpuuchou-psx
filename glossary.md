@@ -414,6 +414,7 @@ Speaker tags as the Japanese tag names them.
 | 長刀部 | Naginata Club | 師範代 = assistant instructor |
 | 電脳研究会 | Computer Club | also 電脳研 |
 | 江戸川 | Edogawa |  |
+| 影向の松 | Yougou Pine | ruby ようこ゛う = ようごう (゛ is the dakuten); 善養寺 = Zenyouji Temple |
 | 新宿通り | Shinjuku-dori |  |
 | 覚羅高 | Kagura High | 墨田覚羅高 = Sumida Kagura High |
 | 桜塚高校 | Sakurazuka High |  |

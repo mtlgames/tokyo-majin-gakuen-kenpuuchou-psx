@@ -23,6 +23,9 @@ import glyphs
 import scenario as sc
 
 TL = ROOT / 'work/tl'
+# glossary ruling: of the named cast only Urami and Takamizawa keep a drawn-out ～ as "~" (bit parts may)
+NO_TILDE = {'Kyouichi', 'Komaki', 'Misato', 'Daigo', 'Kyouko', 'Fujisaki', 'Mizuki', 'Maria', 'Amano', 'Umon',
+            'Kisaragi', 'Hirasaka', 'Alan', 'Yukino', 'Hinano', 'Inugami', 'Shigure', 'Anko'}
 VAR = re.compile(r'\{(?:pr\d+|pm|pn|pa)\}')
 KANJI = re.compile(r'[一-鿿々ヶ]+')
 KATA = re.compile(r'[゠-ヿー・]+')
@@ -234,6 +237,10 @@ def check(name):
         if bad or '\t' in en:
             errs.append(f'{i}: non-ASCII {bad}')
             continue
+        if '*' in en:
+            errs.append(f'{i}: no asterisks (sounds as words: "Sniff...")')
+        if '~' in en and m['speaker'] in NO_TILDE:
+            errs.append(f'{i}: no "~" for {m["speaker"]} (only Urami and Takamizawa keep it)')
         if sorted(VAR.findall(m['jp'])) != sorted(VAR.findall(en)):
             errs.append(f'{i}: name variables {VAR.findall(m["jp"])} -> {VAR.findall(en)}')
         if re.search(r'\{(?:pr\d+|pm|pn|pa)\}[A-Za-z]|[A-Za-z]\{(?:pr\d+|pm|pn|pa)\}', en):
