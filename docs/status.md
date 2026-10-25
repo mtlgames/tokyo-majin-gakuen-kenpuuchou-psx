@@ -41,11 +41,14 @@ Updated at the end of every session. Keep it to what the next session needs; his
      `--mash-key r1+circle` gets through menus. The battle needs real input.
   2. EXE strings: tooling DONE 2026-10-26 (`tools/exe.py`, docs/re/text.md §EXE strings): 1,204 strings, in-place
      insert + relocation of data-pointed ones into freed space, verified in emulator (status screen equipment,
-     technique descriptions, "This unit is required!"). 171 English from the NDS tables (`tm.py fill-exe`); NEXT:
-     translate the rest with translators (`batches.py split --source table --only EXE`; limits = Japanese width,
-     right for technique descriptions; equipment names have ~13 cells on the status screen, so widen item-name
-     limits once shop/list windows are measured). 12 packed label sets (`exe.PACKED`) need their readers traced.
-     The playtest's untranslated hint boxes, warnings, end-turn confirm, unit-list headers are all EXE strings.
+     technique descriptions, "This unit is required!"). TRANSLATED 2026-10-26: batches b381-b395 merged (~1,160
+     English; build 2,603 pairs of 2,892); unit list, pre-battle menu, formation verified from a cold boot.
+     `exe.SPEAKERS` (37 names strcmp'd against the speaker tag, 0x800776B0) are filled by the build from the
+     glossary Speakers table (they were mismatched before; runtime hit of the lookup not yet seen). `exe.TABLES`
+     lists take their widest entry's width: UNVERIFIED on screen (terrain, nicknames, equipment types).
+     Still Japanese: clubs list 0x80103B48.. (3 cells, English 4-5; find the screen and its width), 新聞部,
+     射界/耐性 (1-cell vertical, code-fixed), 青龍 "Seiryuu" (2 cells), nicknames -senpai/-sama/-cchi, 6 untraced
+     `exe.PACKED` sets, KEEP_JP grids. EXE free space is nearly gone (dedupe of moved strings bought some).
   2. Phase 6 rest. Battle playtest 2026-10-26 (`work/play/battle-en2`, `work/play/kyou`): FIXED the formation
      crash on Kyouichi (EVENT names overflowed 7-byte record fields, docs/re/text.md) and clipped dialogue row
      ends (tag counted 2 short). Names over 6 letters are condensed strips; flagged short forms (D9 last resort)
