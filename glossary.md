@@ -427,7 +427,8 @@ Speaker tags as the Japanese tag names them.
 - A ruby reading that replaces a name (天野さん«かのじょ» = "her") may say the reading; the check accepts it.
 - Clubs capitalised like 新聞部: 空手部 = Karate Club ("karate members" fine in running text). 主将 = Captain,
   押忍 = Osu!, 隊長 (Kyouichi teasing Shigure) = Commander. 廃屋 = abandoned building/house; 死人«ゾンビ» = zombies.
-- Emphasis dots (傍点) = CAPS on the stressed word, or nothing; no asterisks.
+- Emphasis dots (傍点) = CAPS on the stressed word, or nothing. No asterisks anywhere: sounds as words
+  ("Sniff...", "Cough...").
 - 主人公 (the hero): menus only; in dialogue use {pm}/{pn} as the Japanese does.
 
 ## Name variables

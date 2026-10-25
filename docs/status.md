@@ -2,8 +2,10 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 5 done for scenario text (marker build boots, English renders); next is 4/5 for the other text sources,
-  then 6 (translate). Last build: marker build 2026-10-25 (`build.py --marker`, smoke ok).
+- **Phase:** 6 (translate) running. Scenario 14,075/47,108 messages English after wave 2 (b001-b084 of 347 batches,
+  `work/tl/`, `tools/batches.py split|check|merge|pairs|stats`). Flow per wave: 10 translator agents x 4 batches ->
+  check -> merge -> pairs -> 10 reviewer agents; Importants fixed in script/en, Minors to `docs/polish.md`, translator
+  NEW TERM/UNSURE to glossary.md / `work/tl/reports.md`. Last build 2026-10-25: 1,154 of 2,892 letter pairs used.
 - **Done (2026-10-25):**
   - Step 0, recon (`docs/re/`), D1-D17.
   - Phase 2: `tools/debug/warp.py` reaches all 72 scenario parts from a cold boot (disc 2 for 14-23), shots checked.

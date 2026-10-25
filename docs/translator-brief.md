@@ -55,6 +55,11 @@ errors (check those lines are as tight as the meaning allows).
 - Make referents explicit when the Japanese is clear but English "his/her" would point at the wrong person.
 - Laughs: へへへ = "Heh heh", ふふふ/うふふ (Misato, Maria) = "Hee hee" or "Fufu"; Urami = "Hee hee~".
 - Repeated branch lines (same Japanese in two routes) get the same English.
+- Numbers: words below ten in dialogue ("four members", "second-year", "three years"); digits only when the box
+  forces it. けッ = "Tch", へッ = "Heh". "~" only for Urami and Takamizawa; nobody else, even when the JP has ～.
+- Glossary titles keep their capital in running text ("the Director" for 院長先生); clubs are capitalised.
+- Don't add words the Japanese lacks (gender, "pair", "rivals"); a ruby reading that replaces a pronoun is said as
+  the reading (お前ら = "you guys", not "you two", unless only two are there).
 
 ## Consistency
 Never edit `glossary.md`, other batches or any tool. For a recurring name or term not in the glossary, pick a form,
