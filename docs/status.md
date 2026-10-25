@@ -42,8 +42,18 @@ Updated at the end of every session. Keep it to what the next session needs; his
   2. EXE strings (~1,000 runs at 0x80010000-0x80018FFF: save/menu messages, schedule help, technique
      descriptions; ~half reached by data pointers, the rest by code): needs pointer work + relocation.
      Name entry screens (hero name, reading, nickname) are graphics/EXE.
-  2. Phase 6 rest: battle-screen widths for EVENT English (playtest 2026-10-26: see below); captions that
-     can't fit 28 letters with " -- " (docs/polish.md last lines); NDS repo to read script/tm_ps1.json (its side not written).
+  2. Phase 6 rest. Battle playtest 2026-10-26 (`work/play/battle-en2`, `work/play/kyou`): FIXED the formation
+     crash on Kyouichi (EVENT names overflowed 7-byte record fields, docs/re/text.md) and clipped dialogue row
+     ends (tag counted 2 short). Names over 6 letters are condensed strips; flagged short forms (D9 last resort)
+     Takamiz. / Musashiy. (party / named-enemy surnames with no room). Still open from that playtest:
+     a) scene captions draw vertically (tategaki): English pairs read top to bottom; needs a horizontal caption
+        path (EXE) or short captions; b) battle-start banner (place + goal) is graphics, Japanese;
+     c) formation message "は強制参加です。", item-drop box (item name, <味方用> 効果力), status panel
+        labels and kana readings, command menus: EXE strings / graphics; d) battle map ally info box empty
+        (not compared with the original); e) stray kanji after the nickname in "[Girl] Ooh, Hi-chan 園" (old
+        build, recheck); f) name order on panels is surname first (JP), D13 wants given first: the list shows one
+        field, so swapping needs the readers traced. Opening poem (red vertical text) is not scenario text.
+     Captions that can't fit 28 letters with " -- " (docs/polish.md); NDS repo to read script/tm_ps1.json.
   3. Graphics survey with warps (`docs/re/graphics.md`); name entry screen (削除/取消/決定/終了 seen).
 - **Known limits:** odd-length speaker names leave a half-cell gap before `]` (fixed 12 px cells). Pair pool may run
   short for the full script (~2,892 codes): fallback = free level-1 kanji codes.

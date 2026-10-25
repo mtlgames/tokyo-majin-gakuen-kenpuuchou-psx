@@ -26,6 +26,9 @@ The last entry of each scenario ARC is a plain SJIS, CRLF script in **the same d
 ## Message box - verified (disasm + screenshot)
 
 - 2 rows x 23 cells (0x17) of 12 px; row 2 is indented with full-width spaces under the speaker tag.
+- A row shows at most 22 chars, and each ASCII byte of `[ name ]` counts as one (Japanese rows top out at 22 by
+  that count; English packed to 24 lost its last 2 pairs, playtest 2026-10-26). scenario.py wraps tag rows 2 cells
+  shorter.
 - Parser 0x8006BCxx copies each SJIS char as a halfword into a 512-entry backlog ring (2 x 23 halfwords = 92 B per
   entry; base `[0x801054C0] + 0x156EA`, index at +0x20EEE). Select shows the backlog.
 - Dialogue advance in emu.py: **R1** (circle and cross did nothing in the prologue; check in DuckStation).
@@ -76,6 +79,16 @@ op 0/10/11/12 (4 B), op 9 (12 B), op 5 = `u16 0, u32 target` (8 B), target = off
   話), circle; the chat opens ~300 frames later. Chat choices: circle picks.
 - **EVENT.ARC**: 86 entries, one bare block each: technique table (entry 0: name + half-width-kana reading, ids
   0x46/0x47), per-battle scripts with goals (全ての敵を倒せ！).
+- **EVENT field sizes - verified (disasm + crash, 2026-10-26).** The loader keeps a pointer per MSCD id at
+  `$gp+0x1808` (+4*id). `0x8004D130` strcpys ids 6-10 into the unit record: +1 surname, +8 given (7 bytes each:
+  6 + NUL), +0xF / +0x18 kana, +0x21 nickname. `0x8004D390` copies tech 70/71 into 23-byte fields. `0x8004C68C`
+  copies the place (id 4) into the 40-byte buffer `0x8010BE60`; the goal (id 3) is kept as a pointer
+  (`$gp+0x1a64`). `0x80041660` (formation portrait caption) builds surname + 　 + given in a 16-byte stack
+  buffer: "Houraiji　Kyouichi" (19 B) overwrote $ra and crashed (PC 8004172C). event.py enforces the sizes; long
+  names are condensed strips (glyphs.strip), enemy names may spill into an empty given record.
+- **Display widths** (playtest 2026-10-26): formation list name ~3 cells, status header surname / given 3 cells
+  each, enemy panel ~5.3 cells (surname + given), technique menu ~11 cells.
+- **Scene captions (`fi..foc`) draw vertically** (tategaki, one cell per row): English pairs read top to bottom.
 
 ## ITEM.ARC - guess (structure only)
 

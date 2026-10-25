@@ -36,18 +36,55 @@ def parse(ents):
     return [{'id': f'EVENT-{k:04d}', 'field': f, 'text': t, 'count': n} for k, ((f, t), n) in enumerate(seen.items())]
 
 
+# bytes a field holds without its NUL: 0x8004D130 strcpys names into the unit record at +1/+8 (7 bytes each),
+# techniques at 0x8004D390 (23), the place at 0x8004C68C into the 40-byte buffer 0x8010BE60; the goal is kept as a
+# pointer (no copy). Nickname: shortcut, the longest Japanese (its field size not traced).
+LIMIT = {'surname': 6, 'given': 6, 'nickname': 12, 'tech': 22, 'place': 39}
+
+
+def _name(en):
+    """A name as letter pairs, or as a condensed strip when pairs need more than the 6-byte field."""
+    b = glyphs.encode(en)
+    return b if len(b) <= LIMIT['surname'] else glyphs.strip(en, LIMIT['surname'] // 2).encode('cp932')
+
+
 def encode_en(m, en):
-    return glyphs.encode(en)
+    """bytes; a too-wide surname -> (surname, given) split at '|' or the last space/hyphen that fits, for units
+    whose given record is empty (the panels draw surname + space + given)."""
+    if m['field'] not in ('surname', 'given'):
+        b = glyphs.encode(en)
+        if len(b) > LIMIT.get(m['field'], len(b)):
+            raise ValueError(f'{m["id"]}: {len(b)} bytes, the {m["field"]} field holds {LIMIT[m["field"]]}')
+        return b
+    if '|' in en:
+        a, b = en.split('|')
+        return _name(a), _name(b)
+    try:
+        return _name(en)
+    except ValueError:
+        if m['field'] == 'surname':
+            for k in reversed([k for k, c in enumerate(en) if c in ' -']):
+                try:
+                    return _name(en[:k]), _name(en[k + 1:])
+                except ValueError:
+                    continue
+        raise ValueError(f'{m["id"]}: {en!r} fits no {LIMIT[m["field"]]}-byte name field') from None
 
 
 def rebuild(ents, new):
-    """new: {message id: bytes} -> the EVENT.ARC bytes."""
+    """new: {message id: bytes, or (surname, given) for a split name} -> the EVENT.ARC bytes."""
     new = {(m['field'], m['text']): new[m['id']] for m in parse(ents) if m['id'] in new}
     out = []
     for e in ents:
         recs = mscd.parse(e)
         nr = [(op, rid, new.get((FIELD.get(rid), pay.decode('cp932')), pay) if op == 8 and pay else pay)
               for op, rid, pay in recs]
+        for i, (op, rid, pay) in enumerate(nr):
+            if isinstance(pay, tuple):
+                nop, nrid, npay = nr[i + 1]
+                if (nop, nrid, npay) != (8, 7, b''):
+                    raise ValueError(f'split name {pay!r}: the unit has a given name')
+                nr[i], nr[i + 1] = (op, rid, pay[0]), (8, 7, pay[1])
         out.append(mscd.build(nr) if nr != recs else e)
     return arc.build(out, arc.SECTOR)
 

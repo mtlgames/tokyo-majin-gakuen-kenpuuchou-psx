@@ -63,9 +63,47 @@ def pair_code(pair: str) -> str:
     return PAIRS[pair]
 
 
-def pair_rows(pair: str) -> list:
+def pair_rows(pair) -> list:
+    if isinstance(pair, tuple):         # a cell of a condensed strip (strip())
+        return list(pair)
     a, b = (LATIN[c] for c in pair)
     return [ra + rb for ra, rb in zip(a, b)]
+
+
+def _condensed(c: str, ink: int) -> list:
+    """Glyph c trimmed to its ink, inner columns OR-merged down to `ink` wide (capitals keep 4, m/w theirs, i/l
+    and punctuation 1)."""
+    g = LATIN[c]
+    cols = [x for x in range(6) if any(r[x] == '#' for r in g)]
+    if not cols:
+        return ['.' * 2 for _ in g]             # space: 2 px
+    x0, x1 = cols[0], cols[-1]
+    rows = [r[x0:x1 + 1] for r in g]
+    w = x1 - x0 + 1
+    if c in "il!|.,:;'":
+        return ['#' if '#' in r else '.' for r in rows]
+    ink = 4 if c.isupper() else ink
+    if w > ink and c not in 'mwMW':
+        k = w - ink + 1                          # merge columns 1..k into one
+        rows = [r[0] + ('#' if '#' in r[1:1 + k] else '.') + r[1 + k:] for r in rows]
+    return rows
+
+
+def strip(text: str, max_cells: int) -> str:
+    """text drawn as one condensed proportional strip (1 px gaps) over <= max_cells codes, for name fields too
+    short for letter pairs. Tries 4 px letters, then 3 px. Raises ValueError when even that is too wide."""
+    text = normalize(text)
+    for ink in (4, 3):
+        glyphs = [_condensed(c, ink) for c in text]
+        width = sum(len(g[0]) for g in glyphs) + len(glyphs) - 1
+        if width <= max_cells * CELL:
+            break
+    else:
+        raise ValueError(f'{text!r}: {width} px, a {max_cells}-cell name field holds {max_cells * CELL}')
+    rows = ['.'.join(g[y] for g in glyphs) for y in range(11)]
+    n = -(-width // CELL)
+    rows = [r.ljust(n * CELL, '.') for r in rows]
+    return ''.join(pair_code(tuple(r[k * CELL:(k + 1) * CELL] for r in rows)) for k in range(n))
 
 
 def normalize(text: str) -> str:
