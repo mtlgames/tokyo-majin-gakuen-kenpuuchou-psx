@@ -135,7 +135,10 @@ def _all():
         a = int(m['id'][4:], 16)
         if exe_str.PACKED.get(m['id'], ()) is None or any(lo <= a < hi for lo, hi in exe_str.KEEP_JP):
             continue
-        text = en.get(m['id']) or (exe_str.marker(m) if MARKER else None)
+        if exe_str.SPEAKERS[0] <= a < exe_str.SPEAKERS[1]:
+            text = sp.get(m['text'])        # must equal the speaker tag; untranslated tags stay Japanese
+        else:
+            text = en.get(m['id']) or (exe_str.marker(m) if MARKER else None)
         if text is not None:
             try:
                 new[m['id']] = exe_str.encode_en(m, text)

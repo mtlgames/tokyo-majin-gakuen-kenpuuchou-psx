@@ -36,6 +36,18 @@ out = exe.rebuild(orig, {big['id']: long, small['id']: b'y'})
 p = exe.pointers(orig)[exe.offset(big['id']) + exe.BASE][0]
 to = int.from_bytes(out[p:p + 4], 'little') - exe.BASE
 assert out[to:to + len(long) + 1] == long + b'\0' and out[exe.offset(small['id']):][:2] == b'y\0'
+# a moved string equal to one written in place points at that copy
+same = b'z' * (big['slot'] + 1)
+assert len(same) < small['slot']
+out = exe.rebuild(orig, {big['id']: same, small['id']: same})
+assert int.from_bytes(out[p:p + 4], 'little') - exe.BASE == exe.offset(small['id'])
+
+# speaker-lookup names are strcmp'd against the dialogue tag: same bytes, no width limit
+import scenario as sc
+m = next(m for m in exe.parse(orig) if m['id'] == 'EXE-80104D0C')    # 高見沢, a 3-cell slot
+name = sc.speakers()[m['text']]
+assert sc.encode_en(sc.Message('T', 'dialog', 0, 0, m['text'], 'x', 'wc', ''), 'x', {m['text']: name})[0].startswith(
+    b'[ ' + exe.encode_en(m, name) + b' ]')
 
 # packed labels keep every label on its cells (the code blits fixed 12 px slices)
 m = next(m for m in exe.parse(orig) if m['id'] == 'EXE-800112F0')

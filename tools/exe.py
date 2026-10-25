@@ -7,6 +7,7 @@ Messages: EXE-<RAM address>.
     python -X utf8 tools/exe.py extract      # -> script/ja/EXE.json
     python -X utf8 tools/exe.py roundtrip    # re-encoding the Japanese gives the original EXE
 """
+import functools
 import json
 import re
 import struct
@@ -25,7 +26,13 @@ VAR = re.compile(r'pm|pn')                          # name variables, shown {pm}
 ITEMS = ((0x80015764, 0x800169F0), (0x80103E38, 0x8010474C))
 ITEM_CELLS = 7
 # one-line names that may become condensed strips: items, battle places, character name labels
-STRIPS = ITEMS + ((0x800169F0, 0x80016BFC), (0x80104C18, 0x80104D38))
+STRIPS = ITEMS + ((0x800169F0, 0x80016BFC), (0x80016FD4, 0x80016FD8))     # + the Old School history title
+# never drawn: 0x800776B0 strcmps the dialogue speaker tag (copied up to its space by 0x8006B9C4) against these 37
+# names, so each must be the speaker tag's bytes exactly; build.py fills them from the glossary Speakers table
+SPEAKERS = (0x80104C18, 0x80104D38)
+# pointer-table lists (terrain, nicknames, equipment types): every entry is as wide as the list's widest Japanese one.
+# shortcut: assumes each list is drawn left-aligned in one field; check each screen when it is reached
+TABLES = ((0x80103D60, 0x80103DF8), (0x80104AF4, 0x80104B84), (0x80104E50, 0x80104EDC))
 # stay Japanese whatever script/en holds: name-entry kana/A-Z grids (typing reads the code under the cursor), the
 # digit table, column grids laid out with full-width spaces (birthday, history headers) until each is traced
 KEEP_JP = ((0x8001778C, 0x80017AD8), (0x80018338, 0x8001833C), (0x80016FF0, 0x80016FF4), (0x800176FC, 0x80017700),
@@ -130,8 +137,13 @@ def encode_en(m, en):
             raise ValueError(f'{m["id"]}: packed labels of {cells} cells, got {en!r}')
         return b''.join(glyphs.encode(t.ljust(2 * c)) for t, c in zip(labels, cells))
     w, a = width(m), int(m['id'][4:], 16)
+    if SPEAKERS[0] <= a < SPEAKERS[1]:
+        return glyphs.encode(en)
     if any(lo <= a < hi for lo, hi in ITEMS):
         w = max(w, ITEM_CELLS)
+    for lo, hi in TABLES:
+        if lo <= a < hi:
+            w = max(w, _table_width(lo, hi))
     try:
         # rows that already fit stay as written: spaces line labels up with numbers and icons the game draws
         rows = en.split('\n') if all(glyphs.cells(r) <= w for r in en.split('\n')) else glyphs.wrap(en, w)
@@ -155,6 +167,12 @@ def encode_en(m, en):
     if len(b) >= m['slot'] and m['fixed']:
         raise ValueError(f'{m["id"]}: {len(b) + 1} bytes, the slot holds {m["slot"]} (code-referenced, cannot move)')
     return b
+
+
+@functools.cache
+def _table_width(lo, hi):
+    ja = json.loads((ROOT / 'script/ja/EXE.json').read_text('utf-8'))
+    return max(width(m) for m in ja if lo <= int(m['id'][4:], 16) < hi)
 
 
 def marker(m):
@@ -203,15 +221,20 @@ def _rebuild(exe, new, pack):
         else:
             merged.append(g)
     free = merged
+    # same English already in place ("Back", "None"): moved copies point at it (literals are never written to)
+    placed = {b: offset(mid) for mid, b in new.items() if (mid, b) not in moving}
     for mid, b in sorted(moving, key=lambda x: -len(x[1])):
         need = (len(b) + 4) & ~3
-        gap = min((g for g in free if g[1] >= need), key=lambda g: g[1], default=None)
-        if gap is None:
-            raise ValueError(f'{mid}: no free space left for {need} bytes')
-        o = gap[0]
-        exe[o:o + len(b)] = b
-        gap[0] += need
-        gap[1] -= need
+        if b in placed:
+            o = placed[b]
+        else:
+            gap = min((g for g in free if g[1] >= need), key=lambda g: g[1], default=None)
+            if gap is None:
+                raise ValueError(f'{mid}: no free space left for {need} bytes')
+            o = placed[b] = gap[0]
+            exe[o:o + len(b)] = b
+            gap[0] += need
+            gap[1] -= need
         for p in ptrs.get(offset(mid) + BASE, []):
             exe[p:p + 4] = (o + BASE).to_bytes(4, 'little')
     return bytes(exe)

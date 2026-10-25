@@ -95,6 +95,9 @@ def table_msgs(only=None):
         for m in json.loads((ROOT / 'script/ja/EXE.json').read_text('utf-8')):
             if m['id'] in exe.PACKED:       # hand-written: labels joined by '|', each padded to its cells
                 continue
+            if exe.SPEAKERS[0] <= int(m['id'][4:], 16) < exe.SPEAKERS[1]:
+                continue                    # build.py copies the speaker tags
+
             n = m['text'].count('\r') + 1
             # short one-line fields (names, labels): a glossary term that can't fit is a warning, as in captions
             form = 'exe-short' if n == 1 and exe.width(m) <= 8 else 'exe'
@@ -247,7 +250,7 @@ def check(name):
     names = [(a, e) for a, e in terms if len(a) >= 2 and not e.startswith(('-', '('))] + \
             [(a, e) for a, e in sp.items() if len(a) >= 2 and e in term_words]
     for i in ids:
-        if i not in out:
+        if i not in out or i not in byid:     # not in byid: no longer translated (exe.SPEAKERS, filled by the build)
             continue
         m, en = byid[i], out[i].replace('\\n', '\n')
         if not en.strip():
