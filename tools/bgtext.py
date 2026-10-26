@@ -141,15 +141,19 @@ def paint(cols, px, mask, ink, allowed, edge_from=0):
         px[i] = cache[rgb]
 
 
+# Colour tests for the letters a box's inpaint removes. 'red': pure red letters (+ the black shadow touching them,
+# text_pixels) on the disc-swap prompts; 'bright': help-page greys, faint edges ~(80, 60, 60), over dark red or brown
+# art (blue low); 'light': grey letters on a mid red plaque (189, 74, 74); 'reddish': red brush kanji with their dark
+# red edges on grey art; 'white': white letters on bright art (the seal on the disc screens); 'dark': newspaper print.
+TEXT = {'red': lambda r, g, b: r >= 150 and g <= 70 and b <= 70, 'bright': lambda r, g, b: g >= 45 <= b,
+        'light': lambda r, g, b: g >= 100 <= b, 'reddish': lambda r, g, b: r - max(g, b) >= 30,
+        'white': lambda *c: min(c) >= 170, 'dark': lambda *c: max(c) <= 150}
+
+
 def text_pixels(cols, px, w, box, kind):
-    """kind 'red': pure red letters and the black shadow touching them (disc-swap prompts); 'bright': white letters
-    (help pages); 'light': grey letters on a mid red plaque (189, 74, 74); 'reddish': red brush kanji with their dark
-    red edges on grey art; 'white': white letters on bright art (the seal on the disc screens). A set of (x, y)."""
+    """The (x, y) in box whose colour passes TEXT[kind]."""
     x0, y0, x1, y1 = box
-    # help-page letters are greys, their faint edges ~(80, 60, 60), over art that is dark red or brown (blue low)
-    test = {'red': lambda r, g, b: r >= 150 and g <= 70 and b <= 70, 'bright': lambda r, g, b: g >= 45 <= b,
-            'light': lambda r, g, b: g >= 100 <= b, 'reddish': lambda r, g, b: r - max(g, b) >= 30,
-            'white': lambda *c: min(c) >= 170}[kind]
+    test = TEXT[kind]
     ink = {(x, y) for y in range(y0, y1 + 1) for x in range(x0, x1 + 1) if test(*cols[px[y * w + x]])}
     if kind != 'red':
         return ink
@@ -213,12 +217,13 @@ def redraw(item, spec):
         # every wipe before any drawing, one inpaint for all boxes: it must sample neither new letters nor old ones
         # in a neighbouring box
         # erase: whole rects (icons that move, decorations) filled from the art too
-        inpaint(px, w, h, {p for b in item['boxes'] if b.get('inpaint')
-                           for p in text_pixels(cols, px, w, b['box'], b['inpaint'])} |
-                {(x, y) for x0, y0, x1, y1 in item.get('erase', ()) for y in range(y0, y1 + 1) for x in range(x0, x1 + 1)},
-                # never copy letter-grey (white frames, kanji just outside a box) into a hole
-                {i for i, c in enumerate(cols) if c[1] >= 45 <= c[2]}
-                if any(b.get('inpaint') == 'bright' for b in item['boxes']) else frozenset())
+        # one pass per letter colour, never copying that colour (kanji just outside a box, white frames) into a hole
+        erase = {(x, y) for x0, y0, x1, y1 in item.get('erase', ()) for y in range(y0, y1 + 1) for x in range(x0, x1 + 1)}
+        for kind in sorted({b.get('inpaint') for b in item['boxes']} - {None}):
+            inpaint(px, w, h, {p for b in item['boxes'] if b.get('inpaint') == kind
+                               for p in text_pixels(cols, px, w, b['box'], kind)} | erase,
+                    {i for i, c in enumerate(cols) if TEXT[kind](*c)})
+            erase = set()
         for sx, sy, cw, ch, dx, dy in item.get('copies', ()):   # icons re-laid beside their English names
             for y in range(ch):
                 px[(dy + y) * w + dx:(dy + y) * w + dx + cw] = t['pix'][(sy + y) * w + sx:(sy + y) * w + sx + cw]
@@ -231,9 +236,12 @@ def redraw(item, spec):
             x0, y0, x1, y1 = b['box']
             ink = cols[ink_of(cols, [t['pix'][y * w + x] for y in range(y0, y1 + 1) for x in range(x0, x1 + 1)],
                               w, skip=empty)]
+            # text_box: where the text is laid out, when it runs on into the next TIM (default: box)
             if 'lh' in b:
-                mask = small(b['lines'], b['box'], (w, h), b['font'], b['lh'], b.get('align', 'l'))
-            else:   # text_box: where the text is laid out, when a line runs on into the next TIM (default: box)
+                mask = small(b['lines'], b.get('text_box', b['box']), (w, h), b['font'], b['lh'], b.get('align', 'l'))
+                mask.paste(0, (0, 0, w, y0))        # clip to the box: the rest belongs to the TIM above / below
+                mask.paste(0, (0, y1 + 1, w, h))
+            else:
                 tb = b.get('text_box', b['box'])
                 f, lh = layout(b['lines'], b.get('font', 'texgyrepagella-bold.otf'), b.get('size', 16), tb[2] - tb[0] + 1)
                 mask = render(b['lines'], [(f, lh)] * len(b['lines']), tb, (w, h), gap=b.get('gap', 0))
