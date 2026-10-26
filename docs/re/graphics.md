@@ -4,6 +4,16 @@ Every row is in scope (D10). The NDS repo's `docs/re/graphics.md` and `script/bg
 opening narration, date screens, battle banners, victory/defeat verses, help maps, card fonts) hold the same game's
 picture text with English: reuse the wording and style.
 
+## Done
+
+- 2026-10-27: full-screen pictures in scenario ARCs (`tools/bgtext.py`, `script/bgtext.json`, build patches every
+  copy by pixels): opening narration, 1997/1998 cards, 半年後/翌日/目醒めよ, whispers, dates/times, Gaiden dates, S08
+  poems (one English line per Japanese row; deprofundis + lead share a screen), つづく, 26 chapter cards. Opening
+  narration and 1997 card checked in game (`work/qa/opening`). Gaiden dates 4/8 and 10/28 (NDS) don't exist here.
+- Next: 完 end cards (749, 1135, 2030) and credits (736-748, NDS 7/43-7/53 English with boxes), SYSTEM pictures
+  (portrait chapter cards 1477-1502, battle-start cards 1530-1569 from NDS `banners`, 1439 battle label sheet,
+  title logo/menu, help pages, disc swap, warning), newspaper (N_SYS).
+
 ## Static sweep (2026-10-26, `tools/tim.py sweep work/gfx/sweep`)
 
 2,031 unique TIMs (6,892 with copies) in both discs' DATA, 85 numbered sheets + `index.tsv` (number, file, offset,

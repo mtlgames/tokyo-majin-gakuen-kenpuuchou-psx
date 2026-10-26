@@ -115,6 +115,16 @@ def _all():
         (event, 'EVENT', lambda m: None if m['field'].endswith('kana') else m['id'][-4:], event.encode_en),
         (item, 'ITEM', lambda m: f'{m["id"]} marker', item.encode_en),
         (combo, 'COMBO', lambda m: f'{m["id"][6:]} marker', combo.encode_en)]
+    import bgtext       # picture text: every copy of each redrawn TIM, on both discs
+    table = bgtext.patches()
+    for n in (1, 2):
+        tree = unpack(n) / 'tree'
+        for p in sorted((tree / 'DATA').rglob('*.ARC')):
+            path = p.relative_to(tree).as_posix()
+            data = out.get(path) or p.read_bytes()
+            new = bgtext.apply(data, table)
+            if new != data:
+                out[path] = new
     for mod, name, marker, encode in tables:
         f = ROOT / 'script/en' / f'{name}.json'
         en = json.loads(f.read_text('utf-8')) if f.exists() else {}

@@ -1,0 +1,231 @@
+"""English in full-screen pictures: chapter title cards and transition screens (dates, times, whispers, poems, the
+opening feng-shui narration, end cards). Text: script/bgtext.json, wording shared with the NDS repo (D14).
+
+Each picture is an 8bpp TIM (320x224, colour 0x0000 = transparent) inside a scenario ARC, keyed
+"DIR/FILE.ARC@offset" (offset in the original file). The Japanese is wiped and English drawn with a TrueType font
+from font/, anti-aliased against black and mapped to the nearest colour of the TIM's own CLUT, so palettes and
+sizes stay as they were. The build replaces each TIM's pixels wherever the same pixels occur (copies).
+
+    python -X utf8 tools/bgtext.py [OUT_DIR]   -> before/after PNG sheets for review (default work/gfx/bgtext)
+"""
+import json
+import struct
+import sys
+from pathlib import Path
+
+from PIL import Image, ImageDraw, ImageFilter, ImageFont
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import tim  # noqa: E402
+
+ROOT = Path(__file__).resolve().parent.parent
+SPEC = ROOT / 'script' / 'bgtext.json'
+FONTS = ROOT / 'font'
+SCALE = 1.15            # NDS sizes are for a 256 px screen; the PS1 one is 320
+
+
+def _font(name, size):
+    return ImageFont.truetype(str(FONTS / name), size)
+
+
+def find(key):
+    """'A1/S01_1.ARC@0x1000' -> the TIM dict from whichever disc holds it."""
+    path, off = key.split('@')
+    for d in (1, 2):
+        f = ROOT / f'work/disc{d}/tree/DATA' / path
+        if f.is_file():
+            t = tim.parse(f.read_bytes(), int(off, 16))
+            assert t and t['bpp'] == 8, key
+            return t
+    raise FileNotFoundError(key)
+
+
+def palette(t):
+    raw = struct.unpack_from(f'<{t["clut"][2]}H', t['clut'][4])
+    return [((c & 31) * 255 // 31, (c >> 5 & 31) * 255 // 31, (c >> 10 & 31) * 255 // 31) for c in raw], raw
+
+
+def background(t):
+    """(the picture's background index = its most common one, every index that draws nothing or the background)."""
+    _, raw = palette(t)
+    bg = max(set(t['pix']), key=t['pix'].count)
+    return bg, {i for i, c in enumerate(raw) if c == raw[bg] or c == 0}
+
+
+def text_mask(t):
+    """1 where the picture has ink, 0 on its background: input for bands()."""
+    _, empty = background(t)
+    return bytes(0 if v in empty else 1 for v in t['pix'])
+
+
+def nearest(cols, rgb, allowed):
+    return min(allowed, key=lambda i: sum((a - b) ** 2 for a, b in zip(cols[i], rgb)))
+
+
+def ink_of(cols, px, w, skip=(0,)):
+    """Brightest frequent colour of the Japanese text."""
+    count = {}
+    for i in px:
+        if i not in skip:
+            count[i] = count.get(i, 0) + 1
+    lum = {i: sum(cols[i]) for i in count}
+    top = max(lum.values())
+    return max((i for i in lum if lum[i] >= top * 0.8), key=lambda i: count[i])
+
+
+def bands(px, w, h):
+    """(first row, last row) runs of rows holding any non-transparent pixel."""
+    rows = [y for y in range(h) if any(px[y * w:(y + 1) * w])]
+    out, start = [], rows[0] if rows else 0
+    for a, b in zip(rows, rows[1:] + [None]):
+        if b != a + 1:
+            out.append((start, a))
+            start = b
+    return out
+
+
+def layout(lines, font_name, size, width):
+    """Shrink the font until every line fits width; returns the font and line height."""
+    while True:
+        f = _font(font_name, size)
+        if all(f.getlength(t) <= width for t in lines) or size <= 8:
+            asc, desc = f.getmetrics()
+            return f, asc + desc
+        size -= 1
+
+
+def render(lines, fonts, box, size, top=None, gap=0):
+    """Greyscale mask of size with lines centred inside box. fonts: one (font, line height) per line."""
+    x0, y0, x1, y1 = box
+    mask = Image.new('L', size, 0)
+    d = ImageDraw.Draw(mask)
+    total = sum(lh for _, lh in fonts) + gap * (len(lines) - 1)
+    y = top if top is not None else (y0 + y1 + 1 - total) // 2
+    for t, (f, lh) in zip(lines, fonts):
+        x = x0 + (x1 - x0 + 1 - f.getlength(t)) / 2
+        # a run of dashes is one solid rule (the fonts leave gaps between em dashes)
+        for k, part in enumerate(t.split('—')):
+            if k:
+                dw = f.getlength('—')
+                bb = f.getbbox('x')
+                mid = y + bb[1] + (bb[3] - bb[1]) // 2
+                d.line((round(x), mid, round(x + dw), mid), fill=255, width=max(2, f.size // 10))
+                x += dw
+            d.text((round(x), y), part, font=f, fill=255)
+            x += f.getlength(part)
+        y += lh + gap
+    return mask
+
+
+def paint(cols, px, mask, ink, allowed, edge_from=0):
+    """Mask alpha blends ink over black; each pixel takes the nearest allowed palette colour."""
+    cache = {}
+    for i, a in enumerate(mask.tobytes()):
+        if a <= edge_from:
+            continue
+        rgb = tuple(c * a // 255 for c in ink)
+        if rgb not in cache:
+            cache[rgb] = nearest(cols, rgb, allowed)
+        px[i] = cache[rgb]
+
+
+def redraw(item, spec):
+    """item from spec['screens'] -> (original TIM, new pixel bytes)."""
+    t = find(item['tim'])
+    w, h = t['w'] * 2, t['h']
+    cols, raw = palette(t)
+    px = bytearray(t['pix'])
+    clear, empty = background(t)
+    opaque = [i for i in range(len(cols)) if i not in empty]
+    ink = cols[ink_of(cols, px, w, skip=empty)]
+    rows = bands(text_mask(t), w, h)
+    px[:] = bytes([clear]) * len(px)
+    mask = Image.new('L', (w, h), 0)
+    if 'card' in item:
+        c, style = spec['cards'][item['card']], spec['card_style']
+        # 第壱話 over the title, no furigana: the romaji reading goes in the gap between them when it fits
+        head, title = rows[0], (rows[1][0], rows[-1][1])
+        reading = (head[1] + 2, title[0] - 2) if title[0] - head[1] >= 16 else None
+        if reading is None:
+            c = dict(c, reading='')
+        for text, band, font_name, size in ((c['head'], head, style['head_font'], style['head_size']),
+                                             (c.get('reading', ''), reading, style['reading_font'],
+                                              style['reading_size']),
+                                             (c['title'], title, style['title_font'], style['title_size'])):
+            if text:
+                f, lh = layout([text], font_name, round(size * SCALE), w - 16)
+                mask.paste(255, mask=render([text], [(f, lh)], (0, band[0], w - 1, band[1]), (w, h)))
+        # dark outline, as on the Japanese cards, so the red reads over the art behind
+        edge = mask.point(lambda a: 255 if a >= 40 else 0).filter(ImageFilter.MaxFilter(3))
+        dark = min(opaque, key=lambda i: sum(cols[i]))
+        for i, a in enumerate(edge.tobytes()):
+            if a:
+                px[i] = dark
+        paint(cols, px, mask, ink, opaque, edge_from=39)
+    else:
+        if 'poem' in item:      # a list joins poems shown on one screen; item keys override the layout
+            names = item['poem'] if isinstance(item['poem'], list) else [item['poem']]
+            poem = dict(spec['poems'][names[0]], **{k: item[k] for k in ('size', 'gap', 'top', 'lh') if k in item})
+            lines, shown = [ln for n in names for ln in spec['poems'][n]['lines']], item['show']
+        else:
+            poem, lines = item, item['lines']
+            shown = len(lines)
+        # one font size for the whole block, from the full text, so partial reveals keep line positions
+        f, lh = layout(lines, poem.get('font', 'texgyrepagella-bold.otf'), round(poem.get('size', 14) * SCALE),
+                       w - 20)
+        fl = [(f, round(poem.get('lh', lh) * SCALE) if 'lh' in poem else lh)] * len(lines)
+        gap = round(poem.get('gap', 0) * SCALE)
+        total = sum(x for _, x in fl) + gap * (len(lines) - 1)
+        top = poem.get('top')
+        if top is None:     # centred on the Japanese text (whole screen when it fills the height)
+            y0, y1 = (rows[0][0], rows[-1][1]) if rows and rows[-1][1] - rows[0][0] < h * 0.6 else (0, h - 1)
+            top = (y0 + y1 + 1 - total) // 2
+        else:
+            top = round(top * SCALE)
+        mask = render(lines[:shown], fl[:shown], (0, 0, w - 1, h - 1), (w, h), top=top, gap=gap)
+        paint(cols, px, mask, ink, [clear] + opaque)
+    return t, bytes(px)
+
+
+def patches(spec=None):
+    """{original pixel bytes: new pixel bytes} for every picture in the spec."""
+    spec = spec or json.loads(SPEC.read_text('utf-8'))
+    out = {}
+    for item in spec['screens']:
+        t, new = redraw(item, spec)
+        out[t['pix']] = new
+    return out
+
+
+def apply(data, table):
+    """Replace the pixels of every TIM in data whose pixels are a key of table; returns the new bytes."""
+    data = bytearray(data)
+    for t in tim.scan(bytes(data)):
+        new = table.get(t['pix'])
+        if new is not None:
+            data[t['end'] - len(new):t['end']] = new
+    return bytes(data)
+
+
+def main():
+    out = Path(sys.argv[1] if len(sys.argv) > 1 else ROOT / 'work/gfx/bgtext')
+    out.mkdir(parents=True, exist_ok=True)
+    spec = json.loads(SPEC.read_text('utf-8'))
+    pairs = []
+    for item in spec['screens']:
+        t, new = redraw(item, spec)
+        pairs.append((item['tim'], tim.image(t), tim.image(dict(t, pix=new))))
+    per = 6
+    for s in range(0, len(pairs), per):
+        sheet = Image.new('RGB', (2 * 324, per * 240), (40, 40, 60))
+        d = ImageDraw.Draw(sheet)
+        for k, (key, a, b) in enumerate(pairs[s:s + per]):
+            sheet.paste(a, (0, k * 240 + 14), a)
+            sheet.paste(b, (324, k * 240 + 14), b)
+            d.text((2, k * 240), key, fill=(255, 255, 0))
+        sheet.save(out / f'bg_{s // per:02d}.png')
+    print(len(pairs), 'pictures ->', out)
+
+
+if __name__ == '__main__':
+    main()

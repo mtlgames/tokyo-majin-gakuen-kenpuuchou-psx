@@ -1,0 +1,939 @@
+{
+ "_": "PS1 picture text (tools/bgtext.py). cards, poems, card_style: copied from the NDS repo script/bgtext.json (D14); screens: one per TIM, \"DIR/FILE.ARC@offset\" in the original file",
+ "card_style": {
+  "head_font": "LiberationSansNarrow-Bold.ttf",
+  "head_size": 20,
+  "reading_font": "LiberationSansNarrow-Bold.ttf",
+  "reading_size": 13,
+  "title_font": "Anton-Regular.ttf",
+  "title_size": 34
+ },
+ "cards": [
+  {
+   "ja": "第壱話 転校生",
+   "head": "Chapter 1",
+   "reading": "Tenkousei",
+   "title": "The Transfer Student"
+  },
+  {
+   "ja": "第弐話 怪異",
+   "head": "Chapter 2",
+   "reading": "Kaii",
+   "title": "The Uncanny"
+  },
+  {
+   "ja": "第参話 妖刀",
+   "head": "Chapter 3",
+   "reading": "Youtou",
+   "title": "The Cursed Sword"
+  },
+  {
+   "ja": "第四話 鴉",
+   "head": "Chapter 4",
+   "reading": "Karasu",
+   "title": "Crows"
+  },
+  {
+   "ja": "第伍話 夢妖",
+   "head": "Chapter 5",
+   "reading": "Muyou",
+   "title": "Dream Demon"
+  },
+  {
+   "ja": "第六話 友",
+   "head": "Chapter 6",
+   "reading": "Tomo",
+   "title": "Friends"
+  },
+  {
+   "ja": "第七話 恋唄",
+   "head": "Chapter 7",
+   "reading": "Koiuta",
+   "title": "Love Song"
+  },
+  {
+   "ja": "第八話 邪神街",
+   "head": "Chapter 8",
+   "reading": "Jashingai",
+   "title": "Street of the Dark God"
+  },
+  {
+   "ja": "第九話 鬼道",
+   "head": "Chapter 9",
+   "reading": "Kidou",
+   "title": "The Demon Path"
+  },
+  {
+   "ja": "第拾話 変生 前編",
+   "head": "Chapter 10",
+   "reading": "Henjou",
+   "title": "Metamorphosis, Part 1",
+   "save": "Metamorphosis\nPart 1"
+  },
+  {
+   "ja": "第拾壱話 変生 後編",
+   "head": "Chapter 11",
+   "reading": "Henjou",
+   "title": "Metamorphosis, Part 2",
+   "save": "Metamorphosis\nPart 2"
+  },
+  {
+   "ja": "第拾弐話 魔人",
+   "head": "Chapter 12",
+   "reading": "Majin",
+   "title": "The Majin"
+  },
+  {
+   "ja": "第拾参話 外法都市",
+   "head": "Chapter 13",
+   "reading": "Gehou Toshi",
+   "title": "City of Forbidden Arts"
+  },
+  {
+   "ja": "第拾四話 京洛奇譚",
+   "head": "Chapter 14",
+   "reading": "Kyouraku Kitan",
+   "title": "A Strange Tale of Kyoto"
+  },
+  {
+   "ja": "第拾伍話 胎動",
+   "head": "Chapter 15",
+   "reading": "Taidou",
+   "title": "Stirrings"
+  },
+  {
+   "ja": "第拾六話 魔獣行 前編",
+   "head": "Chapter 16",
+   "reading": "Majuukou",
+   "title": "Demon Beast March, Part 1"
+  },
+  {
+   "ja": "第拾七話 魔獣行 後編",
+   "head": "Chapter 17",
+   "reading": "Majuukou",
+   "title": "Demon Beast March, Part 2"
+  },
+  {
+   "ja": "第拾八話 餓狼",
+   "head": "Chapter 18",
+   "reading": "Garou",
+   "title": "Hungry Wolf"
+  },
+  {
+   "ja": "第拾九話 陰陽師",
+   "head": "Chapter 19",
+   "reading": "Onmyouji",
+   "title": "The Yin-Yang Master"
+  },
+  {
+   "ja": "第弐拾話 龍脈",
+   "head": "Chapter 20",
+   "reading": "Ryuumyaku",
+   "title": "Dragon Vein"
+  },
+  {
+   "ja": "第弐拾壱話 封土",
+   "head": "Chapter 21",
+   "reading": "Fuudo",
+   "title": "Sealed Land"
+  },
+  {
+   "ja": "第弐拾弐話 魔人學園",
+   "head": "Chapter 22",
+   "reading": "Majin Gakuen",
+   "title": "Majin Academy"
+  },
+  {
+   "ja": "第弐拾参話 咆吼",
+   "head": "Chapter 23",
+   "reading": "Houkou",
+   "title": "Roar"
+  },
+  {
+   "ja": "外伝壱 秘剣行",
+   "head": "Side Story 1",
+   "reading": "Hikenkou",
+   "title": "Secret Sword"
+  },
+  {
+   "ja": "外伝弐 血脈",
+   "head": "Side Story 2",
+   "reading": "Ketsumyaku",
+   "title": "Bloodline"
+  },
+  {
+   "ja": "最終話 櫻之杜",
+   "head": "Final Chapter",
+   "reading": "Sakura no Mori",
+   "title": "Sakura Grove"
+  }
+ ],
+ "poems": {
+  "fengshui": {
+   "ja": "opening narration, vertical",
+   "top": 3,
+   "size": 13,
+   "lh": 13,
+   "font": "LiberationSansNarrow-Regular.ttf",
+   "lines": [
+    "Feng shui———",
+    "An ancient Chinese art of reading the land.",
+    "Through yin-yang and the Five Elements",
+    "(wood, fire, earth, metal, water)",
+    "it reads the lie of the land and its directions,",
+    "and foretells fortune by how the elements",
+    "nurture and overcome one another.",
+    "Its source is the flow of <Ki>———",
+    "called the Dragon Vein. The places where",
+    "its currents gather were called Dragon Lairs.",
+    "And———",
+    "it was said that whoever ruled the Dragon Vein",
+    "would know the Taiji, born of yin and yang,",
+    "and hold sway over all creation..."
+   ]
+  },
+  "deprofundis": {
+   "ja": "神よ――― 我が愛する唯一のものよ 我が魂の陥った この暗い深淵の底に在って 御憐けを乞い奉る",
+   "top": 22,
+   "gap": 8,
+   "lines": [
+    "O God———",
+    "You, the only one I love,",
+    "from where my soul has fallen,",
+    "the bottom of this dark abyss,",
+    "I humbly beg Your mercy."
+   ]
+  },
+  "lead": {
+   "ja": "此処は見渡す限り 鉛に鎖された寒々とした世界 夜もすがら漂うは畏怖と冒涜 ――― C.P.ボードレール",
+   "top": 26,
+   "gap": 10,
+   "lines": [
+    "As far as the eye can see,",
+    "a bleak world locked in lead;",
+    "all night long drift horror and blasphemy.",
+    "",
+    "——— C.P. Baudelaire"
+   ]
+  },
+  "clear": {
+   "ja": "空は淀みなく晴れていた 海は静かに凪いでいた",
+   "top": 64,
+   "gap": 16,
+   "lines": [
+    "The sky was clear and cloudless,",
+    "and the sea lay calm and still."
+   ]
+  },
+  "grace": {
+   "ja": "青き空より抜け出したとしても 天の恩寵は何ひとつ届かない",
+   "top": 66,
+   "gap": 16,
+   "lines": [
+    "Even if you slip free of the blue sky,",
+    "not one grace of Heaven will reach you."
+   ]
+  },
+  "dusk": {
+   "ja": "今、日は暮れて夜となる 暗き影、街を覆う 或る者には平穏を 或る者には不安をもたらして",
+   "top": 36,
+   "gap": 12,
+   "lines": [
+    "Now the day fades into night,",
+    "and dark shadows shroud the city,",
+    "bringing peace to some,",
+    "and to others, unease."
+   ]
+  },
+  "soil": {
+   "ja": "人間は、自らの罪を償うがために 理性の鍬を振るい――― 苦しみつつも、 それを耕し起こすために ふたつの白土質の土地を 与えられている―――",
+   "top": 22,
+   "gap": 8,
+   "lines": [
+    "To atone for his own sins,",
+    "man swings the hoe of reason———",
+    "and though it pains him,",
+    "so that he may till and turn it,",
+    "two plots of chalky ground",
+    "have been given him———"
+   ]
+  },
+  "autumn": {
+   "ja": "我らやがて、冷たき闇に沈み入らん おお、さらば――― 左様なら、短く過ぎし 我らが夏の生気ある輝きよ 我、すでに聞く――― 窒外の石畳に 厳しき響きして降ろさるる薪木を",
+   "top": 10,
+   "gap": 7,
+   "lines": [
+    "Soon we shall sink into the cold darkness;",
+    "oh, farewell———",
+    "goodbye, too-brief",
+    "bright, living glow of our summers!",
+    "Already I hear———",
+    "on the courtyard stones,",
+    "the grim thud of falling firewood."
+   ]
+  }
+ },
+ "screens": [
+  {
+   "tim": "A1/S01_1.ARC@0x1000",
+   "poem": "fengshui",
+   "show": 1
+  },
+  {
+   "tim": "A1/S01_1.ARC@0x13000",
+   "poem": "fengshui",
+   "show": 2
+  },
+  {
+   "tim": "A1/S01_1.ARC@0x25000",
+   "poem": "fengshui",
+   "show": 4
+  },
+  {
+   "tim": "A1/S01_1.ARC@0x37000",
+   "poem": "fengshui",
+   "show": 5
+  },
+  {
+   "tim": "A1/S01_1.ARC@0x49000",
+   "poem": "fengshui",
+   "show": 7
+  },
+  {
+   "tim": "A1/S01_1.ARC@0x5b000",
+   "poem": "fengshui",
+   "show": 8
+  },
+  {
+   "tim": "A1/S01_1.ARC@0x6d000",
+   "poem": "fengshui",
+   "show": 9
+  },
+  {
+   "tim": "A1/S01_1.ARC@0x7f000",
+   "poem": "fengshui",
+   "show": 10
+  },
+  {
+   "tim": "A1/S01_1.ARC@0x91000",
+   "poem": "fengshui",
+   "show": 10
+  },
+  {
+   "tim": "A1/S01_1.ARC@0xa3000",
+   "poem": "fengshui",
+   "show": 11
+  },
+  {
+   "tim": "A1/S01_1.ARC@0xb5000",
+   "poem": "fengshui",
+   "show": 13
+  },
+  {
+   "tim": "A1/S01_1.ARC@0xc7000",
+   "poem": "fengshui",
+   "show": 14
+  },
+  {
+   "tim": "A1/S01_1.ARC@0xd9000",
+   "poem": "fengshui",
+   "show": 14
+  },
+  {
+   "tim": "A1/S01_1.ARC@0xeb000",
+   "ja": "1997年 東京――秋",
+   "lines": [
+    "1997",
+    "Tokyo ——— Autumn"
+   ],
+   "size": 18,
+   "gap": 10
+  },
+  {
+   "tim": "A1/S01_1.ARC@0x289000",
+   "ja": "1998年 東京――春",
+   "lines": [
+    "1998",
+    "Tokyo ——— Spring"
+   ],
+   "size": 18,
+   "gap": 10
+  },
+  {
+   "tim": "A1/S01_1.ARC@0x277000",
+   "ja": "半年後……",
+   "lines": [
+    "Half a year later......"
+   ],
+   "size": 18
+  },
+  {
+   "tim": "A1/S02_2.ARC@0x37000",
+   "ja": "翌日……",
+   "lines": [
+    "The next day......"
+   ],
+   "size": 18
+  },
+  {
+   "tim": "A1/S02_3.ARC@0x37000",
+   "ja": "目醒めよ――――",
+   "lines": [
+    "Awaken————"
+   ],
+   "size": 20
+  },
+  {
+   "tim": "A1/S05_1.ARC@0x13000",
+   "ja": "美里葵……",
+   "lines": [
+    "Aoi Misato......"
+   ],
+   "size": 18
+  },
+  {
+   "tim": "A1/S05_1.ARC@0x25000",
+   "ja": "おいで……",
+   "lines": [
+    "Come......"
+   ],
+   "size": 18
+  },
+  {
+   "tim": "A1/S05_1.ARC@0x37000",
+   "ja": "おいで、葵……",
+   "lines": [
+    "Come, Aoi......"
+   ],
+   "size": 18
+  },
+  {
+   "tim": "A1/S05_1.ARC@0x49000",
+   "ja": "ボクの処へ……",
+   "lines": [
+    "Come to me......"
+   ],
+   "size": 18
+  },
+  {
+   "tim": "A1/S05_2.ARC@0x49000",
+   "ja": "お姉ちゃん……",
+   "lines": [
+    "Onee-chan......"
+   ],
+   "size": 18
+  },
+  {
+   "tim": "A1/S05_2.ARC@0x5b000",
+   "ja": "ありがとう……",
+   "lines": [
+    "Thank you......"
+   ],
+   "size": 18
+  },
+  {
+   "tim": "A1/S05_2.ARC@0x6d000",
+   "ja": "僕の分まで、幸せに……",
+   "lines": [
+    "Be happy, for my sake too......"
+   ],
+   "size": 18
+  },
+  {
+   "tim": "A1/S05_2.ARC@0x7f000",
+   "ja": "バイバイ……",
+   "lines": [
+    "Bye-bye......"
+   ],
+   "size": 18
+  },
+  {
+   "tim": "A2/S21_3.ARC@0x253000",
+   "ja": "1998年 12月31日",
+   "lines": [
+    "December 31, 1998"
+   ],
+   "size": 18
+  },
+  {
+   "tim": "A2/S21_3.ARC@0x265000",
+   "ja": "午後10時00分",
+   "lines": [
+    "10:00 PM"
+   ],
+   "size": 22
+  },
+  {
+   "tim": "A2/S22_1.ARC@0x49000",
+   "ja": "午後11時10分",
+   "lines": [
+    "11:10 PM"
+   ],
+   "size": 22
+  },
+  {
+   "tim": "A2/S22_1.ARC@0xb5000",
+   "ja": "午後11時30分",
+   "lines": [
+    "11:30 PM"
+   ],
+   "size": 22
+  },
+  {
+   "tim": "A2/S22_1.ARC@0xeb000",
+   "ja": "午前1時20分",
+   "lines": [
+    "1:20 AM"
+   ],
+   "size": 22
+  },
+  {
+   "tim": "A2/S22_1.ARC@0x10f000",
+   "ja": "1999年 1月1日",
+   "lines": [
+    "January 1, 1999"
+   ],
+   "size": 18
+  },
+  {
+   "tim": "A2/S22_1.ARC@0x121000",
+   "ja": "午後1時30分",
+   "lines": [
+    "1:30 PM"
+   ],
+   "size": 22
+  },
+  {
+   "tim": "A2/S22_1.ARC@0x17b000",
+   "ja": "午後2時00分",
+   "lines": [
+    "2:00 PM"
+   ],
+   "size": 22
+  },
+  {
+   "tim": "A2/S22_1.ARC@0x2d1000",
+   "ja": "午後7時45分",
+   "lines": [
+    "7:45 PM"
+   ],
+   "size": 22
+  },
+  {
+   "tim": "EX/S25_1.ARC@0x49000",
+   "ja": "1998年 4月7日 火曜 月齢10日",
+   "lines": [
+    "Tuesday, April 7, 1998",
+    "Moon age: 10 days"
+   ],
+   "size": 18,
+   "gap": 10
+  },
+  {
+   "tim": "EX/S25_1.ARC@0x10f000",
+   "ja": "1998年4月9日 木曜 月齢12日",
+   "lines": [
+    "Thursday, April 9, 1998",
+    "Moon age: 12 days"
+   ],
+   "size": 18,
+   "gap": 12
+  },
+  {
+   "tim": "EX/S25_1.ARC@0x133000",
+   "ja": "1998年4月10日 金曜 月齢13日",
+   "lines": [
+    "Friday, April 10, 1998",
+    "Moon age: 13 days"
+   ],
+   "size": 18,
+   "gap": 12
+  },
+  {
+   "tim": "EX/S25_1.ARC@0x145000",
+   "ja": "1998年4月12日 日曜 月齢15日",
+   "lines": [
+    "Sunday, April 12, 1998",
+    "Moon age: 15 days"
+   ],
+   "size": 18,
+   "gap": 12
+  },
+  {
+   "tim": "EX/S25_1.ARC@0x18d000",
+   "ja": "1998年4月13日 月曜 月齢16日",
+   "lines": [
+    "Monday, April 13, 1998",
+    "Moon age: 16 days"
+   ],
+   "size": 18,
+   "gap": 12
+  },
+  {
+   "tim": "EX/S25_1.ARC@0x1c3000",
+   "ja": "1998年4月14日 火曜 月齢17日",
+   "lines": [
+    "Tuesday, April 14, 1998",
+    "Moon age: 17 days"
+   ],
+   "size": 18,
+   "gap": 12
+  },
+  {
+   "tim": "EX/S25_1.ARC@0x1f9000",
+   "ja": "1998年5月7日 木曜 月齢10日",
+   "lines": [
+    "Thursday, May 7, 1998",
+    "Moon age: 10 days"
+   ],
+   "size": 18,
+   "gap": 12
+  },
+  {
+   "tim": "EX/S25_1.ARC@0x21d000",
+   "ja": "1998年6月24日 水曜 月齢29日",
+   "lines": [
+    "Wednesday, June 24, 1998",
+    "Moon age: 29 days"
+   ],
+   "size": 18,
+   "gap": 12
+  },
+  {
+   "tim": "EX/S25_1.ARC@0x22f000",
+   "ja": "1998年8月11日 火曜 月齢18日",
+   "lines": [
+    "Tuesday, August 11, 1998",
+    "Moon age: 18 days"
+   ],
+   "size": 18,
+   "gap": 12
+  },
+  {
+   "tim": "EX/S25_1.ARC@0x241000",
+   "ja": "1998年11月4日 水曜 月齢15日",
+   "lines": [
+    "Wednesday, November 4, 1998",
+    "Moon age: 15 days"
+   ],
+   "size": 18,
+   "gap": 12
+  },
+  {
+   "tim": "A1/S08_1.ARC@0x1000",
+   "poem": [
+    "deprofundis",
+    "lead"
+   ],
+   "show": 1,
+   "size": 13,
+   "gap": 1,
+   "top": 14
+  },
+  {
+   "tim": "A1/S08_1.ARC@0x13000",
+   "poem": [
+    "deprofundis",
+    "lead"
+   ],
+   "show": 2,
+   "size": 13,
+   "gap": 1,
+   "top": 14
+  },
+  {
+   "tim": "A1/S08_1.ARC@0x25000",
+   "poem": [
+    "deprofundis",
+    "lead"
+   ],
+   "show": 3,
+   "size": 13,
+   "gap": 1,
+   "top": 14
+  },
+  {
+   "tim": "A1/S08_1.ARC@0x37000",
+   "poem": [
+    "deprofundis",
+    "lead"
+   ],
+   "show": 4,
+   "size": 13,
+   "gap": 1,
+   "top": 14
+  },
+  {
+   "tim": "A1/S08_1.ARC@0x49000",
+   "poem": [
+    "deprofundis",
+    "lead"
+   ],
+   "show": 5,
+   "size": 13,
+   "gap": 1,
+   "top": 14
+  },
+  {
+   "tim": "A1/S08_1.ARC@0x5b000",
+   "poem": [
+    "deprofundis",
+    "lead"
+   ],
+   "show": 6,
+   "size": 13,
+   "gap": 1,
+   "top": 14
+  },
+  {
+   "tim": "A1/S08_1.ARC@0x6d000",
+   "poem": [
+    "deprofundis",
+    "lead"
+   ],
+   "show": 7,
+   "size": 13,
+   "gap": 1,
+   "top": 14
+  },
+  {
+   "tim": "A1/S08_1.ARC@0x7f000",
+   "poem": [
+    "deprofundis",
+    "lead"
+   ],
+   "show": 8,
+   "size": 13,
+   "gap": 1,
+   "top": 14
+  },
+  {
+   "tim": "A1/S08_1.ARC@0x91000",
+   "poem": [
+    "deprofundis",
+    "lead"
+   ],
+   "show": 10,
+   "size": 13,
+   "gap": 1,
+   "top": 14
+  },
+  {
+   "tim": "A1/S08_1.ARC@0x121000",
+   "poem": "clear",
+   "show": 1
+  },
+  {
+   "tim": "A1/S08_1.ARC@0x133000",
+   "poem": "clear",
+   "show": 2
+  },
+  {
+   "tim": "A1/S08_1.ARC@0x19f000",
+   "poem": "grace",
+   "show": 1
+  },
+  {
+   "tim": "A1/S08_1.ARC@0x1b1000",
+   "poem": "grace",
+   "show": 2
+  },
+  {
+   "tim": "A1/S08_1.ARC@0x22f000",
+   "poem": "soil",
+   "show": 1
+  },
+  {
+   "tim": "A1/S08_1.ARC@0x241000",
+   "poem": "soil",
+   "show": 2
+  },
+  {
+   "tim": "A1/S08_1.ARC@0x253000",
+   "poem": "soil",
+   "show": 3
+  },
+  {
+   "tim": "A1/S08_1.ARC@0x265000",
+   "poem": "soil",
+   "show": 4
+  },
+  {
+   "tim": "A1/S08_1.ARC@0x277000",
+   "poem": "soil",
+   "show": 5
+  },
+  {
+   "tim": "A1/S08_1.ARC@0x289000",
+   "poem": "soil",
+   "show": 6
+  },
+  {
+   "tim": "A1/S08_1.ARC@0x33d000",
+   "poem": "dusk",
+   "show": 1
+  },
+  {
+   "tim": "A1/S08_1.ARC@0x34f000",
+   "poem": "dusk",
+   "show": 2
+  },
+  {
+   "tim": "A1/S08_1.ARC@0x361000",
+   "poem": "dusk",
+   "show": 3
+  },
+  {
+   "tim": "A1/S08_1.ARC@0x373000",
+   "poem": "dusk",
+   "show": 4
+  },
+  {
+   "tim": "A1/S08_1.ARC@0x3bb000",
+   "poem": "autumn",
+   "show": 1
+  },
+  {
+   "tim": "A1/S08_1.ARC@0x3cd000",
+   "poem": "autumn",
+   "show": 2
+  },
+  {
+   "tim": "A1/S08_1.ARC@0x3df000",
+   "poem": "autumn",
+   "show": 3
+  },
+  {
+   "tim": "A1/S08_1.ARC@0x3f1000",
+   "poem": "autumn",
+   "show": 4
+  },
+  {
+   "tim": "A1/S08_1.ARC@0x403000",
+   "poem": "autumn",
+   "show": 5
+  },
+  {
+   "tim": "A1/S08_1.ARC@0x415000",
+   "poem": "autumn",
+   "show": 6
+  },
+  {
+   "tim": "A1/S08_1.ARC@0x427000",
+   "poem": "autumn",
+   "show": 7
+  },
+  {
+   "tim": "A1/S10_2.ARC@0x5b000",
+   "ja": "つづく",
+   "lines": [
+    "To be continued"
+   ],
+   "size": 22
+  },
+  {
+   "tim": "A1/S01_1.ARC@0x3df000",
+   "card": 0
+  },
+  {
+   "tim": "A1/S02_1.ARC@0x49000",
+   "card": 1
+  },
+  {
+   "tim": "A1/S03_1.ARC@0x277000",
+   "card": 2
+  },
+  {
+   "tim": "A1/S04_1.ARC@0x1d5000",
+   "card": 3
+  },
+  {
+   "tim": "A1/S05_1.ARC@0x253000",
+   "card": 4
+  },
+  {
+   "tim": "A1/S06_1.ARC@0x1b1000",
+   "card": 5
+  },
+  {
+   "tim": "A1/S07_1.ARC@0x22f000",
+   "card": 6
+  },
+  {
+   "tim": "A1/S08_1.ARC@0x4db000",
+   "card": 7
+  },
+  {
+   "tim": "A1/S09_1.ARC@0x361000",
+   "card": 8
+  },
+  {
+   "tim": "A1/S10_1.ARC@0x56b000",
+   "card": 9
+  },
+  {
+   "tim": "A1/SUB/S11_1.ARC@0x3bb000",
+   "card": 10
+  },
+  {
+   "tim": "A1/SUB/S12_1.ARC@0x253000",
+   "card": 11
+  },
+  {
+   "tim": "A1/SUB/S13_1.ARC@0x1f9000",
+   "card": 12
+  },
+  {
+   "tim": "A2/S14_1.ARC@0x3df000",
+   "card": 13
+  },
+  {
+   "tim": "A2/S15_1.ARC@0x1b1000",
+   "card": 14
+  },
+  {
+   "tim": "A2/S16_1.ARC@0x253000",
+   "card": 15
+  },
+  {
+   "tim": "A2/S17_1.ARC@0x2ad000",
+   "card": 16
+  },
+  {
+   "tim": "A2/S18_1.ARC@0x2ad000",
+   "card": 17
+  },
+  {
+   "tim": "A2/S19_1.ARC@0x17b000",
+   "card": 18
+  },
+  {
+   "tim": "A2/S20_1.ARC@0x1f9000",
+   "card": 19
+  },
+  {
+   "tim": "A2/S21_1.ARC@0xeb000",
+   "card": 20
+  },
+  {
+   "tim": "A2/S22_1.ARC@0x385000",
+   "card": 21
+  },
+  {
+   "tim": "A2/S23_1.ARC@0x19f000",
+   "card": 22
+  },
+  {
+   "tim": "EX/S24_1.ARC@0x19f000",
+   "card": 23
+  },
+  {
+   "tim": "EX/S25_1.ARC@0x265000",
+   "card": 24
+  },
+  {
+   "tim": "EX/S26_1.ARC@0x145000",
+   "card": 25
+  }
+ ]
+}
