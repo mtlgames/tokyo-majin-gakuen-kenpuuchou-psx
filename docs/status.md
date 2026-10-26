@@ -90,8 +90,10 @@ Updated at the end of every session. Keep it to what the next session needs; his
      destination menu after the schedule screen, which looped on a warning when mashed), blackboard 1116, business
      card 177, kidnapper's letter 1399, ADV_SYS 750. DONE 2026-10-27 (sheets only, D20 readable signs only): photo
      signs 中華料理 104, 墨田区 map 213-214, compass 566, 氷 flags 1790-1792, おみくじ 1796, 池袋駅 1848-1850
-     (`bgtext.photo`: diffusion fill + softened text; warps to 15_1/17_1 stop at a choice before them). NEXT: S07_1
-     Dr. Faust ransom letters 310/313/316 (collage; text also in dialogue), name entry screen.
+     (`bgtext.photo`: diffusion fill + softened text; warps to 15_1/17_1 stop at a choice before them). DONE + SEEN
+     IN GAME 2026-10-27: S07_1 Dr. Faust letters 310/313/316 (`bgtext.ransom`: paper regenerated, English collage;
+     reached by `warp.py 07_1 --state-out` then emu.py `--state-in work/states/07_1.sstate --mash-key r1+circle`,
+     letters at ~f12400-14800). NEXT: name entry screen; in-game checks of item 4 in the handoff list below.
 - **Known limits:** odd-length speaker names leave a half-cell gap before `]` (fixed 12 px cells). Pair pool may run
   short for the full script (~2,892 codes): fallback = free level-1 kanji codes.
 - **Open bugs:** none.

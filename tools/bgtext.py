@@ -10,6 +10,7 @@ sizes stay as they were. The build replaces each TIM's pixels wherever the same 
 """
 import json
 import random
+import re
 import struct
 import sys
 from pathlib import Path
@@ -203,6 +204,8 @@ def redraw(item, spec):
         return portrait(item, spec)
     if 'photo' in item:
         return photo(item, spec)
+    if 'ransom' in item:
+        return ransom(item, spec)
     orig = t = find(item['tim'])
     if t['bpp'] == 4:
         t = as8(t)
@@ -521,6 +524,92 @@ def portrait(item, spec):
                     cache[k] = nearest(cols, k, allowed)
                 px[y * w + x] = cache[k]
     return t, bytes(px)
+
+
+def paper(img):
+    """Lit paper under a page that is nearly all text (S07_1 letters), as greys: the light is a high-rank local
+    filter of the luminance (letters are always darker than the paper), black patches pulled out over a few passes;
+    grain is noise."""
+    w, h = img.size
+    small = img.convert('L').resize((w // 2, h // 2), Image.BILINEAR)
+    for _ in range(3):
+        env = small.filter(ImageFilter.RankFilter(15, 15 * 15 * 3 // 4)).filter(ImageFilter.GaussianBlur(4))
+        small.putdata([e if v < e - 25 else v for v, e in zip(small.getdata(), env.getdata())])
+    env = env.resize((w, h), Image.BILINEAR).filter(ImageFilter.GaussianBlur(2))
+    rnd = random.Random(0)
+    return env, [(c, c, c) for v in env.getdata() for c in [max(0, min(255, v + rnd.randint(-6, 6)))]]
+
+
+RANSOM = {      # style code -> (text colour, patch colour or None); patches are cut-out letters glued on
+    '': ((40, 40, 40), None), 'r': ((215, 30, 30), None), 'g': ((30, 140, 40), None), 'b': ((40, 50, 190), None),
+    'p': ((140, 40, 150), None), 'B': ((240, 240, 240), (10, 10, 10)), 'K': ((60, 200, 60), (10, 10, 10)),
+    'R': ((230, 40, 40), (10, 10, 10)), 'G': ((25, 25, 25), (150, 150, 150)), 'Y': ((30, 30, 30), (240, 235, 190)),
+    'W': ((30, 30, 30), (250, 250, 250))}
+
+
+def ransom(item, spec):
+    """A ransom-note collage over regenerated paper: item['ransom'] lines of words flowing left to right; {X:words}
+    styles them (RANSOM codes: colour, or a tilted patch in a random font), {rep:WORD} is a block of the word in
+    tiny print, as the Japanese pages' 事件事件 grids. Shading follows the paper's light."""
+    orig = find(item['tim'])
+    assert orig['bpp'] == 8, item['tim']
+    w, h = orig['w'] * 2, orig['h']
+    cols, raw = palette(orig)
+    img = Image.new('RGB', (w, h))
+    img.putdata([cols[i] for i in orig['pix']])
+    light, grey = paper(img)
+    page = Image.new('RGB', (w, h))
+    page.putdata(grey)
+    layer = Image.new('RGBA', (w, h))
+    rnd = random.Random(item['tim'])
+    # the game shades the page's bottom ~50 px under the dialogue box: the text must end above y ~175
+    size, lh, x0 = item.get('size', 12), item.get('lh', 18), item.get('x', 8)
+    body = _font('texgyrepagella-bold.otf', size)
+    tiny = _font('LiberationSansNarrow-Regular.ttf', 8)
+    x, y = x0, item.get('y', 4)
+    for line in item['ransom']:
+        # a styled run's trailing punctuation ("{B:word}.") follows it with no space, in body print
+        for m in re.finditer(r'\{(\w+):([^}]*)\}([^\s{]*)|\S+', line):
+            style, text = (m[1], m[2]) if m[1] is not None else ('', m[0])
+            tail = m[3] if m[1] is not None else ''
+            if style in ('rep', 'repr'):    # 3 rows of the word in tiny print, repr in red
+                row = ' '.join([text] * item.get('rep', 3))
+                tile = Image.new('RGBA', (round(tiny.getlength(row)) + 1, 3 * 7 + 2))
+                d = ImageDraw.Draw(tile)
+                d.fontmode = '1'
+                for k in range(3):
+                    d.text((0, k * 7 - 1), row, font=tiny, fill=RANSOM['r' if style == 'repr' else ''][0])
+            elif RANSOM[style][1] is None:
+                tile = Image.new('RGBA', (round(body.getlength(text)) + 1, lh))
+                ImageDraw.Draw(tile).text((0, lh // 2), text, font=body, fill=RANSOM[style][0], anchor='lm')
+            else:
+                f = _font(rnd.choice(['Anton-Regular.ttf', 'texgyrepagella-bold.otf', 'LiberationSansNarrow-Bold.ttf']),
+                          size + rnd.choice((2, 4, 6)))
+                tw, (a, b) = round(f.getlength(text)), (f.getbbox('Hg')[1], f.getbbox('Hg')[3])
+                tile = Image.new('RGBA', (tw + 6, b - a + 6), RANSOM[style][1] + (255,))
+                ImageDraw.Draw(tile).text((3, 3 - a), text, font=f, fill=RANSOM[style][0])
+                tile = tile.rotate(rnd.uniform(-7, 7), Image.BICUBIC, expand=True)
+            if tail:
+                both = Image.new('RGBA', (tile.width + round(body.getlength(tail)) + 1, max(tile.height, lh)))
+                both.alpha_composite(tile, (0, (both.height - tile.height) // 2))
+                ImageDraw.Draw(both).text((tile.width, both.height // 2), tail, font=body, fill=RANSOM[''][0],
+                                          anchor='lm')
+                tile = both
+            if x + tile.width > w - 4 and x > x0:
+                x, y = x0, y + lh
+            layer.alpha_composite(tile, (x, y + (lh - tile.height) // 2))
+            x += tile.width + round(body.getlength(' '))
+        x, y = x0, y + lh
+    peak = max(light.getdata())
+    shade = light.point(lambda v: min(255, v * 255 // peak + 40))      # ink and patches dim in the dark corners
+    lit = ImageChops.multiply(layer.convert('RGB'), Image.merge('RGB', [shade] * 3))
+    page.paste(lit, mask=layer.getchannel('A'))
+    cache, px, opaque = {}, bytearray(orig['pix']), [i for i, c in enumerate(raw) if c]
+    for i, rgb in enumerate(page.getdata()):
+        if rgb not in cache:
+            cache[rgb] = nearest(cols, rgb, opaque)
+        px[i] = cache[rgb]
+    return orig, bytes(px)
 
 
 NEWS = ROOT / 'script' / 'news'

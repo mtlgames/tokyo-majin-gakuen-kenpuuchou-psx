@@ -355,6 +355,28 @@ for n in (1848, 1849, 1850):
                            'lines': ['IKEBUKURO STA.'], 'size': 17, 'ink': [215, 215, 210]}])
 for n, (ja, boxes) in signs.items():
     screens.append({'tim': key(n), 'ja': ja, 'photo': boxes})
+# Dr. Faust's letters (A1/S07_1, sweep 310/313/316): a ransom-note collage of the passage the dialogue reads out
+# over each page, laid horizontally on regenerated paper (bgtext.ransom); patches and tiny-print grids where the
+# Japanese has them (事件 -> INCIDENT, 君 -> YOU, ドア -> DOOR, 困難 -> HARDSHIP, 孤独 -> ALONE, 無力 -> POWERLESS)
+screens += [
+    {'tim': key(310), 'ja': 'Dr.ファウストの手紙 1 (S07_1-0432..0436)', 'ransom': [
+        '{rep:INCIDENT} I have heard the {Y:rumors} about you since you {B:transferred}.',
+        'The {r:crows} of {K:Shibuya}, the battle atop the {g:high} steel beams... It must have been {r:very} '
+        '{G:hard} on you.',
+        'And when a girl from your {b:class} was admitted to {G:Sakuragaoka} Hospital, {K:my heart} ached {p:as} '
+        'well. {rep:YOU}',
+        'You confronted even incidents that powerless people could do nothing about.',
+        'I envy your {R:<Power>}.']},
+    {'tim': key(313), 'ja': 'Dr.ファウストの手紙 2 (S07_1-0447..0449)', 'size': 14, 'lh': 22, 'ransom': [
+        '{Y:Five} meters to the {G:right} of this {g:building}, you will find a {R:rusted} iron {r:door}. {rep:DOOR}',
+        'Open that door and come in {b:through} {G:there}. Once you are {B:inside}, lock it from the inside.',
+        'Well then, hoping we can meet as {W:soon} as possible--']},
+    {'tim': key(316), 'ja': 'Dr.ファウストの手紙 3 (S07_1-0453..0456)', 'ransom': [
+        'I {G:salute} the sense of {B:justice} and the courage that brought you this far. {b:Splendid}.',
+        'That is how you have {g:overcome} and {K:fought} your way through every hardship until now, together with '
+        'your friends. {rep:HARDSHIP}',
+        'But all that time, you were only {r:borrowing} the help of others, getting by in your cozy little circle.',
+        'People are always {W:alone}. And {R:alone}, people are always powerless. {repr:ALONE} {repr:POWERLESS}']}]
 # school newspaper (N_SYS 1313-1357, D18): script/news/NN.json, a page = 3 TIMs stacked
 for issue in range(1, 16):
     if (bgtext.NEWS / f'{issue:02}.json').exists():

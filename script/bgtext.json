@@ -6586,6 +6586,38 @@
    ]
   },
   {
+   "tim": "A1/S07_1.ARC@0xd9000",
+   "ja": "Dr.ファウストの手紙 1 (S07_1-0432..0436)",
+   "ransom": [
+    "{rep:INCIDENT} I have heard the {Y:rumors} about you since you {B:transferred}.",
+    "The {r:crows} of {K:Shibuya}, the battle atop the {g:high} steel beams... It must have been {r:very} {G:hard} on you.",
+    "And when a girl from your {b:class} was admitted to {G:Sakuragaoka} Hospital, {K:my heart} ached {p:as} well. {rep:YOU}",
+    "You confronted even incidents that powerless people could do nothing about.",
+    "I envy your {R:<Power>}."
+   ]
+  },
+  {
+   "tim": "A1/S07_1.ARC@0x10f000",
+   "ja": "Dr.ファウストの手紙 2 (S07_1-0447..0449)",
+   "size": 14,
+   "lh": 22,
+   "ransom": [
+    "{Y:Five} meters to the {G:right} of this {g:building}, you will find a {R:rusted} iron {r:door}. {rep:DOOR}",
+    "Open that door and come in {b:through} {G:there}. Once you are {B:inside}, lock it from the inside.",
+    "Well then, hoping we can meet as {W:soon} as possible--"
+   ]
+  },
+  {
+   "tim": "A1/S07_1.ARC@0x145000",
+   "ja": "Dr.ファウストの手紙 3 (S07_1-0453..0456)",
+   "ransom": [
+    "I {G:salute} the sense of {B:justice} and the courage that brought you this far. {b:Splendid}.",
+    "That is how you have {g:overcome} and {K:fought} your way through every hardship until now, together with your friends. {rep:HARDSHIP}",
+    "But all that time, you were only {r:borrowing} the help of others, getting by in your cozy little circle.",
+    "People are always {W:alone}. And {R:alone}, people are always powerless. {repr:ALONE} {repr:POWERLESS}"
+   ]
+  },
+  {
    "tim": "N_SYS.ARC@0x10c000",
    "ja": "真神新聞 1",
    "boxes": [

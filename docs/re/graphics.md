@@ -66,7 +66,7 @@ headers, formats unknown): UNIT.ARC / EFFECT.ARC (`0MTA` / `1MTA` sprite sets), 
 | 1467, 1469, 1471 | SYSTEM | destination plaques 真神學園新聞部 / 如月骨董品店 / 真神學園旧校舎 | UI |
 | 750 | ADV_SYS | AUTO + もじがはいる placeholder strip | UI |
 | 1313-1357 | N_SYS | school newspaper 真神新聞, 15 issues x (masthead + headline, body, ads) | newspaper |
-| 310, 313, 316 | S07_1 | letters with large vertical text (plot) | sign-in-art |
+| 310, 313, 316 | S07_1 | letters with large vertical text (plot) | sign-in-art, DONE (ransom collage, seen in game) |
 | 177, 1116, 670, 1390, 1399 | S04_2, S26_1, S12_1, OL | business card, graduation blackboard, newspaper clipping, magazine, note | sign-in-art |
 | 104-105, 158-165, 213-214, 266-269, 303-305, 566, 578, 1790-1796, 1848-1850, 1866-1868, 1892-1896, 1916, 1928, 1200-1311, 820-822, 1899, 1403, 1512-1513 | various | photo-background shop signs, map labels, talismans, item icons, 華 on a jacket | minor art text, D20: legible ones DONE (104, 213-214, 566, 1790-1792, 1796, 1848-1850; `bgtext.photo`), rest kept (list in gen_bgtext.py) |
 
