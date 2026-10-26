@@ -832,6 +832,343 @@
    "size": 22
   },
   {
+   "tim": "A1/SUB/S13_4.ARC@0x7f000",
+   "boxes": [
+    {
+     "box": [
+      142,
+      146,
+      302,
+      198
+     ],
+     "lines": [
+      "Planning",
+      "Chikara Saito"
+     ],
+     "size": 15,
+     "gap": 2
+    }
+   ]
+  },
+  {
+   "tim": "A1/SUB/S13_4.ARC@0x91000",
+   "boxes": [
+    {
+     "box": [
+      0,
+      12,
+      206,
+      83
+     ],
+     "lines": [
+      "Script",
+      "Akiyoshi Imai",
+      "A. Kawasaki"
+     ],
+     "size": 15,
+     "gap": 2
+    }
+   ]
+  },
+  {
+   "tim": "A1/SUB/S13_4.ARC@0xa3000",
+   "boxes": [
+    {
+     "box": [
+      107,
+      149,
+      319,
+      197
+     ],
+     "lines": [
+      "Character Design",
+      "M. Kobayashi"
+     ],
+     "size": 15,
+     "gap": 2
+    }
+   ]
+  },
+  {
+   "tim": "A1/SUB/S13_4.ARC@0xb5000",
+   "boxes": [
+    {
+     "box": [
+      0,
+      16,
+      217,
+      68
+     ],
+     "lines": [
+      "Monster Design",
+      "Shuichi Kaneko"
+     ],
+     "size": 15,
+     "gap": 2
+    }
+   ]
+  },
+  {
+   "tim": "A1/SUB/S13_4.ARC@0xc7000",
+   "boxes": [
+    {
+     "box": [
+      113,
+      150,
+      319,
+      200
+     ],
+     "lines": [
+      "Item Design",
+      "Madoka Iwahara"
+     ],
+     "size": 15,
+     "gap": 2
+    }
+   ]
+  },
+  {
+   "tim": "A1/SUB/S13_4.ARC@0xd9000",
+   "boxes": [
+    {
+     "box": [
+      5,
+      16,
+      186,
+      67
+     ],
+     "lines": [
+      "Music",
+      "Takashi Nitta"
+     ],
+     "size": 15,
+     "gap": 2
+    }
+   ]
+  },
+  {
+   "tim": "A1/SUB/S13_4.ARC@0xeb000",
+   "boxes": [
+    {
+     "box": [
+      133,
+      139,
+      315,
+      210
+     ],
+     "lines": [
+      "Sound",
+      "Hiroyuki Hamada",
+      "T. Matsushita"
+     ],
+     "size": 15,
+     "gap": 2
+    }
+   ]
+  },
+  {
+   "tim": "A1/SUB/S13_4.ARC@0xfd000",
+   "boxes": [
+    {
+     "box": [
+      0,
+      20,
+      200,
+      71
+     ],
+     "lines": [
+      "3D Designer",
+      "Yoshiyuki Hirano"
+     ],
+     "size": 15,
+     "gap": 2
+    }
+   ]
+  },
+  {
+   "tim": "A1/SUB/S13_4.ARC@0x10f000",
+   "boxes": [
+    {
+     "box": [
+      115,
+      150,
+      319,
+      200
+     ],
+     "lines": [
+      "2D Designer",
+      "Hitoshi Aoki"
+     ],
+     "size": 15,
+     "gap": 2
+    }
+   ]
+  },
+  {
+   "tim": "A1/SUB/S13_4.ARC@0x121000",
+   "boxes": [
+    {
+     "box": [
+      0,
+      12,
+      195,
+      82
+     ],
+     "lines": [
+      "Programmers",
+      "A. Kono",
+      "T. Ueshima"
+     ],
+     "size": 15,
+     "gap": 2
+    }
+   ]
+  },
+  {
+   "tim": "A1/SUB/S13_4.ARC@0x133000",
+   "boxes": [
+    {
+     "box": [
+      135,
+      151,
+      319,
+      203
+     ],
+     "lines": [
+      "Producer",
+      "K. Enoi"
+     ],
+     "size": 15,
+     "gap": 2
+    }
+   ]
+  },
+  {
+   "tim": "A1/SUB/S13_4.ARC@0x145000",
+   "boxes": [
+    {
+     "box": [
+      0,
+      17,
+      224,
+      70
+     ],
+     "lines": [
+      "Executive Producer",
+      "Hiroaki Kai"
+     ],
+     "size": 15,
+     "gap": 2
+    }
+   ]
+  },
+  {
+   "tim": "A1/SUB/S13_4.ARC@0x157000",
+   "boxes": [
+    {
+     "box": [
+      136,
+      147,
+      318,
+      197
+     ],
+     "lines": [
+      "Director",
+      "Akiyoshi Imai"
+     ],
+     "size": 15,
+     "gap": 2
+    }
+   ]
+  },
+  {
+   "tim": "A1/SUB/S13_4.ARC@0x169000",
+   "boxes": [
+    {
+     "box": [
+      0,
+      23,
+      319,
+      44
+     ],
+     "lines": [
+      "Tokyo Majin Gakuen Kenpuuchou"
+     ],
+     "size": 16
+    },
+    {
+     "box": [
+      56,
+      75,
+      273,
+      134
+     ],
+     "lines": [
+      "The End"
+     ],
+     "size": 40
+    },
+    {
+     "box": [
+      0,
+      173,
+      317,
+      195
+     ],
+     "lines": [
+      "Part One: The Kidou Arc"
+     ],
+     "size": 16
+    }
+   ]
+  },
+  {
+   "tim": "EX/S26_2.ARC@0x37000",
+   "boxes": [
+    {
+     "box": [
+      0,
+      47,
+      319,
+      68
+     ],
+     "lines": [
+      "Tokyo Majin Gakuen Kenpuuchou"
+     ],
+     "size": 16
+    },
+    {
+     "box": [
+      56,
+      91,
+      273,
+      150
+     ],
+     "lines": [
+      "The End"
+     ],
+     "size": 40
+    }
+   ]
+  },
+  {
+   "tim": "A2/S23_4.ARC@0xeb000",
+   "boxes": [
+    {
+     "box": [
+      160,
+      158,
+      319,
+      211
+     ],
+     "lines": [
+      "The End"
+     ],
+     "size": 40
+    }
+   ]
+  },
+  {
    "tim": "A1/S01_1.ARC@0x3df000",
    "card": 0
   },

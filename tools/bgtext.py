@@ -141,7 +141,18 @@ def redraw(item, spec):
     rows = bands(text_mask(t), w, h)
     px[:] = bytes([clear]) * len(px)
     mask = Image.new('L', (w, h), 0)
-    if 'card' in item:
+    if 'boxes' in item:         # text beside a picture (credits, end cards): wipe and redraw only inside each box
+        px[:] = t['pix']
+        for b in item['boxes']:
+            x0, y0, x1, y1 = b['box']
+            ink = cols[ink_of(cols, [t['pix'][y * w + x] for y in range(y0, y1 + 1) for x in range(x0, x1 + 1)],
+                              w, skip=empty)]
+            for y in range(y0, y1 + 1):
+                px[y * w + x0:y * w + x1 + 1] = bytes([clear]) * (x1 - x0 + 1)
+            f, lh = layout(b['lines'], b.get('font', 'texgyrepagella-bold.otf'), b.get('size', 16), x1 - x0 + 1)
+            mask = render(b['lines'], [(f, lh)] * len(b['lines']), b['box'], (w, h), gap=b.get('gap', 0))
+            paint(cols, px, mask, ink, [clear] + opaque)
+    elif 'card' in item:
         c, style = spec['cards'][item['card']], spec['card_style']
         # 第壱話 over the title, no furigana: the romaji reading goes in the gap between them when it fits
         head, title = rows[0], (rows[1][0], rows[-1][1])
