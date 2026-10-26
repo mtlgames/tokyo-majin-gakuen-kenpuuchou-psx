@@ -1281,6 +1281,160 @@
    "card": 25
   },
   {
+   "tim": "SYSTEM.ARC@0x5f800",
+   "ja": "鬪戦之間",
+   "boxes": [
+    {
+     "box": [
+      118,
+      36,
+      205,
+      200
+     ],
+     "lines": [
+      "Hall",
+      "of",
+      "Battle"
+     ],
+     "size": 24,
+     "gap": 6
+    }
+   ]
+  },
+  {
+   "tim": "SYSTEM.ARC@0xe4800",
+   "ja": "勝関之祝詠 + verse, 獲得金 報奨金 合計",
+   "boxes": [
+    {
+     "box": [
+      150,
+      10,
+      319,
+      34
+     ],
+     "lines": [
+      "Song of Victory"
+     ],
+     "size": 18
+    },
+    {
+     "box": [
+      150,
+      35,
+      319,
+      55
+     ],
+     "lines": [
+      "Kachidoki no Iwaiuta"
+     ],
+     "size": 11
+    },
+    {
+     "box": [
+      150,
+      56,
+      319,
+      200
+     ],
+     "lines": [
+      "A song in praise of",
+      "the flowers that bloom",
+      "in the dark of ages;",
+      "in it there rings",
+      "the echo of the moon",
+      "in the empty sky."
+     ],
+     "size": 13,
+     "gap": 4
+    },
+    {
+     "box": [
+      14,
+      150,
+      82,
+      170
+     ],
+     "lines": [
+      "Earned"
+     ],
+     "size": 15
+    },
+    {
+     "box": [
+      14,
+      177,
+      82,
+      196
+     ],
+     "lines": [
+      "Bonus"
+     ],
+     "size": 15
+    },
+    {
+     "box": [
+      14,
+      203,
+      82,
+      222
+     ],
+     "lines": [
+      "Total"
+     ],
+     "size": 15
+    }
+   ]
+  },
+  {
+   "tim": "SYSTEM.ARC@0xf7800",
+   "ja": "黄泉国行之詠 + verse",
+   "boxes": [
+    {
+     "box": [
+      150,
+      8,
+      319,
+      50
+     ],
+     "lines": [
+      "Song of the Road",
+      "to Yomi"
+     ],
+     "size": 18
+    },
+    {
+     "box": [
+      150,
+      51,
+      319,
+      71
+     ],
+     "lines": [
+      "Yomotsukuni Yuki no Uta"
+     ],
+     "size": 11
+    },
+    {
+     "box": [
+      150,
+      72,
+      319,
+      212
+     ],
+     "lines": [
+      "On a night of carnage",
+      "that spirals on,",
+      "the journey you take",
+      "is the road to Yomi;",
+      "souls laid in a row",
+      "become your grave."
+     ],
+     "size": 13,
+     "gap": 4
+    }
+   ]
+  },
+  {
    "tim": "SYSTEM.ARC@0x163000",
    "portrait": 0
   },

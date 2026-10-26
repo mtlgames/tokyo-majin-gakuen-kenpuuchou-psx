@@ -15,9 +15,10 @@ picture text with English: reuse the wording and style.
   NDS banner sets 1-23, 25-35, 39-43, 57; plaques refilled from a texture plate = per-pixel mode of all cards).
   Battle card checked in game (`work/qa/banner2`). The build asserts no redrawn picture is back to the original
   (the COMBO pass rebuilt SYSTEM.ARC after bgtext once).
-- Next: 1439 battle label sheet (戦闘開始 fly-in, 味方/敵方 行動, 残り, 能力覚醒), 1430 鬪戦之間 card, title
-  logo/menu (1427, 1474, 1476), help pages (1732-1735), disc swap (1431-1436), warning (1429), place plaques
-  (1467-1471), victory/defeat verse screens (1437-1438), newspaper (N_SYS).
+- 2026-10-27: 鬪戦之間 card (1430) and victory/defeat verse screens (1437-1438) with NDS cell wording; sheets only,
+  not seen in game. Vertical Japanese runs through the box gaps: keep wipe boxes contiguous.
+- Next: 1439 battle label sheet (戦闘開始 fly-in, 味方/敵方 行動, 残り, 能力覚醒), title logo/menu (1427, 1474,
+  1476), help pages (1732-1735), disc swap (1431-1436), warning (1429), place plaques (1467-1471), newspaper (N_SYS).
 
 ## Static sweep (2026-10-26, `tools/tim.py sweep work/gfx/sweep`)
 

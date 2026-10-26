@@ -101,6 +101,20 @@ cards = [54, 97, 148, 170, 222, 258, 329, 434, 525, 597, 643, 686, 706, 1741, 18
          1955, 2002, 2021, 1085, 1112, 1131]
 for i, n in enumerate(cards):
     screens.append({'tim': key(n), 'card': i})
+# battle hall card and the victory / defeat verse screens (SYSTEM.ARC), NDS sprite-cell wording
+cells = {c['dir']: [b['lines'] for bs in c['cells'].values() for b in bs] for c in nds['cells']}
+win, lose = cells['2/4/5'], cells['2/4/19']
+screens += [
+    {'tim': 'SYSTEM.ARC@0x5f800', 'ja': '鬪戦之間', 'boxes': [
+        {'box': [118, 36, 205, 200], 'lines': cells['2/4/7'][0], 'size': 24, 'gap': 6}]},
+    {'tim': 'SYSTEM.ARC@0xe4800', 'ja': '勝関之祝詠 + verse, 獲得金 報奨金 合計', 'boxes': [
+        {'box': [150, 10, 319, 34], 'lines': win[0], 'size': 18}, {'box': [150, 35, 319, 55], 'lines': win[1], 'size': 11},
+        {'box': [150, 56, 319, 200], 'lines': win[2], 'size': 13, 'gap': 4},
+        {'box': [14, 150, 82, 170], 'lines': ['Earned'], 'size': 15}, {'box': [14, 177, 82, 196], 'lines': ['Bonus'], 'size': 15},
+        {'box': [14, 203, 82, 222], 'lines': ['Total'], 'size': 15}]},
+    {'tim': 'SYSTEM.ARC@0xf7800', 'ja': '黄泉国行之詠 + verse', 'boxes': [
+        {'box': [150, 8, 319, 50], 'lines': lose[0], 'size': 18}, {'box': [150, 51, 319, 71], 'lines': lose[1], 'size': 11},
+        {'box': [150, 72, 319, 212], 'lines': lose[2], 'size': 13, 'gap': 4}]}]
 # chapter cards on portraits (SYSTEM.ARC, sweep 1477-1502), same order as the full-screen cards
 for i, n in enumerate(range(1477, 1503)):
     screens.append({'tim': key(n), 'portrait': i})
