@@ -35,9 +35,20 @@ def find(key):
         f = ROOT / f'work/disc{d}/tree/DATA' / path
         if f.is_file():
             t = tim.parse(f.read_bytes(), int(off, 16))
-            assert t and t['bpp'] == 8, key
+            assert t and t['bpp'] in (4, 8), key
             return t
     raise FileNotFoundError(key)
+
+
+def as8(t):
+    """A 4bpp TIM as an 8bpp one (a pixel per byte, first 16 colours) so every path below works on it."""
+    c = t['clut']
+    pix = bytes(v for b in t['pix'] for v in (b & 15, b >> 4))
+    return dict(t, w=t['w'] * 2, pix=pix, clut=(c[0], c[1], 16, *c[3:]))
+
+
+def pack4(px):
+    return bytes(a | b << 4 for a, b in zip(px[::2], px[1::2]))
 
 
 def palette(t):
@@ -135,7 +146,9 @@ def redraw(item, spec):
         return banner(item, spec)
     if 'portrait' in item:
         return portrait(item, spec)
-    t = find(item['tim'])
+    orig = t = find(item['tim'])
+    if t['bpp'] == 4:
+        t = as8(t)
     w, h = t['w'] * 2, t['h']
     cols, raw = palette(t)
     px = bytearray(t['pix'])
@@ -155,7 +168,14 @@ def redraw(item, spec):
                 px[y * w + x0:y * w + x1 + 1] = bytes([clear]) * (x1 - x0 + 1)
             f, lh = layout(b['lines'], b.get('font', 'texgyrepagella-bold.otf'), b.get('size', 16), x1 - x0 + 1)
             mask = render(b['lines'], [(f, lh)] * len(b['lines']), b['box'], (w, h), gap=b.get('gap', 0))
-            paint(cols, px, mask, ink, [clear] + opaque)
+            if 'ink' in b:      # sprite labels over the battle map: one ink and a dark outline, as the Japanese
+                ink = tuple(b['ink'])
+                dark = min(opaque, key=lambda i: sum(cols[i]))
+                edge = mask.point(lambda a: 255 if a >= 40 else 0).filter(ImageFilter.MaxFilter(3))
+                for i, a in enumerate(edge.tobytes()):
+                    if a:
+                        px[i] = dark
+            paint(cols, px, mask, ink, [clear] + opaque, edge_from=39 if 'ink' in b else 0)
     elif 'card' in item:
         c, style = spec['cards'][item['card']], spec['card_style']
         # 第壱話 over the title, no furigana: the romaji reading goes in the gap between them when it fits
@@ -199,7 +219,7 @@ def redraw(item, spec):
             top = round(top * SCALE)
         mask = render(lines[:shown], fl[:shown], (0, 0, w - 1, h - 1), (w, h), top=top, gap=gap)
         paint(cols, px, mask, ink, [clear] + opaque)
-    return t, bytes(px)
+    return orig, pack4(px) if orig['bpp'] == 4 else bytes(px)
 
 
 PLAQUES = ((1, 68), (73, 140))      # battle-start card: left plaque = place, right = victory goal (x ranges)

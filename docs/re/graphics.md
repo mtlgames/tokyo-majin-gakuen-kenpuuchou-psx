@@ -17,7 +17,10 @@ picture text with English: reuse the wording and style.
   (the COMBO pass rebuilt SYSTEM.ARC after bgtext once).
 - 2026-10-27: 鬪戦之間 card (1430) and victory/defeat verse screens (1437-1438) with NDS cell wording; sheets only,
   not seen in game. Vertical Japanese runs through the box gaps: keep wipe boxes contiguous.
-- Next: 1439 battle label sheet (戦闘開始 fly-in, 味方/敵方 行動, 残り, 能力覚醒), title logo/menu (1427, 1474,
+- 2026-10-27: 1439 battle label sheet (4bpp; bgtext unpacks it): Battle Start, Ally/Enemy Phase, Left, Awakening,
+  status icons as 3-letter tags (PSN PET PAR SLP CNF CHM BLD CRS RAS KON KUJ BLS). Battle Start and Left seen in game
+  (`work/qa/labels2`); the game shows only each Japanese label's cell, so boxes follow the Japanese extents.
+- Next: title logo/menu (1427, 1474,
   1476), help pages (1732-1735), disc swap (1431-1436), warning (1429), place plaques (1467-1471), newspaper (N_SYS).
 
 ## Static sweep (2026-10-26, `tools/tim.py sweep work/gfx/sweep`)

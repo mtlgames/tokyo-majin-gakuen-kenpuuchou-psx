@@ -115,6 +115,20 @@ screens += [
     {'tim': 'SYSTEM.ARC@0xf7800', 'ja': '黄泉国行之詠 + verse', 'boxes': [
         {'box': [150, 8, 319, 50], 'lines': lose[0], 'size': 18}, {'box': [150, 51, 319, 71], 'lines': lose[1], 'size': 11},
         {'box': [150, 72, 319, 212], 'lines': lose[2], 'size': 13, 'gap': 4}]}]
+# battle label sheet (4bpp): phase banners as NDS g_battle_ui, status icons as 3-letter tags (glossary names)
+icons = ['PSN', 'PET', 'PAR', 'SLP', 'CNF', 'CHM', 'BLD', 'CRS', 'RAS', 'KON', 'KUJ', 'BLS']
+anton, narrow = 'Anton-Regular.ttf', 'LiberationSansNarrow-Bold.ttf'
+screens.append({'tim': 'SYSTEM.ARC@0x10a800', 'ja': '戦闘開始 味方之行動 敵方之行動 残り 能力覚醒, 毒石痺眠乱魅暗呪 羅剛孔祝', 'boxes': [
+    {'box': [0, 6, 255, 29], 'lines': ['Battle Start'], 'font': anton, 'size': 22},
+    {'box': [0, 32, 191, 69], 'lines': ['Ally Phase'], 'font': anton, 'size': 32},
+    {'box': [0, 72, 191, 109], 'lines': ['Enemy Phase'], 'font': anton, 'size': 32},
+    # the game shows only the Japanese labels' own cells: 残り 192-223, 能力覚醒 192-247
+    {'box': [192, 32, 223, 53], 'lines': ['Left'], 'font': anton, 'size': 18},
+    {'box': [192, 56, 247, 80], 'lines': ['Awakening'], 'font': narrow, 'size': 14}] + [
+    {'box': [32 * (i % 8), 192 + 32 * (i // 8), 32 * (i % 8) + 31, 222 + 31 * (i // 8)], 'lines': [s], 'font': anton,
+     'size': 16} for i, s in enumerate(icons)]})
+for b in screens[-1]['boxes']:
+    b['ink'] = [255, 176, 0]
 # chapter cards on portraits (SYSTEM.ARC, sweep 1477-1502), same order as the full-screen cards
 for i, n in enumerate(range(1477, 1503)):
     screens.append({'tim': key(n), 'portrait': i})

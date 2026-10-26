@@ -1435,6 +1435,318 @@
    ]
   },
   {
+   "tim": "SYSTEM.ARC@0x10a800",
+   "ja": "戦闘開始 味方之行動 敵方之行動 残り 能力覚醒, 毒石痺眠乱魅暗呪 羅剛孔祝",
+   "boxes": [
+    {
+     "box": [
+      0,
+      6,
+      255,
+      29
+     ],
+     "lines": [
+      "Battle Start"
+     ],
+     "font": "Anton-Regular.ttf",
+     "size": 22,
+     "ink": [
+      255,
+      176,
+      0
+     ]
+    },
+    {
+     "box": [
+      0,
+      32,
+      191,
+      69
+     ],
+     "lines": [
+      "Ally Phase"
+     ],
+     "font": "Anton-Regular.ttf",
+     "size": 32,
+     "ink": [
+      255,
+      176,
+      0
+     ]
+    },
+    {
+     "box": [
+      0,
+      72,
+      191,
+      109
+     ],
+     "lines": [
+      "Enemy Phase"
+     ],
+     "font": "Anton-Regular.ttf",
+     "size": 32,
+     "ink": [
+      255,
+      176,
+      0
+     ]
+    },
+    {
+     "box": [
+      192,
+      32,
+      223,
+      53
+     ],
+     "lines": [
+      "Left"
+     ],
+     "font": "Anton-Regular.ttf",
+     "size": 18,
+     "ink": [
+      255,
+      176,
+      0
+     ]
+    },
+    {
+     "box": [
+      192,
+      56,
+      247,
+      80
+     ],
+     "lines": [
+      "Awakening"
+     ],
+     "font": "LiberationSansNarrow-Bold.ttf",
+     "size": 14,
+     "ink": [
+      255,
+      176,
+      0
+     ]
+    },
+    {
+     "box": [
+      0,
+      192,
+      31,
+      222
+     ],
+     "lines": [
+      "PSN"
+     ],
+     "font": "Anton-Regular.ttf",
+     "size": 16,
+     "ink": [
+      255,
+      176,
+      0
+     ]
+    },
+    {
+     "box": [
+      32,
+      192,
+      63,
+      222
+     ],
+     "lines": [
+      "PET"
+     ],
+     "font": "Anton-Regular.ttf",
+     "size": 16,
+     "ink": [
+      255,
+      176,
+      0
+     ]
+    },
+    {
+     "box": [
+      64,
+      192,
+      95,
+      222
+     ],
+     "lines": [
+      "PAR"
+     ],
+     "font": "Anton-Regular.ttf",
+     "size": 16,
+     "ink": [
+      255,
+      176,
+      0
+     ]
+    },
+    {
+     "box": [
+      96,
+      192,
+      127,
+      222
+     ],
+     "lines": [
+      "SLP"
+     ],
+     "font": "Anton-Regular.ttf",
+     "size": 16,
+     "ink": [
+      255,
+      176,
+      0
+     ]
+    },
+    {
+     "box": [
+      128,
+      192,
+      159,
+      222
+     ],
+     "lines": [
+      "CNF"
+     ],
+     "font": "Anton-Regular.ttf",
+     "size": 16,
+     "ink": [
+      255,
+      176,
+      0
+     ]
+    },
+    {
+     "box": [
+      160,
+      192,
+      191,
+      222
+     ],
+     "lines": [
+      "CHM"
+     ],
+     "font": "Anton-Regular.ttf",
+     "size": 16,
+     "ink": [
+      255,
+      176,
+      0
+     ]
+    },
+    {
+     "box": [
+      192,
+      192,
+      223,
+      222
+     ],
+     "lines": [
+      "BLD"
+     ],
+     "font": "Anton-Regular.ttf",
+     "size": 16,
+     "ink": [
+      255,
+      176,
+      0
+     ]
+    },
+    {
+     "box": [
+      224,
+      192,
+      255,
+      222
+     ],
+     "lines": [
+      "CRS"
+     ],
+     "font": "Anton-Regular.ttf",
+     "size": 16,
+     "ink": [
+      255,
+      176,
+      0
+     ]
+    },
+    {
+     "box": [
+      0,
+      224,
+      31,
+      253
+     ],
+     "lines": [
+      "RAS"
+     ],
+     "font": "Anton-Regular.ttf",
+     "size": 16,
+     "ink": [
+      255,
+      176,
+      0
+     ]
+    },
+    {
+     "box": [
+      32,
+      224,
+      63,
+      253
+     ],
+     "lines": [
+      "KON"
+     ],
+     "font": "Anton-Regular.ttf",
+     "size": 16,
+     "ink": [
+      255,
+      176,
+      0
+     ]
+    },
+    {
+     "box": [
+      64,
+      224,
+      95,
+      253
+     ],
+     "lines": [
+      "KUJ"
+     ],
+     "font": "Anton-Regular.ttf",
+     "size": 16,
+     "ink": [
+      255,
+      176,
+      0
+     ]
+    },
+    {
+     "box": [
+      96,
+      224,
+      127,
+      253
+     ],
+     "lines": [
+      "BLS"
+     ],
+     "font": "Anton-Regular.ttf",
+     "size": 16,
+     "ink": [
+      255,
+      176,
+      0
+     ]
+    }
+   ]
+  },
+  {
    "tim": "SYSTEM.ARC@0x163000",
    "portrait": 0
   },
