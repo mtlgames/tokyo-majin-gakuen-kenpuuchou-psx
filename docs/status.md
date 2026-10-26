@@ -76,7 +76,16 @@ Updated at the end of every session. Keep it to what the next session needs; his
         (not compared with the original); e) FIXED stray 園 after the nickname (stale name-entry slot); f) name order on panels is surname first (JP), D13 wants given first: the list shows one
         field, so swapping needs the readers traced. Opening narration (red vertical 風水―― text after New Game)
         is not SJIS in RAM: likely the MAJINKOU.STR video (docs/re/graphics.md). NDS repo to read script/tm_ps1.json.
-  3. Graphics survey with warps (`docs/re/graphics.md`); name entry screen (削除/取消/決定/終了 seen).
+  3. Graphics (D10), IN PROGRESS 2026-10-27: static sweep done (`tools/tim.py sweep`, 2,031 unique TIMs, survey
+     table in `docs/re/graphics.md`). `tools/bgtext.py` + `script/bgtext.json` (regenerate with
+     `tools/debug/gen_bgtext.py`, reads the sweep index and the NDS repo's bgtext.json) redraw TIMs in place; the
+     build patches every copy and asserts none is left original. DONE: opening narration, chapter cards (full +
+     portrait), dates, whispers, poems, credits, end cards, 40 battle-start cards (seen in game). NEXT: battle label
+     sheet SYSTEM@0x10a800 (4bpp, 5 palettes: 戦闘開始 as 4 fly-in sprites, 味方之行動 / 敵方之行動 = NDS "Ally Phase" /
+     "Enemy Phase", 残り = "Left", 能力覚醒, 12 status kanji: 羅刹 ATK up, 金剛 DEF up, 孔雀 SPR up, 祝福 regen, 石化,
+     呪詛, 毒, 麻痺, 睡眠, 混乱, 魅了, 暗闇 per help page 1734): needs the sprite rects (watch the fly-in);
+     then 鬪戦之間 (1430, NDS "Hall of Battle"), victory/defeat verses (1437/1438, NDS cells 2/4/5, 2/4/19), title
+     logo/menu, help pages 1732-1735, disc swap, warning, place plaques, newspaper; name entry screen.
 - **Known limits:** odd-length speaker names leave a half-cell gap before `]` (fixed 12 px cells). Pair pool may run
   short for the full script (~2,892 codes): fallback = free level-1 kanji codes.
 - **Open bugs:** none.
