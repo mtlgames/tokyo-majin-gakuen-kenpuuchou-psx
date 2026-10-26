@@ -28,7 +28,17 @@ picture text with English: reuse the wording and style.
   (random nearby art pixel, never a grey), English drawn unsmoothed 11 px Liberation Narrow at the Japanese line
   pitch; page 2's 25 attribute/type icons copied into a grid beside their names (`erase` + `copies`). Sheets only:
   L2 in the first battle didn't open them from `01_formation-fresh` (input ignored there).
-- Next: newspaper (N_SYS).
+- 2026-10-27: newspaper N_SYS (D18), 15 issues: `script/news/NN.json` + shared `template.json` (masthead, logo,
+  In This Issue bar, three ads, moved per issue by a measured shift); format in template.json `_`; drafting aid
+  `tools/debug/news.py` (page grid, `restack` = vertical print re-laid as rows, `preview` with fit report), brief
+  `docs/news-brief.md`. Body 11 px Liberation Narrow unsmoothed; speech bubbles widened over the art with a 1 px
+  frame (`border`); 6 px ad addresses left. Sheets only: the viewer is behind the destination menu (not reached).
+- 2026-10-27: in-story art: graduation blackboard 1116 (Patrick Hand chalk, `inpaint: chalk`; the 相合傘 and a
+  crossed-out scribble stay), Eri Amano's business card 177 and the kidnapper's letter 1399 (`angle`: print drawn
+  level then turned; `within`: paper outline, inpaint and drawing clipped to it, so lines run under the photo),
+  ADV_SYS 750 もじがはいる placeholder. Left: newspaper clipping 670 and magazine 1390 inner page (print blurred to
+  grey dots, nothing legible), S07_1 Dr. Faust ransom letters 310/313/316 (collage of cut-out kanji; the text is
+  also the dialogue, in English): todo.
 
 ## Static sweep (2026-10-26, `tools/tim.py sweep work/gfx/sweep`)
 

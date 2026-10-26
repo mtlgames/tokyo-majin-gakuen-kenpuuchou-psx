@@ -1,0 +1,30 @@
+{
+ "shift": {"head": [1, 0], "adL": [0, 1], "adM": [0, 1], "adR": [0, 1]},
+ "blocks": [
+  {"box": [246, 6, 372, 22], "ja": "１９９８年 第拾弐号", "en": "1998   No. 12", "px": 13, "align": "c"},
+  {"box": [386, 249, 472, 414], "ja": "舞園さやか総力特集 グラビア撮影同行日記 舞園さやかおすすめスポット 舞園さやかに恋人が？ 歌姫はラーメン好き？",
+   "en": "• Sayaka Maizono special\n• Diary: along on her photo shoot\n• Sayaka Maizono's favourite spots\n• Does Sayaka Maizono have a boyfriend?\n• The diva loves ramen?"},
+  {"box": [24, 183, 238, 199], "ja": "グラビア写真撮影中の舞園さん", "en": "Maizono-san at a photo shoot", "align": "c"},
+  {"box": [266, 26, 372, 46], "ja": "本紙独占取材", "en": "Exclusive", "px": 13, "align": "c"},
+  {"box": [298, 48, 370, 302], "ja": "今世紀最後の歌姫", "en": "THE|LAST|DIVA|OF THE|CENTURY", "size": 20, "fill": [8, 8, 8], "ink": [232, 232, 232], "gap": 8},
+  {"box": [251, 96, 297, 304], "ja": "舞園さやか突撃インタビュー！", "en": "Sayaka\nMaizono:\nour\nsurprise\ninterview!", "px": 12, "lh": 20, "align": "c"},
+  {"box": [10, 203, 245, 307], "ja": "…その澄んだ歌声は、現代社会に疲れた人々の心を癒す…「今世紀最大にして最後の歌姫」と呼ばれ、子供からお年寄りまで幅広い層のファンを獲得、絶大な人気を誇るトップアイドル、舞園さやかさんが、先日親しい友人とお忍びで新宿を来訪。この機会を生かすべく、本紙記者が突撃取材を敢行。最初は戸惑いの色を見せた舞園さんだが、本紙の取材に快く応じてくれた。",
+   "en": "...Her clear singing voice soothes the hearts of people worn out by modern society... Called \"the greatest and last diva of this century,\" top idol Sayaka Maizono, hugely popular with fans of every age from children to the elderly, recently paid a secret visit to Shinjuku with a close friend. Seizing the chance, our reporter staged a surprise interview. Maizono-san looked puzzled at first, but gladly agreed to talk to us."},
+  {"box": [17, 312, 90, 333], "ja": "まがんくん", "en": "Magan-kun", "size": 18},
+  {"box": [17, 334, 92, 345], "ja": "漫画研究部 真部渉", "en": "by Wataru Mabe"},
+  {"box": [118, 308, 160, 345], "ja": "漫画研究部 真部渉 No.0012", "en": "Manga\nClub\nNo.0012", "align": "c"},
+  {"box": [14, 352, 62, 420], "ja": "あなたの事が好きなんです", "en": "I'm in love with you.", "bubble": 1, "border": 1},
+  {"box": [110, 352, 156, 420], "ja": "私…", "en": "I...", "bubble": 1, "border": 1},
+  {"box": [106, 436, 156, 508], "ja": "あなたの、その暖かさで", "en": "With that warmth of yours...", "bubble": 1, "border": 1},
+  {"box": [12, 436, 62, 510], "ja": "私にぬくもりを与えて欲しい…", "en": "I want you to fill me with warmth...", "bubble": 1, "border": 1},
+  {"box": [110, 522, 156, 594], "ja": "お待たせ！", "en": "Sorry to keep you waiting!", "bubble": 1, "border": 1},
+  {"box": [104, 608, 160, 690], "ja": "ここのラーメンって本当に美味しいのよね♡", "en": "The ramen here is so good, isn't it?", "bubble": 1, "border": 1},
+  {"box": [12, 608, 62, 690], "ja": "いい店教えてもらって良かったね", "en": "Lucky we got told about this place!", "bubble": 1, "border": 1},
+  {"box": [165, 314, 373, 418], "ja": "今回の来訪の目的の一つは、新宿の街でのショッピング。だが、買う物は特に決めていないとか。「私、賑やかな街を歩くのが好きなんです。色々なお店を廻って、沢山の物を見て歩いて…。だから、ショッピングというよりは、お散歩に近いのかもしれませんね」と、笑顔で答えてくれた舞園さん。彼女にとって、新宿はつかの間の休息の場のようだ。",
+   "en": "One reason for her visit: shopping in Shinjuku, though she had nothing in mind to buy. \"I love walking around lively streets, visiting all kinds of shops and looking at lots of things... So it's more like a stroll than shopping, maybe,\" Maizono-san answered with a smile. For her, Shinjuku seems to be a place for a short break."},
+  {"box": [378, 511, 434, 533], "ja": "ラーメン屋の若主人", "en": "The shop's young owner", "align": "c"},
+  {"box": [437, 428, 466, 531], "ja": "歌姫はラーメン好き？", "en": "DIVA|LOVES|RA-|MEN?", "size": 14, "fill": [8, 8, 8], "ink": [232, 232, 232]},
+  {"box": [165, 428, 380, 531], "ja": "もう一つの目的は友人達との食事。行き先は、何と本校近くのラーメン屋。「前に新宿の友達に連れてきてもらったんですけど、ここのラーメン、本当に美味しいんですよ」お店のご主人は、「いやぁ、さやかちゃんに常連になってもらえるなんて…自信になりますよ」と、満面の笑顔。ラーメンを食べに行くと、そこには…歌姫がいるかもしれない。（遠野杏子）",
+   "en": "Her other reason: a meal with friends, at, of all places, a ramen shop near our school. \"A friend from Shinjuku brought me here once. The ramen here is really delicious.\" The owner was all smiles: \"Well, having Sayaka-chan as a regular... That gives me real confidence.\" Go for ramen there, and you might find... a diva. (Kyouko Tohno)"}
+ ]
+}

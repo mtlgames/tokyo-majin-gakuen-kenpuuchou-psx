@@ -1,0 +1,32 @@
+{
+ "shift": {"head": [1, 0], "adL": [0, 2], "adM": [0, 2], "adR": [0, 2]},
+ "blocks": [
+  {"box": [246, 6, 372, 22], "ja": "１９９８年 第拾号", "en": "1998   No. 10", "px": 13, "align": "c"},
+  {"box": [386, 249, 472, 414], "ja": "花園神社の由来 大安吉日「今日という日」 縁日人気ランキング 真神学園有志名簿 ヒーローショー大人気",
+   "en": "• The story of Hanazono Shrine\n• Lucky days: \"Today Is the Day\"\n• Festival stall rankings\n• Magami Academy volunteer list\n• Hero show a big hit"},
+  {"box": [24, 183, 238, 199], "ja": "縁日を訪れた美里さんと桜井さん", "en": "Misato-san and Sakurai-san at the festival", "align": "c"},
+  {"box": [298, 48, 370, 302], "ja": "花園神社で秋祭り", "en": "AUTUMN|FESTIVAL|AT|HANAZONO|SHRINE", "size": 18, "fill": [8, 8, 8], "ink": [232, 232, 232], "gap": 8},
+  {"box": [250, 80, 296, 304], "ja": "真神学園、地域に貢献", "en": "Magami\nAcademy\ngives\nback", "px": 12, "lh": 20, "align": "c"},
+  {"box": [10, 205, 246, 307], "ja": "毎年恒例となっている新宿・花園神社の縁日が、先日の大安吉日に行われた。新宿の鎮守であるこの神社の大祭を行うにあたり、生徒会を中心とした本校の有志数十名が、境内の清掃や縁日・神社付近の警備等を務めた。今年も大勢の見物客で溢れた神社の縁日だが、本校生徒達の奉仕の成果があらわれたのか、幸い事故や大きな騒動等も起こらず、一年に一度の秋祭りは無事に幕を下ろした。",
+   "en": "Shinjuku's annual Hanazono Shrine fair was held recently on a lucky day. For the grand festival of this shrine, Shinjuku's guardian, several dozen volunteers from our school, led by the Student Council, cleaned the grounds and kept watch over the fair and the area around the shrine. The fair was packed with visitors again this year, but perhaps thanks to our students' service there were no accidents or major trouble, and the once-a-year autumn festival closed safely."},
+  {"box": [17, 312, 90, 333], "ja": "まがんくん", "en": "Magan-kun", "size": 18},
+  {"box": [17, 334, 92, 345], "ja": "漫画研究部 真部渉", "en": "by Wataru Mabe"},
+  {"box": [118, 308, 160, 345], "ja": "漫画研究部 真部渉 No.0010", "en": "Manga\nClub\nNo.0010", "align": "c"},
+  {"box": [100, 344, 158, 408], "ja": "高校生とは仮の姿…", "en": "High school kids? Only a cover...", "bubble": 1, "border": 1},
+  {"box": [11, 348, 68, 424], "ja": "その正体は、大宇宙戦隊コスモレンジャー", "en": "In truth: Ouzora Squadron Cosmo Rangers!", "bubble": 1, "border": 1},
+  {"box": [98, 434, 158, 502], "ja": "地球の平和を守る為、今日もパトロールだ！", "en": "On patrol again today to protect Earth's peace!", "bubble": 1, "border": 1},
+  {"box": [116, 516, 157, 590], "ja": "ちょっと、そこの君！", "en": "Hey, you there!", "px": 12, "lh": 15, "align": "c", "fill": [232, 232, 232]},
+  {"box": [11, 532, 66, 598], "ja": "ほら、早速助けを求める声が！", "en": "See? Already someone's calling for help!", "bubble": 1, "border": 1},
+  {"box": [106, 606, 158, 694], "ja": "こんな時間にバット持ってどこに行くんだね？", "en": "Where are you going with a bat at this hour?", "bubble": 1, "border": 1},
+  {"box": [64, 604, 104, 656], "ja": "何を！俺っちは平和の為に", "en": "What!? We're out for peace...", "bubble": 1, "border": 1},
+  {"box": [11, 608, 62, 697], "ja": "頑張れコスモレンジャー 負けるなコスモレンジャー 知名度上がるその日まで", "en": "Go, Cosmo Rangers! Don't lose, Cosmo Rangers! Till you're famous!", "bubble": 1, "border": 1},
+  {"box": [302, 320, 318, 410], "ja": "継続が大切 (headline column, wiped)", "en": ""},
+  {"box": [165, 316, 300, 418], "ja": "この生徒達の行動について、生徒会会長の美里葵さんは、「素晴しい事だと思います。このように、地域に貢献できる活動を、今回だけではなく、これからも続けていって欲しいですね」と語ってくれた。（遠野杏子）",
+   "en": "Keep It Going\nOn the students' work, Student Council president Aoi Misato said: \"I think it's wonderful. I hope we keep up work like this that helps the community, not just this once.\" (Kyouko Tohno)"},
+  {"box": [322, 391, 376, 414], "ja": "浴衣姿の美里葵さん", "en": "Aoi Misato in a yukata", "align": "c"},
+  {"box": [405, 414, 432, 524], "ja": "神社賑わす正義の味方 (headline columns, wiped)", "en": ""},
+  {"box": [437, 428, 466, 531], "ja": "ヒーローショー大人気", "en": "HERO|SHOW|A BIG|HIT", "size": 14, "fill": [8, 8, 8], "ink": [232, 232, 232]},
+  {"box": [165, 428, 403, 531], "ja": "多くの人出で賑わう中、今年は縁日には珍しい催しが開かれた。私立大宇宙（おおぞら）学園に通う現役高校生らが扮する正義の味方が、力を合わせて悪の怪人を倒すというヒーローショーがそれで、集まった子供達は、舞台に熱い声援を送っていた。このショーは営利目的ではなく奉仕活動の一環として行われた事もあり、地域では再演を望む声が多く上がっている。（遠野杏子）",
+   "en": "Heroes Liven Up the Shrine\nAmid the big crowds, this year's fair had an unusual event: a hero show, in which champions of justice played by students of the private Ouzora Academy join forces to beat evil monsters. The children cheered the stage on. As the show was put on as volunteer work, not for profit, many locals are calling for an encore. (Kyouko Tohno)"}
+ ]
+}

@@ -1,0 +1,33 @@
+{
+ "shift": {"head": [1, 0], "adL": [3, 1], "adM": [3, 1], "adR": [3, 1]},
+ "blocks": [
+  {"box": [172, 612, 212, 613], "ja": "菊乃屋 (stroke ends under the template band)", "en": "", "fill": [104, 104, 104]},
+  {"box": [226, 612, 263, 613], "ja": "菊乃屋 (stroke ends under the template band)", "en": "", "fill": [104, 104, 104]},
+  {"box": [247, 6, 373, 22], "ja": "１９９８年 第弐号", "en": "1998   No. 2", "px": 13, "align": "c"},
+  {"box": [387, 249, 472, 414], "ja": "３－Ｃに転校生来る 体育館裏で乱闘騒ぎ レスリング部一時活動停止 昼食注文制度導入か 本校生徒二名が行方不明",
+   "en": "• Transfer student joins 3-C\n• Brawl behind the gym\n• Wrestling Club suspended for now\n• Lunch ordering system coming?\n• Two of our students missing"},
+  {"box": [18, 186, 246, 200], "ja": "旧校舎に潜入する本紙記者と美里嬢－１５日", "en": "Our reporter and Misato enter the Old School, the 15th", "align": "c"},
+  {"box": [266, 27, 374, 47], "ja": "本紙記者が調査", "en": "Our Reporter Probes", "px": 13, "align": "c"},
+  {"box": [300, 48, 372, 304], "ja": "旧校舎に謎の光", "en": "MYS-|TERY|LIGHTS|IN OLD|SCHOOL", "size": 22, "fill": [8, 8, 8], "ink": [232, 232, 232], "gap": 8},
+  {"box": [252, 70, 298, 302], "ja": "旧校舎に立ち入り禁止令", "en": "Old\nSchool\nput\noff-\nlimits", "px": 13, "lh": 20, "align": "c"},
+  {"box": [10, 205, 248, 307], "ja": "【旧校舎＝十五日】都と真神学園役員会の間で、今年度、遅くとも来年度中の取り壊しが検討されている本校の旧校舎（元・旧帝国陸軍軍事研究施設）の内部で、謎の光が多数目撃されている事が、本紙記者の取材で明らかになった。目撃者の証言によると、光は旧校舎一階奥の階段及び保健室付近で多数確認されており、旧校舎付近に部室がある運動部所属の生徒達の間からは、不安の声があがっている。",
+   "en": "[Old School Building, the 15th] Mysterious lights have been seen many times inside the Old School Building (a former Imperial Army research facility), whose demolition this year or next at the latest is under discussion by the city and the Magami Academy board, our reporting has found. Witnesses say the lights appear mostly near the back stairs of the first floor and the nurse's office, and students in sports clubs with clubrooms nearby are uneasy."},
+  {"box": [10, 313, 86, 343], "ja": "まがんくん", "en": "Magan-kun", "size": 18},
+  {"box": [106, 310, 165, 343], "ja": "漫画研究部 真部渉 No.0002", "en": "Manga Club\nWataru Mabe\nNo.0002", "align": "c"},
+  {"box": [10, 348, 56, 418], "ja": "今日は校内にある未知の領域に潜入するの！", "en": "Today we infiltrate unknown territory at school!", "bubble": 1, "border": 1},
+  {"box": [106, 348, 158, 420], "ja": "あたし遠野杏子。新聞部の部長よ。", "en": "I'm Kyouko Tohno, Newspaper Club president.", "bubble": 1, "border": 1},
+  {"box": [110, 430, 158, 500], "ja": "でも、一人じゃやっぱり危険よね…", "en": "But going alone is risky, after all...", "bubble": 1, "border": 1},
+  {"box": [112, 515, 158, 590], "ja": "と、いうワケでいいかな～？", "en": "So that's the deal. Okay with you?", "bubble": 1, "border": 1},
+  {"box": [12, 515, 60, 590], "ja": "いいけど、未知の領域ってどこの事？", "en": "Sure, but where's this unknown territory?", "bubble": 1, "border": 1},
+  {"box": [20, 628, 42, 652], "ja": "え", "en": "Eh?", "size": 14, "fill": [232, 232, 232]},
+  {"box": [116, 605, 160, 690], "ja": "男子トイレ！", "en": "The BOYS' ROOM!", "bubble": 1, "border": 1},
+  {"box": [352, 312, 383, 420], "ja": "愉快犯の犯行か (headline column, wiped)", "en": ""},
+  {"box": [165, 316, 350, 329], "ja": "愉快犯の犯行か", "en": "A Prankster at Work?", "px": 13, "align": "c"},
+  {"box": [165, 331, 383, 420], "ja": "事態を重く見た学校側は、部活動の時間短縮を決定すると共に、旧校舎に近付かないよう、生徒達に呼びかけている。なお、目撃者の証言から、光が目撃された時間帯が、早朝及び夕方に限定されている事が分かっており、部活動中の生徒に狙いを定めたイタズラの可能性もあるとして調査が進められている。（遠野杏子）",
+   "en": "Taking the matter seriously, the school has shortened club hours and is urging students to keep away from the Old School Building. Witnesses say the lights are seen only early in the morning and in the evening, so a prank aimed at students during club activities is also being investigated. (Kyouko Tohno)"},
+  {"box": [395, 428, 468, 478], "ja": "昼食注文制導入か", "en": "LUNCH\nORDERS\nCOMING?", "px": 13, "lh": 14, "align": "c", "fill": [8, 8, 8], "ink": [232, 232, 232]},
+  {"box": [395, 479, 468, 530], "ja": "昼食時の購買部混雑緩和なるか", "en": "An end to\nthe store\ncrush?", "px": 12, "lh": 15, "align": "c"},
+  {"box": [165, 428, 393, 531], "ja": "購買部は今日、昼食時の混雑緩和の為各クラスごとの昼食注文制度導入案を生徒会に提出した。現在、弁当やパン等昼食の購入は、生徒各自が購買部へ直接足を運んで行っている為、昼休み時の購買部周辺は大変な混雑となっているがこの制度を導入する事でその緩和が可能との考えから、今回案の提出に踏み切った。生徒会は緊急会議を開き、これに対する検討を行っている。（遠野杏子）",
+   "en": "Today the school store submitted a plan to the Student Council for lunch orders by class, to ease the lunchtime crush. Students now buy their bento, bread and so on by going to the store themselves, so the area around it gets badly crowded at lunch break; the store believes the new system can ease this. The Student Council held an emergency meeting and is reviewing the plan. (Kyouko Tohno)"}
+ ]
+}

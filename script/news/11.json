@@ -1,0 +1,33 @@
+{
+ "shift": {"head": [3, 0], "adL": [2, 2], "adM": [2, 2], "adR": [2, 2]},
+ "blocks": [
+  {"box": [246, 6, 372, 22], "ja": "１９９８年 拾壱号", "en": "1998   No. 11", "px": 13, "align": "c"},
+  {"box": [386, 249, 472, 414], "ja": "超強力３－Ｃ戦力分析 バザー開催のお知らせ 生徒討論会出場者募集 風紀委員からのお知らせ 保健室前大洪水",
+   "en": "• Super-strong 3-C: a team analysis\n• Bazaar announcement\n• Wanted: student debate speakers\n• A notice from the Discipline Committee\n• Great flood at the nurse's office"},
+  {"box": [24, 183, 238, 199], "ja": "熱戦が繰り広げられた男女混合リレー", "en": "The mixed relay, a hard-fought race", "align": "c"},
+  {"box": [266, 26, 372, 46], "ja": "10月・体育の日", "en": "Sports Day, October", "px": 13, "align": "c"},
+  {"box": [298, 48, 370, 302], "ja": "３－Ｃ、大運動会優勝", "en": "3-C|WINS|SPORTS|FESTIVAL", "size": 20, "fill": [8, 8, 8], "ink": [232, 232, 232], "gap": 8},
+  {"box": [262, 66, 296, 304], "ja": "水泳大会に続く二大大会制覇", "en": "After\nthe\nswim\nmeet,\na\ndouble\ncrown", "px": 12, "lh": 20, "align": "c"},
+  {"box": [10, 203, 258, 307], "ja": "【真神学園＝十月十日】十月十日の体育の日に、本校校庭で開催されたクラス対抗・秋季大運動会は、男女混合リレーや騎馬戦他、各種競技で他クラスの選手達を圧倒、力の違いを見せつけた３－Ｃが総合優勝の座に輝いた。３－Ｃは、夏に開催されたクラス対抗大水泳大会でも総合優勝を決めており、今大会の優勝と合わせて、本校の二大体育大会を制した事になる。（遠野杏子）",
+   "en": "[Magami Academy, the 10th] At the interclass autumn sports festival held on the school grounds on Sports Day, October 10, 3-C took the overall title, overwhelming the other classes in the mixed relay, cavalry battle and other events and showing what they're made of. 3-C also won overall at the interclass swim meet this summer, so with this win they have taken both of the school's big sports contests. (Kyouko Tohno)"},
+  {"box": [17, 312, 90, 333], "ja": "まがんくん", "en": "Magan-kun", "size": 18},
+  {"box": [17, 334, 92, 345], "ja": "漫画研究部 真部渉", "en": "by Wataru Mabe"},
+  {"box": [118, 308, 160, 345], "ja": "漫画研究部 真部渉 No.0011", "en": "Manga\nClub\nNo.0011", "align": "c"},
+  {"box": [10, 342, 66, 426], "ja": "京一が何か真剣に悩んでいる…！", "en": "Something has Kyouichi seriously worried...!", "bubble": 1, "border": 1},
+  {"box": [126, 352, 158, 386], "ja": "うーん…", "en": "Hmm...", "fill": [232, 232, 232], "align": "c"},
+  {"box": [96, 432, 157, 508], "ja": "どうした京一 なんなら相談にのるぞ", "en": "What's wrong, Kyouichi? I'll hear you out if you like.", "bubble": 1, "border": 1},
+  {"box": [10, 438, 60, 508], "ja": "良く聞いてくれた。実は…", "en": "Glad you asked. The truth is...", "bubble": 1, "border": 1},
+  {"box": [102, 516, 157, 600], "ja": "今、オレの全財産は百六十円。", "en": "Right now, all the money I have is 160 yen.", "bubble": 1, "border": 1},
+  {"box": [12, 518, 72, 600], "ja": "焼きそばパンとコーヒー牛乳又はあんパンと焼きそばパンが買える。", "en": "That buys a yakisoba bun and coffee milk, or an anpan and a yakisoba bun.", "bubble": 1, "border": 1},
+  {"box": [106, 610, 158, 694], "ja": "パン二つか、コーヒー牛乳をつけるか…", "en": "Two buns, or add a coffee milk...", "bubble": 1, "border": 1},
+  {"box": [40, 608, 84, 684], "ja": "オレは一体どうすれば…", "en": "What on earth do I do...?", "bubble": 1, "border": 1},
+  {"box": [314, 320, 331, 412], "ja": "強さの秘密は？ (headline column, wiped)", "en": ""},
+  {"box": [165, 316, 312, 418], "ja": "同クラスのＳ君はこう語る。「ウチのクラスには運動部の部長や副部長達が集まっていますからね。こういう大会にはすごく強いんですよ」Ｓ君の言葉通り、３－Ｃの強さはこの辺りにあると見て間違いはないだろう。（遠野杏子）",
+   "en": "The Secret of Their Strength?\nS of the same class says: \"Our class has a lot of club captains and vice-captains. We're really strong at events like this.\" As S says, that's surely where 3-C's strength lies. (Kyouko Tohno)"},
+  {"box": [334, 390, 376, 414], "ja": "３－ＣのＳ君", "en": "S of 3-C", "align": "c"},
+  {"box": [395, 424, 431, 528], "ja": "二階二年生の水道閉め忘れ (headline columns, wiped)", "en": ""},
+  {"box": [398, 428, 466, 531], "ja": "保健室前大洪水", "en": "GREAT|FLOOD AT|NURSE'S|OFFICE", "size": 16, "fill": [8, 8, 8], "ink": [232, 232, 232]},
+  {"box": [165, 428, 392, 531], "ja": "一階にある保健室前の廊下が水浸しになるという事件が起こった。原因は、二階からの漏水。保健室廊下上に設置されている水道を使用した生徒が、蛇口を閉め忘れたまま下校。流しから溢れ出た水が床に流れ、そこで水漏れを起こした。生徒会は、この生徒に対して厳重注意を行い、又、二度と同様の事件が起こらないよう、ポスターを貼る等して生徒達全員に呼びかける模様。（遠野杏子）",
+   "en": "Second-Year Leaves 2nd-Floor Tap On\nThe hallway outside the nurse's office on the first floor was flooded by a leak from the second floor. A student who used the sink above the nurse's office went home without turning off the tap; water overflowed onto the floor and leaked through. The Student Council has given the student a stern warning and plans posters and the like to remind all students so it never happens again. (Kyouko Tohno)"}
+ ]
+}

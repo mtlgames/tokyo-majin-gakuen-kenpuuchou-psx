@@ -276,6 +276,48 @@ sets = [*range(1, 24), *range(25, 36), *range(39, 44), 57]
 for n, k in zip(range(1530, 1570), sets):
     s = nds['banners']['sets'][str(k)]
     screens.append({'tim': key(n), 'ja': s['ja'], 'banner': {kk: s[kk] for kk in ('left', 'right') if kk in s}})
+# ADV_SYS 750: a "text goes here" placeholder strip beside the AUTO label (likely never shown; cheap to cover)
+screens.append({'tim': key(750), 'ja': 'もじがはいる', 'boxes': [
+    {'box': [0, 16, 143, 31], 'lines': ['Text goes here'], 'font': narrow_reg, 'lh': 11, 'align': 'c',
+     'text_box': [0, 19, 143, 31], 'fill': [255, 255, 255], 'ink': [222, 156, 139]}]})
+# graduation blackboard (EX/S26_1, sweep 1116): chalk graffiti in a hand font; the 相合傘 umbrella and the crossed-out
+# scribble stay as drawn
+hand = 'PatrickHand-Regular.ttf'
+white, yellow, red, blue = [230, 230, 230], [210, 205, 90], [220, 70, 60], [80, 120, 230]
+screens.append({'tim': key(1116), 'ja': '卒業おめでとう 黒板の落書き', 'boxes': [
+    dict(b, font=hand, inpaint='chalk') for b in (
+        {'box': [63, 52, 282, 84], 'lines': ['Happy Graduation!'], 'size': 30, 'ink': white},
+        {'box': [234, 36, 294, 54], 'lines': ['See ya ♥'], 'size': 15, 'ink': yellow},
+        {'box': [275, 71, 297, 81], 'lines': ['perv'], 'size': 11, 'ink': [90, 200, 90]},
+        {'box': [32, 90, 74, 113], 'lines': ['Later!'], 'size': 15, 'ink': yellow},
+        {'box': [56, 94, 160, 122], 'lines': ['Bye-bye!'], 'size': 20, 'ink': red},
+        {'box': [160, 82, 246, 111], 'lines': ['Sakurai-senpai ♥', 'take care'], 'size': 14, 'gap': -7, 'ink': yellow},
+        {'box': [138, 108, 236, 126], 'lines': ['Class C forever!'], 'size': 17, 'ink': white},
+        {'box': [164, 125, 252, 140], 'lines': ['Adios!'], 'size': 16, 'ink': red},
+        {'box': [74, 121, 163, 140], 'lines': ['Love ya!'], 'size': 16, 'ink': blue},
+        {'box': [252, 107, 312, 138], 'lines': ['Kyouichi', '♥ love'], 'size': 14, 'gap': -6, 'ink': blue})]})
+# Eri Amano's business card (A1/S04_2, sweep 177), tilted ~29 degrees: print inpainted inside the card outline, each
+# line drawn level in a text box centred where the Japanese line was, then turned; the card already had romaji
+card = [[122, 17], [271, 120], [200, 199], [66, 99]]
+screens.append({'tim': key(177), 'ja': 'ルポライター 天野絵莉 名刺', 'boxes': [
+    dict(b, inpaint='dark', within=card, angle=-29.5, ink=[60, 45, 30]) for b in (
+        {'box': [90, 30, 235, 175], 'text_box': [104, 52, 214, 70], 'lines': ['Freelance Reporter'], 'size': 13,
+         'font': narrow_reg},
+        {'box': [90, 30, 235, 175], 'text_box': [112, 88, 232, 110], 'lines': ['Eri Amano'], 'size': 22},
+        {'box': [90, 30, 235, 175], 'text_box': [94, 114, 224, 130], 'lines': ['Office/Home: Shinjuku, Tokyo'],
+         'size': 12, 'font': narrow_reg},
+        {'box': [90, 30, 235, 175], 'text_box': [94, 131, 214, 147], 'lines': ['TEL/03-3235-○△×'], 'size': 12,
+         'font': narrow_reg})]})
+# the kidnapper's letter (OL/S18_A, sweep 1399): folded paper, brush lines ~19 degrees off level, a photo lying on
+# it; the paper outline goes round the photo so lines run under it. Wording = the dialogue (S18_1-0894..0898).
+paper = [[93, 32], [136, 24], [148, 24], [110, 76], [178, 123], [157, 150], [150, 205], [138, 214], [35, 170],
+         [45, 103], [88, 79]]
+screens.append({'tim': key(1399), 'ja': '果たし状 (醍醐雄矢、美里葵、桜井小蒔 以上四名で必ず来られたし)', 'boxes': [
+    {'box': [28, 18, 182, 216], 'text_box': [66, 40, 186, 160], 'inpaint': 'dark', 'within': paper, 'angle': -19.3,
+     'font': hand, 'size': 14, 'gap': -3, 'ink': [40, 40, 50], 'lines': [
+         'Tonight, 25:00--', 'At the feet of Taishakuten,', 'under the execution ground,', 'we await.',
+         'Yuuya Daigo, Tatsuma Hiyuu,', 'Aoi Misato, Komaki Sakurai:', 'these four, without fail.',
+         'Do so, and the girl', 'will be safe--']}]})
 # school newspaper (N_SYS 1313-1357, D18): script/news/NN.json, a page = 3 TIMs stacked
 for issue in range(1, 16):
     if (bgtext.NEWS / f'{issue:02}.json').exists():

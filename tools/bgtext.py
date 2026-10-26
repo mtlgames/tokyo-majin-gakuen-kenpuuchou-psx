@@ -144,10 +144,11 @@ def paint(cols, px, mask, ink, allowed, edge_from=0):
 # Colour tests for the letters a box's inpaint removes. 'red': pure red letters (+ the black shadow touching them,
 # text_pixels) on the disc-swap prompts; 'bright': help-page greys, faint edges ~(80, 60, 60), over dark red or brown
 # art (blue low); 'light': grey letters on a mid red plaque (189, 74, 74); 'reddish': red brush kanji with their dark
-# red edges on grey art; 'white': white letters on bright art (the seal on the disc screens); 'dark': newspaper print.
+# red edges on grey art; 'white': white letters on bright art (the seal on the disc screens); 'dark': newspaper print;
+# 'chalk': any chalk colour on the dark blackboard.
 TEXT = {'red': lambda r, g, b: r >= 150 and g <= 70 and b <= 70, 'bright': lambda r, g, b: g >= 45 <= b,
         'light': lambda r, g, b: g >= 100 <= b, 'reddish': lambda r, g, b: r - max(g, b) >= 30,
-        'white': lambda *c: min(c) >= 170, 'dark': lambda *c: max(c) <= 150}
+        'white': lambda *c: min(c) >= 170, 'dark': lambda *c: max(c) <= 150, 'chalk': lambda *c: sum(c) >= 180}
 
 
 def text_pixels(cols, px, w, box, kind):
@@ -219,9 +220,16 @@ def redraw(item, spec):
         # erase: whole rects (icons that move, decorations) filled from the art too
         # one pass per letter colour, never copying that colour (kanji just outside a box, white frames) into a hole
         erase = {(x, y) for x0, y0, x1, y1 in item.get('erase', ()) for y in range(y0, y1 + 1) for x in range(x0, x1 + 1)}
+
+        def within(b, pts):     # within: polygon the letters lie in (a tilted card: the box corners are table)
+            if 'within' not in b:
+                return pts
+            m = Image.new('1', (w, h))
+            ImageDraw.Draw(m).polygon([tuple(p) for p in b['within']], fill=1)
+            return {p for p in pts if m.getpixel(p)}
         for kind in sorted({b.get('inpaint') for b in item['boxes']} - {None}):
             inpaint(px, w, h, {p for b in item['boxes'] if b.get('inpaint') == kind
-                               for p in text_pixels(cols, px, w, b['box'], kind)} | erase,
+                               for p in within(b, text_pixels(cols, px, w, b['box'], kind))} | erase,
                     {i for i, c in enumerate(cols) if TEXT[kind](*c)})
             erase = set()
         for sx, sy, cw, ch, dx, dy in item.get('copies', ()):   # icons re-laid beside their English names
@@ -253,6 +261,14 @@ def redraw(item, spec):
                 tb = b.get('text_box', b['box'])
                 f, lh = layout(b['lines'], b.get('font', 'texgyrepagella-bold.otf'), b.get('size', 16), tb[2] - tb[0] + 1)
                 mask = render(b['lines'], [(f, lh)] * len(b['lines']), tb, (w, h), gap=b.get('gap', 0))
+            if 'angle' in b:    # degrees anticlockwise about the text box centre (print on a tilted card)
+                tb = b.get('text_box', b['box'])
+                mask = mask.rotate(b['angle'], Image.BICUBIC, center=((tb[0] + tb[2]) / 2, (tb[1] + tb[3]) / 2))
+                mask = mask.point(lambda a: 255 if a >= 128 else 0)     # turned edges blur: keep strokes thin
+            if 'within' in b:   # text running under a photo lying on the paper stops at its edge
+                m = Image.new('L', (w, h))
+                ImageDraw.Draw(m).polygon([tuple(p) for p in b['within']], fill=255)
+                mask = Image.composite(mask, Image.new('L', (w, h)), m)
             ink = tuple(b.get('ink', ink))
             if b.get('outline') or b.get('shadow'):     # a dark outline (sprite labels) or drop shadow, as the Japanese
                 dark = min(opaque, key=lambda i: sum(cols[i]))

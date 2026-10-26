@@ -85,8 +85,11 @@ Updated at the end of every session. Keep it to what the next session needs; his
      as 3-letter tags PSN..BLS = D9 abbreviation, flagged: 32 px cells), title menu (seen), memory-card warning,
      disc-swap prompts (Yang/Yin Disc), help pages 1732-1735 (sheets only). Kept Japanese like the NDS: title logo,
      剣風帖 plaques, 陽/陰, destination signboards. D19: redraw the title logo + 剣風帖 plaques in English.
-     NEXT: title logo (1427, plaques 1476 + the small stamp on 1429/1431-1436), newspaper N_SYS 1313-1357 (D18:
-     full pages), ADV_SYS 750 AUTO strip, S07_1 letters, sign-in-art rows; name entry screen.
+     DONE 2026-10-27 (sheets only): title logo + plaques + seal (D19, title seen in game), newspaper N_SYS all 15
+     issues (D18, script/news/, docs/news-brief.md; viewer not reached in the emulator: it sits behind the
+     destination menu after the schedule screen, which looped on a warning when mashed), blackboard 1116, business
+     card 177, kidnapper's letter 1399, ADV_SYS 750. NEXT: S07_1 Dr. Faust ransom letters 310/313/316 (collage;
+     text also in dialogue), "minor art text" row of docs/re/graphics.md (ask the user), name entry screen.
 - **Known limits:** odd-length speaker names leave a half-cell gap before `]` (fixed 12 px cells). Pair pool may run
   short for the full script (~2,892 codes): fallback = free level-1 kanji codes.
 - **Open bugs:** none.

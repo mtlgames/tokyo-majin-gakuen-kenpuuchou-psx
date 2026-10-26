@@ -1,0 +1,33 @@
+{
+ "shift": {"head": [1, 0], "adL": [-1, 2], "adM": [-1, 2], "adR": [-1, 2]},
+ "blocks": [
+  {"box": [168, 613, 208, 614], "ja": "菊乃屋 (stroke ends under the template band)", "en": "", "fill": [104, 104, 104]},
+  {"box": [222, 613, 259, 614], "ja": "菊乃屋 (stroke ends under the template band)", "en": "", "fill": [104, 104, 104]},
+  {"box": [247, 6, 380, 22], "ja": "１９９８年 第伍号", "en": "1998   No. 5", "px": 13, "align": "c"},
+  {"box": [387, 249, 472, 414], "ja": "恐怖！港区水辺の怪 青山霊園に謎の光 プール等の入場者激減 新・恐怖スポット「青山霊園」 夏休み魅力特集",
+   "en": "• Terror! Minato Ward waterside mystery\n• Strange lights in Aoyama Cemetery\n• Pool attendance plummets\n• New scary spot: Aoyama Cemetery\n• Summer vacation fun special"},
+  {"box": [12, 186, 252, 200], "ja": "謎の生物が目撃された青山霊園－10日", "en": "Aoyama Cemetery, where a creature was seen, the 10th", "align": "c"},
+  {"box": [266, 27, 374, 47], "ja": "東京都・港区", "en": "Minato Ward, Tokyo", "px": 13, "align": "c"},
+  {"box": [298, 48, 372, 304], "ja": "水辺の怪異", "en": "WATER-|SIDE|MYS-|TERY", "size": 22, "fill": [8, 8, 8], "ink": [232, 232, 232], "gap": 8},
+  {"box": [250, 48, 296, 203], "ja": "行方不明者が多発", "en": "Rash\nof\nmissing\npeople", "px": 13, "lh": 20, "align": "c"},
+  {"box": [10, 205, 296, 307], "ja": "【港区＝十八日】今月に入って、港区周辺で多くの人々が突然数日間行方不明になるという奇妙な事件が発生している事が、本紙記者の取材により明らかになった。この事件は、ある日突然、どこかへ出かけたまま行方不明となった人々が、それから3日以内に青山霊園付近を夢遊病者のようにふらふらと歩いている所を発見、保護されているというもので、現在それらの人々は港区内の病院で検査・看",
+   "en": "[Minato Ward, the 18th] Our reporting has revealed a strange series of cases since the start of this month: many people around Minato Ward have suddenly gone missing for several days. People who went out one day and vanished have been found within three days, wandering like sleepwalkers near Aoyama Cemetery, and taken into care. They are now undergoing tests and care at hospitals in Minato Ward."},
+  {"box": [165, 316, 376, 420], "ja": "護を受けている。患者の検査を行った担当医師に話を聞いた所、全ての患者に、消息を断っていた期間の一時的な記憶の喪失及び若干の衰弱が見られる他は特に異常は見られないとの事。なお、行方不明になった場所の共通点として、海やプール等、水に関係のある場所があげられており、現在それらの場所を中心に、聞き込み捜査が行われている。（遠野杏子）",
+   "en": "According to the doctor who examined them, apart from a temporary loss of memory for the time they were missing and some weakness, none of the patients shows anything abnormal. One thing the places where people went missing have in common is a link to water, such as the sea or pools, and police are now canvassing those places. (Kyouko Tohno)"},
+  {"box": [10, 305, 88, 343], "ja": "まがんくん", "en": "Magan-kun", "size": 18},
+  {"box": [106, 310, 165, 343], "ja": "漫画研究部 真部渉 No.0005", "en": "Manga Club\nWataru Mabe\nNo.0005", "align": "c"},
+  {"box": [16, 383, 50, 422], "ja": "ん…？", "en": "Hm...?", "bubble": 1, "border": 1},
+  {"box": [112, 428, 160, 506], "ja": "こら、蓬莱寺！授業中に何を読んでるんだ！", "en": "Hey, Houraiji! What are you reading in class!?", "bubble": 1, "border": 1},
+  {"box": [12, 432, 44, 476], "ja": "あっ！！", "en": "Ah!!", "size": 14, "bubble": 1, "border": 1},
+  {"box": [112, 516, 160, 596], "ja": "また、マンガか。いつもいつもこんな物ばかり読みおって…", "en": "Manga again? Always reading this kind of junk...", "bubble": 1, "border": 1},
+  {"box": [12, 516, 60, 596], "ja": "たまには新聞でも読んで、その頭少しでも重くしてみたらどうだ？", "en": "Read a newspaper for once and put some weight in that head!", "bubble": 1, "border": 1},
+  {"box": [114, 613, 154, 624], "ja": "翌日…", "en": "Next day", "align": "c", "fill": [232, 232, 232]},
+  {"box": [76, 628, 122, 643], "ja": "競馬新聞", "en": "Race Form", "align": "c", "fill": [232, 232, 232]},
+  {"box": [352, 428, 376, 531], "ja": "事件との関連調査 (headline column, wiped)", "en": ""},
+  {"box": [165, 429, 376, 442], "ja": "事件との関連調査", "en": "Link to the Disappearances Probed", "px": 13, "align": "c"},
+  {"box": [165, 444, 376, 531], "ja": "同じく、青山霊園付近で謎の怪物が多数目撃されている。目撃者のＫさんの証言から、その生物は魚と蛙を融合したような人型の生物である事が分かった。また、怪物の目撃時期が行方不明者の多発時期と重なっている事から、双方の事件には何らかの関連性があるのではないかとして調査が進められている。（遠野杏子）",
+   "en": "Many sightings of a strange monster have also been reported near Aoyama Cemetery. According to witness K, the creature is a humanoid that looks like a fish fused with a frog. As the sightings coincide with the wave of disappearances, a possible link between the two cases is being investigated. (Kyouko Tohno)"},
+  {"box": [436, 428, 466, 531], "ja": "青山霊園に怪物！？", "en": "MON-|STER|IN|AOYA-|MA|CEME-|TERY!?", "size": 13, "fill": [8, 8, 8], "ink": [232, 232, 232]},
+  {"box": [374, 503, 434, 530], "ja": "目撃者のＫさん", "en": "Witness K", "align": "c"}
+ ]
+}
