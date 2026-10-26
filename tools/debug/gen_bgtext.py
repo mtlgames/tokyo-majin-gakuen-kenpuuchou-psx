@@ -1,5 +1,6 @@
 """One-off: script/bgtext.json for the PS1 from the sweep index and the NDS repo's bgtext.json (D14)."""
 import json
+import math
 import sys
 sys.path.insert(0, 'tools')
 import bgtext  # noqa: E402
@@ -318,6 +319,42 @@ screens.append({'tim': key(1399), 'ja': '果たし状 (醍醐雄矢、美里葵�
          'Tonight, 25:00--', 'At the feet of Taishakuten,', 'under the execution ground,', 'we await.',
          'Yuuya Daigo, Tatsuma Hiyuu,', 'Aoi Misato, Komaki Sakurai:', 'these four, without fail.',
          'Do so, and the girl', 'will be safe--']}]})
+# D20: legible signs in photos and the S10_1 compass (bgtext.photo: smooth fill, softened text). Left Japanese as
+# illegible blur: 158-165, 266-269, 303-305, 1793-1795, 1866-1868, 1892, 1895-1896; the ソース焼そば banner in 1790-1792
+# (cut off at the edge); the map's small 丁目 labels and the compass's tiny 玄武/白虎/青龍/朱雀 captions.
+
+
+def disc(cx, cy, r):
+    return [[round(cx + r * math.cos(a * math.pi / 8)), round(cy + r * math.sin(a * math.pi / 8))] for a in range(16)]
+
+
+def compass(cx, cy, letter, ink, fill):     # kanji in a ringed disc (inner radius ~15) -> a compass letter
+    return {'box': [cx - 14, cy - 14, cx + 14, cy + 14], 'within': disc(cx, cy, 14), 'fill': fill, 'lines': [letter],
+            'size': 20, 'font': 'texgyrepagella-bold.otf', 'blur': 0, 'ink': ink}
+
+
+noren = [170, 25, 25]
+signs = {
+    104: ('中華料理 (暖簾)', [
+        {'box': [146, 84, 186, 113], 'inpaint': 'reddish', 'lines': ['CHINESE'], 'size': 14, 'ink': noren},
+        {'box': [197, 84, 241, 113], 'inpaint': 'reddish', 'lines': ['FOOD'], 'size': 16, 'ink': noren}]),
+    566: ('北 西 東 南 (四神の図)', [
+        compass(157, 20, 'N', [250, 250, 250], [0, 0, 8]), compass(65, 110, 'W', [0, 0, 0], [248, 248, 248]),
+        compass(251, 110, 'E', [250, 250, 250], [8, 16, 136]), compass(159, 203, 'S', [250, 250, 250], [200, 55, 8])]),
+    1796: ('おみくじ', [
+        {'box': [112, 64, 202, 89], 'inpaint': 'dark', 'lines': ['FORTUNES'], 'size': 17, 'ink': [45, 25, 15]}])}
+for n in (213, 214):        # Sumida map, plain and spotlit
+    signs[n] = ('墨田区', [{'box': [140, 102, 187, 117], 'inpaint': 'reddish', 'lines': ['SUMIDA'], 'size': 12,
+                           'blur': 0.3, 'ink': [220, 40, 40]}])
+for n in (1790, 1791, 1792):    # festival stalls: shaved-ice flags
+    signs[n] = ('氷 (屋台の旗)', [
+        {'box': [14, 55, 50, 89], 'inpaint': 'red', 'lines': ['ICE'], 'size': 22, 'ink': [225, 30, 30]},
+        {'box': [57, 61, 79, 91], 'inpaint': 'red', 'lines': ['ICE'], 'size': 15, 'ink': [225, 30, 30]}])
+for n in (1848, 1849, 1850):
+    signs[n] = ('池袋駅', [{'box': [84, 62, 200, 88], 'inpaint': 'light', 'text_box': [80, 62, 204, 86],
+                           'lines': ['IKEBUKURO STA.'], 'size': 17, 'ink': [215, 215, 210]}])
+for n, (ja, boxes) in signs.items():
+    screens.append({'tim': key(n), 'ja': ja, 'photo': boxes})
 # school newspaper (N_SYS 1313-1357, D18): script/news/NN.json, a page = 3 TIMs stacked
 for issue in range(1, 16):
     if (bgtext.NEWS / f'{issue:02}.json').exists():

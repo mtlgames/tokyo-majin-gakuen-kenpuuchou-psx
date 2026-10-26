@@ -24,3 +24,4 @@ style and glossary (2026-10-25). Engine-specific parts of them (digraph font, pa
 | D17 | 2026-10-25 | Playtest emulator, saves | - | DuckStation, no memory card: the debug tool must reach every scene. |
 | D18 | 2026-10-27 | School newspaper (N_SYS, 15 issues x 3 pages) | full pages, headlines only, leave | Full pages: every article, manga bubble and ad translated and retypeset (D10). |
 | D19 | 2026-10-27 | Title logo 魔人學園 / 劍風帖 and 剣風帖 plaques (NDS kept them) | keep, add English subtitle, redraw | Redraw in English. |
+| D20 | 2026-10-27 | Minor art text (photo shop signs, map labels, talismans, item icons, 華 on a jacket) | readable signs/labels only, all, none | Readable signs/labels only: redraw shop signs and map labels a player reads; talismans, crests and decorative kanji in art stay Japanese. |

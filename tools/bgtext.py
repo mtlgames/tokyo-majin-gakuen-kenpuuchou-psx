@@ -14,7 +14,7 @@ import struct
 import sys
 from pathlib import Path
 
-from PIL import Image, ImageDraw, ImageFilter, ImageFont
+from PIL import Image, ImageChops, ImageDraw, ImageFilter, ImageFont
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import tim  # noqa: E402
@@ -201,6 +201,8 @@ def redraw(item, spec):
         return banner(item, spec)
     if 'portrait' in item:
         return portrait(item, spec)
+    if 'photo' in item:
+        return photo(item, spec)
     orig = t = find(item['tim'])
     if t['bpp'] == 4:
         t = as8(t)
@@ -322,6 +324,58 @@ def redraw(item, spec):
             top = round(top * SCALE)
         mask = render(lines[:shown], fl[:shown], (0, 0, w - 1, h - 1), (w, h), top=top, gap=gap)
         paint(cols, px, mask, ink, [clear] + opaque)
+    return orig, pack4(px) if orig['bpp'] == 4 else bytes(px)
+
+
+def photo(item, spec):
+    """Signs in blurry photos (D20): each box's letters (inpaint kind, else the whole box) filled by diffusion from
+    the edge, a smooth fill that matches the blur where random copies look pasted on; the English softened by
+    'blur' px. Changed pixels take the nearest palette colour."""
+    orig = t = find(item['tim'])
+    if t['bpp'] == 4:
+        t = as8(t)
+    w, h = t['w'] * 2, t['h']
+    cols, _ = palette(t)
+    _, empty = background(t)
+    opaque = [i for i in range(len(cols)) if i not in empty]
+    px = bytearray(t['pix'])
+    img = Image.new('RGB', (w, h))
+    img.putdata([cols[i] for i in px])
+    hole, filled = Image.new('L', (w, h), 0), Image.new('L', (w, h), 0)
+    for b in item['photo']:
+        x0, y0, x1, y1 = b['box']
+        m = Image.new('L', (w, h), 0)
+        if 'within' in b:
+            ImageDraw.Draw(m).polygon([tuple(p) for p in b['within']], fill=255)
+        else:
+            m.paste(255, (x0, y0, x1 + 1, y1 + 1))
+        if 'inpaint' in b:
+            ink = text_pixels(cols, px, w, b['box'], b['inpaint'])
+            letters = Image.new('L', (w, h), 0)
+            letters.putdata([255 if (i % w, i // w) in ink else 0 for i in range(w * h)])
+            m = ImageChops.multiply(letters.filter(ImageFilter.MaxFilter(5)), m)
+        if 'fill' in b:     # sharp drawn art (compass discs): one flat colour, diffusion would smudge it
+            img.paste(tuple(b['fill']), mask=m)
+            filled.paste(255, mask=m)
+        else:
+            hole.paste(255, mask=m)
+    for _ in range(300):
+        img.paste(img.filter(ImageFilter.BoxBlur(1)), mask=hole)
+    text = Image.new('L', (w, h), 0)
+    for b in item['photo']:
+        tb = b.get('text_box', b['box'])
+        f, lh = layout(b['lines'], b.get('font', 'Anton-Regular.ttf'), b.get('size', 14), tb[2] - tb[0] + 1)
+        mask = render(b['lines'], [(f, lh)] * len(b['lines']), tb, (w, h), gap=b.get('gap', 0))
+        if b.get('blur', 0.6):
+            mask = mask.filter(ImageFilter.GaussianBlur(b.get('blur', 0.6)))
+        img.paste(Image.new('RGB', (w, h), tuple(b['ink'])), mask=mask)
+        text.paste(255, mask=mask.point(lambda a: 255 if a else 0))
+    changed, cache = ImageChops.lighter(ImageChops.lighter(hole, filled), text).tobytes(), {}
+    for i, rgb in enumerate(img.getdata()):
+        if changed[i]:
+            if rgb not in cache:
+                cache[rgb] = nearest(cols, rgb, opaque)
+            px[i] = cache[rgb]
     return orig, pack4(px) if orig['bpp'] == 4 else bytes(px)
 
 

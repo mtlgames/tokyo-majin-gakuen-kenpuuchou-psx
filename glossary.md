@@ -474,7 +474,10 @@ Speaker tags as the Japanese tag names them.
 | 徐福 | Xu Fu | 秦の始皇帝 = the First Emperor of Qin |
 | 帰宅部 | Go-Home Club |  |
 | 演劇部 | Drama Club |  |
-| 大宇宙高校 | Oozora High | 大宇宙戦隊コスモレンジャー = Oozora Sentai, Cosmo Rangers; コスモレッド = Cosmo Red (Black, Pink, Green) |
+| 大宇宙高校 | Oozora High | 大宇宙学園 = Oozora Academy (newspaper); 大宇宙戦隊コスモレンジャー = Oozora Sentai, Cosmo Rangers; コスモレッド = Cosmo Red (Black, Pink, Green) |
+| 青山霊園 | Aoyama Cemetery |  |
+| 風紀委員 | Discipline Committee | newspaper |
+| 全国高校総合体育大会 | Inter-High Games | インターハイ = Inter-High |
 | 真神戦隊 | Magami Sentai |  |
 | 練馬 | Nerima |  |
 | 中野 | Nakano | さぎもり高 = Sagimori High |

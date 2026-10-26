@@ -5888,6 +5888,704 @@
    ]
   },
   {
+   "tim": "A1/S02_2.ARC@0x7f000",
+   "ja": "中華料理 (暖簾)",
+   "photo": [
+    {
+     "box": [
+      146,
+      84,
+      186,
+      113
+     ],
+     "inpaint": "reddish",
+     "lines": [
+      "CHINESE"
+     ],
+     "size": 14,
+     "ink": [
+      170,
+      25,
+      25
+     ]
+    },
+    {
+     "box": [
+      197,
+      84,
+      241,
+      113
+     ],
+     "inpaint": "reddish",
+     "lines": [
+      "FOOD"
+     ],
+     "size": 16,
+     "ink": [
+      170,
+      25,
+      25
+     ]
+    }
+   ]
+  },
+  {
+   "tim": "A1/S10_1.ARC@0x1e7000",
+   "ja": "北 西 東 南 (四神の図)",
+   "photo": [
+    {
+     "box": [
+      143,
+      6,
+      171,
+      34
+     ],
+     "within": [
+      [
+       171,
+       20
+      ],
+      [
+       170,
+       25
+      ],
+      [
+       167,
+       30
+      ],
+      [
+       162,
+       33
+      ],
+      [
+       157,
+       34
+      ],
+      [
+       152,
+       33
+      ],
+      [
+       147,
+       30
+      ],
+      [
+       144,
+       25
+      ],
+      [
+       143,
+       20
+      ],
+      [
+       144,
+       15
+      ],
+      [
+       147,
+       10
+      ],
+      [
+       152,
+       7
+      ],
+      [
+       157,
+       6
+      ],
+      [
+       162,
+       7
+      ],
+      [
+       167,
+       10
+      ],
+      [
+       170,
+       15
+      ]
+     ],
+     "fill": [
+      0,
+      0,
+      8
+     ],
+     "lines": [
+      "N"
+     ],
+     "size": 20,
+     "font": "texgyrepagella-bold.otf",
+     "blur": 0,
+     "ink": [
+      250,
+      250,
+      250
+     ]
+    },
+    {
+     "box": [
+      51,
+      96,
+      79,
+      124
+     ],
+     "within": [
+      [
+       79,
+       110
+      ],
+      [
+       78,
+       115
+      ],
+      [
+       75,
+       120
+      ],
+      [
+       70,
+       123
+      ],
+      [
+       65,
+       124
+      ],
+      [
+       60,
+       123
+      ],
+      [
+       55,
+       120
+      ],
+      [
+       52,
+       115
+      ],
+      [
+       51,
+       110
+      ],
+      [
+       52,
+       105
+      ],
+      [
+       55,
+       100
+      ],
+      [
+       60,
+       97
+      ],
+      [
+       65,
+       96
+      ],
+      [
+       70,
+       97
+      ],
+      [
+       75,
+       100
+      ],
+      [
+       78,
+       105
+      ]
+     ],
+     "fill": [
+      248,
+      248,
+      248
+     ],
+     "lines": [
+      "W"
+     ],
+     "size": 20,
+     "font": "texgyrepagella-bold.otf",
+     "blur": 0,
+     "ink": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "box": [
+      237,
+      96,
+      265,
+      124
+     ],
+     "within": [
+      [
+       265,
+       110
+      ],
+      [
+       264,
+       115
+      ],
+      [
+       261,
+       120
+      ],
+      [
+       256,
+       123
+      ],
+      [
+       251,
+       124
+      ],
+      [
+       246,
+       123
+      ],
+      [
+       241,
+       120
+      ],
+      [
+       238,
+       115
+      ],
+      [
+       237,
+       110
+      ],
+      [
+       238,
+       105
+      ],
+      [
+       241,
+       100
+      ],
+      [
+       246,
+       97
+      ],
+      [
+       251,
+       96
+      ],
+      [
+       256,
+       97
+      ],
+      [
+       261,
+       100
+      ],
+      [
+       264,
+       105
+      ]
+     ],
+     "fill": [
+      8,
+      16,
+      136
+     ],
+     "lines": [
+      "E"
+     ],
+     "size": 20,
+     "font": "texgyrepagella-bold.otf",
+     "blur": 0,
+     "ink": [
+      250,
+      250,
+      250
+     ]
+    },
+    {
+     "box": [
+      145,
+      189,
+      173,
+      217
+     ],
+     "within": [
+      [
+       173,
+       203
+      ],
+      [
+       172,
+       208
+      ],
+      [
+       169,
+       213
+      ],
+      [
+       164,
+       216
+      ],
+      [
+       159,
+       217
+      ],
+      [
+       154,
+       216
+      ],
+      [
+       149,
+       213
+      ],
+      [
+       146,
+       208
+      ],
+      [
+       145,
+       203
+      ],
+      [
+       146,
+       198
+      ],
+      [
+       149,
+       193
+      ],
+      [
+       154,
+       190
+      ],
+      [
+       159,
+       189
+      ],
+      [
+       164,
+       190
+      ],
+      [
+       169,
+       193
+      ],
+      [
+       172,
+       198
+      ]
+     ],
+     "fill": [
+      200,
+      55,
+      8
+     ],
+     "lines": [
+      "S"
+     ],
+     "size": 20,
+     "font": "texgyrepagella-bold.otf",
+     "blur": 0,
+     "ink": [
+      250,
+      250,
+      250
+     ]
+    }
+   ]
+  },
+  {
+   "tim": "A2/S15_1.ARC@0xeb000",
+   "ja": "おみくじ",
+   "photo": [
+    {
+     "box": [
+      112,
+      64,
+      202,
+      89
+     ],
+     "inpaint": "dark",
+     "lines": [
+      "FORTUNES"
+     ],
+     "size": 17,
+     "ink": [
+      45,
+      25,
+      15
+     ]
+    }
+   ]
+  },
+  {
+   "tim": "A1/S05_1.ARC@0x19f000",
+   "ja": "墨田区",
+   "photo": [
+    {
+     "box": [
+      140,
+      102,
+      187,
+      117
+     ],
+     "inpaint": "reddish",
+     "lines": [
+      "SUMIDA"
+     ],
+     "size": 12,
+     "blur": 0.3,
+     "ink": [
+      220,
+      40,
+      40
+     ]
+    }
+   ]
+  },
+  {
+   "tim": "A1/S05_1.ARC@0x1b1000",
+   "ja": "墨田区",
+   "photo": [
+    {
+     "box": [
+      140,
+      102,
+      187,
+      117
+     ],
+     "inpaint": "reddish",
+     "lines": [
+      "SUMIDA"
+     ],
+     "size": 12,
+     "blur": 0.3,
+     "ink": [
+      220,
+      40,
+      40
+     ]
+    }
+   ]
+  },
+  {
+   "tim": "A2/S15_1.ARC@0x6d000",
+   "ja": "氷 (屋台の旗)",
+   "photo": [
+    {
+     "box": [
+      14,
+      55,
+      50,
+      89
+     ],
+     "inpaint": "red",
+     "lines": [
+      "ICE"
+     ],
+     "size": 22,
+     "ink": [
+      225,
+      30,
+      30
+     ]
+    },
+    {
+     "box": [
+      57,
+      61,
+      79,
+      91
+     ],
+     "inpaint": "red",
+     "lines": [
+      "ICE"
+     ],
+     "size": 15,
+     "ink": [
+      225,
+      30,
+      30
+     ]
+    }
+   ]
+  },
+  {
+   "tim": "A2/S15_1.ARC@0x7f000",
+   "ja": "氷 (屋台の旗)",
+   "photo": [
+    {
+     "box": [
+      14,
+      55,
+      50,
+      89
+     ],
+     "inpaint": "red",
+     "lines": [
+      "ICE"
+     ],
+     "size": 22,
+     "ink": [
+      225,
+      30,
+      30
+     ]
+    },
+    {
+     "box": [
+      57,
+      61,
+      79,
+      91
+     ],
+     "inpaint": "red",
+     "lines": [
+      "ICE"
+     ],
+     "size": 15,
+     "ink": [
+      225,
+      30,
+      30
+     ]
+    }
+   ]
+  },
+  {
+   "tim": "A2/S15_1.ARC@0x91000",
+   "ja": "氷 (屋台の旗)",
+   "photo": [
+    {
+     "box": [
+      14,
+      55,
+      50,
+      89
+     ],
+     "inpaint": "red",
+     "lines": [
+      "ICE"
+     ],
+     "size": 22,
+     "ink": [
+      225,
+      30,
+      30
+     ]
+    },
+    {
+     "box": [
+      57,
+      61,
+      79,
+      91
+     ],
+     "inpaint": "red",
+     "lines": [
+      "ICE"
+     ],
+     "size": 15,
+     "ink": [
+      225,
+      30,
+      30
+     ]
+    }
+   ]
+  },
+  {
+   "tim": "A2/S17_1.ARC@0x145000",
+   "ja": "池袋駅",
+   "photo": [
+    {
+     "box": [
+      84,
+      62,
+      200,
+      88
+     ],
+     "inpaint": "light",
+     "text_box": [
+      80,
+      62,
+      204,
+      86
+     ],
+     "lines": [
+      "IKEBUKURO STA."
+     ],
+     "size": 17,
+     "ink": [
+      215,
+      215,
+      210
+     ]
+    }
+   ]
+  },
+  {
+   "tim": "A2/S17_1.ARC@0x157000",
+   "ja": "池袋駅",
+   "photo": [
+    {
+     "box": [
+      84,
+      62,
+      200,
+      88
+     ],
+     "inpaint": "light",
+     "text_box": [
+      80,
+      62,
+      204,
+      86
+     ],
+     "lines": [
+      "IKEBUKURO STA."
+     ],
+     "size": 17,
+     "ink": [
+      215,
+      215,
+      210
+     ]
+    }
+   ]
+  },
+  {
+   "tim": "A2/S17_1.ARC@0x169000",
+   "ja": "池袋駅",
+   "photo": [
+    {
+     "box": [
+      84,
+      62,
+      200,
+      88
+     ],
+     "inpaint": "light",
+     "text_box": [
+      80,
+      62,
+      204,
+      86
+     ],
+     "lines": [
+      "IKEBUKURO STA."
+     ],
+     "size": 17,
+     "ink": [
+      215,
+      215,
+      210
+     ]
+    }
+   ]
+  },
+  {
    "tim": "N_SYS.ARC@0x10c000",
    "ja": "真神新聞 1",
    "boxes": [
@@ -18961,8 +19659,8 @@
      "lh": 11,
      "lines": [
       "In truth:",
-      "Ouzora",
-      "Squadron",
+      "Oozora",
+      "Sentai",
       "Cosmo",
       "Rangers!"
      ],
@@ -19163,7 +19861,7 @@
       "Heroes Liven Up the Shrine",
       "Amid the big crowds, this year's fair had an unusual",
       "event: a hero show, in which champions of justice played",
-      "by students of the private Ouzora Academy join forces to",
+      "by students of the private Oozora Academy join forces to",
       "beat evil monsters. The children cheered the stage on.",
       "As the show was put on as volunteer work, not for profit,",
       "many locals are calling for an encore. (Kyouko Tohno)"
@@ -19754,7 +20452,7 @@
       "Heroes Liven Up the Shrine",
       "Amid the big crowds, this year's fair had an unusual",
       "event: a hero show, in which champions of justice played",
-      "by students of the private Ouzora Academy join forces to",
+      "by students of the private Oozora Academy join forces to",
       "beat evil monsters. The children cheered the stage on.",
       "As the show was put on as volunteer work, not for profit,",
       "many locals are calling for an encore. (Kyouko Tohno)"
