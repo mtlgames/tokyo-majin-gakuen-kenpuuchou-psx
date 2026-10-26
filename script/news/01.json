@@ -1,0 +1,33 @@
+{
+ "shift": {"head": [0, 0], "adL": [0, 0], "adM": [0, 0], "adR": [0, 0]},
+ "blocks": [
+  {"box": [246, 6, 372, 22], "ja": "１９９８年 第壱号", "en": "1998   No. 1", "px": 13, "align": "c"},
+  {"box": [386, 249, 472, 414], "ja": "旧校舎取り壊しに反対運動 生徒会長に汚職疑惑 本年度生徒会予算案 体育館裏焼却炉で不審火 卒業生進路一覧表",
+   "en": "• Protest over Old School demolition\n• Graft claims against council president\n• This year's Student Council budget\n• Mystery fire at the incinerator behind the gym\n• Where the graduates went"},
+  {"box": [24, 186, 238, 200], "ja": "暴れる蓬莱寺（中央）と男子卒業生－２日", "en": "Houraiji (centre) brawls with graduates, the 2nd", "align": "c"},
+  {"box": [244, 27, 372, 46], "ja": "前年度・卒業式", "en": "Last Year's Graduation", "px": 14, "align": "c"},
+  {"box": [293, 48, 365, 302], "ja": "蓬莱寺、大暴れ", "en": "HOU-|RAIJI|RUNS|RIOT", "size": 22, "fill": [8, 8, 8], "ink": [232, 232, 232], "gap": 8},
+  {"box": [252, 120, 290, 306], "ja": "卒業生と乱闘", "en": "Brawl\nwith\ngrads", "px": 14, "lh": 20, "align": "c"},
+  {"box": [10, 205, 246, 307], "ja": "【真神学園＝二日】三月二日に本校講堂にて執り行われた平成九年度卒業式の式中、２－Ｂ（現在３－Ｃ）の蓬莱寺京一（ほうらいじきょういち）が、男子卒業生数名と乱闘騒ぎを起こし、約一時間に渡って式が中断した。幸い大事には至らなかったが、卒業生達の新たな門出を祝福する、華やかな式典の最中に起こった突然の悲劇に、卒業生はもとより在校生の間からも非難の声があがっている。",
+   "en": "[Magami Academy, the 2nd] At the graduation ceremony held in the school hall on March 2, Kyouichi Houraiji of 2-B (now 3-C) got into a brawl with several male graduates, halting the ceremony for about an hour. No one was badly hurt, but this sudden disaster, in the middle of a festive ceremony meant to bless the graduates on their new path, has drawn criticism from graduates and current students alike."},
+  {"box": [17, 312, 90, 333], "ja": "まがんくん", "en": "Magan-kun", "size": 18},
+  {"box": [17, 334, 92, 345], "ja": "漫画研究部 真部渉", "en": "by Wataru Mabe"},
+  {"box": [118, 310, 158, 345], "ja": "漫画研究部 真部渉 No.0001", "en": "Manga\nClub\nNo.0001", "align": "c"},
+  {"box": [112, 348, 157, 418], "ja": "くそ…ここまでか…", "en": "Damn... Is this the end...?", "bubble": 1, "border": 1},
+  {"box": [15, 348, 60, 418], "ja": "何を弱気な事言ってるんだ！", "en": "What kind of weak talk is that!?", "bubble": 1, "border": 1},
+  {"box": [16, 444, 60, 506], "ja": "京一！！", "en": "Kyou-|ichi!!", "size": 16, "fill": [232, 232, 232]},
+  {"box": [106, 437, 157, 497], "ja": "醍醐…もうダメだ、諦めよう…", "en": "Daigo... It's no use. Let's give up...", "bubble": 1, "border": 1},
+  {"box": [102, 516, 158, 590], "ja": "くそ…数分の読み違いが命取りだったというのか…", "en": "Damn... So a few minutes' misjudgment was fatal...?", "bubble": 1, "border": 1},
+  {"box": [106, 605, 157, 697], "ja": "また売り切れか、焼きそばパンは！！", "en": "The yakisoba buns sold out again!?", "bubble": 1, "border": 1},
+  {"box": [12, 612, 66, 697], "ja": "…昼休みの購買部前…。そこは学生達の戦場だ！", "en": "...Lunch break, by the school store... It's the students' battlefield!", "bubble": 1, "border": 1},
+  {"box": [294, 334, 316, 420], "ja": "原因は怨恨か (headline column, wiped)", "en": ""},
+  {"box": [160, 311, 316, 333], "ja": "原因は怨恨か", "en": "A Grudge to Blame?", "px": 13, "align": "c"},
+  {"box": [160, 335, 292, 420], "ja": "前後の事情を良く知るＦ君の証言で、過去に蓬莱寺が卒業生Ｓの彼女を取ったという事実が判明した。学校側は、それを今回の乱闘事件の発端になったとみて引き続き調査を行っている。（遠野杏子）",
+   "en": "Testimony from F, who knows the background well, revealed that Houraiji once stole the girlfriend of S, a graduate. The school believes this sparked the brawl and is still investigating. (Kyouko Tohno)"},
+  {"box": [324, 394, 372, 416], "ja": "２－Ｂの Ｆ君", "en": "F of 2-B", "align": "c"},
+  {"box": [410, 428, 468, 488], "ja": "旧校舎解体へ", "en": "OLD\nSCHOOL\nTO BE\nRAZED", "px": 13, "lh": 14, "align": "c", "fill": [8, 8, 8], "ink": [232, 232, 232]},
+  {"box": [410, 489, 468, 530], "ja": "反対運動始まる", "en": "Protest\nbegins", "px": 13, "lh": 15, "align": "c"},
+  {"box": [165, 428, 406, 531], "ja": "本校の片隅にある木造旧校舎の取り壊しが、先日都と学校関係者との間で行われた会議で正式に決定された。旧校舎は、大正時代に帝国陸軍の士官養成学校として建設されたが、戦後は本校の校舎となり、長きに渡って生徒達を護ってきた。その為今回の取り壊しの動きが在校生及びＯＢの各保存会に与える影響は大きく、すでに歴史研究会とＯＢ会が都と学校側に対して反対運動を行っている。（遠野杏子）",
+   "en": "Demolition of the wooden Old School Building in a corner of campus was made official at a recent meeting of city and school officials. Built in the Taisho era as an Imperial Army officer school, it became a school building after the war and has sheltered students for decades. The move has hit student and alumni preservation groups hard: the History Club and Alumni Association are already campaigning against the city and the school. (Kyouko Tohno)"}
+ ]
+}

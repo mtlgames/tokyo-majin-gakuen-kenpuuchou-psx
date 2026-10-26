@@ -5382,6 +5382,1344 @@
      "Cave"
     ]
    }
+  },
+  {
+   "tim": "N_SYS.ARC@0x10c000",
+   "ja": "真神新聞 1",
+   "boxes": [
+    {
+     "px": 13,
+     "align": "c",
+     "box": [
+      100,
+      6,
+      232,
+      22
+     ],
+     "ink": [
+      0,
+      0,
+      0
+     ],
+     "font": "LiberationSansNarrow-Bold.ttf",
+     "lh": 13,
+     "lines": [
+      "MAGAMI NEWS"
+     ],
+     "text_box": [
+      100,
+      8,
+      232,
+      22
+     ]
+    },
+    {
+     "size": 20,
+     "box": [
+      397,
+      46,
+      455,
+      192
+     ],
+     "ink": [
+      0,
+      0,
+      0
+     ],
+     "lines": [
+      "MA-",
+      "GAMI",
+      "",
+      "NEWS"
+     ],
+     "font": "LiberationSansNarrow-Bold.ttf",
+     "text_box": [
+      397,
+      46,
+      455,
+      192
+     ]
+    },
+    {
+     "px": 12,
+     "align": "c",
+     "fill": [
+      8,
+      8,
+      8
+     ],
+     "ink": [
+      232,
+      232,
+      232
+     ],
+     "box": [
+      390,
+      211,
+      462,
+      229
+     ],
+     "font": "LiberationSansNarrow-Bold.ttf",
+     "lh": 12,
+     "lines": [
+      "In This Issue"
+     ],
+     "text_box": [
+      390,
+      215,
+      462,
+      229
+     ]
+    },
+    {
+     "px": 13,
+     "align": "c",
+     "box": [
+      246,
+      6,
+      372,
+      22
+     ],
+     "ink": [
+      0,
+      0,
+      0
+     ],
+     "font": "LiberationSansNarrow-Bold.ttf",
+     "lh": 13,
+     "lines": [
+      "1998 No. 1"
+     ],
+     "text_box": [
+      246,
+      8,
+      372,
+      22
+     ]
+    },
+    {
+     "box": [
+      386,
+      249,
+      472,
+      255
+     ],
+     "ink": [
+      0,
+      0,
+      0
+     ],
+     "font": "LiberationSansNarrow-Regular.ttf",
+     "lh": 11,
+     "lines": [
+      "• Protest over Old",
+      "School demolition",
+      "• Graft claims",
+      "against council",
+      "president",
+      "• This year's Student",
+      "Council budget",
+      "• Mystery fire at the",
+      "incinerator behind",
+      "the gym",
+      "• Where the",
+      "graduates went"
+     ],
+     "text_box": [
+      386,
+      249,
+      472,
+      414
+     ]
+    },
+    {
+     "align": "c",
+     "box": [
+      24,
+      186,
+      238,
+      200
+     ],
+     "ink": [
+      0,
+      0,
+      0
+     ],
+     "font": "LiberationSansNarrow-Regular.ttf",
+     "lh": 11,
+     "lines": [
+      "Houraiji (centre) brawls with graduates, the 2nd"
+     ],
+     "text_box": [
+      24,
+      188,
+      238,
+      200
+     ]
+    },
+    {
+     "px": 14,
+     "align": "c",
+     "box": [
+      244,
+      27,
+      372,
+      46
+     ],
+     "ink": [
+      0,
+      0,
+      0
+     ],
+     "font": "LiberationSansNarrow-Bold.ttf",
+     "lh": 14,
+     "lines": [
+      "Last Year's Graduation"
+     ],
+     "text_box": [
+      244,
+      30,
+      372,
+      46
+     ]
+    },
+    {
+     "size": 22,
+     "fill": [
+      8,
+      8,
+      8
+     ],
+     "ink": [
+      232,
+      232,
+      232
+     ],
+     "gap": 8,
+     "box": [
+      293,
+      48,
+      365,
+      255
+     ],
+     "lines": [
+      "HOU-",
+      "RAIJI",
+      "RUNS",
+      "RIOT"
+     ],
+     "font": "LiberationSansNarrow-Bold.ttf",
+     "text_box": [
+      293,
+      48,
+      365,
+      302
+     ]
+    },
+    {
+     "px": 14,
+     "lh": 20,
+     "align": "c",
+     "box": [
+      252,
+      120,
+      290,
+      255
+     ],
+     "ink": [
+      0,
+      0,
+      0
+     ],
+     "font": "LiberationSansNarrow-Bold.ttf",
+     "lines": [
+      "Brawl",
+      "with",
+      "grads"
+     ],
+     "text_box": [
+      252,
+      184,
+      290,
+      306
+     ]
+    },
+    {
+     "box": [
+      10,
+      205,
+      246,
+      255
+     ],
+     "ink": [
+      0,
+      0,
+      0
+     ],
+     "font": "LiberationSansNarrow-Regular.ttf",
+     "lh": 11,
+     "lines": [
+      "[Magami Academy, the 2nd] At the graduation ceremony",
+      "held in the school hall on March 2, Kyouichi Houraiji of",
+      "2-B (now 3-C) got into a brawl with several male",
+      "graduates, halting the ceremony for about an hour. No",
+      "one was badly hurt, but this sudden disaster, in the",
+      "middle of a festive ceremony meant to bless the",
+      "graduates on their new path, has drawn criticism from",
+      "graduates and current students alike."
+     ],
+     "text_box": [
+      10,
+      205,
+      246,
+      307
+     ]
+    }
+   ]
+  },
+  {
+   "tim": "N_SYS.ARC@0x11b800",
+   "ja": "真神新聞 1",
+   "boxes": [
+    {
+     "box": [
+      386,
+      0,
+      472,
+      158
+     ],
+     "ink": [
+      0,
+      0,
+      0
+     ],
+     "font": "LiberationSansNarrow-Regular.ttf",
+     "lh": 11,
+     "lines": [
+      "• Protest over Old",
+      "School demolition",
+      "• Graft claims",
+      "against council",
+      "president",
+      "• This year's Student",
+      "Council budget",
+      "• Mystery fire at the",
+      "incinerator behind",
+      "the gym",
+      "• Where the",
+      "graduates went"
+     ],
+     "text_box": [
+      386,
+      -7,
+      472,
+      158
+     ]
+    },
+    {
+     "size": 22,
+     "fill": [
+      8,
+      8,
+      8
+     ],
+     "ink": [
+      232,
+      232,
+      232
+     ],
+     "gap": 8,
+     "box": [
+      293,
+      0,
+      365,
+      46
+     ],
+     "lines": [
+      "HOU-",
+      "RAIJI",
+      "RUNS",
+      "RIOT"
+     ],
+     "font": "LiberationSansNarrow-Bold.ttf",
+     "text_box": [
+      293,
+      -208,
+      365,
+      46
+     ]
+    },
+    {
+     "px": 14,
+     "lh": 20,
+     "align": "c",
+     "box": [
+      252,
+      0,
+      290,
+      50
+     ],
+     "ink": [
+      0,
+      0,
+      0
+     ],
+     "font": "LiberationSansNarrow-Bold.ttf",
+     "lines": [
+      "Brawl",
+      "with",
+      "grads"
+     ],
+     "text_box": [
+      252,
+      -72,
+      290,
+      50
+     ]
+    },
+    {
+     "box": [
+      10,
+      0,
+      246,
+      51
+     ],
+     "ink": [
+      0,
+      0,
+      0
+     ],
+     "font": "LiberationSansNarrow-Regular.ttf",
+     "lh": 11,
+     "lines": [
+      "[Magami Academy, the 2nd] At the graduation ceremony",
+      "held in the school hall on March 2, Kyouichi Houraiji of",
+      "2-B (now 3-C) got into a brawl with several male",
+      "graduates, halting the ceremony for about an hour. No",
+      "one was badly hurt, but this sudden disaster, in the",
+      "middle of a festive ceremony meant to bless the",
+      "graduates on their new path, has drawn criticism from",
+      "graduates and current students alike."
+     ],
+     "text_box": [
+      10,
+      -51,
+      246,
+      51
+     ]
+    },
+    {
+     "size": 18,
+     "box": [
+      17,
+      56,
+      90,
+      77
+     ],
+     "ink": [
+      0,
+      0,
+      0
+     ],
+     "lines": [
+      "Magan-kun"
+     ],
+     "font": "LiberationSansNarrow-Bold.ttf",
+     "text_box": [
+      17,
+      56,
+      90,
+      77
+     ]
+    },
+    {
+     "box": [
+      17,
+      78,
+      92,
+      89
+     ],
+     "ink": [
+      0,
+      0,
+      0
+     ],
+     "font": "LiberationSansNarrow-Regular.ttf",
+     "lh": 11,
+     "lines": [
+      "by Wataru Mabe"
+     ],
+     "text_box": [
+      17,
+      78,
+      92,
+      89
+     ]
+    },
+    {
+     "align": "c",
+     "box": [
+      118,
+      54,
+      158,
+      89
+     ],
+     "ink": [
+      0,
+      0,
+      0
+     ],
+     "font": "LiberationSansNarrow-Regular.ttf",
+     "lh": 11,
+     "lines": [
+      "Manga",
+      "Club",
+      "No.0001"
+     ],
+     "text_box": [
+      118,
+      56,
+      158,
+      89
+     ]
+    },
+    {
+     "border": [
+      112,
+      92,
+      157,
+      162
+     ],
+     "box": [
+      112,
+      92,
+      157,
+      162
+     ],
+     "ink": [
+      0,
+      0,
+      0
+     ],
+     "fill": [
+      255,
+      255,
+      255
+     ],
+     "align": "c",
+     "font": "LiberationSansNarrow-Regular.ttf",
+     "lh": 11,
+     "lines": [
+      "Damn...",
+      "Is this the",
+      "end...?"
+     ],
+     "text_box": [
+      114,
+      112,
+      155,
+      161
+     ]
+    },
+    {
+     "border": [
+      15,
+      92,
+      60,
+      162
+     ],
+     "box": [
+      15,
+      92,
+      60,
+      162
+     ],
+     "ink": [
+      0,
+      0,
+      0
+     ],
+     "fill": [
+      255,
+      255,
+      255
+     ],
+     "align": "c",
+     "font": "LiberationSansNarrow-Regular.ttf",
+     "lh": 11,
+     "lines": [
+      "What kind",
+      "of weak",
+      "talk is",
+      "that!?"
+     ],
+     "text_box": [
+      17,
+      106,
+      58,
+      161
+     ]
+    },
+    {
+     "size": 16,
+     "fill": [
+      232,
+      232,
+      232
+     ],
+     "box": [
+      16,
+      188,
+      60,
+      250
+     ],
+     "ink": [
+      0,
+      0,
+      0
+     ],
+     "lines": [
+      "Kyou-",
+      "ichi!!"
+     ],
+     "font": "LiberationSansNarrow-Bold.ttf",
+     "text_box": [
+      16,
+      188,
+      60,
+      250
+     ]
+    },
+    {
+     "border": [
+      106,
+      181,
+      157,
+      241
+     ],
+     "box": [
+      106,
+      181,
+      157,
+      241
+     ],
+     "ink": [
+      0,
+      0,
+      0
+     ],
+     "fill": [
+      255,
+      255,
+      255
+     ],
+     "align": "c",
+     "font": "LiberationSansNarrow-Regular.ttf",
+     "lh": 11,
+     "lines": [
+      "Daigo...",
+      "It's no use.",
+      "Let's give",
+      "up..."
+     ],
+     "text_box": [
+      108,
+      190,
+      155,
+      240
+     ]
+    },
+    {
+     "box": [
+      294,
+      78,
+      316,
+      164
+     ],
+     "ink": [
+      0,
+      0,
+      0
+     ],
+     "font": "LiberationSansNarrow-Regular.ttf",
+     "lh": 11,
+     "lines": [],
+     "text_box": [
+      294,
+      78,
+      316,
+      164
+     ]
+    },
+    {
+     "px": 13,
+     "align": "c",
+     "box": [
+      160,
+      55,
+      316,
+      77
+     ],
+     "ink": [
+      0,
+      0,
+      0
+     ],
+     "font": "LiberationSansNarrow-Bold.ttf",
+     "lh": 13,
+     "lines": [
+      "A Grudge to Blame?"
+     ],
+     "text_box": [
+      160,
+      60,
+      316,
+      77
+     ]
+    },
+    {
+     "box": [
+      160,
+      79,
+      292,
+      164
+     ],
+     "ink": [
+      0,
+      0,
+      0
+     ],
+     "font": "LiberationSansNarrow-Regular.ttf",
+     "lh": 11,
+     "lines": [
+      "Testimony from F, who knows",
+      "the background well, revealed",
+      "that Houraiji once stole the",
+      "girlfriend of S, a graduate. The",
+      "school believes this sparked",
+      "the brawl and is still",
+      "investigating. (Kyouko Tohno)"
+     ],
+     "text_box": [
+      160,
+      79,
+      292,
+      164
+     ]
+    },
+    {
+     "align": "c",
+     "box": [
+      324,
+      138,
+      372,
+      160
+     ],
+     "ink": [
+      0,
+      0,
+      0
+     ],
+     "font": "LiberationSansNarrow-Regular.ttf",
+     "lh": 11,
+     "lines": [
+      "F of 2-B"
+     ],
+     "text_box": [
+      324,
+      144,
+      372,
+      160
+     ]
+    },
+    {
+     "px": 13,
+     "lh": 14,
+     "align": "c",
+     "fill": [
+      8,
+      8,
+      8
+     ],
+     "ink": [
+      232,
+      232,
+      232
+     ],
+     "box": [
+      410,
+      172,
+      468,
+      232
+     ],
+     "font": "LiberationSansNarrow-Bold.ttf",
+     "lines": [
+      "OLD",
+      "SCHOOL",
+      "TO BE",
+      "RAZED"
+     ],
+     "text_box": [
+      410,
+      175,
+      468,
+      232
+     ]
+    },
+    {
+     "px": 13,
+     "lh": 15,
+     "align": "c",
+     "box": [
+      410,
+      233,
+      468,
+      255
+     ],
+     "ink": [
+      0,
+      0,
+      0
+     ],
+     "font": "LiberationSansNarrow-Bold.ttf",
+     "lines": [
+      "Protest",
+      "begins"
+     ],
+     "text_box": [
+      410,
+      239,
+      468,
+      274
+     ]
+    },
+    {
+     "box": [
+      165,
+      172,
+      406,
+      255
+     ],
+     "ink": [
+      0,
+      0,
+      0
+     ],
+     "font": "LiberationSansNarrow-Regular.ttf",
+     "lh": 11,
+     "lines": [
+      "Demolition of the wooden Old School Building in a corner",
+      "of campus was made official at a recent meeting of city",
+      "and school officials. Built in the Taisho era as an Imperial",
+      "Army officer school, it became a school building after the",
+      "war and has sheltered students for decades. The move",
+      "has hit student and alumni preservation groups hard: the",
+      "History Club and Alumni Association are already",
+      "campaigning against the city and the school. (Kyouko",
+      "Tohno)"
+     ],
+     "text_box": [
+      165,
+      172,
+      406,
+      275
+     ]
+    }
+   ]
+  },
+  {
+   "tim": "N_SYS.ARC@0x12b000",
+   "ja": "真神新聞 1",
+   "boxes": [
+    {
+     "px": 13,
+     "align": "c",
+     "box": [
+      170,
+      39,
+      258,
+      54
+     ],
+     "ink": [
+      0,
+      0,
+      0
+     ],
+     "font": "LiberationSansNarrow-Bold.ttf",
+     "lh": 13,
+     "lines": [
+      "• Taiyaki •"
+     ],
+     "text_box": [
+      170,
+      41,
+      258,
+      54
+     ]
+    },
+    {
+     "size": 18,
+     "fill": [
+      104,
+      104,
+      104
+     ],
+     "box": [
+      170,
+      60,
+      260,
+      98
+     ],
+     "ink": [
+      0,
+      0,
+      0
+     ],
+     "lines": [
+      "KIKUNOYA"
+     ],
+     "font": "LiberationSansNarrow-Bold.ttf",
+     "text_box": [
+      170,
+      60,
+      260,
+      98
+     ]
+    },
+    {
+     "fill": [
+      24,
+      24,
+      24
+     ],
+     "ink": [
+      232,
+      232,
+      232
+     ],
+     "align": "c",
+     "box": [
+      170,
+      138,
+      257,
+      165
+     ],
+     "font": "LiberationSansNarrow-Regular.ttf",
+     "lh": 11,
+     "lines": [
+      "Takoyaki and",
+      "yakitori too!"
+     ],
+     "text_box": [
+      170,
+      141,
+      257,
+      165
+     ]
+    },
+    {
+     "fill": [
+      8,
+      8,
+      8
+     ],
+     "box": [
+      272,
+      37,
+      362,
+      174
+     ],
+     "ink": [
+      0,
+      0,
+      0
+     ],
+     "font": "LiberationSansNarrow-Regular.ttf",
+     "lh": 11,
+     "lines": [],
+     "text_box": [
+      272,
+      37,
+      362,
+      174
+     ]
+    },
+    {
+     "fill": [
+      8,
+      8,
+      8
+     ],
+     "ink": [
+      232,
+      232,
+      232
+     ],
+     "align": "c",
+     "box": [
+      274,
+      41,
+      360,
+      54
+     ],
+     "font": "LiberationSansNarrow-Regular.ttf",
+     "lh": 11,
+     "lines": [
+      "Est. Genroku era"
+     ],
+     "text_box": [
+      274,
+      43,
+      360,
+      54
+     ]
+    },
+    {
+     "size": 16,
+     "gap": 6,
+     "fill": [
+      8,
+      8,
+      8
+     ],
+     "ink": [
+      232,
+      232,
+      232
+     ],
+     "box": [
+      274,
+      63,
+      360,
+      128
+     ],
+     "lines": [
+      "KISARAGI",
+      "ANTIQUES"
+     ],
+     "font": "LiberationSansNarrow-Bold.ttf",
+     "text_box": [
+      274,
+      63,
+      360,
+      128
+     ]
+    },
+    {
+     "fill": [
+      8,
+      8,
+      8
+     ],
+     "ink": [
+      232,
+      232,
+      232
+     ],
+     "align": "c",
+     "box": [
+      274,
+      140,
+      360,
+      171
+     ],
+     "font": "LiberationSansNarrow-Regular.ttf",
+     "lh": 11,
+     "lines": [
+      "We buy",
+      "antiques"
+     ],
+     "text_box": [
+      274,
+      145,
+      360,
+      171
+     ]
+    },
+    {
+     "align": "c",
+     "box": [
+      384,
+      37,
+      448,
+      50
+     ],
+     "ink": [
+      0,
+      0,
+      0
+     ],
+     "font": "LiberationSansNarrow-Regular.ttf",
+     "lh": 11,
+     "lines": [
+      "Yasukuni Ave."
+     ],
+     "text_box": [
+      384,
+      39,
+      448,
+      50
+     ]
+    },
+    {
+     "px": 13,
+     "align": "c",
+     "box": [
+      382,
+      52,
+      452,
+      67
+     ],
+     "ink": [
+      0,
+      0,
+      0
+     ],
+     "font": "LiberationSansNarrow-Bold.ttf",
+     "lh": 13,
+     "lines": [
+      "Ramen"
+     ],
+     "text_box": [
+      382,
+      54,
+      452,
+      67
+     ]
+    },
+    {
+     "size": 24,
+     "inpaint": "dark",
+     "box": [
+      386,
+      68,
+      450,
+      120
+     ],
+     "ink": [
+      0,
+      0,
+      0
+     ],
+     "lines": [
+      "OUKA"
+     ],
+     "font": "LiberationSansNarrow-Bold.ttf",
+     "text_box": [
+      386,
+      68,
+      450,
+      120
+     ]
+    },
+    {
+     "px": 12,
+     "align": "c",
+     "inpaint": "dark",
+     "box": [
+      386,
+      121,
+      450,
+      140
+     ],
+     "ink": [
+      0,
+      0,
+      0
+     ],
+     "font": "LiberationSansNarrow-Bold.ttf",
+     "lh": 12,
+     "lines": [
+      "Tasty & cheap"
+     ],
+     "text_box": [
+      386,
+      125,
+      450,
+      140
+     ]
+    },
+    {
+     "border": [
+      102,
+      4,
+      158,
+      78
+     ],
+     "box": [
+      102,
+      4,
+      158,
+      78
+     ],
+     "ink": [
+      0,
+      0,
+      0
+     ],
+     "fill": [
+      255,
+      255,
+      255
+     ],
+     "align": "c",
+     "font": "LiberationSansNarrow-Regular.ttf",
+     "lh": 11,
+     "lines": [
+      "Damn... So",
+      "a few",
+      "minutes'",
+      "misjudgment",
+      "was fatal...?"
+     ],
+     "text_box": [
+      104,
+      15,
+      156,
+      77
+     ]
+    },
+    {
+     "border": [
+      106,
+      93,
+      157,
+      185
+     ],
+     "box": [
+      106,
+      93,
+      157,
+      185
+     ],
+     "ink": [
+      0,
+      0,
+      0
+     ],
+     "fill": [
+      255,
+      255,
+      255
+     ],
+     "align": "c",
+     "font": "LiberationSansNarrow-Regular.ttf",
+     "lh": 11,
+     "lines": [
+      "The",
+      "yakisoba",
+      "buns sold",
+      "out again!?"
+     ],
+     "text_box": [
+      108,
+      118,
+      155,
+      184
+     ]
+    },
+    {
+     "border": [
+      12,
+      100,
+      66,
+      185
+     ],
+     "box": [
+      12,
+      100,
+      66,
+      185
+     ],
+     "ink": [
+      0,
+      0,
+      0
+     ],
+     "fill": [
+      255,
+      255,
+      255
+     ],
+     "align": "c",
+     "font": "LiberationSansNarrow-Regular.ttf",
+     "lh": 11,
+     "lines": [
+      "...Lunch",
+      "break, by",
+      "the school",
+      "store... It's",
+      "the",
+      "students'",
+      "battlefield!"
+     ],
+     "text_box": [
+      14,
+      105,
+      64,
+      184
+     ]
+    },
+    {
+     "px": 13,
+     "lh": 15,
+     "align": "c",
+     "box": [
+      410,
+      0,
+      468,
+      18
+     ],
+     "ink": [
+      0,
+      0,
+      0
+     ],
+     "font": "LiberationSansNarrow-Bold.ttf",
+     "lines": [
+      "Protest",
+      "begins"
+     ],
+     "text_box": [
+      410,
+      -17,
+      468,
+      18
+     ]
+    },
+    {
+     "box": [
+      165,
+      0,
+      406,
+      19
+     ],
+     "ink": [
+      0,
+      0,
+      0
+     ],
+     "font": "LiberationSansNarrow-Regular.ttf",
+     "lh": 11,
+     "lines": [
+      "Demolition of the wooden Old School Building in a corner",
+      "of campus was made official at a recent meeting of city",
+      "and school officials. Built in the Taisho era as an Imperial",
+      "Army officer school, it became a school building after the",
+      "war and has sheltered students for decades. The move",
+      "has hit student and alumni preservation groups hard: the",
+      "History Club and Alumni Association are already",
+      "campaigning against the city and the school. (Kyouko",
+      "Tohno)"
+     ],
+     "text_box": [
+      165,
+      -84,
+      406,
+      19
+     ]
+    }
+   ]
   }
  ]
 }

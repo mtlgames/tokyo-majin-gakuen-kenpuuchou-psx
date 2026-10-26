@@ -1,0 +1,27 @@
+{
+ "_": "School newspaper N_SYS (D18), 15 issues: NN.json = {shift: {group: [dx, dy]}, blocks: [...]}; each listed group of this file is drawn moved by its shift (positions here are issue 1's), then the issue's own blocks. Read by tools/bgtext.py news_blocks / news; tools/debug/gen_bgtext.py writes them into script/bgtext.json. A block: box [x0, y0, x1, y1] in page coords (480 x 712 = three TIMs stacked: 256, 256, 200 rows), wiped to the paper (or fill [r, g, b], or inpaint 'dark' over pictures); ja = the Japanese (reference); en wraps in the 11 px face (\\n = new paragraph, ink black unless ink [r, g, b]) or, with px N, an unsmoothed bold face of N px (headings; lh = line pitch); size N = a smoothed headline whose lines | splits, shrunk to fit. align 'c' centres both ways. bubble: white, centred; border: 1 px frame, text inset 2 px (speech bubbles widened over the art). Addresses in 6 px print on the ads are left.",
+ "groups": {
+  "head": [
+   {"box": [100, 6, 232, 22], "ja": "真神新聞", "en": "MAGAMI NEWS", "px": 13, "align": "c"},
+   {"box": [397, 46, 455, 192], "ja": "真神新聞 (logo)", "en": "MA-|GAMI||NEWS", "size": 20},
+   {"box": [390, 211, 462, 229], "ja": "主な紙面", "en": "In This Issue", "px": 12, "align": "c", "fill": [8, 8, 8], "ink": [232, 232, 232]}
+  ],
+  "adL": [
+   {"box": [170, 551, 258, 566], "ja": "●タイ焼きの●", "en": "• Taiyaki •", "px": 13, "align": "c"},
+   {"box": [170, 572, 260, 610], "ja": "菊乃屋", "en": "KIKUNOYA", "size": 18, "fill": [104, 104, 104]},
+   {"box": [170, 650, 257, 677], "ja": "タコ焼き・やきとりもあり〼", "en": "Takoyaki and\nyakitori too!", "fill": [24, 24, 24], "ink": [232, 232, 232], "align": "c"}
+  ],
+  "adM": [
+   {"box": [272, 549, 362, 686], "ja": "元禄創業 如月骨董店 古物買入", "en": "", "fill": [8, 8, 8]},
+   {"box": [274, 553, 360, 566], "ja": "元禄創業", "en": "Est. Genroku era", "fill": [8, 8, 8], "ink": [232, 232, 232], "align": "c"},
+   {"box": [274, 575, 360, 640], "ja": "如月骨董店", "en": "KISARAGI|ANTIQUES", "size": 16, "gap": 6, "fill": [8, 8, 8], "ink": [232, 232, 232]},
+   {"box": [274, 652, 360, 683], "ja": "古物買入", "en": "We buy\nantiques", "fill": [8, 8, 8], "ink": [232, 232, 232], "align": "c"}
+  ],
+  "adR": [
+   {"box": [384, 549, 448, 562], "ja": "靖国通り沿い", "en": "Yasukuni Ave.", "align": "c"},
+   {"box": [382, 564, 452, 579], "ja": "ラーメンの", "en": "Ramen", "px": 13, "align": "c"},
+   {"box": [386, 580, 450, 632], "ja": "王華（おうか）", "en": "OUKA", "size": 24, "inpaint": "dark"},
+   {"box": [386, 633, 450, 652], "ja": "旨い・安い", "en": "Tasty & cheap", "px": 12, "align": "c", "inpaint": "dark"}
+  ]
+ }
+}

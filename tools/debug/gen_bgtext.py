@@ -276,6 +276,11 @@ sets = [*range(1, 24), *range(25, 36), *range(39, 44), 57]
 for n, k in zip(range(1530, 1570), sets):
     s = nds['banners']['sets'][str(k)]
     screens.append({'tim': key(n), 'ja': s['ja'], 'banner': {kk: s[kk] for kk in ('left', 'right') if kk in s}})
+# school newspaper (N_SYS 1313-1357, D18): script/news/NN.json, a page = 3 TIMs stacked
+for issue in range(1, 16):
+    if (bgtext.NEWS / f'{issue:02}.json').exists():
+        screens += bgtext.news(bgtext.news_blocks(issue), [key(1313 + 3 * (issue - 1) + k) for k in range(3)],
+                               f'真神新聞 {issue}')
 out = {'_': 'PS1 picture text (tools/bgtext.py). cards, poems, card_style: copied from the NDS repo script/bgtext.json '
             '(D14); screens: one per TIM, "DIR/FILE.ARC@offset" in the original file',
        'card_style': nds['card_style'], 'banner_right': nds['banners']['right'], 'cards': nds['cards'][:26], 'poems': nds['poems'], 'screens': screens}

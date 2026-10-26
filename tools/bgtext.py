@@ -161,10 +161,10 @@ def text_pixels(cols, px, w, box, kind):
                   if x + dx <= x1 and y + dy <= y1 and sum(cols[px[(y + dy) * w + x + dx]]) <= 40}
 
 
-def small(lines, box, size, font, lh, align='l'):
+def small(lines, box, size, font, lh, align='l', px=11):
     """Small text (help pages) unsmoothed, a fixed line pitch, top line's caps from the box top: smoothing turns
     11 px letters to mush once mapped to the palette."""
-    f = _font(font, 11)
+    f = _font(font, px)
     x0, y0, x1, y1 = box
     mask = Image.new('L', size, 0)
     d = ImageDraw.Draw(mask)
@@ -229,16 +229,24 @@ def redraw(item, spec):
                 px[(dy + y) * w + dx:(dy + y) * w + dx + cw] = t['pix'][(sy + y) * w + sx:(sy + y) * w + sx + cw]
         for b in item['boxes']:
             x0, y0, x1, y1 = b['box']
-            if not b.get('inpaint'):
+            if not b.get('inpaint'):    # fill: a flat colour (newspaper bubbles, headline bars), else the background
+                c = nearest(cols, b['fill'], opaque) if 'fill' in b else clear
                 for y in range(y0, y1 + 1):
-                    px[y * w + x0:y * w + x1 + 1] = bytes([clear]) * (x1 - x0 + 1)
+                    px[y * w + x0:y * w + x1 + 1] = bytes([c]) * (x1 - x0 + 1)
+            if 'border' in b:           # 1 px dark frame: speech bubbles widened over the art; rect may run past the TIM
+                dark = min(opaque, key=lambda i: sum(cols[i]))
+                bx0, by0, bx1, by1 = b['border']
+                for y in range(max(by0, 0), min(by1, h - 1) + 1):
+                    for x in ((bx0, bx1) if by0 < y < by1 else range(bx0, bx1 + 1)):
+                        px[y * w + x] = dark
         for b in item['boxes']:
             x0, y0, x1, y1 = b['box']
             ink = cols[ink_of(cols, [t['pix'][y * w + x] for y in range(y0, y1 + 1) for x in range(x0, x1 + 1)],
                               w, skip=empty)]
             # text_box: where the text is laid out, when it runs on into the next TIM (default: box)
             if 'lh' in b:
-                mask = small(b['lines'], b.get('text_box', b['box']), (w, h), b['font'], b['lh'], b.get('align', 'l'))
+                mask = small(b['lines'], b.get('text_box', b['box']), (w, h), b['font'], b['lh'], b.get('align', 'l'),
+                             b.get('px', 11))
                 mask.paste(0, (0, 0, w, y0))        # clip to the box: the rest belongs to the TIM above / below
                 mask.paste(0, (0, y1 + 1, w, h))
             else:
@@ -443,6 +451,56 @@ def portrait(item, spec):
                     cache[k] = nearest(cols, k, allowed)
                 px[y * w + x] = cache[k]
     return t, bytes(px)
+
+
+NEWS = ROOT / 'script' / 'news'
+NARROW, NARROW_REG = 'LiberationSansNarrow-Bold.ttf', 'LiberationSansNarrow-Regular.ttf'
+
+
+def news_blocks(issue, path=None):
+    """School newspaper issue (D18): template.json groups moved by the issue's shift, then the issue's own blocks
+    (path: a draft instead of script/news/NN.json). Format: script/news/template.json '_'."""
+    groups = json.loads((NEWS / 'template.json').read_text('utf-8'))['groups']
+    d = json.loads(Path(path or NEWS / f'{issue:02}.json').read_text('utf-8'))
+    return [dict(b, box=[b['box'][0] + dx, b['box'][1] + dy, b['box'][2] + dx, b['box'][3] + dy])
+            for g, (dx, dy) in d.get('shift', {}).items() for b in groups[g]] + d['blocks']
+
+
+def news(blocks, keys, ja):
+    """Page blocks -> one screens item per TIM (keys: the page's TIMs top to bottom; a block may span two)."""
+    items, top = [], 0
+    for key in keys:
+        h = find(key)['h']
+        boxes = []
+        for b in blocks:
+            x0, y0, x1, y1 = b['box']
+            if y1 < top or y0 >= top + h:
+                continue
+            e = {k: v for k, v in b.items() if k not in ('box', 'ja', 'en', 'bubble')}
+            e.update(box=[x0, max(y0, top) - top, x1, min(y1, top + h - 1) - top])
+            e.setdefault('ink', [0, 0, 0])
+            if b.get('bubble'):     # white, text centred both ways
+                e.update(fill=[255, 255, 255], align='c')
+            if b.get('border'):
+                e['border'] = [x0, y0 - top, x1, y1 - top]
+                x0, y0, x1, y1 = x0 + 2, y0 + 2, x1 - 2, y1 - 1
+            if 'size' in b:
+                e.update(lines=b['en'].split('|'), font=e.get('font', NARROW))
+            else:
+                # px: an unsmoothed size above 11 (small headings), bold by default
+                e['font'] = e.get('font', NARROW if 'px' in b else NARROW_REG)
+                lh = e.setdefault('lh', b.get('px', 11))
+                e['lines'] = [ln for p in b['en'].split('\n')
+                              for ln in wrap(p, _font(e['font'], b.get('px', 11)), x1 - x0 + 1)]
+                spare = y1 - y0 + 2 - len(e['lines']) * lh
+                assert spare >= 0, (ja, b['en'][:30], len(e['lines']), (y1 - y0 + 2) // lh)
+                if b.get('bubble') or b.get('align') == 'c':
+                    y0 += spare // 2
+            e['text_box'] = [x0, y0 - top, x1, y1 - top]
+            boxes.append(e)
+        items.append({'tim': key, 'ja': ja, 'boxes': boxes})
+        top += h
+    return items
 
 
 def patches(spec=None):
