@@ -22,3 +22,5 @@ style and glossary (2026-10-25). Engine-specific parts of them (digraph font, pa
 | D15 | 2026-10-25 | Specs and plans | need approval, pre-approved | Pre-approved: run through checkpoints, report at phase ends. |
 | D16 | 2026-10-25 | Staff credits | stay Japanese, translate | Translate: romanized staff names, English roles. |
 | D17 | 2026-10-25 | Playtest emulator, saves | - | DuckStation, no memory card: the debug tool must reach every scene. |
+| D18 | 2026-10-27 | School newspaper (N_SYS, 15 issues x 3 pages) | full pages, headlines only, leave | Full pages: every article, manga bubble and ad translated and retypeset (D10). |
+| D19 | 2026-10-27 | Title logo 魔人學園 / 劍風帖 and 剣風帖 plaques (NDS kept them) | keep, add English subtitle, redraw | Redraw in English. |

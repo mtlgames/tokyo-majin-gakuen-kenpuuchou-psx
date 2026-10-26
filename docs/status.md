@@ -84,13 +84,13 @@ Updated at the end of every session. Keep it to what the next session needs; his
      Hall of Battle + victory/defeat verses, battle label sheet (Battle Start / Left seen in game; status icons
      as 3-letter tags PSN..BLS = D9 abbreviation, flagged: 32 px cells), title menu (seen), memory-card warning,
      disc-swap prompts (Yang/Yin Disc), help pages 1732-1735 (sheets only). Kept Japanese like the NDS: title logo,
-     剣風帖 plaques, 陽/陰, destination signboards: D10 says "title" too, so ASK the user about the logo.
-     NEXT: newspaper N_SYS 1313-1357 (15 issues x 3 dense pages of vertical articles + manga + ads: ASK scope:
-     full articles or headlines), ADV_SYS 750 AUTO strip, S07_1 letters, sign-in-art rows; name entry screen.
+     剣風帖 plaques, 陽/陰, destination signboards. D19: redraw the title logo + 剣風帖 plaques in English.
+     NEXT: title logo (1427, plaques 1476 + the small stamp on 1429/1431-1436), newspaper N_SYS 1313-1357 (D18:
+     full pages), ADV_SYS 750 AUTO strip, S07_1 letters, sign-in-art rows; name entry screen.
 - **Known limits:** odd-length speaker names leave a half-cell gap before `]` (fixed 12 px cells). Pair pool may run
   short for the full script (~2,892 codes): fallback = free level-1 kanji codes.
 - **Open bugs:** none.
-- **Waiting on the user:** newspaper scope (full articles vs headlines); title logo 魔人學園 剣風帖 (NDS kept it).
+- **Waiting on the user:** nothing (D18 newspaper full pages, D19 logo redrawn in English).
 - **Gotcha:** a savestate keeps the EXE in RAM (font, pair glyphs, EXE strings): one made on an older build shows
   wrong glyphs (pair codes move between builds) and old menus. Test from a cold boot: `warp.py 01_1 --cue
   build/... --state-out`, mash R1 only to each entry screen (circle types into name slots), there Start, circle,
