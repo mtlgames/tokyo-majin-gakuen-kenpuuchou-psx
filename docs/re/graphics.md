@@ -1,14 +1,38 @@
-# Graphics text survey (preliminary)
+# Graphics text survey
 
-Seen in the first boot and prologue (2026-10-25). Every row is in scope (D10). The NDS repo's `docs/re/graphics.md`
-lists the same game's picture text and its English (`script/bgtext.json` there): reuse the wording.
+Every row is in scope (D10). The NDS repo's `docs/re/graphics.md` and `script/bgtext.json` (chapter cards, poems,
+opening narration, date screens, battle banners, victory/defeat verses, help maps, card fonts) hold the same game's
+picture text with English: reuse the wording and style.
 
-| Element | Where seen | Source | State |
+## Static sweep (2026-10-26, `tools/tim.py sweep work/gfx/sweep`)
+
+2,031 unique TIMs (6,892 with copies) in both discs' DATA, 85 numbered sheets + `index.tsv` (number, file, offset,
+bpp, size, VRAM, copies); reviewer findings per sheet range in `work/gfx/sweep/found_*.txt`. Not swept (no TIM
+headers, formats unknown): UNIT.ARC / EFFECT.ARC (`0MTA` / `1MTA` sprite sets), MAP.ARC (`CELL` / `@MAP`), SKILL.ARC
+(offset table, not ARC): check them if a tour shows Japanese the sweep didn't list. Font-drawn text is not here.
+
+| Sweep # | Source | Text | Kind |
 |---|---|---|---|
-| Title logo 東京魔人學園剣風帖 + TOKYO MA-JIN HIGHSCHOOL | title, VRAM (0,256) 4bpp | TIM, file not traced | todo |
-| Title menu 始めから / 続きから | title, VRAM (192,256) | TIM | todo |
-| Opening narration, vertical red text (風水――中国古来より伝わる地相占術。), "1997年 東京 秋" card | after New Game, f6000-f9000 | not SJIS anywhere in RAM while on screen (2026-10-26), so not script text; guess: MAJINKOU.STR video (92 MB) | todo |
-| Battle labels 味方/敵方 行動, 残り, 能力覚醒, Lv, EXP, big digits | VRAM (576,256) area | TIM (N_SYS/S_SYS?) | todo |
-| Chapter title cards, save-screen cards, transition verses | not reached yet | ? | todo |
-| Flaming battle banners, victory/defeat verses | not reached yet | ? | todo |
-| Videos (ASMIK15, MAJINOP, MAJINKOU .STR) | boot | STR | check for on-screen text |
+| 0-12, 35, 34, 101, 121 | S01_1, S02_2/3 | opening narration 風水―― (red vertical, one TIM per column step), 1997年 東京――秋, 1998年 東京――春, short red lines | narration card |
+| 54, 97, 148, 170, 222, 258, 329, 434, 525, 597, 643, 686, 706, 1741, 1803, 1835, 1865, 1887, 1901, 1937, 1955, 2002, 2021, 1085, 1112, 1131 | scenario ARCs | chapter cards 第壱話 転校生 .. 第弐拾参話 咆哮, 外伝壱/弐, 最終話 (red brush, full screen) | chapter card |
+| 1477-1502 | SYSTEM | the same 26 chapter titles on portraits (save/load or chapter select) | chapter card |
+| 195-198, 240-243, 378-427, 617, 1979-2000, 1100-1111 | S05, S08, S10_2, S21_3/S22_1, S25_1 | white whisper lines (おいで・・・), S08 poem growing line by line, つづく, date/time captions (1999年12月31日, 午後10時03分), Gaiden dates with moon age (月齢) | narration card |
+| 749, 1135, 2030 | S13_4, S26_2, S23_4 | 完 end cards (+ title line) | end card |
+| 736-748 | S13_4 | staff/cast credit cards with sepia art (D16: translate) | credits |
+| 1530-1569 | SYSTEM | battle-start cards: left place name, right 勝利条件 + goal (40 maps) | battle banner |
+| 1439 | SYSTEM | battle label sheet: 戦闘開始, 味方/敵方 行動, 能力覚醒, digits, ailment kanji, 残り? | UI sheet |
+| 1430, 1437, 1438 | SYSTEM | 鬪戦之間-like heading; victory/defeat verse screens (勝鬨之祝詠 / 黄泉国行之詠, 獲得金 ..) | UI |
+| 1732-1735 | SYSTEM | battle help pages: キャラクターウインドウ, 技ウインドウ, キャラクターの状態, controller diagram | help screen |
+| 1427, 1468, 1470, 1473, 1476, 1475 | SYSTEM | title logo 魔人學園 / 劍風帖 plaque, logo fragments, copyright (Latin) | logo |
+| 1474 | SYSTEM | 初めから / 続きから | title menu |
+| 1429 | SYSTEM | 警告: no memory card, save/load unavailable (+ あっ!) | UI |
+| 1431-1436 | SYSTEM | 陽 / 陰 disc art with red insert-disc prompt line | disc swap |
+| 1467, 1469, 1471 | SYSTEM | destination plaques 真神學園新聞部 / 如月骨董品店 / 真神學園旧校舎 | UI |
+| 750 | ADV_SYS | AUTO + もじがはいる placeholder strip | UI |
+| 1313-1357 | N_SYS | school newspaper 真神新聞, 15 issues x (masthead + headline, body, ads) | newspaper |
+| 310, 313, 316 | S07_1 | letters with large vertical text (plot) | sign-in-art |
+| 177, 1116, 670, 1390, 1399 | S04_2, S26_1, S12_1, OL | business card, graduation blackboard, newspaper clipping, magazine, note | sign-in-art |
+| 104-105, 158-165, 213-214, 266-269, 303-305, 566, 578, 1790-1796, 1848-1850, 1866-1868, 1892-1896, 1916, 1928, 1200-1311, 820-822, 1899, 1403, 1512-1513 | various | photo-background shop signs, map labels, talismans, item icons, 華 on a jacket | minor art text: ask the user |
+
+Earlier tour notes: title logo at VRAM (0,256), title menu (192,256); battle labels at VRAM (576,256); the opening
+narration is TIMs in S01_1 (not the STR video). Videos (ASMIK15, MAJINOP, MAJINKOU .STR): check for on-screen text.
