@@ -1878,6 +1878,401 @@
    ]
   },
   {
+   "tim": "SYSTEM.ARC@0x991000",
+   "ja": "キャラクターウインドウ: レベル 生命力 攻撃力 防御力 精神力 行動力 経験値 弱点",
+   "boxes": [
+    {
+     "font": "LiberationSansNarrow-Bold.ttf",
+     "size": 14,
+     "gap": 1,
+     "box": [
+      8,
+      7,
+      96,
+      35
+     ],
+     "lines": [
+      "Character",
+      "Window"
+     ],
+     "inpaint": "bright",
+     "ink": [
+      238,
+      230,
+      230
+     ],
+     "outline": true
+    },
+    {
+     "box": [
+      30,
+      53,
+      69,
+      61
+     ],
+     "lines": [
+      "[Level]"
+     ],
+     "font": "LiberationSansNarrow-Regular.ttf",
+     "lh": 10,
+     "inpaint": "bright",
+     "ink": [
+      238,
+      230,
+      230
+     ],
+     "outline": true
+    },
+    {
+     "box": [
+      70,
+      53,
+      160,
+      61
+     ],
+     "lines": [
+      "The character's level."
+     ],
+     "font": "LiberationSansNarrow-Regular.ttf",
+     "lh": 10,
+     "inpaint": "bright",
+     "ink": [
+      238,
+      230,
+      230
+     ],
+     "outline": true
+    },
+    {
+     "box": [
+      30,
+      62,
+      69,
+      70
+     ],
+     "lines": [
+      "[HP]"
+     ],
+     "font": "LiberationSansNarrow-Regular.ttf",
+     "lh": 10,
+     "inpaint": "bright",
+     "ink": [
+      238,
+      230,
+      230
+     ],
+     "outline": true
+    },
+    {
+     "box": [
+      70,
+      62,
+      250,
+      70
+     ],
+     "lines": [
+      "At 0 the character can't act (KO)."
+     ],
+     "font": "LiberationSansNarrow-Regular.ttf",
+     "lh": 10,
+     "inpaint": "bright",
+     "ink": [
+      238,
+      230,
+      230
+     ],
+     "outline": true
+    },
+    {
+     "box": [
+      30,
+      72,
+      69,
+      80
+     ],
+     "lines": [
+      "[ATK]"
+     ],
+     "font": "LiberationSansNarrow-Regular.ttf",
+     "lh": 10,
+     "inpaint": "bright",
+     "ink": [
+      238,
+      230,
+      230
+     ],
+     "outline": true
+    },
+    {
+     "box": [
+      70,
+      72,
+      250,
+      90
+     ],
+     "lines": [
+      "Strength plus equipment ATK:",
+      "the force of physical attacks."
+     ],
+     "font": "LiberationSansNarrow-Regular.ttf",
+     "lh": 10,
+     "inpaint": "bright",
+     "ink": [
+      238,
+      230,
+      230
+     ],
+     "outline": true
+    },
+    {
+     "box": [
+      30,
+      92,
+      69,
+      100
+     ],
+     "lines": [
+      "[DEF]"
+     ],
+     "font": "LiberationSansNarrow-Regular.ttf",
+     "lh": 10,
+     "inpaint": "bright",
+     "ink": [
+      238,
+      230,
+      230
+     ],
+     "outline": true
+    },
+    {
+     "box": [
+      70,
+      92,
+      250,
+      110
+     ],
+     "lines": [
+      "Endurance plus equipment DEF:",
+      "guards against blows and attacks."
+     ],
+     "font": "LiberationSansNarrow-Regular.ttf",
+     "lh": 10,
+     "inpaint": "bright",
+     "ink": [
+      238,
+      230,
+      230
+     ],
+     "outline": true
+    },
+    {
+     "box": [
+      30,
+      112,
+      69,
+      120
+     ],
+     "lines": [
+      "[SPR]"
+     ],
+     "font": "LiberationSansNarrow-Regular.ttf",
+     "lh": 10,
+     "inpaint": "bright",
+     "ink": [
+      238,
+      230,
+      230
+     ],
+     "outline": true
+    },
+    {
+     "box": [
+      70,
+      112,
+      250,
+      130
+     ],
+     "lines": [
+      "Ki plus equipment spirit:",
+      "guards against the foe's arts."
+     ],
+     "font": "LiberationSansNarrow-Regular.ttf",
+     "lh": 10,
+     "inpaint": "bright",
+     "ink": [
+      238,
+      230,
+      230
+     ],
+     "outline": true
+    },
+    {
+     "box": [
+      30,
+      132,
+      69,
+      140
+     ],
+     "lines": [
+      "[AP]"
+     ],
+     "font": "LiberationSansNarrow-Regular.ttf",
+     "lh": 10,
+     "inpaint": "bright",
+     "ink": [
+      238,
+      230,
+      230
+     ],
+     "outline": true
+    },
+    {
+     "box": [
+      70,
+      132,
+      250,
+      160
+     ],
+     "lines": [
+      "AP for one turn. Moving, attacking",
+      "and so on use it up. While any is",
+      "left, the character can act again."
+     ],
+     "font": "LiberationSansNarrow-Regular.ttf",
+     "lh": 10,
+     "inpaint": "bright",
+     "ink": [
+      238,
+      230,
+      230
+     ],
+     "outline": true
+    },
+    {
+     "box": [
+      30,
+      162,
+      69,
+      170
+     ],
+     "lines": [
+      "[EXP]"
+     ],
+     "font": "LiberationSansNarrow-Regular.ttf",
+     "lh": 10,
+     "inpaint": "bright",
+     "ink": [
+      238,
+      230,
+      230
+     ],
+     "outline": true
+    },
+    {
+     "box": [
+      70,
+      162,
+      250,
+      180
+     ],
+     "lines": [
+      "Gained by attacking or using items.",
+      "At MAX (100) the character levels up."
+     ],
+     "font": "LiberationSansNarrow-Regular.ttf",
+     "lh": 10,
+     "inpaint": "bright",
+     "ink": [
+      238,
+      230,
+      230
+     ],
+     "outline": true
+    },
+    {
+     "box": [
+      30,
+      181,
+      69,
+      189
+     ],
+     "lines": [
+      "[Weak]"
+     ],
+     "font": "LiberationSansNarrow-Regular.ttf",
+     "lh": 10,
+     "inpaint": "bright",
+     "ink": [
+      238,
+      230,
+      230
+     ],
+     "outline": true
+    },
+    {
+     "box": [
+      70,
+      181,
+      250,
+      189
+     ],
+     "lines": [
+      "How tough each part of the body is."
+     ],
+     "font": "LiberationSansNarrow-Regular.ttf",
+     "lh": 10,
+     "inpaint": "bright",
+     "ink": [
+      238,
+      230,
+      230
+     ],
+     "outline": true
+    },
+    {
+     "box": [
+      56,
+      191,
+      94,
+      199
+     ],
+     "lines": [
+      "Tough"
+     ],
+     "align": "r",
+     "font": "LiberationSansNarrow-Regular.ttf",
+     "lh": 10,
+     "inpaint": "bright",
+     "ink": [
+      238,
+      230,
+      230
+     ],
+     "outline": true
+    },
+    {
+     "box": [
+      200,
+      191,
+      240,
+      199
+     ],
+     "lines": [
+      "Weak"
+     ],
+     "font": "LiberationSansNarrow-Regular.ttf",
+     "lh": 10,
+     "inpaint": "bright",
+     "ink": [
+      238,
+      230,
+      230
+     ],
+     "outline": true
+    }
+   ]
+  },
+  {
    "tim": "SYSTEM.ARC@0x72800",
    "ja": "disc swap",
    "boxes": [
@@ -1899,7 +2294,8 @@
       0,
       0
      ],
-     "inpaint": true
+     "inpaint": "red",
+     "shadow": true
     }
    ]
   },
@@ -1924,7 +2320,8 @@
       0,
       0
      ],
-     "inpaint": true
+     "inpaint": "red",
+     "shadow": true
     }
    ]
   },
@@ -1950,7 +2347,8 @@
       0,
       0
      ],
-     "inpaint": true
+     "inpaint": "red",
+     "shadow": true
     }
    ]
   },
@@ -1976,7 +2374,8 @@
       0,
       0
      ],
-     "inpaint": true
+     "inpaint": "red",
+     "shadow": true
     }
    ]
   },
@@ -2001,7 +2400,8 @@
       0,
       0
      ],
-     "inpaint": true
+     "inpaint": "red",
+     "shadow": true
     }
    ]
   },
@@ -2027,7 +2427,8 @@
       0,
       0
      ],
-     "inpaint": true
+     "inpaint": "red",
+     "shadow": true
     }
    ]
   },

@@ -141,13 +141,33 @@ def paint(cols, px, mask, ink, allowed, edge_from=0):
         px[i] = cache[rgb]
 
 
-def red_text(cols, px, w, box):
-    """Pure red letters and the black shadow touching them (disc-swap prompts), as a set of (x, y)."""
+def text_pixels(cols, px, w, box, kind):
+    """kind 'red': pure red letters and the black shadow touching them (disc-swap prompts); 'bright': white letters
+    (help pages). A set of (x, y)."""
     x0, y0, x1, y1 = box
-    red = {(x, y) for y in range(y0, y1 + 1) for x in range(x0, x1 + 1)
-           if (lambda r, g, b: r >= 150 and g <= 70 and b <= 70)(*cols[px[y * w + x]])}
-    return red | {(x + dx, y + dy) for x, y in red for dx in (0, 1, 2) for dy in (0, 1, 2)
+    # help-page letters are greys, their faint edges ~(80, 60, 60), over art that is dark red or brown (blue low)
+    test = (lambda r, g, b: r >= 150 and g <= 70 and b <= 70) if kind == 'red' else (lambda r, g, b: g >= 45 <= b)
+    ink = {(x, y) for y in range(y0, y1 + 1) for x in range(x0, x1 + 1) if test(*cols[px[y * w + x]])}
+    if kind != 'red':
+        return ink
+    return ink | {(x + dx, y + dy) for x, y in ink for dx in (0, 1, 2) for dy in (0, 1, 2)
                   if x + dx <= x1 and y + dy <= y1 and sum(cols[px[(y + dy) * w + x + dx]]) <= 40}
+
+
+def small(lines, box, size, font, lh, align='l'):
+    """Small text (help pages) unsmoothed, a fixed line pitch, top line's caps from the box top: smoothing turns
+    11 px letters to mush once mapped to the palette."""
+    f = _font(font, 11)
+    x0, y0, x1, y1 = box
+    mask = Image.new('L', size, 0)
+    d = ImageDraw.Draw(mask)
+    d.fontmode = '1'
+    for k, text in enumerate(lines):
+        width = f.getlength(text)
+        assert width <= x1 - x0 + 1, (text, width)
+        x = {'l': x0, 'c': x0 + (x1 - x0 + 1 - width) / 2, 'r': x1 + 1 - width}[align]
+        d.text((round(x), y0 + k * lh - f.getbbox('H')[1]), text, font=f, fill=255)
+    return mask
 
 
 def inpaint(px, w, h, gone):
@@ -185,27 +205,34 @@ def redraw(item, spec):
     mask = Image.new('L', (w, h), 0)
     if 'boxes' in item:         # text beside a picture (credits, end cards): wipe and redraw only inside each box
         px[:] = t['pix']
+        # every wipe before any drawing, one inpaint for all boxes: it must sample neither new letters nor old ones
+        # in a neighbouring box
+        inpaint(px, w, h, {p for b in item['boxes'] if b.get('inpaint')
+                           for p in text_pixels(cols, px, w, b['box'], b['inpaint'])})
+        for b in item['boxes']:
+            x0, y0, x1, y1 = b['box']
+            if not b.get('inpaint'):
+                for y in range(y0, y1 + 1):
+                    px[y * w + x0:y * w + x1 + 1] = bytes([clear]) * (x1 - x0 + 1)
         for b in item['boxes']:
             x0, y0, x1, y1 = b['box']
             ink = cols[ink_of(cols, [t['pix'][y * w + x] for y in range(y0, y1 + 1) for x in range(x0, x1 + 1)],
                               w, skip=empty)]
-            if b.get('inpaint'):    # red text and its black shadow over art: fill from the art around them
-                inpaint(px, w, h, red_text(cols, px, w, b['box']))
+            if 'lh' in b:
+                mask = small(b['lines'], b['box'], (w, h), b['font'], b['lh'], b.get('align', 'l'))
             else:
-                for y in range(y0, y1 + 1):
-                    px[y * w + x0:y * w + x1 + 1] = bytes([clear]) * (x1 - x0 + 1)
-            f, lh = layout(b['lines'], b.get('font', 'texgyrepagella-bold.otf'), b.get('size', 16), x1 - x0 + 1)
-            mask = render(b['lines'], [(f, lh)] * len(b['lines']), b['box'], (w, h), gap=b.get('gap', 0))
+                f, lh = layout(b['lines'], b.get('font', 'texgyrepagella-bold.otf'), b.get('size', 16), x1 - x0 + 1)
+                mask = render(b['lines'], [(f, lh)] * len(b['lines']), b['box'], (w, h), gap=b.get('gap', 0))
             ink = tuple(b.get('ink', ink))
-            if b.get('outline') or b.get('inpaint'):    # a dark outline (sprite labels) or drop shadow, as the Japanese
+            if b.get('outline') or b.get('shadow'):     # a dark outline (sprite labels) or drop shadow, as the Japanese
                 dark = min(opaque, key=lambda i: sum(cols[i]))
                 edge = mask.point(lambda a: 255 if a >= 40 else 0)
-                edge = edge.transform(edge.size, Image.AFFINE, (1, 0, -1, 0, 1, -1)) if b.get('inpaint') \
+                edge = edge.transform(edge.size, Image.AFFINE, (1, 0, -1, 0, 1, -1)) if b.get('shadow') \
                     else edge.filter(ImageFilter.MaxFilter(3))
                 for i, a in enumerate(edge.tobytes()):
                     if a:
                         px[i] = dark
-            paint(cols, px, mask, ink, [clear] + opaque, edge_from=39 if b.get('outline') or b.get('inpaint') else 0)
+            paint(cols, px, mask, ink, [clear] + opaque, edge_from=39 if b.get('outline') or b.get('shadow') else 0)
     elif 'card' in item:
         c, style = spec['cards'][item['card']], spec['card_style']
         # 第壱話 over the title, no furigana: the romaji reading goes in the gap between them when it fits

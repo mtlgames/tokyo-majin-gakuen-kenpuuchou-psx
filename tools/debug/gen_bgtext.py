@@ -142,12 +142,44 @@ screens += [
         # two speech bubbles: 「…あら？」 right, 「……」 left
         {'box': [188, 26, 211, 82], 'lines': ['...', 'Oh?'], 'font': narrow_reg, 'size': 11, 'gap': 2, 'ink': [40, 40, 40]},
         {'box': [162, 60, 181, 84], 'lines': ['...'], 'font': narrow_reg, 'size': 11, 'ink': [40, 40, 40]}]}]
+# battle help pages (SYSTEM 1732-1735): white text over dark art, relettered with the game's own Latin letters
+def help_rows(rows, x_label=30, x_text=70, x_end=250):
+    """rows: (top y of the Japanese line, label or None, [lines][, x end]): one box per entry, line pitch 10."""
+    out = []
+    for y, label, lines, *end in rows:
+        if label:
+            out.append({'box': [x_label, y, x_text - 1, y + 8], 'lines': [label]})
+        out.append({'box': [x_text, y, end[0] if end else x_end, y + 10 * len(lines) - 2], 'lines': lines})
+    return out
+
+
+def help_page(off, ja, title, boxes):
+    title = dict({'font': narrow, 'size': 14, 'gap': 1}, **title)
+    for b in boxes:
+        b.update(font=narrow_reg, lh=10)
+    for b in [title] + boxes:
+        b.update(inpaint='bright', ink=[238, 230, 230], outline=True)
+    return {'tim': f'SYSTEM.ARC@{off:#x}', 'ja': ja, 'boxes': [title] + boxes}
+
+
+screens.append(help_page(0x991000, 'キャラクターウインドウ: レベル 生命力 攻撃力 防御力 精神力 行動力 経験値 弱点',
+    {'box': [8, 7, 96, 35], 'lines': ['Character', 'Window']}, help_rows([
+        (53, '[Level]', ["The character's level."], 160),    # the status window's EXP label ends at y 52
+        (62, '[HP]', ["At 0 the character can't act (KO)."]),
+        (72, '[ATK]', ['Strength plus equipment ATK:', 'the force of physical attacks.']),
+        (92, '[DEF]', ['Endurance plus equipment DEF:', 'guards against blows and attacks.']),
+        (112, '[SPR]', ['Ki plus equipment spirit:', "guards against the foe's arts."]),
+        (132, '[AP]', ['AP for one turn. Moving, attacking', 'and so on use it up. While any is', 'left, the character can act again.']),
+        (162, '[EXP]', ['Gained by attacking or using items.', 'At MAX (100) the character levels up.']),
+        (181, '[Weak]', ['How tough each part of the body is.'])]) + [
+        {'box': [56, 191, 94, 199], 'lines': ['Tough'], 'align': 'r'},
+        {'box': [200, 191, 240, 199], 'lines': ['Weak']}]))
 # disc-swap prompts on the 陽 / 陰 art: 陽之盤 = Yang Disc, 陰之盤 = Yin Disc (the big 陽 / 陰 stays, as the logo)
 for off, lines in ((0x72800, ['Please insert the', 'Yang Disc (DISC 1).']), (0x85800, ['Please wait a moment.']),
                    (0x98800, ['This is not the', 'Yang Disc (DISC 1).']), (0xab800, ['Please insert the', 'Yin Disc (DISC 2).']),
                    (0xbe800, ['Please wait a moment.']), (0xd1800, ['This is not the', 'Yin Disc (DISC 2).'])):
     screens.append({'tim': f'SYSTEM.ARC@{off:#x}', 'ja': 'disc swap', 'boxes': [
-        {'box': [18, 92, 300, 135], 'lines': lines, 'size': 16, 'gap': 2, 'ink': [255, 0, 0], 'inpaint': True}]})
+        {'box': [18, 92, 300, 135], 'lines': lines, 'size': 16, 'gap': 2, 'ink': [255, 0, 0], 'inpaint': 'red', 'shadow': True}]})
 # chapter cards on portraits (SYSTEM.ARC, sweep 1477-1502), same order as the full-screen cards
 for i, n in enumerate(range(1477, 1503)):
     screens.append({'tim': key(n), 'portrait': i})
