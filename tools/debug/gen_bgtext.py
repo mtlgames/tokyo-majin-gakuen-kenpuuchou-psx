@@ -1,6 +1,9 @@
 """One-off: script/bgtext.json for the PS1 from the sweep index and the NDS repo's bgtext.json (D14)."""
 import json
-rows = {int(r.split('\t')[0]): r.split('\t') for r in open('work/gfx/sweep/index.tsv', encoding='utf8').read().splitlines()}
+import sys
+sys.path.insert(0, 'tools')
+import bgtext  # noqa: E402
+rows ={int(r.split('\t')[0]): r.split('\t') for r in open('work/gfx/sweep/index.tsv', encoding='utf8').read().splitlines()}
 nds = json.load(open('../tokyo-majin-gakuen-kenpuuchou/script/bgtext.json', encoding='utf8'))
 by_img = {s['img']: s for s in nds['screens']}
 
@@ -174,6 +177,69 @@ screens.append(help_page(0x991000, 'キャラクターウインドウ: レベル
         (181, '[Weak]', ['How tough each part of the body is.'])]) + [
         {'box': [56, 191, 94, 199], 'lines': ['Tough'], 'align': 'r'},
         {'box': [200, 191, 240, 199], 'lines': ['Weak']}]))
+# page 2: the attribute and type icons sit after 1-2 kanji each; English names don't fit there, so the icons are
+# copied into a 5-column grid beside their names (as the NDS help page). Icon rects 9 x 12 in the original.
+icons = [(76, 143), (97, 143), (123, 143), (142, 143), (162, 143), (182, 143), (201, 143), (222, 143),
+         (85, 156), (112, 156), (140, 156), (167, 156), (194, 156), (222, 156),
+         (29, 168), (56, 168), (84, 168), (112, 168), (140, 168), (167, 168), (194, 168), (222, 168),
+         (45, 191), (98, 191), (213, 191)]
+attrs = ['Fire', 'Water', 'Freeze', 'Thunder', 'Light', 'Dark', 'Ki', 'Poison', 'Petrify', 'Paralyze', 'Sleep',
+         'Confuse', 'Charm', 'Blind', 'Curse', 'Drain', 'Rasetsu', 'Kongou', 'Kujaku', 'Blessing', 'Heal', 'Uncurse']
+width = bgtext._font(narrow_reg, 11).getlength
+col_w = [max(round(width(a)) for a in attrs[c::5]) + 11 for c in range(5)]     # name, 2 px, icon 9 (own margin)
+col_x = [12 + sum(col_w[:c]) for c in range(5)]
+assert col_x[4] + col_w[4] <= 235, col_w
+slots = [(col_x[i % 5], 140 + 9 * (i // 5)) for i in range(len(attrs))] + [(12, 185), (100, 185), (12, 194)]
+names = attrs + ['Unblockable', 'Knockback', 'Foresight']
+order = list(range(22)) + [22, 24, 23]    # types: 防御不可, 見切り on one row, 吹き飛ばし + its note below
+page2 = help_page(0x99f000, '技ウインドウ: 技番号 攻撃力 行動力 射程 属性 種別 攻撃箇所; 属性アイコン 22, 種別アイコン 3',
+    {'box': [8, 7, 96, 35], 'lines': ['Skill', 'Window']}, help_rows([
+        (49, '[No.]', ["The skill's number (1 to 12)."]),
+        (59, '[ATK]', ['Its power (healing skills: HP healed).']),
+        (67, '[AP]', ['AP needed to use the skill.']),
+        (75, '[Range]', ['3-5 means 3 to 5 squares away.']),
+        (85, '[Attrib.]', ["The skill's attribute."]),
+        (97, '[Type]', ["The skill's type."]),
+        (109, '[Target]', ["Which part of the foe's body", 'the skill attacks.'])], x_label=44, x_text=88) + [
+        {'box': [12, 133, 231, 201], 'lines': []},     # inside the panel's white frame
+        {'box': [12, 133, 140, 140], 'lines': ['[Attribute icons]']},
+        {'box': [100, 176, 231, 184], 'lines': ['[Type icons]']},
+        {'box': [12 + round(width('Knockback')) + 14, 194, 231, 201], 'lines': ['(the number: how far it knocks)']}] + [
+        {'box': [x, y, x + round(width(names[k])), y + 8], 'lines': [names[k]]} for k, (x, y) in zip(order, slots)])
+dx = {k: x + 2 + round(width(names[k])) for k, (x, y) in zip(order, slots)}
+page2['erase'] = [[x, y, x + 8, y + 10] for x, y in icons] + [[13, 134, 56, 167]]    # icons, warning sign
+page2['copies'] = [[icons[k][0], icons[k][1] + 1, 9, 10, dx[k], y - 1] for k, (x, y) in zip(order, slots)]  # ink rows only: rows are 9 apart
+screens.append(page2)
+
+
+def block(x0, x1, rows):
+    """rows: (top y, [lines]) at line pitch 10, one box each, x0..x1."""
+    return [{'box': [x0, y, x1, y + 10 * len(lines) - 2], 'lines': lines} for y, lines in rows]
+
+
+screens.append(help_page(0x9ad000, 'キャラクターの状態: 通常時 羅刹 金剛 孔雀 祝福 石化 呪詛 毒 麻痺 睡眠 混乱 魅了 暗闇',
+    {'box': [8, 7, 96, 35], 'lines': ['Character', 'Status']},
+    block(168, 205, [(8, ['[Normal]'])]) +
+    block(48, 121, [(49, ['[Rasetsu]']), (59, ['ATK rises', 'for 3 turns.']),
+                    (85, ['[Kongou]']), (95, ['DEF rises', 'for 3 turns.']),
+                    (124, ['[Petrify]']), (134, ["Can't act for", 'a few turns.']),
+                    (160, ['[Curse]']), (170, ['Changes form;', "can't attack, can", 'move, use items.'])]) +
+    block(170, 250, [(49, ['[Kujaku]']), (59, ['SPR rises', 'for 3 turns.']),
+                     (85, ['[Blessing]']), (95, ['Heals 1/4 max HP', 'a turn, for 3 turns.'])]) +
+    block(131, 250, [(124, ['[Poison] HP -10 each turn.']), (135, ['[Paralyze] Unable to act.']),
+                     (146, ["[Sleep] Can't act; wakes", 'when attacked.']), (167, ['[Confuse] Moves at random.']),
+                     (179, ['[Charm] Goes to the caster.']), (190, ['[Blind] Accuracy halved.'])])))
+screens.append(help_page(0x9bb000, '戦闘時のコントローラ操作: L1 L2 R1 R2 □ △ ○ × START 方向キー',
+    {'box': [8, 7, 96, 35], 'lines': ['Battle', 'Controls']}, [
+        {'box': [10, 54, 92, 71], 'lines': ['[L1] Select unit', '[L2] How to play']},
+        {'box': [162, 54, 250, 71], 'lines': ['[R1] Select unit', '[R2] Fade obstacles']}] + [
+        {'box': box, 'lines': lines, 'align': 'c'} for box, lines in (
+            ([94, 63, 172, 90], ['[Square]', 'Check the map', '(while held)']),
+            ([8, 83, 72, 100], ['[D-pad]', 'Move cursor']),
+            ([196, 84, 252, 101], ['[Triangle]', 'Menu']),
+            ([200, 109, 252, 126], ['[Circle]', 'Confirm']),
+            ([200, 171, 252, 187], ['[Cross]', 'Cancel']),
+            ([100, 173, 170, 189], ['[START]', 'End turn']))]))
 # disc-swap prompts on the 陽 / 陰 art: 陽之盤 = Yang Disc, 陰之盤 = Yin Disc (the big 陽 / 陰 stays, as the logo)
 for off, lines in ((0x72800, ['Please insert the', 'Yang Disc (DISC 1).']), (0x85800, ['Please wait a moment.']),
                    (0x98800, ['This is not the', 'Yang Disc (DISC 1).']), (0xab800, ['Please insert the', 'Yin Disc (DISC 2).']),

@@ -24,7 +24,11 @@ picture text with English: reuse the wording and style.
   two speech bubbles), disc-swap prompts 1431-1436 (red text inpainted from the art: `inpaint` box option).
 - Kept Japanese, as the NDS port: title logo 1427, 剣風帖 plaque 1476, the big 陽 / 陰, destination signboards
   1467-1471 (vertical calligraphy on photos).
-- Next: help pages (1732-1735), newspaper (N_SYS).
+- 2026-10-27: battle help pages 1732-1735 (character window, skill window, status, controls): white text inpainted
+  (random nearby art pixel, never a grey), English drawn unsmoothed 11 px Liberation Narrow at the Japanese line
+  pitch; page 2's 25 attribute/type icons copied into a grid beside their names (`erase` + `copies`). Sheets only:
+  L2 in the first battle didn't open them from `01_formation-fresh` (input ignored there).
+- Next: newspaper (N_SYS).
 
 ## Static sweep (2026-10-26, `tools/tim.py sweep work/gfx/sweep`)
 

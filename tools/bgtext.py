@@ -170,16 +170,18 @@ def small(lines, box, size, font, lh, align='l'):
     return mask
 
 
-def inpaint(px, w, h, gone):
-    """Each pixel of gone (grown by 1) copies a random kept pixel near it: keeps the art's grain, where a mean
-    flattens noisy art into blobs and copying the nearest pixel smears streaks."""
+def inpaint(px, w, h, gone, bad=frozenset()):
+    """Each pixel of gone (grown by 1) copies a random kept pixel near it, never a palette index in bad (frames,
+    letters): keeps the art's grain, where a mean flattens noisy art into blobs and copying the nearest pixel
+    smears streaks."""
     gone = {(x + dx, y + dy) for x, y in gone for dx in (-1, 0, 1) for dy in (-1, 0, 1)
             if 0 <= x + dx < w and 0 <= y + dy < h}
     src, rnd = bytes(px), random.Random(0)
     for x, y in sorted(gone, key=lambda p: (p[1], p[0])):
         for r in (2, 4, 7, 12, 20):
             near = [v * w + u for v in range(max(0, y - r), min(h, y + r + 1))
-                    for u in range(max(0, x - r), min(w, x + r + 1)) if (u, v) not in gone]
+                    for u in range(max(0, x - r), min(w, x + r + 1))
+                    if (u, v) not in gone and src[v * w + u] not in bad]
             if len(near) >= 6:
                 px[y * w + x] = src[rnd.choice(near)]
                 break
@@ -207,8 +209,16 @@ def redraw(item, spec):
         px[:] = t['pix']
         # every wipe before any drawing, one inpaint for all boxes: it must sample neither new letters nor old ones
         # in a neighbouring box
+        # erase: whole rects (icons that move, decorations) filled from the art too
         inpaint(px, w, h, {p for b in item['boxes'] if b.get('inpaint')
-                           for p in text_pixels(cols, px, w, b['box'], b['inpaint'])})
+                           for p in text_pixels(cols, px, w, b['box'], b['inpaint'])} |
+                {(x, y) for x0, y0, x1, y1 in item.get('erase', ()) for y in range(y0, y1 + 1) for x in range(x0, x1 + 1)},
+                # never copy letter-grey (white frames, kanji just outside a box) into a hole
+                {i for i, c in enumerate(cols) if c[1] >= 45 <= c[2]}
+                if any(b.get('inpaint') == 'bright' for b in item['boxes']) else frozenset())
+        for sx, sy, cw, ch, dx, dy in item.get('copies', ()):   # icons re-laid beside their English names
+            for y in range(ch):
+                px[(dy + y) * w + dx:(dy + y) * w + dx + cw] = t['pix'][(sy + y) * w + sx:(sy + y) * w + sx + cw]
         for b in item['boxes']:
             x0, y0, x1, y1 = b['box']
             if not b.get('inpaint'):

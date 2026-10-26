@@ -2273,6 +2273,1872 @@
    ]
   },
   {
+   "tim": "SYSTEM.ARC@0x99f000",
+   "ja": "技ウインドウ: 技番号 攻撃力 行動力 射程 属性 種別 攻撃箇所; 属性アイコン 22, 種別アイコン 3",
+   "boxes": [
+    {
+     "font": "LiberationSansNarrow-Bold.ttf",
+     "size": 14,
+     "gap": 1,
+     "box": [
+      8,
+      7,
+      96,
+      35
+     ],
+     "lines": [
+      "Skill",
+      "Window"
+     ],
+     "inpaint": "bright",
+     "ink": [
+      238,
+      230,
+      230
+     ],
+     "outline": true
+    },
+    {
+     "box": [
+      44,
+      49,
+      87,
+      57
+     ],
+     "lines": [
+      "[No.]"
+     ],
+     "font": "LiberationSansNarrow-Regular.ttf",
+     "lh": 10,
+     "inpaint": "bright",
+     "ink": [
+      238,
+      230,
+      230
+     ],
+     "outline": true
+    },
+    {
+     "box": [
+      88,
+      49,
+      250,
+      57
+     ],
+     "lines": [
+      "The skill's number (1 to 12)."
+     ],
+     "font": "LiberationSansNarrow-Regular.ttf",
+     "lh": 10,
+     "inpaint": "bright",
+     "ink": [
+      238,
+      230,
+      230
+     ],
+     "outline": true
+    },
+    {
+     "box": [
+      44,
+      59,
+      87,
+      67
+     ],
+     "lines": [
+      "[ATK]"
+     ],
+     "font": "LiberationSansNarrow-Regular.ttf",
+     "lh": 10,
+     "inpaint": "bright",
+     "ink": [
+      238,
+      230,
+      230
+     ],
+     "outline": true
+    },
+    {
+     "box": [
+      88,
+      59,
+      250,
+      67
+     ],
+     "lines": [
+      "Its power (healing skills: HP healed)."
+     ],
+     "font": "LiberationSansNarrow-Regular.ttf",
+     "lh": 10,
+     "inpaint": "bright",
+     "ink": [
+      238,
+      230,
+      230
+     ],
+     "outline": true
+    },
+    {
+     "box": [
+      44,
+      67,
+      87,
+      75
+     ],
+     "lines": [
+      "[AP]"
+     ],
+     "font": "LiberationSansNarrow-Regular.ttf",
+     "lh": 10,
+     "inpaint": "bright",
+     "ink": [
+      238,
+      230,
+      230
+     ],
+     "outline": true
+    },
+    {
+     "box": [
+      88,
+      67,
+      250,
+      75
+     ],
+     "lines": [
+      "AP needed to use the skill."
+     ],
+     "font": "LiberationSansNarrow-Regular.ttf",
+     "lh": 10,
+     "inpaint": "bright",
+     "ink": [
+      238,
+      230,
+      230
+     ],
+     "outline": true
+    },
+    {
+     "box": [
+      44,
+      75,
+      87,
+      83
+     ],
+     "lines": [
+      "[Range]"
+     ],
+     "font": "LiberationSansNarrow-Regular.ttf",
+     "lh": 10,
+     "inpaint": "bright",
+     "ink": [
+      238,
+      230,
+      230
+     ],
+     "outline": true
+    },
+    {
+     "box": [
+      88,
+      75,
+      250,
+      83
+     ],
+     "lines": [
+      "3-5 means 3 to 5 squares away."
+     ],
+     "font": "LiberationSansNarrow-Regular.ttf",
+     "lh": 10,
+     "inpaint": "bright",
+     "ink": [
+      238,
+      230,
+      230
+     ],
+     "outline": true
+    },
+    {
+     "box": [
+      44,
+      85,
+      87,
+      93
+     ],
+     "lines": [
+      "[Attrib.]"
+     ],
+     "font": "LiberationSansNarrow-Regular.ttf",
+     "lh": 10,
+     "inpaint": "bright",
+     "ink": [
+      238,
+      230,
+      230
+     ],
+     "outline": true
+    },
+    {
+     "box": [
+      88,
+      85,
+      250,
+      93
+     ],
+     "lines": [
+      "The skill's attribute."
+     ],
+     "font": "LiberationSansNarrow-Regular.ttf",
+     "lh": 10,
+     "inpaint": "bright",
+     "ink": [
+      238,
+      230,
+      230
+     ],
+     "outline": true
+    },
+    {
+     "box": [
+      44,
+      97,
+      87,
+      105
+     ],
+     "lines": [
+      "[Type]"
+     ],
+     "font": "LiberationSansNarrow-Regular.ttf",
+     "lh": 10,
+     "inpaint": "bright",
+     "ink": [
+      238,
+      230,
+      230
+     ],
+     "outline": true
+    },
+    {
+     "box": [
+      88,
+      97,
+      250,
+      105
+     ],
+     "lines": [
+      "The skill's type."
+     ],
+     "font": "LiberationSansNarrow-Regular.ttf",
+     "lh": 10,
+     "inpaint": "bright",
+     "ink": [
+      238,
+      230,
+      230
+     ],
+     "outline": true
+    },
+    {
+     "box": [
+      44,
+      109,
+      87,
+      117
+     ],
+     "lines": [
+      "[Target]"
+     ],
+     "font": "LiberationSansNarrow-Regular.ttf",
+     "lh": 10,
+     "inpaint": "bright",
+     "ink": [
+      238,
+      230,
+      230
+     ],
+     "outline": true
+    },
+    {
+     "box": [
+      88,
+      109,
+      250,
+      127
+     ],
+     "lines": [
+      "Which part of the foe's body",
+      "the skill attacks."
+     ],
+     "font": "LiberationSansNarrow-Regular.ttf",
+     "lh": 10,
+     "inpaint": "bright",
+     "ink": [
+      238,
+      230,
+      230
+     ],
+     "outline": true
+    },
+    {
+     "box": [
+      12,
+      133,
+      231,
+      201
+     ],
+     "lines": [],
+     "font": "LiberationSansNarrow-Regular.ttf",
+     "lh": 10,
+     "inpaint": "bright",
+     "ink": [
+      238,
+      230,
+      230
+     ],
+     "outline": true
+    },
+    {
+     "box": [
+      12,
+      133,
+      140,
+      140
+     ],
+     "lines": [
+      "[Attribute icons]"
+     ],
+     "font": "LiberationSansNarrow-Regular.ttf",
+     "lh": 10,
+     "inpaint": "bright",
+     "ink": [
+      238,
+      230,
+      230
+     ],
+     "outline": true
+    },
+    {
+     "box": [
+      100,
+      176,
+      231,
+      184
+     ],
+     "lines": [
+      "[Type icons]"
+     ],
+     "font": "LiberationSansNarrow-Regular.ttf",
+     "lh": 10,
+     "inpaint": "bright",
+     "ink": [
+      238,
+      230,
+      230
+     ],
+     "outline": true
+    },
+    {
+     "box": [
+      72,
+      194,
+      231,
+      201
+     ],
+     "lines": [
+      "(the number: how far it knocks)"
+     ],
+     "font": "LiberationSansNarrow-Regular.ttf",
+     "lh": 10,
+     "inpaint": "bright",
+     "ink": [
+      238,
+      230,
+      230
+     ],
+     "outline": true
+    },
+    {
+     "box": [
+      12,
+      140,
+      28,
+      148
+     ],
+     "lines": [
+      "Fire"
+     ],
+     "font": "LiberationSansNarrow-Regular.ttf",
+     "lh": 10,
+     "inpaint": "bright",
+     "ink": [
+      238,
+      230,
+      230
+     ],
+     "outline": true
+    },
+    {
+     "box": [
+      46,
+      140,
+      71,
+      148
+     ],
+     "lines": [
+      "Water"
+     ],
+     "font": "LiberationSansNarrow-Regular.ttf",
+     "lh": 10,
+     "inpaint": "bright",
+     "ink": [
+      238,
+      230,
+      230
+     ],
+     "outline": true
+    },
+    {
+     "box": [
+      92,
+      140,
+      121,
+      148
+     ],
+     "lines": [
+      "Freeze"
+     ],
+     "font": "LiberationSansNarrow-Regular.ttf",
+     "lh": 10,
+     "inpaint": "bright",
+     "ink": [
+      238,
+      230,
+      230
+     ],
+     "outline": true
+    },
+    {
+     "box": [
+      134,
+      140,
+      168,
+      148
+     ],
+     "lines": [
+      "Thunder"
+     ],
+     "font": "LiberationSansNarrow-Regular.ttf",
+     "lh": 10,
+     "inpaint": "bright",
+     "ink": [
+      238,
+      230,
+      230
+     ],
+     "outline": true
+    },
+    {
+     "box": [
+      179,
+      140,
+      199,
+      148
+     ],
+     "lines": [
+      "Light"
+     ],
+     "font": "LiberationSansNarrow-Regular.ttf",
+     "lh": 10,
+     "inpaint": "bright",
+     "ink": [
+      238,
+      230,
+      230
+     ],
+     "outline": true
+    },
+    {
+     "box": [
+      12,
+      149,
+      32,
+      157
+     ],
+     "lines": [
+      "Dark"
+     ],
+     "font": "LiberationSansNarrow-Regular.ttf",
+     "lh": 10,
+     "inpaint": "bright",
+     "ink": [
+      238,
+      230,
+      230
+     ],
+     "outline": true
+    },
+    {
+     "box": [
+      46,
+      149,
+      54,
+      157
+     ],
+     "lines": [
+      "Ki"
+     ],
+     "font": "LiberationSansNarrow-Regular.ttf",
+     "lh": 10,
+     "inpaint": "bright",
+     "ink": [
+      238,
+      230,
+      230
+     ],
+     "outline": true
+    },
+    {
+     "box": [
+      92,
+      149,
+      120,
+      157
+     ],
+     "lines": [
+      "Poison"
+     ],
+     "font": "LiberationSansNarrow-Regular.ttf",
+     "lh": 10,
+     "inpaint": "bright",
+     "ink": [
+      238,
+      230,
+      230
+     ],
+     "outline": true
+    },
+    {
+     "box": [
+      134,
+      149,
+      161,
+      157
+     ],
+     "lines": [
+      "Petrify"
+     ],
+     "font": "LiberationSansNarrow-Regular.ttf",
+     "lh": 10,
+     "inpaint": "bright",
+     "ink": [
+      238,
+      230,
+      230
+     ],
+     "outline": true
+    },
+    {
+     "box": [
+      179,
+      149,
+      215,
+      157
+     ],
+     "lines": [
+      "Paralyze"
+     ],
+     "font": "LiberationSansNarrow-Regular.ttf",
+     "lh": 10,
+     "inpaint": "bright",
+     "ink": [
+      238,
+      230,
+      230
+     ],
+     "outline": true
+    },
+    {
+     "box": [
+      12,
+      158,
+      35,
+      166
+     ],
+     "lines": [
+      "Sleep"
+     ],
+     "font": "LiberationSansNarrow-Regular.ttf",
+     "lh": 10,
+     "inpaint": "bright",
+     "ink": [
+      238,
+      230,
+      230
+     ],
+     "outline": true
+    },
+    {
+     "box": [
+      46,
+      158,
+      81,
+      166
+     ],
+     "lines": [
+      "Confuse"
+     ],
+     "font": "LiberationSansNarrow-Regular.ttf",
+     "lh": 10,
+     "inpaint": "bright",
+     "ink": [
+      238,
+      230,
+      230
+     ],
+     "outline": true
+    },
+    {
+     "box": [
+      92,
+      158,
+      120,
+      166
+     ],
+     "lines": [
+      "Charm"
+     ],
+     "font": "LiberationSansNarrow-Regular.ttf",
+     "lh": 10,
+     "inpaint": "bright",
+     "ink": [
+      238,
+      230,
+      230
+     ],
+     "outline": true
+    },
+    {
+     "box": [
+      134,
+      158,
+      154,
+      166
+     ],
+     "lines": [
+      "Blind"
+     ],
+     "font": "LiberationSansNarrow-Regular.ttf",
+     "lh": 10,
+     "inpaint": "bright",
+     "ink": [
+      238,
+      230,
+      230
+     ],
+     "outline": true
+    },
+    {
+     "box": [
+      179,
+      158,
+      204,
+      166
+     ],
+     "lines": [
+      "Curse"
+     ],
+     "font": "LiberationSansNarrow-Regular.ttf",
+     "lh": 10,
+     "inpaint": "bright",
+     "ink": [
+      238,
+      230,
+      230
+     ],
+     "outline": true
+    },
+    {
+     "box": [
+      12,
+      167,
+      34,
+      175
+     ],
+     "lines": [
+      "Drain"
+     ],
+     "font": "LiberationSansNarrow-Regular.ttf",
+     "lh": 10,
+     "inpaint": "bright",
+     "ink": [
+      238,
+      230,
+      230
+     ],
+     "outline": true
+    },
+    {
+     "box": [
+      46,
+      167,
+      81,
+      175
+     ],
+     "lines": [
+      "Rasetsu"
+     ],
+     "font": "LiberationSansNarrow-Regular.ttf",
+     "lh": 10,
+     "inpaint": "bright",
+     "ink": [
+      238,
+      230,
+      230
+     ],
+     "outline": true
+    },
+    {
+     "box": [
+      92,
+      167,
+      123,
+      175
+     ],
+     "lines": [
+      "Kongou"
+     ],
+     "font": "LiberationSansNarrow-Regular.ttf",
+     "lh": 10,
+     "inpaint": "bright",
+     "ink": [
+      238,
+      230,
+      230
+     ],
+     "outline": true
+    },
+    {
+     "box": [
+      134,
+      167,
+      162,
+      175
+     ],
+     "lines": [
+      "Kujaku"
+     ],
+     "font": "LiberationSansNarrow-Regular.ttf",
+     "lh": 10,
+     "inpaint": "bright",
+     "ink": [
+      238,
+      230,
+      230
+     ],
+     "outline": true
+    },
+    {
+     "box": [
+      179,
+      167,
+      214,
+      175
+     ],
+     "lines": [
+      "Blessing"
+     ],
+     "font": "LiberationSansNarrow-Regular.ttf",
+     "lh": 10,
+     "inpaint": "bright",
+     "ink": [
+      238,
+      230,
+      230
+     ],
+     "outline": true
+    },
+    {
+     "box": [
+      12,
+      176,
+      31,
+      184
+     ],
+     "lines": [
+      "Heal"
+     ],
+     "font": "LiberationSansNarrow-Regular.ttf",
+     "lh": 10,
+     "inpaint": "bright",
+     "ink": [
+      238,
+      230,
+      230
+     ],
+     "outline": true
+    },
+    {
+     "box": [
+      46,
+      176,
+      81,
+      184
+     ],
+     "lines": [
+      "Uncurse"
+     ],
+     "font": "LiberationSansNarrow-Regular.ttf",
+     "lh": 10,
+     "inpaint": "bright",
+     "ink": [
+      238,
+      230,
+      230
+     ],
+     "outline": true
+    },
+    {
+     "box": [
+      12,
+      185,
+      63,
+      193
+     ],
+     "lines": [
+      "Unblockable"
+     ],
+     "font": "LiberationSansNarrow-Regular.ttf",
+     "lh": 10,
+     "inpaint": "bright",
+     "ink": [
+      238,
+      230,
+      230
+     ],
+     "outline": true
+    },
+    {
+     "box": [
+      100,
+      185,
+      139,
+      193
+     ],
+     "lines": [
+      "Foresight"
+     ],
+     "font": "LiberationSansNarrow-Regular.ttf",
+     "lh": 10,
+     "inpaint": "bright",
+     "ink": [
+      238,
+      230,
+      230
+     ],
+     "outline": true
+    },
+    {
+     "box": [
+      12,
+      194,
+      58,
+      202
+     ],
+     "lines": [
+      "Knockback"
+     ],
+     "font": "LiberationSansNarrow-Regular.ttf",
+     "lh": 10,
+     "inpaint": "bright",
+     "ink": [
+      238,
+      230,
+      230
+     ],
+     "outline": true
+    }
+   ],
+   "erase": [
+    [
+     76,
+     143,
+     84,
+     153
+    ],
+    [
+     97,
+     143,
+     105,
+     153
+    ],
+    [
+     123,
+     143,
+     131,
+     153
+    ],
+    [
+     142,
+     143,
+     150,
+     153
+    ],
+    [
+     162,
+     143,
+     170,
+     153
+    ],
+    [
+     182,
+     143,
+     190,
+     153
+    ],
+    [
+     201,
+     143,
+     209,
+     153
+    ],
+    [
+     222,
+     143,
+     230,
+     153
+    ],
+    [
+     85,
+     156,
+     93,
+     166
+    ],
+    [
+     112,
+     156,
+     120,
+     166
+    ],
+    [
+     140,
+     156,
+     148,
+     166
+    ],
+    [
+     167,
+     156,
+     175,
+     166
+    ],
+    [
+     194,
+     156,
+     202,
+     166
+    ],
+    [
+     222,
+     156,
+     230,
+     166
+    ],
+    [
+     29,
+     168,
+     37,
+     178
+    ],
+    [
+     56,
+     168,
+     64,
+     178
+    ],
+    [
+     84,
+     168,
+     92,
+     178
+    ],
+    [
+     112,
+     168,
+     120,
+     178
+    ],
+    [
+     140,
+     168,
+     148,
+     178
+    ],
+    [
+     167,
+     168,
+     175,
+     178
+    ],
+    [
+     194,
+     168,
+     202,
+     178
+    ],
+    [
+     222,
+     168,
+     230,
+     178
+    ],
+    [
+     45,
+     191,
+     53,
+     201
+    ],
+    [
+     98,
+     191,
+     106,
+     201
+    ],
+    [
+     213,
+     191,
+     221,
+     201
+    ],
+    [
+     13,
+     134,
+     56,
+     167
+    ]
+   ],
+   "copies": [
+    [
+     76,
+     144,
+     9,
+     10,
+     30,
+     139
+    ],
+    [
+     97,
+     144,
+     9,
+     10,
+     73,
+     139
+    ],
+    [
+     123,
+     144,
+     9,
+     10,
+     123,
+     139
+    ],
+    [
+     142,
+     144,
+     9,
+     10,
+     170,
+     139
+    ],
+    [
+     162,
+     144,
+     9,
+     10,
+     201,
+     139
+    ],
+    [
+     182,
+     144,
+     9,
+     10,
+     34,
+     148
+    ],
+    [
+     201,
+     144,
+     9,
+     10,
+     56,
+     148
+    ],
+    [
+     222,
+     144,
+     9,
+     10,
+     122,
+     148
+    ],
+    [
+     85,
+     157,
+     9,
+     10,
+     163,
+     148
+    ],
+    [
+     112,
+     157,
+     9,
+     10,
+     217,
+     148
+    ],
+    [
+     140,
+     157,
+     9,
+     10,
+     37,
+     157
+    ],
+    [
+     167,
+     157,
+     9,
+     10,
+     83,
+     157
+    ],
+    [
+     194,
+     157,
+     9,
+     10,
+     122,
+     157
+    ],
+    [
+     222,
+     157,
+     9,
+     10,
+     156,
+     157
+    ],
+    [
+     29,
+     169,
+     9,
+     10,
+     206,
+     157
+    ],
+    [
+     56,
+     169,
+     9,
+     10,
+     36,
+     166
+    ],
+    [
+     84,
+     169,
+     9,
+     10,
+     83,
+     166
+    ],
+    [
+     112,
+     169,
+     9,
+     10,
+     125,
+     166
+    ],
+    [
+     140,
+     169,
+     9,
+     10,
+     164,
+     166
+    ],
+    [
+     167,
+     169,
+     9,
+     10,
+     216,
+     166
+    ],
+    [
+     194,
+     169,
+     9,
+     10,
+     33,
+     175
+    ],
+    [
+     222,
+     169,
+     9,
+     10,
+     83,
+     175
+    ],
+    [
+     45,
+     192,
+     9,
+     10,
+     65,
+     184
+    ],
+    [
+     213,
+     192,
+     9,
+     10,
+     141,
+     184
+    ],
+    [
+     98,
+     192,
+     9,
+     10,
+     60,
+     193
+    ]
+   ]
+  },
+  {
+   "tim": "SYSTEM.ARC@0x9ad000",
+   "ja": "キャラクターの状態: 通常時 羅刹 金剛 孔雀 祝福 石化 呪詛 毒 麻痺 睡眠 混乱 魅了 暗闇",
+   "boxes": [
+    {
+     "font": "LiberationSansNarrow-Bold.ttf",
+     "size": 14,
+     "gap": 1,
+     "box": [
+      8,
+      7,
+      96,
+      35
+     ],
+     "lines": [
+      "Character",
+      "Status"
+     ],
+     "inpaint": "bright",
+     "ink": [
+      238,
+      230,
+      230
+     ],
+     "outline": true
+    },
+    {
+     "box": [
+      168,
+      8,
+      205,
+      16
+     ],
+     "lines": [
+      "[Normal]"
+     ],
+     "font": "LiberationSansNarrow-Regular.ttf",
+     "lh": 10,
+     "inpaint": "bright",
+     "ink": [
+      238,
+      230,
+      230
+     ],
+     "outline": true
+    },
+    {
+     "box": [
+      48,
+      49,
+      121,
+      57
+     ],
+     "lines": [
+      "[Rasetsu]"
+     ],
+     "font": "LiberationSansNarrow-Regular.ttf",
+     "lh": 10,
+     "inpaint": "bright",
+     "ink": [
+      238,
+      230,
+      230
+     ],
+     "outline": true
+    },
+    {
+     "box": [
+      48,
+      59,
+      121,
+      77
+     ],
+     "lines": [
+      "ATK rises",
+      "for 3 turns."
+     ],
+     "font": "LiberationSansNarrow-Regular.ttf",
+     "lh": 10,
+     "inpaint": "bright",
+     "ink": [
+      238,
+      230,
+      230
+     ],
+     "outline": true
+    },
+    {
+     "box": [
+      48,
+      85,
+      121,
+      93
+     ],
+     "lines": [
+      "[Kongou]"
+     ],
+     "font": "LiberationSansNarrow-Regular.ttf",
+     "lh": 10,
+     "inpaint": "bright",
+     "ink": [
+      238,
+      230,
+      230
+     ],
+     "outline": true
+    },
+    {
+     "box": [
+      48,
+      95,
+      121,
+      113
+     ],
+     "lines": [
+      "DEF rises",
+      "for 3 turns."
+     ],
+     "font": "LiberationSansNarrow-Regular.ttf",
+     "lh": 10,
+     "inpaint": "bright",
+     "ink": [
+      238,
+      230,
+      230
+     ],
+     "outline": true
+    },
+    {
+     "box": [
+      48,
+      124,
+      121,
+      132
+     ],
+     "lines": [
+      "[Petrify]"
+     ],
+     "font": "LiberationSansNarrow-Regular.ttf",
+     "lh": 10,
+     "inpaint": "bright",
+     "ink": [
+      238,
+      230,
+      230
+     ],
+     "outline": true
+    },
+    {
+     "box": [
+      48,
+      134,
+      121,
+      152
+     ],
+     "lines": [
+      "Can't act for",
+      "a few turns."
+     ],
+     "font": "LiberationSansNarrow-Regular.ttf",
+     "lh": 10,
+     "inpaint": "bright",
+     "ink": [
+      238,
+      230,
+      230
+     ],
+     "outline": true
+    },
+    {
+     "box": [
+      48,
+      160,
+      121,
+      168
+     ],
+     "lines": [
+      "[Curse]"
+     ],
+     "font": "LiberationSansNarrow-Regular.ttf",
+     "lh": 10,
+     "inpaint": "bright",
+     "ink": [
+      238,
+      230,
+      230
+     ],
+     "outline": true
+    },
+    {
+     "box": [
+      48,
+      170,
+      121,
+      198
+     ],
+     "lines": [
+      "Changes form;",
+      "can't attack, can",
+      "move, use items."
+     ],
+     "font": "LiberationSansNarrow-Regular.ttf",
+     "lh": 10,
+     "inpaint": "bright",
+     "ink": [
+      238,
+      230,
+      230
+     ],
+     "outline": true
+    },
+    {
+     "box": [
+      170,
+      49,
+      250,
+      57
+     ],
+     "lines": [
+      "[Kujaku]"
+     ],
+     "font": "LiberationSansNarrow-Regular.ttf",
+     "lh": 10,
+     "inpaint": "bright",
+     "ink": [
+      238,
+      230,
+      230
+     ],
+     "outline": true
+    },
+    {
+     "box": [
+      170,
+      59,
+      250,
+      77
+     ],
+     "lines": [
+      "SPR rises",
+      "for 3 turns."
+     ],
+     "font": "LiberationSansNarrow-Regular.ttf",
+     "lh": 10,
+     "inpaint": "bright",
+     "ink": [
+      238,
+      230,
+      230
+     ],
+     "outline": true
+    },
+    {
+     "box": [
+      170,
+      85,
+      250,
+      93
+     ],
+     "lines": [
+      "[Blessing]"
+     ],
+     "font": "LiberationSansNarrow-Regular.ttf",
+     "lh": 10,
+     "inpaint": "bright",
+     "ink": [
+      238,
+      230,
+      230
+     ],
+     "outline": true
+    },
+    {
+     "box": [
+      170,
+      95,
+      250,
+      113
+     ],
+     "lines": [
+      "Heals 1/4 max HP",
+      "a turn, for 3 turns."
+     ],
+     "font": "LiberationSansNarrow-Regular.ttf",
+     "lh": 10,
+     "inpaint": "bright",
+     "ink": [
+      238,
+      230,
+      230
+     ],
+     "outline": true
+    },
+    {
+     "box": [
+      131,
+      124,
+      250,
+      132
+     ],
+     "lines": [
+      "[Poison] HP -10 each turn."
+     ],
+     "font": "LiberationSansNarrow-Regular.ttf",
+     "lh": 10,
+     "inpaint": "bright",
+     "ink": [
+      238,
+      230,
+      230
+     ],
+     "outline": true
+    },
+    {
+     "box": [
+      131,
+      135,
+      250,
+      143
+     ],
+     "lines": [
+      "[Paralyze] Unable to act."
+     ],
+     "font": "LiberationSansNarrow-Regular.ttf",
+     "lh": 10,
+     "inpaint": "bright",
+     "ink": [
+      238,
+      230,
+      230
+     ],
+     "outline": true
+    },
+    {
+     "box": [
+      131,
+      146,
+      250,
+      164
+     ],
+     "lines": [
+      "[Sleep] Can't act; wakes",
+      "when attacked."
+     ],
+     "font": "LiberationSansNarrow-Regular.ttf",
+     "lh": 10,
+     "inpaint": "bright",
+     "ink": [
+      238,
+      230,
+      230
+     ],
+     "outline": true
+    },
+    {
+     "box": [
+      131,
+      167,
+      250,
+      175
+     ],
+     "lines": [
+      "[Confuse] Moves at random."
+     ],
+     "font": "LiberationSansNarrow-Regular.ttf",
+     "lh": 10,
+     "inpaint": "bright",
+     "ink": [
+      238,
+      230,
+      230
+     ],
+     "outline": true
+    },
+    {
+     "box": [
+      131,
+      179,
+      250,
+      187
+     ],
+     "lines": [
+      "[Charm] Goes to the caster."
+     ],
+     "font": "LiberationSansNarrow-Regular.ttf",
+     "lh": 10,
+     "inpaint": "bright",
+     "ink": [
+      238,
+      230,
+      230
+     ],
+     "outline": true
+    },
+    {
+     "box": [
+      131,
+      190,
+      250,
+      198
+     ],
+     "lines": [
+      "[Blind] Accuracy halved."
+     ],
+     "font": "LiberationSansNarrow-Regular.ttf",
+     "lh": 10,
+     "inpaint": "bright",
+     "ink": [
+      238,
+      230,
+      230
+     ],
+     "outline": true
+    }
+   ]
+  },
+  {
+   "tim": "SYSTEM.ARC@0x9bb000",
+   "ja": "戦闘時のコントローラ操作: L1 L2 R1 R2 □ △ ○ × START 方向キー",
+   "boxes": [
+    {
+     "font": "LiberationSansNarrow-Bold.ttf",
+     "size": 14,
+     "gap": 1,
+     "box": [
+      8,
+      7,
+      96,
+      35
+     ],
+     "lines": [
+      "Battle",
+      "Controls"
+     ],
+     "inpaint": "bright",
+     "ink": [
+      238,
+      230,
+      230
+     ],
+     "outline": true
+    },
+    {
+     "box": [
+      10,
+      54,
+      92,
+      71
+     ],
+     "lines": [
+      "[L1] Select unit",
+      "[L2] How to play"
+     ],
+     "font": "LiberationSansNarrow-Regular.ttf",
+     "lh": 10,
+     "inpaint": "bright",
+     "ink": [
+      238,
+      230,
+      230
+     ],
+     "outline": true
+    },
+    {
+     "box": [
+      162,
+      54,
+      250,
+      71
+     ],
+     "lines": [
+      "[R1] Select unit",
+      "[R2] Fade obstacles"
+     ],
+     "font": "LiberationSansNarrow-Regular.ttf",
+     "lh": 10,
+     "inpaint": "bright",
+     "ink": [
+      238,
+      230,
+      230
+     ],
+     "outline": true
+    },
+    {
+     "box": [
+      94,
+      63,
+      172,
+      90
+     ],
+     "lines": [
+      "[Square]",
+      "Check the map",
+      "(while held)"
+     ],
+     "align": "c",
+     "font": "LiberationSansNarrow-Regular.ttf",
+     "lh": 10,
+     "inpaint": "bright",
+     "ink": [
+      238,
+      230,
+      230
+     ],
+     "outline": true
+    },
+    {
+     "box": [
+      8,
+      83,
+      72,
+      100
+     ],
+     "lines": [
+      "[D-pad]",
+      "Move cursor"
+     ],
+     "align": "c",
+     "font": "LiberationSansNarrow-Regular.ttf",
+     "lh": 10,
+     "inpaint": "bright",
+     "ink": [
+      238,
+      230,
+      230
+     ],
+     "outline": true
+    },
+    {
+     "box": [
+      196,
+      84,
+      252,
+      101
+     ],
+     "lines": [
+      "[Triangle]",
+      "Menu"
+     ],
+     "align": "c",
+     "font": "LiberationSansNarrow-Regular.ttf",
+     "lh": 10,
+     "inpaint": "bright",
+     "ink": [
+      238,
+      230,
+      230
+     ],
+     "outline": true
+    },
+    {
+     "box": [
+      200,
+      109,
+      252,
+      126
+     ],
+     "lines": [
+      "[Circle]",
+      "Confirm"
+     ],
+     "align": "c",
+     "font": "LiberationSansNarrow-Regular.ttf",
+     "lh": 10,
+     "inpaint": "bright",
+     "ink": [
+      238,
+      230,
+      230
+     ],
+     "outline": true
+    },
+    {
+     "box": [
+      200,
+      171,
+      252,
+      187
+     ],
+     "lines": [
+      "[Cross]",
+      "Cancel"
+     ],
+     "align": "c",
+     "font": "LiberationSansNarrow-Regular.ttf",
+     "lh": 10,
+     "inpaint": "bright",
+     "ink": [
+      238,
+      230,
+      230
+     ],
+     "outline": true
+    },
+    {
+     "box": [
+      100,
+      173,
+      170,
+      189
+     ],
+     "lines": [
+      "[START]",
+      "End turn"
+     ],
+     "align": "c",
+     "font": "LiberationSansNarrow-Regular.ttf",
+     "lh": 10,
+     "inpaint": "bright",
+     "ink": [
+      238,
+      230,
+      230
+     ],
+     "outline": true
+    }
+   ]
+  },
+  {
    "tim": "SYSTEM.ARC@0x72800",
    "ja": "disc swap",
    "boxes": [
