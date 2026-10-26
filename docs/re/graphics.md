@@ -20,8 +20,11 @@ picture text with English: reuse the wording and style.
 - 2026-10-27: 1439 battle label sheet (4bpp; bgtext unpacks it): Battle Start, Ally/Enemy Phase, Left, Awakening,
   status icons as 3-letter tags (PSN PET PAR SLP CNF CHM BLD CRS RAS KON KUJ BLS). Battle Start and Left seen in game
   (`work/qa/labels2`); the game shows only each Japanese label's cell, so boxes follow the Japanese extents.
-- Next: title logo/menu (1427, 1474,
-  1476), help pages (1732-1735), disc swap (1431-1436), warning (1429), place plaques (1467-1471), newspaper (N_SYS).
+- 2026-10-27: title menu 1474 (New Game / Continue, seen in game `work/qa/title`), memory-card warning 1429 (+ the
+  two speech bubbles), disc-swap prompts 1431-1436 (red text inpainted from the art: `inpaint` box option).
+- Kept Japanese, as the NDS port: title logo 1427, 剣風帖 plaque 1476, the big 陽 / 陰, destination signboards
+  1467-1471 (vertical calligraphy on photos).
+- Next: help pages (1732-1735), newspaper (N_SYS).
 
 ## Static sweep (2026-10-26, `tools/tim.py sweep work/gfx/sweep`)
 

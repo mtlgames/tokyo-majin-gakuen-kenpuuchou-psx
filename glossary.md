@@ -272,6 +272,8 @@ Speaker tags as the Japanese tag names them.
 
 | JP | EN | notes |
 |---|---|---|
+| 陽之盤 / 陰之盤 | Yang Disc / Yin Disc | disc-swap pictures; "(DISC 1)" / "(DISC 2)" kept |
+| 毒 石 痺 眠 乱 魅 暗 呪 羅 剛 孔 祝 (battle icons) | PSN PET PAR SLP CNF CHM BLD CRS RAS KON KUJ BLS | 3-letter tags in 32 px cells |
 | 緋勇龍麻 | Tatsuma Hiyuu |  |
 | 蓬莱寺京一 | Kyouichi Houraiji |  |
 | 美里葵 | Aoi Misato |  |

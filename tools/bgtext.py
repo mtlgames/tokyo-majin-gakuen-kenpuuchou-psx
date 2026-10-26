@@ -9,6 +9,7 @@ sizes stay as they were. The build replaces each TIM's pixels wherever the same 
     python -X utf8 tools/bgtext.py [OUT_DIR]   -> before/after PNG sheets for review (default work/gfx/bgtext)
 """
 import json
+import random
 import struct
 import sys
 from pathlib import Path
@@ -140,6 +141,30 @@ def paint(cols, px, mask, ink, allowed, edge_from=0):
         px[i] = cache[rgb]
 
 
+def red_text(cols, px, w, box):
+    """Pure red letters and the black shadow touching them (disc-swap prompts), as a set of (x, y)."""
+    x0, y0, x1, y1 = box
+    red = {(x, y) for y in range(y0, y1 + 1) for x in range(x0, x1 + 1)
+           if (lambda r, g, b: r >= 150 and g <= 70 and b <= 70)(*cols[px[y * w + x]])}
+    return red | {(x + dx, y + dy) for x, y in red for dx in (0, 1, 2) for dy in (0, 1, 2)
+                  if x + dx <= x1 and y + dy <= y1 and sum(cols[px[(y + dy) * w + x + dx]]) <= 40}
+
+
+def inpaint(px, w, h, gone):
+    """Each pixel of gone (grown by 1) copies a random kept pixel near it: keeps the art's grain, where a mean
+    flattens noisy art into blobs and copying the nearest pixel smears streaks."""
+    gone = {(x + dx, y + dy) for x, y in gone for dx in (-1, 0, 1) for dy in (-1, 0, 1)
+            if 0 <= x + dx < w and 0 <= y + dy < h}
+    src, rnd = bytes(px), random.Random(0)
+    for x, y in sorted(gone, key=lambda p: (p[1], p[0])):
+        for r in (2, 4, 7, 12, 20):
+            near = [v * w + u for v in range(max(0, y - r), min(h, y + r + 1))
+                    for u in range(max(0, x - r), min(w, x + r + 1)) if (u, v) not in gone]
+            if len(near) >= 6:
+                px[y * w + x] = src[rnd.choice(near)]
+                break
+
+
 def redraw(item, spec):
     """item from spec['screens'] -> (original TIM, new pixel bytes)."""
     if 'banner' in item:
@@ -164,18 +189,23 @@ def redraw(item, spec):
             x0, y0, x1, y1 = b['box']
             ink = cols[ink_of(cols, [t['pix'][y * w + x] for y in range(y0, y1 + 1) for x in range(x0, x1 + 1)],
                               w, skip=empty)]
-            for y in range(y0, y1 + 1):
-                px[y * w + x0:y * w + x1 + 1] = bytes([clear]) * (x1 - x0 + 1)
+            if b.get('inpaint'):    # red text and its black shadow over art: fill from the art around them
+                inpaint(px, w, h, red_text(cols, px, w, b['box']))
+            else:
+                for y in range(y0, y1 + 1):
+                    px[y * w + x0:y * w + x1 + 1] = bytes([clear]) * (x1 - x0 + 1)
             f, lh = layout(b['lines'], b.get('font', 'texgyrepagella-bold.otf'), b.get('size', 16), x1 - x0 + 1)
             mask = render(b['lines'], [(f, lh)] * len(b['lines']), b['box'], (w, h), gap=b.get('gap', 0))
-            if 'ink' in b:      # sprite labels over the battle map: one ink and a dark outline, as the Japanese
-                ink = tuple(b['ink'])
+            ink = tuple(b.get('ink', ink))
+            if b.get('outline') or b.get('inpaint'):    # a dark outline (sprite labels) or drop shadow, as the Japanese
                 dark = min(opaque, key=lambda i: sum(cols[i]))
-                edge = mask.point(lambda a: 255 if a >= 40 else 0).filter(ImageFilter.MaxFilter(3))
+                edge = mask.point(lambda a: 255 if a >= 40 else 0)
+                edge = edge.transform(edge.size, Image.AFFINE, (1, 0, -1, 0, 1, -1)) if b.get('inpaint') \
+                    else edge.filter(ImageFilter.MaxFilter(3))
                 for i, a in enumerate(edge.tobytes()):
                     if a:
                         px[i] = dark
-            paint(cols, px, mask, ink, [clear] + opaque, edge_from=39 if 'ink' in b else 0)
+            paint(cols, px, mask, ink, [clear] + opaque, edge_from=39 if b.get('outline') or b.get('inpaint') else 0)
     elif 'card' in item:
         c, style = spec['cards'][item['card']], spec['card_style']
         # 第壱話 over the title, no furigana: the romaji reading goes in the gap between them when it fits

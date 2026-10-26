@@ -1454,7 +1454,8 @@
       255,
       176,
       0
-     ]
+     ],
+     "outline": true
     },
     {
      "box": [
@@ -1472,7 +1473,8 @@
       255,
       176,
       0
-     ]
+     ],
+     "outline": true
     },
     {
      "box": [
@@ -1490,7 +1492,8 @@
       255,
       176,
       0
-     ]
+     ],
+     "outline": true
     },
     {
      "box": [
@@ -1508,7 +1511,8 @@
       255,
       176,
       0
-     ]
+     ],
+     "outline": true
     },
     {
      "box": [
@@ -1526,7 +1530,8 @@
       255,
       176,
       0
-     ]
+     ],
+     "outline": true
     },
     {
      "box": [
@@ -1544,7 +1549,8 @@
       255,
       176,
       0
-     ]
+     ],
+     "outline": true
     },
     {
      "box": [
@@ -1562,7 +1568,8 @@
       255,
       176,
       0
-     ]
+     ],
+     "outline": true
     },
     {
      "box": [
@@ -1580,7 +1587,8 @@
       255,
       176,
       0
-     ]
+     ],
+     "outline": true
     },
     {
      "box": [
@@ -1598,7 +1606,8 @@
       255,
       176,
       0
-     ]
+     ],
+     "outline": true
     },
     {
      "box": [
@@ -1616,7 +1625,8 @@
       255,
       176,
       0
-     ]
+     ],
+     "outline": true
     },
     {
      "box": [
@@ -1634,7 +1644,8 @@
       255,
       176,
       0
-     ]
+     ],
+     "outline": true
     },
     {
      "box": [
@@ -1652,7 +1663,8 @@
       255,
       176,
       0
-     ]
+     ],
+     "outline": true
     },
     {
      "box": [
@@ -1670,7 +1682,8 @@
       255,
       176,
       0
-     ]
+     ],
+     "outline": true
     },
     {
      "box": [
@@ -1688,7 +1701,8 @@
       255,
       176,
       0
-     ]
+     ],
+     "outline": true
     },
     {
      "box": [
@@ -1706,7 +1720,8 @@
       255,
       176,
       0
-     ]
+     ],
+     "outline": true
     },
     {
      "box": [
@@ -1724,7 +1739,8 @@
       255,
       176,
       0
-     ]
+     ],
+     "outline": true
     },
     {
      "box": [
@@ -1742,7 +1758,276 @@
       255,
       176,
       0
+     ],
+     "outline": true
+    }
+   ]
+  },
+  {
+   "tim": "SYSTEM.ARC@0x15a800",
+   "ja": "初めから 続きから",
+   "boxes": [
+    {
+     "box": [
+      0,
+      0,
+      103,
+      15
+     ],
+     "lines": [
+      "New Game"
+     ],
+     "font": "LiberationSansNarrow-Bold.ttf",
+     "size": 14
+    },
+    {
+     "box": [
+      0,
+      16,
+      103,
+      31
+     ],
+     "lines": [
+      "Continue"
+     ],
+     "font": "LiberationSansNarrow-Bold.ttf",
+     "size": 14
+    }
+   ]
+  },
+  {
+   "tim": "SYSTEM.ARC@0x4c800",
+   "ja": "警告 メモリーカードが ささっていないので セーブ・ロードは 行えません。ご注意下さい。 / あら？",
+   "boxes": [
+    {
+     "box": [
+      14,
+      12,
+      152,
+      50
+     ],
+     "lines": [
+      "Warning"
+     ],
+     "size": 28,
+     "ink": [
+      200,
+      16,
+      16
      ]
+    },
+    {
+     "box": [
+      14,
+      56,
+      152,
+      130
+     ],
+     "lines": [
+      "No Memory Card",
+      "inserted, so you",
+      "cannot save or load.",
+      "Please take note."
+     ],
+     "size": 14,
+     "gap": 3,
+     "ink": [
+      200,
+      16,
+      16
+     ]
+    },
+    {
+     "box": [
+      188,
+      26,
+      211,
+      82
+     ],
+     "lines": [
+      "...",
+      "Oh?"
+     ],
+     "font": "LiberationSansNarrow-Regular.ttf",
+     "size": 11,
+     "gap": 2,
+     "ink": [
+      40,
+      40,
+      40
+     ]
+    },
+    {
+     "box": [
+      162,
+      60,
+      181,
+      84
+     ],
+     "lines": [
+      "..."
+     ],
+     "font": "LiberationSansNarrow-Regular.ttf",
+     "size": 11,
+     "ink": [
+      40,
+      40,
+      40
+     ]
+    }
+   ]
+  },
+  {
+   "tim": "SYSTEM.ARC@0x72800",
+   "ja": "disc swap",
+   "boxes": [
+    {
+     "box": [
+      18,
+      92,
+      300,
+      135
+     ],
+     "lines": [
+      "Please insert the",
+      "Yang Disc (DISC 1)."
+     ],
+     "size": 16,
+     "gap": 2,
+     "ink": [
+      255,
+      0,
+      0
+     ],
+     "inpaint": true
+    }
+   ]
+  },
+  {
+   "tim": "SYSTEM.ARC@0x85800",
+   "ja": "disc swap",
+   "boxes": [
+    {
+     "box": [
+      18,
+      92,
+      300,
+      135
+     ],
+     "lines": [
+      "Please wait a moment."
+     ],
+     "size": 16,
+     "gap": 2,
+     "ink": [
+      255,
+      0,
+      0
+     ],
+     "inpaint": true
+    }
+   ]
+  },
+  {
+   "tim": "SYSTEM.ARC@0x98800",
+   "ja": "disc swap",
+   "boxes": [
+    {
+     "box": [
+      18,
+      92,
+      300,
+      135
+     ],
+     "lines": [
+      "This is not the",
+      "Yang Disc (DISC 1)."
+     ],
+     "size": 16,
+     "gap": 2,
+     "ink": [
+      255,
+      0,
+      0
+     ],
+     "inpaint": true
+    }
+   ]
+  },
+  {
+   "tim": "SYSTEM.ARC@0xab800",
+   "ja": "disc swap",
+   "boxes": [
+    {
+     "box": [
+      18,
+      92,
+      300,
+      135
+     ],
+     "lines": [
+      "Please insert the",
+      "Yin Disc (DISC 2)."
+     ],
+     "size": 16,
+     "gap": 2,
+     "ink": [
+      255,
+      0,
+      0
+     ],
+     "inpaint": true
+    }
+   ]
+  },
+  {
+   "tim": "SYSTEM.ARC@0xbe800",
+   "ja": "disc swap",
+   "boxes": [
+    {
+     "box": [
+      18,
+      92,
+      300,
+      135
+     ],
+     "lines": [
+      "Please wait a moment."
+     ],
+     "size": 16,
+     "gap": 2,
+     "ink": [
+      255,
+      0,
+      0
+     ],
+     "inpaint": true
+    }
+   ]
+  },
+  {
+   "tim": "SYSTEM.ARC@0xd1800",
+   "ja": "disc swap",
+   "boxes": [
+    {
+     "box": [
+      18,
+      92,
+      300,
+      135
+     ],
+     "lines": [
+      "This is not the",
+      "Yin Disc (DISC 2)."
+     ],
+     "size": 16,
+     "gap": 2,
+     "ink": [
+      255,
+      0,
+      0
+     ],
+     "inpaint": true
     }
    ]
   },

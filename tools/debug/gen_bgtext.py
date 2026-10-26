@@ -128,7 +128,26 @@ screens.append({'tim': 'SYSTEM.ARC@0x10a800', 'ja': '戦闘開始 味方之行�
     {'box': [32 * (i % 8), 192 + 32 * (i // 8), 32 * (i % 8) + 31, 222 + 31 * (i // 8)], 'lines': [s], 'font': anton,
      'size': 16} for i, s in enumerate(icons)]})
 for b in screens[-1]['boxes']:
-    b['ink'] = [255, 176, 0]
+    b.update(ink=[255, 176, 0], outline=True)
+# title menu (NDS title.json wording) and the no-memory-card warning (wording as the save screens)
+narrow_reg = 'LiberationSansNarrow-Regular.ttf'
+screens += [
+    {'tim': 'SYSTEM.ARC@0x15a800', 'ja': '初めから 続きから', 'boxes': [
+        {'box': [0, 0, 103, 15], 'lines': ['New Game'], 'font': narrow, 'size': 14},
+        {'box': [0, 16, 103, 31], 'lines': ['Continue'], 'font': narrow, 'size': 14}]},
+    {'tim': 'SYSTEM.ARC@0x4c800', 'ja': '警告 メモリーカードが ささっていないので セーブ・ロードは 行えません。ご注意下さい。 / あら？', 'boxes': [
+        {'box': [14, 12, 152, 50], 'lines': ['Warning'], 'size': 28, 'ink': [200, 16, 16]},
+        {'box': [14, 56, 152, 130], 'lines': ['No Memory Card', 'inserted, so you', 'cannot save or load.', 'Please take note.'],
+         'size': 14, 'gap': 3, 'ink': [200, 16, 16]},
+        # two speech bubbles: 「…あら？」 right, 「……」 left
+        {'box': [188, 26, 211, 82], 'lines': ['...', 'Oh?'], 'font': narrow_reg, 'size': 11, 'gap': 2, 'ink': [40, 40, 40]},
+        {'box': [162, 60, 181, 84], 'lines': ['...'], 'font': narrow_reg, 'size': 11, 'ink': [40, 40, 40]}]}]
+# disc-swap prompts on the 陽 / 陰 art: 陽之盤 = Yang Disc, 陰之盤 = Yin Disc (the big 陽 / 陰 stays, as the logo)
+for off, lines in ((0x72800, ['Please insert the', 'Yang Disc (DISC 1).']), (0x85800, ['Please wait a moment.']),
+                   (0x98800, ['This is not the', 'Yang Disc (DISC 1).']), (0xab800, ['Please insert the', 'Yin Disc (DISC 2).']),
+                   (0xbe800, ['Please wait a moment.']), (0xd1800, ['This is not the', 'Yin Disc (DISC 2).'])):
+    screens.append({'tim': f'SYSTEM.ARC@{off:#x}', 'ja': 'disc swap', 'boxes': [
+        {'box': [18, 92, 300, 135], 'lines': lines, 'size': 16, 'gap': 2, 'ink': [255, 0, 0], 'inpaint': True}]})
 # chapter cards on portraits (SYSTEM.ARC, sweep 1477-1502), same order as the full-screen cards
 for i, n in enumerate(range(1477, 1503)):
     screens.append({'tim': key(n), 'portrait': i})
