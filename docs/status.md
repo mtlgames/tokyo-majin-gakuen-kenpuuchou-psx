@@ -95,7 +95,8 @@ Updated at the end of every session. Keep it to what the next session needs; his
      reached by `warp.py 07_1 --state-out` then emu.py `--state-in work/states/07_1.sstate --mash-key r1+circle`,
      letters at ~f12400-14800). NEXT: name entry screen; in-game checks still missing for the newspaper viewer,
      help pages 1732-1735, disc-swap/warning screens, plaques, blackboard (EX/S26_1), card (S04_2), letter (OL/S18_A),
-     D20 photo signs (the state + r1+circle mash route above may reach those behind choices).
+     D20 photo signs except the 氷 flags (ICE seen in 15_1 via the state + r1+circle mash route, ~f20400; the same
+     run on 17_1 timed out before 池袋駅).
 - **Known limits:** odd-length speaker names leave a half-cell gap before `]` (fixed 12 px cells). Pair pool may run
   short for the full script (~2,892 codes): fallback = free level-1 kanji codes.
 - **Open bugs:** none.
