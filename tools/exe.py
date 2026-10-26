@@ -7,6 +7,7 @@ Messages: EXE-<RAM address>.
     python -X utf8 tools/exe.py extract      # -> script/ja/EXE.json
     python -X utf8 tools/exe.py roundtrip    # re-encoding the Japanese gives the original EXE
 """
+import bisect
 import functools
 import json
 import re
@@ -17,6 +18,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 PATH = 'SLPS_014.32'
 BASE = 0x8000F800                                   # RAM address = file offset + BASE
+GP = 0x80103A58                                     # set at 0x800B1F3C
 POOLS = ((0x800, 0x9000), (0xF4000, None))          # file offsets
 STR = re.compile(rb'[^\0]+\0')
 FULL = re.compile(r'[　-ヿ一-鿿！-～]')
@@ -86,10 +88,15 @@ def pointers(exe):
 
 
 def code_refs(exe):
-    """Addresses built by a lui then an addiu/ori on the same register (within 11 instructions)."""
+    """Addresses built by a lui then an addiu/ori on the same register (within 11 instructions), and string starts
+    reached by $gp + offset (addiu, or the loads of an inlined `char buf[] = "..."` copy: 0x80029B84 copies ロード)."""
     words = struct.unpack_from(f'<{len(exe) // 4}I', exe)
     out = []
     for i, w in enumerate(words):
+        if w >> 26 in (0x09, 0x23) and (w >> 21) & 31 == 28:
+            a = GP + (w & 0xFFFF) - (0x10000 if w & 0x8000 else 0)
+            if POOLS[1][0] + BASE <= a < BASE + len(exe) and a % 4 == 0 and exe[a - BASE - 1] == 0:
+                out.append(a)
         if w >> 26 != 0x0F:
             continue
         rt = (w >> 16) & 31
@@ -118,7 +125,7 @@ def parse(exe, debug=False):
             s = exe[o:end].decode('cp932')
         except UnicodeDecodeError:
             return None
-        if not FULL.search(s) or HALF_KANA.search(s) or re.search(r'[\0-\x09\x0b\x0c\x0e-\x1f\x7f]', s) \
+        if not FULL.search(s) or HALF_KANA.search(s) or re.search(r'[\0-\x09\x0b\x0c\x0e-\x1f\x7f-]', s) \
                 or ('\n' in s) != debug:
             return None
         return s
@@ -136,6 +143,54 @@ def parse(exe, debug=False):
             while end < len(exe) and exe[end] == 0 and not (end % 4 == 0 and r.get(end + BASE)):
                 end += 1
             out.append({'id': f'EXE-{o + BASE:08X}', 'text': s, 'slot': end - o, 'fixed': o + BASE in code})
+    if not debug:
+        for m, n in zip(out, inline_copies(exe, out)):
+            if n:
+                m['copy'], m['fixed'] = n, True
+    return out
+
+
+LOADS = {0x20: 1, 0x21: 2, 0x23: 4, 0x24: 1, 0x25: 2, 0x22: 'lwl', 0x26: 'lwr'}
+
+
+def inline_copies(exe, msgs):
+    """[bytes copied or 0] per message: `char buf[] = "..."` initialisers, which the compiler turns into lw/lh/lb
+    (lwl/lwr) from a literal built by lui (+addiu) or $gp + offset. They copy the Japanese size, NUL included, so
+    the English needs its NUL inside that."""
+    spans = []
+    for m in msgs:
+        o = offset(m['id'])
+        spans.append((o + BASE, o + BASE + (exe.index(b'\0', o) - o + 4 & ~3)))
+    starts = [lo for lo, _ in spans]
+    out = [0] * len(msgs)
+    words = struct.unpack_from(f'<{len(exe) // 4}I', exe)
+
+    def load(x, base):
+        off = x & 0xFFFF
+        ea = base + off - (0x10000 if off & 0x8000 else 0)
+        n = LOADS[x >> 26]
+        end = ea + 1 if n == 'lwl' else (ea | 3) + 1 if n == 'lwr' else ea + n
+        k = bisect.bisect_right(starts, ea) - 1
+        if k >= 0 and ea < spans[k][1]:
+            out[k] = max(out[k], end - spans[k][0])
+
+    for i, w in enumerate(words):
+        op = w >> 26
+        if op in LOADS and (w >> 21) & 31 == 28:
+            load(w, GP)
+        if op != 0x0F:
+            continue
+        r, base = (w >> 16) & 31, (w & 0xFFFF) << 16
+        for x in words[i + 1:i + 13]:
+            xo = x >> 26
+            if xo in LOADS and (x >> 21) & 31 == r:
+                load(x, base)
+            if xo == 0x09 and (x >> 21) & 31 == r and (x >> 16) & 31 == r:
+                lo = x & 0xFFFF
+                base += lo - (0x10000 if lo & 0x8000 else 0)
+                continue
+            if ((x >> 11) & 31 if xo == 0 else (x >> 16) & 31 if 0x08 <= xo < 0x28 else None) == r:
+                break
     return out
 
 
@@ -153,6 +208,13 @@ def width(m):
 def encode_en(m, en):
     """English -> slot bytes (pair-encoded, rows CR-joined, no wider or taller than the Japanese). ValueError if not.
     shortcut: window widths are the Japanese ones until measured in game"""
+    b = _encode_en(m, en)
+    if len(b) >= m.get('copy', len(b) + 1):
+        raise ValueError(f'{m["id"]}: {len(b) + 1} bytes, code copies {m["copy"]} (inline initialiser)')
+    return b
+
+
+def _encode_en(m, en):
     import glyphs
     if m['id'] in PACKED:
         cells, labels = PACKED[m['id']], en.split('|')

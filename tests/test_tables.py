@@ -57,6 +57,15 @@ pre = len(exe.encode_en(ms['EXE-80104DC0'], en['EXE-80104DC0']))
 for g in ('EXE-80104DC8', 'EXE-80104DD0', 'EXE-80104DD8', 'EXE-80104DE0'):
     assert pre + len(exe.encode_en(ms[g], en[g])) < 16, g
 
+# ロード is copied by $gp loads (lw/lh/lb, 7 bytes) at 0x80029B84: it stays in place and keeps its NUL inside 7 bytes
+m = ms['EXE-80103AEC']
+assert m['fixed'] and m['copy'] == 7 and len(exe.encode_en(m, 'Loading')) < 7     # a 3-cell strip
+try:
+    exe.encode_en(dict(m, copy=4), 'Load')
+    raise AssertionError('4 bytes into a 4-byte inline copy')
+except ValueError:
+    pass
+
 # packed labels keep every label on its cells (the code blits fixed 12 px slices)
 m = next(m for m in exe.parse(orig) if m['id'] == 'EXE-800112F0')
 assert len(exe.encode_en(m, 'Details|Close|Select unit')) == len(m['text'].encode('cp932'))

@@ -12,7 +12,7 @@ Updated at the end of every session. Keep it to what the next session needs; his
   chapter repeats -> first English (lines under 12 chars skipped; chat choices unify only under the same question),
   plus house style (JP ！？ = "!?", captions "X -- Y" where they fit). `tm.py export` -> script/tm_ps1.json
   (36,619 PS1 lines for the NDS repo, D14). Build warnings ("needs 4 rows", "holds 7 cells") = overflow: fix them.
-  Last build 2026-10-26: 1,866 of 2,892 letter pairs used.
+  Last build 2026-10-26: 2,607 of 2,892 letter pairs used.
 - **Done (2026-10-25):**
   - Step 0, recon (`docs/re/`), D1-D17.
   - Phase 2: `tools/debug/warp.py` reaches all 72 scenario parts from a cold boot (disc 2 for 14-23), shots checked.
@@ -49,8 +49,12 @@ Updated at the end of every session. Keep it to what the next session needs; his
      `exe.FIELDS` (traced): club names centred on the screen (20 cells); address forms (table 0x800FAA38, = prNN,
      7 cells). glyphs.NAME_CELLS from the entry boxes: pm/pn 3, pa 6. FIXED: 福袋・+god strcat into a 16-byte
      stack buffer (0x80092660) overflowed with "Lucky Bag"+"Byakko"; now packed 4+3 cells, test guards it.
-     strcpy/strcat audit (100 sites): no other constant-source growth; 40 sites copy from records/registers
-     (names, items: EVENT sizes cover those known). Still Japanese: 射界/耐性 (1-cell vertical, code-fixed),
+     Copy-site audit DONE 2026-10-26 (`tools/debug/copysites.py`, docs/re/text.md §Copy sites): 186 strcpy/strcat/
+     sprintf calls, all safe. FIXED: inline `char buf[] = "..."` copies via $gp: "Load"/"Save" had moved away from
+     where 0x80029B84 copies them (save screen header); `exe.inline_copies` now pins such strings and caps their
+     English at the copied size. 8 $gp-only labels newly extracted; translated Name (verified on a fresh save),
+     From, Detour, <Ally>/<Foe> (item-drop box, with "  Effect "), B (Old School floor): the last four not yet seen
+     on screen; ＬＶ, －－－ kept. Still Japanese: 射界/耐性 (1-cell vertical, code-fixed),
      如月骨董品店 (6 cells), emotion row, 6 untraced `exe.PACKED` sets, KEEP_JP grids. Short forms (D9 flagged):
      "News Club" (新聞部, 3-cell VRAM label), "Enter Old School?". EXE free space is nearly gone.
   2. Phase 6 rest. Battle playtest 2026-10-26 (`work/play/battle-en2`, `work/play/kyou`): FIXED the formation

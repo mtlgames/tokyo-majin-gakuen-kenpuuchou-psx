@@ -127,3 +127,17 @@ Second glyph indexer `0x800228D4` (status screen, name entry; table-driven per h
 0x800F5C1C) agrees with `font.jis_index` for every pool code (checked).
 - Name entry: pressing circle on the grid types the char under the cursor (0x8007C478 writes the slot): an r1+circle
   mash across a name screen fills slots with 亜. Mash R1 only up to each entry screen.
+- **Copy sites - verified (disasm, 2026-10-26; `tools/debug/copysites.py`).** $gp = 0x80103A58 (set at 0x800B1F3C).
+  strcpy 0x800B2AA8, strcat 0x800B2988, sprintf 0x800B3538: 186 calls. Literal and table sources: only the lucky-bag
+  gods grew (handled). The 58 with runtime sources are all safe: number strings from 0x80022590 (value, digits, buf
+  -> v0), ;1 / \DATA\%s.ARC file names, %3d formats, EVENT records (unit names 7 B, combo / technique records at
+  [0x801053F0] (37 x 62 B) / [0x801053F8], sized by event.py), hero surname / given (record +1 / +8, 6 B),
+  the memory-card title template 0x800F5D70 (data, never translated). Rule that keeps buffers safe: each source class
+  stays within its longest Japanese entry. Exceptions: speaker names 0x800FADB8 (strcmp only, 0x800776B0) and
+  address forms 0x800FAA38 (expanded byte by byte into dialogue, budgeted by the scenario).
+- **Inline initialisers** (`char buf[] = "..."`): the compiler copies the literal with lw/lh/lb (lwl/lwr) from
+  lui(+addiu) or $gp + offset, the Japanese size with its NUL (0x80029B84 copies ロード as 7 bytes; 0x80035384 9 bytes
+  from 0x80011164). `exe.inline_copies` finds them: such strings are pinned and their English needs its NUL inside
+  `copy` bytes. Before 2026-10-26 the $gp ones were movable: "Load" / "Save" moved and the save screen header read
+  other strings' bytes. 8 labels reached only by $gp joined the extraction then (ＬＶ, 名前, 出身地, 寄り道, －－－,
+  ＜味方, ＜攻撃, 地下).

@@ -177,7 +177,8 @@
   "id": "EXE-80010A80",
   "text": "方陣技：Ｎｏ．",
   "slot": 16,
-  "fixed": true
+  "fixed": true,
+  "copy": 15
  },
  {
   "id": "EXE-80010A90",
@@ -441,19 +442,22 @@
   "id": "EXE-80011154",
   "text": "合計獲得金額￥",
   "slot": 16,
-  "fixed": true
+  "fixed": true,
+  "copy": 15
  },
  {
   "id": "EXE-80011164",
   "text": "倒した数",
   "slot": 12,
-  "fixed": true
+  "fixed": true,
+  "copy": 9
  },
  {
   "id": "EXE-80011170",
   "text": "倒れた回数",
   "slot": 12,
-  "fixed": true
+  "fixed": true,
+  "copy": 11
  },
  {
   "id": "EXE-8001117C",
@@ -4311,7 +4315,8 @@
   "id": "EXE-80016FE4",
   "text": "履歴表示",
   "slot": 12,
-  "fixed": true
+  "fixed": true,
+  "copy": 9
  },
  {
   "id": "EXE-80016FF0",
@@ -4323,19 +4328,22 @@
   "id": "EXE-80017030",
   "text": "獲得金額￥",
   "slot": 12,
-  "fixed": true
+  "fixed": true,
+  "copy": 11
  },
  {
   "id": "EXE-8001703C",
   "text": "倒した数",
   "slot": 12,
-  "fixed": true
+  "fixed": true,
+  "copy": 9
  },
  {
   "id": "EXE-80017048",
   "text": "倒れた回数",
   "slot": 16,
-  "fixed": true
+  "fixed": true,
+  "copy": 11
  },
  {
   "id": "EXE-80017070",
@@ -5115,13 +5123,15 @@
   "id": "EXE-80103AEC",
   "text": "ロード",
   "slot": 8,
-  "fixed": false
+  "fixed": true,
+  "copy": 7
  },
  {
   "id": "EXE-80103AF4",
   "text": "セーブ",
   "slot": 8,
-  "fixed": false
+  "fixed": true,
+  "copy": 7
  },
  {
   "id": "EXE-80103AFC",
@@ -5148,6 +5158,13 @@
   "fixed": true
  },
  {
+  "id": "EXE-80103B14",
+  "text": "ＬＶ　",
+  "slot": 8,
+  "fixed": true,
+  "copy": 7
+ },
+ {
   "id": "EXE-80103B1C",
   "text": "　　　",
   "slot": 8,
@@ -5160,10 +5177,24 @@
   "fixed": true
  },
  {
+  "id": "EXE-80103B28",
+  "text": "名前　",
+  "slot": 8,
+  "fixed": true,
+  "copy": 7
+ },
+ {
   "id": "EXE-80103B30",
   "text": "　",
   "slot": 4,
   "fixed": true
+ },
+ {
+  "id": "EXE-80103B3C",
+  "text": "出身地",
+  "slot": 8,
+  "fixed": true,
+  "copy": 7
  },
  {
   "id": "EXE-80103B44",
@@ -5362,6 +5393,20 @@
   "text": "話",
   "slot": 4,
   "fixed": true
+ },
+ {
+  "id": "EXE-80103C90",
+  "text": "寄り道",
+  "slot": 8,
+  "fixed": true,
+  "copy": 7
+ },
+ {
+  "id": "EXE-80103C98",
+  "text": "－－－",
+  "slot": 8,
+  "fixed": true,
+  "copy": 7
  },
  {
   "id": "EXE-80103CA0",
@@ -5601,7 +5646,8 @@
   "id": "EXE-80103DFC",
   "text": "【",
   "slot": 4,
-  "fixed": true
+  "fixed": true,
+  "copy": 3
  },
  {
   "id": "EXE-80103E00",
@@ -6474,6 +6520,20 @@
   "fixed": true
  },
  {
+  "id": "EXE-801047A8",
+  "text": "＜味方",
+  "slot": 8,
+  "fixed": true,
+  "copy": 7
+ },
+ {
+  "id": "EXE-801047B0",
+  "text": "＜攻撃",
+  "slot": 8,
+  "fixed": true,
+  "copy": 7
+ },
+ {
   "id": "EXE-801047C8",
   "text": "音響",
   "slot": 8,
@@ -6520,6 +6580,13 @@
   "text": "あり",
   "slot": 8,
   "fixed": true
+ },
+ {
+  "id": "EXE-80104800",
+  "text": "地下",
+  "slot": 8,
+  "fixed": true,
+  "copy": 5
  },
  {
   "id": "EXE-80104808",
@@ -6668,7 +6735,7 @@
  {
   "id": "EXE-80104890",
   "text": "縮小",
-  "slot": 12,
+  "slot": 8,
   "fixed": true
  },
  {
