@@ -31,6 +31,13 @@ Updated at the end of every session. Keep it to what the next session needs; his
 - **Next:**
   1. Renderer checks for the tables in the marker build: battle goal/place/unit names, item and equipment
      windows, combo cut-in. Kana readings (EVENT *-kana) left Japanese until a screen shows them.
+     Battle windows 2026-10-26 (playtest `work/play/itemwin`, route replayable with `play.py --route`): command
+     menu, skill list, technique and equipment descriptions, unit list, unit/terrain info boxes all fit. FIXED: map
+     menu rows blit a per-row px width (bytes 0x80103D18, `exe.MAP_MENU`): build sets them from the English
+     ("Gath" -> "Gather", stray glyph after Retry gone); unit-list header icon covers cell 0 ("  Weapon").
+     Not checked: item list / item descriptions (hero has no items in battle 1). Still Japanese: HUD 第 of
+     "第1 Turn" (not an EXE string: the 第 xrefs are struct offsets), "3マス" range unit (not in EXE), 弱点/強弱
+     (PACKED None), birthday/blood. "Hone"/"Γatsuma" in shots = 512-px mode squeezed to 642 px by the capture.
      Chat: DONE 2026-10-25 (marker shows tag, opening, 3 choices, reply; schedule list shows EVENT name ids):
      `warp.py 01_2 --party 0,1,2,3,4 --frames 30000 --state-out` ends on the schedule screen, route in
      `docs/re/text.md` §Character table; states `work/states/{sched_party,01_chat}[-marker].sstate`. Chat box

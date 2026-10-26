@@ -147,6 +147,10 @@ def _all():
     if errors:
         print(f'{len(errors)} messages left Japanese (overflow):', *errors[:20], sep='\n  ')
     exe = bytearray(exe_str.rebuild(exe, new))
+    # map menu (0x8003E88C): each row blits this many px of its label, centred in 72; 集合し showed only 集合
+    for i, mid in enumerate(exe_str.MAP_MENU):
+        if mid in new:
+            exe[exe_str.MAP_MENU_WIDTHS - font.EXE_BASE + i] = min(72, len(new[mid]) // 2 * 12)
     for addr, old, new in EXE_PATCH:
         o = addr - font.EXE_BASE
         assert exe[o:o + 4] == old.to_bytes(4, 'little'), hex(addr)

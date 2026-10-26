@@ -40,6 +40,9 @@ TABLES = ((0x80103D60, 0x80103DF8), (0x80104E50, 0x80104EDC))
 # how each character addresses the hero (0x800FAA38 + 4*(3*char + form), read by 0x80067240) is dialogue's prNN,
 # which the scenario budgets at glyphs.PR_CELLS
 FIELDS = {(0x80103B48, 0x80103BD0): 20, (0x80010C6C, 0x80010C70): 20, (0x80104AF4, 0x80104B84): 7}
+# battle map menu (pointer table 0x800F65E8) and its row widths in px (bytes; build.py sets them from the English)
+MAP_MENU = ('EXE-80011340', 'EXE-80011334', 'EXE-80103CE0', 'EXE-80011328', 'EXE-8001131C')
+MAP_MENU_WIDTHS = 0x80103D18
 # stay Japanese whatever script/en holds: name-entry kana/A-Z grids (typing reads the code under the cursor), the
 # digit table, column grids laid out with full-width spaces (birthday, history headers) until each is traced
 KEEP_JP = ((0x8001778C, 0x80017AD8), (0x80018338, 0x8001833C), (0x80016FF0, 0x80016FF4), (0x800176FC, 0x80017700),
@@ -55,7 +58,8 @@ PACKED = {'EXE-800112D4': (7, 4, 2),       # 敵味方切り替え 並び替え 
           'EXE-80017734': (2, 5, 2, 4),    # 苗字, 名前: the name-entry boxes sit on the spaces after each label
           'EXE-80017718': (3, 10),         # あだ名 (nickname entry)
           'EXE-800176E0': (3, 10),         # 出身地 (hometown entry)
-          'EXE-80011218': (3, 6, 4, 4, 4),     # 　武器 装飾品１ 装飾品２ header, values drawn on the spaces
+          # 　武器 装飾品１ 装飾品２ header, values drawn on the spaces; an icon covers each label's first cell
+          'EXE-80011218': (4, 5, 4, 4, 4),
           'EXE-80016D80': (2, 3),          # はい いいえ
           'EXE-80017578': None,            # 愛同喜友悩悲怒冷無 emotion row
           # 0x80092660 strcpys 福袋・ then strcats a god into a 16-byte stack buffer, drawn in a 7-cell field:
