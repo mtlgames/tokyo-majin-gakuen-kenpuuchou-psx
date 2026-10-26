@@ -8,6 +8,14 @@
   "title_font": "Anton-Regular.ttf",
   "title_size": 34
  },
+ "banner_right": [
+  "Victory",
+  "Goal",
+  "",
+  "Defeat",
+  "all",
+  "enemies"
+ ],
  "cards": [
   {
    "ja": "第壱話 転校生",
@@ -1271,6 +1279,724 @@
   {
    "tim": "EX/S26_1.ARC@0x145000",
    "card": 25
+  },
+  {
+   "tim": "SYSTEM.ARC@0x163000",
+   "portrait": 0
+  },
+  {
+   "tim": "SYSTEM.ARC@0x168000",
+   "portrait": 1
+  },
+  {
+   "tim": "SYSTEM.ARC@0x16d000",
+   "portrait": 2
+  },
+  {
+   "tim": "SYSTEM.ARC@0x172000",
+   "portrait": 3
+  },
+  {
+   "tim": "SYSTEM.ARC@0x177000",
+   "portrait": 4
+  },
+  {
+   "tim": "SYSTEM.ARC@0x17c000",
+   "portrait": 5
+  },
+  {
+   "tim": "SYSTEM.ARC@0x181000",
+   "portrait": 6
+  },
+  {
+   "tim": "SYSTEM.ARC@0x186000",
+   "portrait": 7
+  },
+  {
+   "tim": "SYSTEM.ARC@0x18b000",
+   "portrait": 8
+  },
+  {
+   "tim": "SYSTEM.ARC@0x190000",
+   "portrait": 9
+  },
+  {
+   "tim": "SYSTEM.ARC@0x195000",
+   "portrait": 10
+  },
+  {
+   "tim": "SYSTEM.ARC@0x19a000",
+   "portrait": 11
+  },
+  {
+   "tim": "SYSTEM.ARC@0x19f000",
+   "portrait": 12
+  },
+  {
+   "tim": "SYSTEM.ARC@0x1a4000",
+   "portrait": 13
+  },
+  {
+   "tim": "SYSTEM.ARC@0x1a9000",
+   "portrait": 14
+  },
+  {
+   "tim": "SYSTEM.ARC@0x1ae000",
+   "portrait": 15
+  },
+  {
+   "tim": "SYSTEM.ARC@0x1b3000",
+   "portrait": 16
+  },
+  {
+   "tim": "SYSTEM.ARC@0x1b8000",
+   "portrait": 17
+  },
+  {
+   "tim": "SYSTEM.ARC@0x1bd000",
+   "portrait": 18
+  },
+  {
+   "tim": "SYSTEM.ARC@0x1c2000",
+   "portrait": 19
+  },
+  {
+   "tim": "SYSTEM.ARC@0x1c7000",
+   "portrait": 20
+  },
+  {
+   "tim": "SYSTEM.ARC@0x1cc000",
+   "portrait": 21
+  },
+  {
+   "tim": "SYSTEM.ARC@0x1d1000",
+   "portrait": 22
+  },
+  {
+   "tim": "SYSTEM.ARC@0x1d6000",
+   "portrait": 23
+  },
+  {
+   "tim": "SYSTEM.ARC@0x1db000",
+   "portrait": 24
+  },
+  {
+   "tim": "SYSTEM.ARC@0x1e0000",
+   "portrait": 25
+  },
+  {
+   "tim": "SYSTEM.ARC@0x3eb800",
+   "ja": "真神学園高校 体育館裏 / 佐久間を倒せ",
+   "banner": {
+    "left": [
+     "Magami",
+     "High",
+     "School",
+     "",
+     "Behind",
+     "the Gym"
+    ],
+    "right": [
+     "Victory",
+     "Goal",
+     "",
+     "Defeat",
+     "Sakuma"
+    ]
+   }
+  },
+  {
+   "tim": "SYSTEM.ARC@0x3f2000",
+   "ja": "真神学園高校 レスリング部 / 醍醐を倒せ",
+   "banner": {
+    "left": [
+     "Magami",
+     "High",
+     "School",
+     "",
+     "Wrestling",
+     "Club"
+    ],
+    "right": [
+     "Victory",
+     "Goal",
+     "",
+     "Defeat",
+     "Daigo"
+    ]
+   }
+  },
+  {
+   "tim": "SYSTEM.ARC@0x3f8800",
+   "ja": "真神学園高校 旧校舎内",
+   "banner": {
+    "left": [
+     "Magami",
+     "High",
+     "School",
+     "",
+     "Old",
+     "School",
+     "Building"
+    ]
+   }
+  },
+  {
+   "tim": "SYSTEM.ARC@0x3ff000",
+   "ja": "新宿区中央公園",
+   "banner": {
+    "left": [
+     "Shinjuku",
+     "Central",
+     "Park"
+    ]
+   }
+  },
+  {
+   "tim": "SYSTEM.ARC@0x405800",
+   "ja": "渋谷区路地裏",
+   "banner": {
+    "left": [
+     "Shibuya",
+     "Back",
+     "Alley"
+    ]
+   }
+  },
+  {
+   "tim": "SYSTEM.ARC@0x40c000",
+   "ja": "渋谷区 代々木公園 / 唐栖を倒せ",
+   "banner": {
+    "left": [
+     "Shibuya",
+     "",
+     "Yoyogi",
+     "Park"
+    ],
+    "right": [
+     "Victory",
+     "Goal",
+     "",
+     "Defeat",
+     "Karasu"
+    ]
+   }
+  },
+  {
+   "tim": "SYSTEM.ARC@0x412800",
+   "ja": "夢の砂漠 / 嵯峨野を倒せ",
+   "banner": {
+    "left": [
+     "Desert",
+     "of",
+     "Dreams"
+    ],
+    "right": [
+     "Victory",
+     "Goal",
+     "",
+     "Defeat",
+     "Sagaya"
+    ]
+   }
+  },
+  {
+   "tim": "SYSTEM.ARC@0x419000",
+   "ja": "鎧扇寺高校 空手部",
+   "banner": {
+    "left": [
+     "Gaisenji",
+     "High",
+     "",
+     "Karate",
+     "Club"
+    ]
+   }
+  },
+  {
+   "tim": "SYSTEM.ARC@0x41f800",
+   "ja": "杉並区 工事現場",
+   "banner": {
+    "left": [
+     "Suginami",
+     "",
+     "Building",
+     "Site"
+    ]
+   }
+  },
+  {
+   "tim": "SYSTEM.ARC@0x426000",
+   "ja": "品川区廃屋",
+   "banner": {
+    "left": [
+     "Shinagawa",
+     "Ruined",
+     "House"
+    ]
+   }
+  },
+  {
+   "tim": "SYSTEM.ARC@0x42c800",
+   "ja": "品川区 地下生物研究所",
+   "banner": {
+    "left": [
+     "Shinagawa",
+     "",
+     "Under-",
+     "ground",
+     "Biology",
+     "Lab"
+    ]
+   }
+  },
+  {
+   "tim": "SYSTEM.ARC@0x433000",
+   "ja": "港区下水道",
+   "banner": {
+    "left": [
+     "Minato",
+     "Sewers"
+    ]
+   }
+  },
+  {
+   "tim": "SYSTEM.ARC@0x439800",
+   "ja": "ダゴンの 地下神殿",
+   "banner": {
+    "left": [
+     "Dagon's",
+     "",
+     "Under-",
+     "ground",
+     "Temple"
+    ]
+   }
+  },
+  {
+   "tim": "SYSTEM.ARC@0x440000",
+   "ja": "江戸川区 地下洞窟",
+   "banner": {
+    "left": [
+     "Edogawa",
+     "",
+     "Under-",
+     "ground",
+     "Cave"
+    ]
+   }
+  },
+  {
+   "tim": "SYSTEM.ARC@0x446800",
+   "ja": "盲目の者の神殿",
+   "banner": {
+    "left": [
+     "Temple",
+     "of the",
+     "Blind",
+     "One"
+    ]
+   }
+  },
+  {
+   "tim": "SYSTEM.ARC@0x44d000",
+   "ja": "真神学園高校 体育館裏",
+   "banner": {
+    "left": [
+     "Magami",
+     "High",
+     "School",
+     "",
+     "Behind",
+     "the Gym"
+    ]
+   }
+  },
+  {
+   "tim": "SYSTEM.ARC@0x453800",
+   "ja": "新宿区 龍山邸竹林",
+   "banner": {
+    "left": [
+     "Shinjuku",
+     "",
+     "Ryuuzan's",
+     "Bamboo",
+     "Grove"
+    ]
+   }
+  },
+  {
+   "tim": "SYSTEM.ARC@0x45a000",
+   "ja": "新宿区中央公園",
+   "banner": {
+    "left": [
+     "Shinjuku",
+     "Central",
+     "Park"
+    ]
+   }
+  },
+  {
+   "tim": "SYSTEM.ARC@0x460800",
+   "ja": "ローゼンクロイツ 学院地下",
+   "banner": {
+    "left": [
+     "Rosen-",
+     "kreuz",
+     "",
+     "Academy",
+     "Basement"
+    ]
+   }
+  },
+  {
+   "tim": "SYSTEM.ARC@0x467000",
+   "ja": "ローゼンクロイツ 学院屋上",
+   "banner": {
+    "left": [
+     "Rosen-",
+     "kreuz",
+     "",
+     "Academy",
+     "Rooftop"
+    ]
+   }
+  },
+  {
+   "tim": "SYSTEM.ARC@0x46d800",
+   "ja": "新宿区路地裏",
+   "banner": {
+    "left": [
+     "Shinjuku",
+     "Back",
+     "Alley"
+    ]
+   }
+  },
+  {
+   "tim": "SYSTEM.ARC@0x474000",
+   "ja": "世田谷区 等々力不動尊境内",
+   "banner": {
+    "left": [
+     "Setagaya",
+     "",
+     "Todoroki",
+     "Fudou",
+     "Temple",
+     "Grounds"
+    ]
+   }
+  },
+  {
+   "tim": "SYSTEM.ARC@0x47a800",
+   "ja": "世田谷区 等々力不動尊境内 / 九角を倒せ",
+   "banner": {
+    "left": [
+     "Setagaya",
+     "",
+     "Todoroki",
+     "Fudou",
+     "Temple",
+     "Grounds"
+    ],
+    "right": [
+     "Victory",
+     "Goal",
+     "",
+     "Defeat",
+     "Kozunu"
+    ]
+   }
+  },
+  {
+   "tim": "SYSTEM.ARC@0x487800",
+   "ja": "京都山中 工事現場 / 若頭を倒せ",
+   "banner": {
+    "left": [
+     "Kyoto",
+     "Mountains",
+     "",
+     "Building",
+     "Site"
+    ],
+    "right": [
+     "Victory",
+     "Goal",
+     "",
+     "Defeat",
+     "the",
+     "Under-",
+     "boss"
+    ]
+   }
+  },
+  {
+   "tim": "SYSTEM.ARC@0x48e000",
+   "ja": "新宿区裏通り",
+   "banner": {
+    "left": [
+     "Shinjuku",
+     "Back",
+     "Street"
+    ]
+   }
+  },
+  {
+   "tim": "SYSTEM.ARC@0x494800",
+   "ja": "新宿区 龍山邸竹林 / 九角を倒せ",
+   "banner": {
+    "left": [
+     "Shinjuku",
+     "",
+     "Ryuuzan's",
+     "Bamboo",
+     "Grove"
+    ],
+    "right": [
+     "Victory",
+     "Goal",
+     "",
+     "Defeat",
+     "Kozunu"
+    ]
+   }
+  },
+  {
+   "tim": "SYSTEM.ARC@0x49b000",
+   "ja": "鳳銘高校屋上",
+   "banner": {
+    "left": [
+     "Houmei",
+     "High",
+     "Rooftop"
+    ]
+   }
+  },
+  {
+   "tim": "SYSTEM.ARC@0x4a1800",
+   "ja": "鳳銘高校屋上 / 帯脇を倒せ",
+   "banner": {
+    "left": [
+     "Houmei",
+     "High",
+     "Rooftop"
+    ],
+    "right": [
+     "Victory",
+     "Goal",
+     "",
+     "Defeat",
+     "Tatewaki"
+    ]
+   }
+  },
+  {
+   "tim": "SYSTEM.ARC@0x4a8000",
+   "ja": "豊島区廃屋",
+   "banner": {
+    "left": [
+     "Toshima",
+     "Ruined",
+     "House"
+    ]
+   }
+  },
+  {
+   "tim": "SYSTEM.ARC@0x4ae800",
+   "ja": "豊島区 東池袋中央公園 / 火怒呂を倒せ",
+   "banner": {
+    "left": [
+     "Toshima",
+     "",
+     "Higashi-",
+     "Ikebukuro",
+     "Central",
+     "Park"
+    ],
+    "right": [
+     "Victory",
+     "Goal",
+     "",
+     "Defeat",
+     "Hodoro"
+    ]
+   }
+  },
+  {
+   "tim": "SYSTEM.ARC@0x4b5000",
+   "ja": "葛飾区 地下鉄ホーム / 壬生を倒せ",
+   "banner": {
+    "left": [
+     "Katsu-",
+     "shika",
+     "",
+     "Subway",
+     "Platform"
+    ],
+    "right": [
+     "Victory",
+     "Goal",
+     "",
+     "Defeat",
+     "Mibu"
+    ]
+   }
+  },
+  {
+   "tim": "SYSTEM.ARC@0x4bb800",
+   "ja": "葛飾区 地下鉄ホーム",
+   "banner": {
+    "left": [
+     "Katsu-",
+     "shika",
+     "",
+     "Subway",
+     "Platform"
+    ]
+   }
+  },
+  {
+   "tim": "SYSTEM.ARC@0x4c2000",
+   "ja": "新宿区 歌舞伎町裏通り / 村雨を倒せ",
+   "banner": {
+    "left": [
+     "Shinjuku",
+     "",
+     "Kabuki-",
+     "chou",
+     "Back",
+     "Street"
+    ],
+    "right": [
+     "Victory",
+     "Goal",
+     "",
+     "Defeat",
+     "Murasame"
+    ]
+   }
+  },
+  {
+   "tim": "SYSTEM.ARC@0x4c8800",
+   "ja": "江東区 富岡八幡宮境内",
+   "banner": {
+    "left": [
+     "Koutou",
+     "",
+     "Tomioka",
+     "Hachiman",
+     "Shrine",
+     "Grounds"
+    ]
+   }
+  },
+  {
+   "tim": "SYSTEM.ARC@0x4e2800",
+   "ja": "妖閉空間 / 六道を倒せ",
+   "banner": {
+    "left": [
+     "Sealed",
+     "Demon",
+     "Space"
+    ],
+    "right": [
+     "Victory",
+     "Goal",
+     "",
+     "Defeat",
+     "Rikudou"
+    ]
+   }
+  },
+  {
+   "tim": "SYSTEM.ARC@0x4e9000",
+   "ja": "真神学園高校屋上 / マリアを倒せ",
+   "banner": {
+    "left": [
+     "Magami",
+     "High",
+     "School",
+     "Rooftop"
+    ],
+    "right": [
+     "Victory",
+     "Goal",
+     "",
+     "Defeat",
+     "Maria"
+    ]
+   }
+  },
+  {
+   "tim": "SYSTEM.ARC@0x4ef800",
+   "ja": "台東区 上野寛永寺境内 / 柳生を倒せ",
+   "banner": {
+    "left": [
+     "Taitou",
+     "",
+     "Ueno",
+     "Kan'eiji",
+     "Grounds"
+    ],
+    "right": [
+     "Victory",
+     "Goal",
+     "",
+     "Defeat",
+     "Yagyuu"
+    ]
+   }
+  },
+  {
+   "tim": "SYSTEM.ARC@0x4f6000",
+   "ja": "台東区 上野寛永寺内 / 渦王須を倒せ",
+   "banner": {
+    "left": [
+     "Taitou",
+     "",
+     "Inside",
+     "Ueno",
+     "Kan'eiji"
+    ],
+    "right": [
+     "Victory",
+     "Goal",
+     "",
+     "Defeat",
+     "Kaosu"
+    ]
+   }
+  },
+  {
+   "tim": "SYSTEM.ARC@0x4fc800",
+   "ja": "？？？ / 宝珠を破壊せよ",
+   "banner": {
+    "left": [
+     "???"
+    ],
+    "right": [
+     "Victory",
+     "Goal",
+     "",
+     "Destroy",
+     "the Orb"
+    ]
+   }
+  },
+  {
+   "tim": "SYSTEM.ARC@0x510000",
+   "ja": "旧真神学園 地下洞窟",
+   "banner": {
+    "left": [
+     "Old",
+     "Magami",
+     "Academy",
+     "",
+     "Under-",
+     "ground",
+     "Cave"
+    ]
+   }
   }
  ]
 }

@@ -131,6 +131,10 @@ def paint(cols, px, mask, ink, allowed, edge_from=0):
 
 def redraw(item, spec):
     """item from spec['screens'] -> (original TIM, new pixel bytes)."""
+    if 'banner' in item:
+        return banner(item, spec)
+    if 'portrait' in item:
+        return portrait(item, spec)
     t = find(item['tim'])
     w, h = t['w'] * 2, t['h']
     cols, raw = palette(t)
@@ -195,6 +199,150 @@ def redraw(item, spec):
             top = round(top * SCALE)
         mask = render(lines[:shown], fl[:shown], (0, 0, w - 1, h - 1), (w, h), top=top, gap=gap)
         paint(cols, px, mask, ink, [clear] + opaque)
+    return t, bytes(px)
+
+
+PLAQUES = ((1, 68), (73, 140))      # battle-start card: left plaque = place, right = victory goal (x ranges)
+_plate = None
+
+
+def plate(spec):
+    """The battle cards' bare background (RGB rows): each pixel's most common colour over every card, left plaque;
+    the right plaque is the same texture 72 px on."""
+    global _plate
+    if _plate is None:
+        from collections import Counter
+        ims = [tim.image(find(i['tim'])).convert('RGB').load() for i in spec['screens'] if 'banner' in i]
+        w, h = 144, 176
+        _plate = [[Counter(im[x, y] for im in ims).most_common(1)[0][0] for x in range(w)] for y in range(h)]
+        for y in range(h):
+            for x in range(PLAQUES[1][0], PLAQUES[1][1] + 1):
+                _plate[y][x] = _plate[y][x - 72]
+    return _plate
+
+
+def banner(item, spec):
+    """Battle-start card: both plaques back to the bare texture, then the English lines (one word or part per line,
+    '' = a gap) in a bold narrow face, unsmoothed, coloured down the plaque like the Japanese (red to yellow), with
+    a 1 px dark outline. Colours map to the card's own CLUT."""
+    t = find(item['tim'])
+    w, h = t['w'] * 2, t['h']
+    cols, raw = palette(t)
+    orig = tim.image(t).convert('RGB').load()
+    bare = plate(spec)
+    rgb = [[orig[x, y] for x in range(w)] for y in range(h)]
+    # the Japanese ink per row: the brightest saturated colours that differ from the bare texture
+    ink = {}
+    for y in range(h):
+        hot = [orig[x, y] for x0, x1 in PLAQUES for x in range(x0, x1 + 1)
+               if sum(abs(a - b) for a, b in zip(orig[x, y], bare[y][x])) > 90 and orig[x, y][0] > 150
+               and orig[x, y][0] > orig[x, y][2] + 120]
+        if hot:
+            ink[y] = tuple(sum(c[i] for c in hot) // len(hot) for i in range(3))
+    known = sorted(ink)
+    for y in range(h):
+        if y not in ink:
+            ink[y] = ink[min(known, key=lambda k: abs(k - y))]
+    b = item['banner']
+    for (x0, x1), lines in zip(PLAQUES, (b['left'], b.get('right', spec['banner_right']))):
+        for y in range(h):
+            for x in range(x0, x1 + 1):
+                rgb[y][x] = bare[y][x]
+        words = [ln for ln in lines if ln]
+        size = 17
+        while size > 9 and max(_font('LiberationSansNarrow-Bold.ttf', size).getlength(ln) for ln in words) > x1 - x0 - 3:
+            size -= 1
+        f = _font('LiberationSansNarrow-Bold.ttf', size)
+        lh = size + 1
+        total = sum(lh if ln else lh // 2 for ln in lines)
+        mask = Image.new('1', (w, h), 0)
+        d = ImageDraw.Draw(mask)
+        d.fontmode = '1'
+        y = max(4, (h - total) // 2)
+        for ln in lines:
+            if ln:
+                d.text((round(x0 + (x1 - x0 + 1 - f.getlength(ln)) / 2), y), ln, font=f, fill=1)
+            y += lh if ln else lh // 2
+        m = mask.load()
+        on = {(x, y) for y in range(h) for x in range(x0, x1 + 1) if m[x, y]}
+        for x, y in {(x + dx, y + dy) for x, y in on for dx in (-1, 0, 1) for dy in (-1, 0, 1)} - on:
+            if x0 <= x <= x1 and 0 <= y < h:
+                rgb[y][x] = (16, 8, 0)
+        for x, y in on:
+            rgb[y][x] = ink[y]
+    allowed = [i for i in range(len(cols)) if raw[i] != 0]
+    cache, px = {}, bytearray(t['pix'])
+    for y in range(h):
+        for x in range(w):
+            if rgb[y][x] != orig[x, y]:
+                c = rgb[y][x]
+                if c not in cache:
+                    cache[c] = nearest(cols, c, allowed)
+                px[y * w + x] = cache[c]
+    return t, bytes(px)
+
+
+def wrap(text, f, width):
+    lines = []
+    for word in text.split():
+        if lines and f.getlength(lines[-1] + ' ' + word) <= width:
+            lines[-1] += ' ' + word
+        else:
+            lines.append(word)
+    return lines
+
+
+def portrait(item, spec):
+    """Chapter card on a portrait (save/load list, 96 px wide): the white Japanese at the bottom is painted over
+    with the average of the art around it, then 'Chapter N' and the title (wrapped) are drawn white, unsmoothed,
+    with a 1 px dark outline, bottom-aligned where the Japanese was."""
+    t = find(item['tim'])
+    w, h = t['w'] * 2, t['h']
+    cols, raw = palette(t)
+    orig = tim.image(t).convert('RGB').load()
+    rgb = [[orig[x, y] for x in range(w)] for y in range(h)]
+    white = {(x, y) for y in range(h // 2, h) for x in range(w)
+             if min(orig[x, y]) >= 200 and max(orig[x, y]) - min(orig[x, y]) <= 40}
+    gone = {(x + dx, y + dy) for x, y in white for dx in (-1, 0, 1) for dy in (-1, 0, 1)
+            if 0 <= x + dx < w and 0 <= y + dy < h}
+    top = min(y for _, y in gone)
+    for x, y in sorted(gone, key=lambda p: (p[1], p[0])):
+        for r in (2, 4, 7, 12, 20):
+            near = [orig[u, v] for v in range(max(0, y - r), min(h, y + r + 1))
+                    for u in range(max(0, x - r), min(w, x + r + 1)) if (u, v) not in gone]
+            if len(near) >= 6:
+                break
+        rgb[y][x] = tuple(sum(c[i] for c in near) // len(near) for i in range(3))
+    c = spec['cards'][item['portrait']]
+    fh, ft = _font('LiberationSansNarrow-Bold.ttf', 12), _font('LiberationSansNarrow-Bold.ttf', 14)
+    title = wrap(c['title'], ft, w - 6)
+    if len(title) > 2:
+        ft = _font('LiberationSansNarrow-Bold.ttf', 12)
+        title = wrap(c['title'], ft, w - 6)
+    rows = [(c['head'], fh, 13)] + [(ln, ft, 15) for ln in title]
+    y = max(top, h - 4 - sum(lh for _, _, lh in rows))
+    mask = Image.new('1', (w, h), 0)
+    d = ImageDraw.Draw(mask)
+    d.fontmode = '1'
+    for text, f, lh in rows:
+        d.text((round((w - f.getlength(text)) / 2), y), text, font=f, fill=1)
+        y += lh
+    m = mask.load()
+    on = {(x, y) for y in range(h) for x in range(w) if m[x, y]}
+    for x, y in {(x + dx, y + dy) for x, y in on for dx in (-1, 0, 1) for dy in (-1, 0, 1)} - on:
+        if 0 <= x < w and 0 <= y < h:
+            rgb[y][x] = (24, 16, 8)
+    for x, y in on:
+        rgb[y][x] = (248, 248, 248)
+    allowed = [i for i in range(len(cols)) if raw[i] != 0]
+    cache, px = {}, bytearray(t['pix'])
+    for y in range(h):
+        for x in range(w):
+            if rgb[y][x] != orig[x, y]:
+                k = rgb[y][x]
+                if k not in cache:
+                    cache[k] = nearest(cols, k, allowed)
+                px[y * w + x] = cache[k]
     return t, bytes(px)
 
 

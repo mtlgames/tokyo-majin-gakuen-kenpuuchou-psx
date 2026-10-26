@@ -10,9 +10,14 @@ picture text with English: reuse the wording and style.
   copy by pixels): opening narration, 1997/1998 cards, 半年後/翌日/目醒めよ, whispers, dates/times, Gaiden dates, S08
   poems (one English line per Japanese row; deprofundis + lead share a screen), つづく, 26 chapter cards. Opening
   narration and 1997 card checked in game (`work/qa/opening`). Gaiden dates 4/8 and 10/28 (NDS) don't exist here.
-- Next: 完 end cards (749, 1135, 2030) and credits (736-748, NDS 7/43-7/53 English with boxes), SYSTEM pictures
-  (portrait chapter cards 1477-1502, battle-start cards 1530-1569 from NDS `banners`, 1439 battle label sheet,
-  title logo/menu, help pages, disc swap, warning), newspaper (N_SYS).
+- 2026-10-27: 完 end cards, staff credits (D16; unsure readings as initials, like the NDS staff roll), 26 portrait
+  chapter cards (SYSTEM 1477-1502, white text inpainted from the art), 40 battle-start cards (SYSTEM 1530-1569 =
+  NDS banner sets 1-23, 25-35, 39-43, 57; plaques refilled from a texture plate = per-pixel mode of all cards).
+  Battle card checked in game (`work/qa/banner2`). The build asserts no redrawn picture is back to the original
+  (the COMBO pass rebuilt SYSTEM.ARC after bgtext once).
+- Next: 1439 battle label sheet (戦闘開始 fly-in, 味方/敵方 行動, 残り, 能力覚醒), 1430 鬪戦之間 card, title
+  logo/menu (1427, 1474, 1476), help pages (1732-1735), disc swap (1431-1436), warning (1429), place plaques
+  (1467-1471), victory/defeat verse screens (1437-1438), newspaper (N_SYS).
 
 ## Static sweep (2026-10-26, `tools/tim.py sweep work/gfx/sweep`)
 

@@ -101,8 +101,16 @@ cards = [54, 97, 148, 170, 222, 258, 329, 434, 525, 597, 643, 686, 706, 1741, 18
          1955, 2002, 2021, 1085, 1112, 1131]
 for i, n in enumerate(cards):
     screens.append({'tim': key(n), 'card': i})
+# chapter cards on portraits (SYSTEM.ARC, sweep 1477-1502), same order as the full-screen cards
+for i, n in enumerate(range(1477, 1503)):
+    screens.append({'tim': key(n), 'portrait': i})
+# battle-start cards (SYSTEM.ARC, sweep 1530-1569) = NDS banner sets, matched by their Japanese
+sets = [*range(1, 24), *range(25, 36), *range(39, 44), 57]
+for n, k in zip(range(1530, 1570), sets):
+    s = nds['banners']['sets'][str(k)]
+    screens.append({'tim': key(n), 'ja': s['ja'], 'banner': {kk: s[kk] for kk in ('left', 'right') if kk in s}})
 out = {'_': 'PS1 picture text (tools/bgtext.py). cards, poems, card_style: copied from the NDS repo script/bgtext.json '
             '(D14); screens: one per TIM, "DIR/FILE.ARC@offset" in the original file',
-       'card_style': nds['card_style'], 'cards': nds['cards'][:26], 'poems': nds['poems'], 'screens': screens}
+       'card_style': nds['card_style'], 'banner_right': nds['banners']['right'], 'cards': nds['cards'][:26], 'poems': nds['poems'], 'screens': screens}
 open('script/bgtext.json', 'w', encoding='utf-8').write(json.dumps(out, ensure_ascii=False, indent=1) + '\n')
 print(len(screens))
