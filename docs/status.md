@@ -93,7 +93,9 @@ Updated at the end of every session. Keep it to what the next session needs; his
      (`bgtext.photo`: diffusion fill + softened text; warps to 15_1/17_1 stop at a choice before them). DONE + SEEN
      IN GAME 2026-10-27: S07_1 Dr. Faust letters 310/313/316 (`bgtext.ransom`: paper regenerated, English collage;
      reached by `warp.py 07_1 --state-out` then emu.py `--state-in work/states/07_1.sstate --mash-key r1+circle`,
-     letters at ~f12400-14800). NEXT: name entry screen; in-game checks of item 4 in the handoff list below.
+     letters at ~f12400-14800). NEXT: name entry screen; in-game checks still missing for the newspaper viewer,
+     help pages 1732-1735, disc-swap/warning screens, plaques, blackboard (EX/S26_1), card (S04_2), letter (OL/S18_A),
+     D20 photo signs (the state + r1+circle mash route above may reach those behind choices).
 - **Known limits:** odd-length speaker names leave a half-cell gap before `]` (fixed 12 px cells). Pair pool may run
   short for the full script (~2,892 codes): fallback = free level-1 kanji codes.
 - **Open bugs:** none.
