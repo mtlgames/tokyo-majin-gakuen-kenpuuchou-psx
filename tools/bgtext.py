@@ -143,10 +143,13 @@ def paint(cols, px, mask, ink, allowed, edge_from=0):
 
 def text_pixels(cols, px, w, box, kind):
     """kind 'red': pure red letters and the black shadow touching them (disc-swap prompts); 'bright': white letters
-    (help pages). A set of (x, y)."""
+    (help pages); 'light': grey letters on a mid red plaque (189, 74, 74); 'reddish': red brush kanji with their dark
+    red edges on grey art; 'white': white letters on bright art (the seal on the disc screens). A set of (x, y)."""
     x0, y0, x1, y1 = box
     # help-page letters are greys, their faint edges ~(80, 60, 60), over art that is dark red or brown (blue low)
-    test = (lambda r, g, b: r >= 150 and g <= 70 and b <= 70) if kind == 'red' else (lambda r, g, b: g >= 45 <= b)
+    test = {'red': lambda r, g, b: r >= 150 and g <= 70 and b <= 70, 'bright': lambda r, g, b: g >= 45 <= b,
+            'light': lambda r, g, b: g >= 100 <= b, 'reddish': lambda r, g, b: r - max(g, b) >= 30,
+            'white': lambda *c: min(c) >= 170}[kind]
     ink = {(x, y) for y in range(y0, y1 + 1) for x in range(x0, x1 + 1) if test(*cols[px[y * w + x]])}
     if kind != 'red':
         return ink
@@ -230,9 +233,10 @@ def redraw(item, spec):
                               w, skip=empty)]
             if 'lh' in b:
                 mask = small(b['lines'], b['box'], (w, h), b['font'], b['lh'], b.get('align', 'l'))
-            else:
-                f, lh = layout(b['lines'], b.get('font', 'texgyrepagella-bold.otf'), b.get('size', 16), x1 - x0 + 1)
-                mask = render(b['lines'], [(f, lh)] * len(b['lines']), b['box'], (w, h), gap=b.get('gap', 0))
+            else:   # text_box: where the text is laid out, when a line runs on into the next TIM (default: box)
+                tb = b.get('text_box', b['box'])
+                f, lh = layout(b['lines'], b.get('font', 'texgyrepagella-bold.otf'), b.get('size', 16), tb[2] - tb[0] + 1)
+                mask = render(b['lines'], [(f, lh)] * len(b['lines']), tb, (w, h), gap=b.get('gap', 0))
             ink = tuple(b.get('ink', ink))
             if b.get('outline') or b.get('shadow'):     # a dark outline (sprite labels) or drop shadow, as the Japanese
                 dark = min(opaque, key=lambda i: sum(cols[i]))

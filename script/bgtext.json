@@ -1874,6 +1874,229 @@
       40,
       40
      ]
+    },
+    {
+     "lines": [
+      "TOKYO",
+      "MAJIN",
+      "GAKUEN",
+      "KENPUUCHOU"
+     ],
+     "font": "Anton-Regular.ttf",
+     "ink": [
+      246,
+      238,
+      238
+     ],
+     "gap": 1,
+     "box": [
+      20,
+      156,
+      90,
+      223
+     ],
+     "size": 14,
+     "inpaint": "bright"
+    }
+   ]
+  },
+  {
+   "tim": "SYSTEM.ARC@0x147800",
+   "ja": "東京魔人學園劍風帖 (title screen)",
+   "boxes": [
+    {
+     "box": [
+      12,
+      128,
+      308,
+      151
+     ],
+     "lines": [
+      "TOKYO MAJIN GAKUEN KENPUUCHOU"
+     ],
+     "font": "Anton-Regular.ttf",
+     "size": 20,
+     "ink": [
+      255,
+      0,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "tim": "SYSTEM.ARC@0x13800",
+   "ja": "魔 學 人 園 corners, 劍風帖 plaque",
+   "boxes": [
+    {
+     "box": [
+      4,
+      10,
+      122,
+      80
+     ],
+     "lines": [
+      "MAJIN"
+     ],
+     "size": 28,
+     "ink": [
+      255,
+      0,
+      0
+     ],
+     "inpaint": "reddish",
+     "shadow": true
+    },
+    {
+     "box": [
+      198,
+      10,
+      316,
+      80
+     ],
+     "lines": [
+      "GAKUEN"
+     ],
+     "size": 28,
+     "ink": [
+      255,
+      0,
+      0
+     ],
+     "inpaint": "reddish",
+     "shadow": true
+    },
+    {
+     "box": [
+      4,
+      176,
+      96,
+      232
+     ],
+     "lines": [],
+     "inpaint": "reddish"
+    },
+    {
+     "box": [
+      236,
+      166,
+      316,
+      234
+     ],
+     "lines": [],
+     "inpaint": "reddish"
+    },
+    {
+     "font": "Anton-Regular.ttf",
+     "ink": [
+      189,
+      189,
+      189
+     ],
+     "gap": 26,
+     "box": [
+      134,
+      27,
+      194,
+      209
+     ],
+     "lines": [
+      "KEN",
+      "PUU",
+      "CHOU"
+     ],
+     "size": 24,
+     "inpaint": "light"
+    }
+   ]
+  },
+  {
+   "tim": "SYSTEM.ARC@0x15e000",
+   "ja": "劍風帖 plaque",
+   "boxes": [
+    {
+     "font": "Anton-Regular.ttf",
+     "ink": [
+      189,
+      189,
+      189
+     ],
+     "gap": 22,
+     "box": [
+      26,
+      30,
+      71,
+      164
+     ],
+     "lines": [
+      "KEN",
+      "PUU",
+      "CHOU"
+     ],
+     "size": 18,
+     "inpaint": "bright"
+    }
+   ]
+  },
+  {
+   "tim": "SYSTEM.ARC@0x123000",
+   "ja": "東京魔人學園劍風帖 strip across two photo panels",
+   "boxes": [
+    {
+     "box": [
+      0,
+      177,
+      95,
+      193
+     ],
+     "text_box": [
+      2,
+      177,
+      189,
+      193
+     ],
+     "lines": [
+      "Tokyo Majin Gakuen Kenpuuchou"
+     ],
+     "size": 12,
+     "ink": [
+      255,
+      0,
+      0
+     ],
+     "inpaint": "red",
+     "shadow": true
+    }
+   ]
+  },
+  {
+   "tim": "SYSTEM.ARC@0x12d000",
+   "ja": "東京魔人學園劍風帖 strip across two photo panels",
+   "boxes": [
+    {
+     "box": [
+      0,
+      177,
+      95,
+      193
+     ],
+     "text_box": [
+      -94,
+      177,
+      93,
+      193
+     ],
+     "lines": [
+      "Tokyo Majin Gakuen Kenpuuchou"
+     ],
+     "size": 12,
+     "ink": [
+      255,
+      0,
+      0
+     ],
+     "inpaint": "red",
+     "shadow": true
     }
    ]
   },
@@ -4162,6 +4385,30 @@
      ],
      "inpaint": "red",
      "shadow": true
+    },
+    {
+     "lines": [
+      "TOKYO",
+      "MAJIN",
+      "GAKUEN",
+      "KENPUUCHOU"
+     ],
+     "font": "Anton-Regular.ttf",
+     "ink": [
+      246,
+      238,
+      238
+     ],
+     "gap": 1,
+     "box": [
+      218,
+      146,
+      316,
+      236
+     ],
+     "size": 17,
+     "inpaint": "white",
+     "outline": true
     }
    ]
   },
@@ -4188,6 +4435,30 @@
      ],
      "inpaint": "red",
      "shadow": true
+    },
+    {
+     "lines": [
+      "TOKYO",
+      "MAJIN",
+      "GAKUEN",
+      "KENPUUCHOU"
+     ],
+     "font": "Anton-Regular.ttf",
+     "ink": [
+      246,
+      238,
+      238
+     ],
+     "gap": 1,
+     "box": [
+      218,
+      146,
+      316,
+      236
+     ],
+     "size": 17,
+     "inpaint": "white",
+     "outline": true
     }
    ]
   },
@@ -4215,6 +4486,30 @@
      ],
      "inpaint": "red",
      "shadow": true
+    },
+    {
+     "lines": [
+      "TOKYO",
+      "MAJIN",
+      "GAKUEN",
+      "KENPUUCHOU"
+     ],
+     "font": "Anton-Regular.ttf",
+     "ink": [
+      246,
+      238,
+      238
+     ],
+     "gap": 1,
+     "box": [
+      218,
+      146,
+      316,
+      236
+     ],
+     "size": 17,
+     "inpaint": "white",
+     "outline": true
     }
    ]
   },
@@ -4242,6 +4537,30 @@
      ],
      "inpaint": "red",
      "shadow": true
+    },
+    {
+     "lines": [
+      "TOKYO",
+      "MAJIN",
+      "GAKUEN",
+      "KENPUUCHOU"
+     ],
+     "font": "Anton-Regular.ttf",
+     "ink": [
+      246,
+      238,
+      238
+     ],
+     "gap": 1,
+     "box": [
+      218,
+      146,
+      316,
+      236
+     ],
+     "size": 17,
+     "inpaint": "white",
+     "outline": true
     }
    ]
   },
@@ -4268,6 +4587,30 @@
      ],
      "inpaint": "red",
      "shadow": true
+    },
+    {
+     "lines": [
+      "TOKYO",
+      "MAJIN",
+      "GAKUEN",
+      "KENPUUCHOU"
+     ],
+     "font": "Anton-Regular.ttf",
+     "ink": [
+      246,
+      238,
+      238
+     ],
+     "gap": 1,
+     "box": [
+      218,
+      146,
+      316,
+      236
+     ],
+     "size": 17,
+     "inpaint": "white",
+     "outline": true
     }
    ]
   },
@@ -4295,6 +4638,30 @@
      ],
      "inpaint": "red",
      "shadow": true
+    },
+    {
+     "lines": [
+      "TOKYO",
+      "MAJIN",
+      "GAKUEN",
+      "KENPUUCHOU"
+     ],
+     "font": "Anton-Regular.ttf",
+     "ink": [
+      246,
+      238,
+      238
+     ],
+     "gap": 1,
+     "box": [
+      218,
+      146,
+      316,
+      236
+     ],
+     "size": 17,
+     "inpaint": "white",
+     "outline": true
     }
    ]
   },

@@ -132,6 +132,8 @@ screens.append({'tim': 'SYSTEM.ARC@0x10a800', 'ja': '戦闘開始 味方之行�
      'size': 16} for i, s in enumerate(icons)]})
 for b in screens[-1]['boxes']:
     b.update(ink=[255, 176, 0], outline=True)
+# D19: the 東京魔人學園剣風帖 seal (warning, disc swap) as the English title in four rows
+seal = {'lines': ['TOKYO', 'MAJIN', 'GAKUEN', 'KENPUUCHOU'], 'font': anton, 'ink': [246, 238, 238], 'gap': 1}
 # title menu (NDS title.json wording) and the no-memory-card warning (wording as the save screens)
 narrow_reg = 'LiberationSansNarrow-Regular.ttf'
 screens += [
@@ -144,7 +146,26 @@ screens += [
          'size': 14, 'gap': 3, 'ink': [200, 16, 16]},
         # two speech bubbles: 「…あら？」 right, 「……」 left
         {'box': [188, 26, 211, 82], 'lines': ['...', 'Oh?'], 'font': narrow_reg, 'size': 11, 'gap': 2, 'ink': [40, 40, 40]},
-        {'box': [162, 60, 181, 84], 'lines': ['...'], 'font': narrow_reg, 'size': 11, 'ink': [40, 40, 40]}]}]
+        {'box': [162, 60, 181, 84], 'lines': ['...'], 'font': narrow_reg, 'size': 11, 'ink': [40, 40, 40]},
+        dict(seal, box=[20, 156, 90, 223], size=14, inpaint='bright')]}]
+# D19 title logo in English: the title screen's red line over the medallion, and the same line on the photo panels
+title = 'Tokyo Majin Gakuen Kenpuuchou'
+screens.append({'tim': 'SYSTEM.ARC@0x147800', 'ja': '東京魔人學園劍風帖 (title screen)', 'boxes': [
+    # drawn additively over the medallion: no dark outline possible, so a heavy face
+    {'box': [12, 128, 308, 151], 'lines': [title.upper()], 'font': anton, 'size': 20, 'ink': [255, 0, 0]}]})
+kanji = {'font': anton, 'ink': [189, 189, 189], 'gap': 26}       # 劍風帖 plaques: grey letters, one syllable a row
+screens += [
+    {'tim': 'SYSTEM.ARC@0x13800', 'ja': '魔 學 人 園 corners, 劍風帖 plaque', 'boxes': [
+        {'box': [4, 10, 122, 80], 'lines': ['MAJIN'], 'size': 28, 'ink': [255, 0, 0], 'inpaint': 'reddish', 'shadow': True},
+        {'box': [198, 10, 316, 80], 'lines': ['GAKUEN'], 'size': 28, 'ink': [255, 0, 0], 'inpaint': 'reddish', 'shadow': True},
+        {'box': [4, 176, 96, 232], 'lines': [], 'inpaint': 'reddish'}, {'box': [236, 166, 316, 234], 'lines': [], 'inpaint': 'reddish'},
+        dict(kanji, box=[134, 27, 194, 209], lines=['KEN', 'PUU', 'CHOU'], size=24, inpaint='light')]},
+    {'tim': 'SYSTEM.ARC@0x15e000', 'ja': '劍風帖 plaque', 'boxes': [
+        dict(kanji, box=[26, 30, 71, 164], lines=['KEN', 'PUU', 'CHOU'], size=18, gap=22, inpaint='bright')]}]
+for off, x in ((0x123000, 0), (0x12d000, -96)):     # two photo panels side by side share one 192 px strip
+    screens.append({'tim': f'SYSTEM.ARC@{off:#x}', 'ja': '東京魔人學園劍風帖 strip across two photo panels', 'boxes': [
+        {'box': [0, 177, 95, 193], 'text_box': [x + 2, 177, x + 189, 193], 'lines': [title], 'size': 12,
+         'ink': [255, 0, 0], 'inpaint': 'red', 'shadow': True}]})
 # battle help pages (SYSTEM 1732-1735): white text over dark art, relettered with the game's own Latin letters
 def help_rows(rows, x_label=30, x_text=70, x_end=250):
     """rows: (top y of the Japanese line, label or None, [lines][, x end]): one box per entry, line pitch 10."""
@@ -245,7 +266,8 @@ for off, lines in ((0x72800, ['Please insert the', 'Yang Disc (DISC 1).']), (0x8
                    (0x98800, ['This is not the', 'Yang Disc (DISC 1).']), (0xab800, ['Please insert the', 'Yin Disc (DISC 2).']),
                    (0xbe800, ['Please wait a moment.']), (0xd1800, ['This is not the', 'Yin Disc (DISC 2).'])):
     screens.append({'tim': f'SYSTEM.ARC@{off:#x}', 'ja': 'disc swap', 'boxes': [
-        {'box': [18, 92, 300, 135], 'lines': lines, 'size': 16, 'gap': 2, 'ink': [255, 0, 0], 'inpaint': 'red', 'shadow': True}]})
+        {'box': [18, 92, 300, 135], 'lines': lines, 'size': 16, 'gap': 2, 'ink': [255, 0, 0], 'inpaint': 'red', 'shadow': True},
+        dict(seal, box=[218, 146, 316, 236], size=17, inpaint='white', outline=True)]})
 # chapter cards on portraits (SYSTEM.ARC, sweep 1477-1502), same order as the full-screen cards
 for i, n in enumerate(range(1477, 1503)):
     screens.append({'tim': key(n), 'portrait': i})
