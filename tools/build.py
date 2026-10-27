@@ -51,6 +51,20 @@ EXE_PATCH = [
 ]
 
 
+def name_pairs(exe: bytearray) -> bytes:
+    """Typed names pack two letters per cell (tools/namepairs.asm): letter-half table, then armips patches the code."""
+    import font, glyphs
+    letters = ' ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz'
+    o = font.NAME_REGION - font.EXE_BASE
+    exe[o:o + 11 * len(letters)] = bytes(sum(1 << 7 - x for x, c in enumerate(r) if c == '#')
+                                         for ch in letters for r in glyphs.LATIN[ch])
+    f = ROOT / 'work/namepairs.exe'
+    f.write_bytes(exe)
+    subprocess.run([ROOT / 'tools/armips/armips.exe', ROOT / 'tools/namepairs.asm', '-strequ', 'EXE', f.as_posix(),
+                    '-equ', 'REGION', hex(font.NAME_REGION), '-equ', 'CODE', hex(font.NAME_CODE)], check=True)
+    return f.read_bytes()
+
+
 def unpack(n):
     work = ROOT / f'work/disc{n}'
     if not (work / 'layout.xml').is_file():
@@ -169,7 +183,7 @@ def _all():
     for pair, ch in glyphs.PAIRS.items():
         o = font.offset(int.from_bytes(ch.encode('cp932'), 'big'))
         exe[o:o + font.SIZE] = font.pack(glyphs.pair_rows(pair))
-    out['SLPS_014.32'] = out['SLPS_014.33'] = bytes(exe)
+    out['SLPS_014.32'] = out['SLPS_014.33'] = name_pairs(exe)
     print(len(glyphs.PAIRS), 'letter pairs of', len(glyphs.POOL))
     left = {t['pix'] for d in out.values() for t in bgtext.tim.scan(d)} & set(table)
     assert not left, f'{len(left)} redrawn pictures back to the original (a pass rebuilt their file after bgtext)'

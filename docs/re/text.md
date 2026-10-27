@@ -125,8 +125,20 @@ C literal pools at file 0x800-0x9000 (RAM 0x80010000-) and 0xF4000- (0x80103800-
 their readers are traced. Status screen: equipment name box ~13 cells ("Wristband" fits; JP リストバンド is 6).
 Second glyph indexer `0x800228D4` (status screen, name entry; table-driven per half-row, tables 0x800F5B9C /
 0x800F5C1C) agrees with `font.jis_index` for every pool code (checked).
-- Name entry: pressing circle on the grid types the char under the cursor (0x8007C478 writes the slot): an r1+circle
-  mash across a name screen fills slots with 亜. Mash R1 only up to each entry screen.
+- Name entry: pressing circle on the grid types the char under the cursor: an r1+circle mash across a name screen
+  fills slots with 亜. Mash R1 only up to each entry screen.
+- **Name pairs - verified (emulator, 2026-10-27; `tools/namepairs.asm`).** Two insert functions, entry object
+  `[[0x801054C0]+0x256CC]`, cursor +0x578 (0-6), each with a grid path (char in sp+0x18) and a table path (page
+  type +4 = 0: kana and A-Z pages, char via a register). Name screen 0x8007BC00..0x8007C2D8: surname cells
+  +0x4F2 + 2c, given +0x4F9 + 2(c-3) (7-byte records), s0 = cursor-3; writes at 0x8007BDC8 / 0x8007BEE8 (grid),
+  0x8007BFB0 / 0x8007C0D0 (table). Six-cell screen (nickname) 0x8007C2DC: cells +0x52A + 2c. Filling a non-empty
+  cell runs an overwrite animation that leaves the old glyph on screen. The patch turns a typed full-width letter
+  into code k = L*53 + R (L 1-52 A-Z a-z, R 0 = empty), SJIS lead 0xEB + k/188, trail 0x40 + k%188 skipping 0x7F,
+  and merges the next letter into a one-letter cell before the cursor (not across the surname/given split): 6
+  letters per name, 12 per nickname. The glyph lookup 0x8002281C (all 4 draw routines, each expands at once)
+  composes lead >= 0xEB from 6-px letter halves into one 22-byte buffer, so any pair draws with no pool code and
+  survives save/load. Code + table sit in level-2 glyph runs no text uses (`font.NAME_RUNS`, out of the pool).
+  Del clears a whole cell (both letters). Seen: name screen, nickname screen, dialogue ("KLMNO -kun").
 - **Copy sites - verified (disasm, 2026-10-26; `tools/debug/copysites.py`).** $gp = 0x80103A58 (set at 0x800B1F3C).
   strcpy 0x800B2AA8, strcat 0x800B2988, sprintf 0x800B3538: 186 calls. Literal and table sources: only the lucky-bag
   gods grew (handled). The 58 with runtime sources are all safe: number strings from 0x80022590 (value, digits, buf

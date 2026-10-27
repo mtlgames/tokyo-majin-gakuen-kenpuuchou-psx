@@ -12,7 +12,7 @@ Updated at the end of every session. Keep it to what the next session needs; his
   chapter repeats -> first English (lines under 12 chars skipped; chat choices unify only under the same question),
   plus house style (JP ！？ = "!?", captions "X -- Y" where they fit). `tm.py export` -> script/tm_ps1.json
   (36,619 PS1 lines for the NDS repo, D14). Build warnings ("needs 4 rows", "holds 7 cells") = overflow: fix them.
-  Last build 2026-10-26: 2,607 of 2,892 letter pairs used.
+  Last build 2026-10-27: 2,607 of 2,826 letter pairs used (66 codes went to the name-pair code).
 - **Done (2026-10-25):**
   - Step 0, recon (`docs/re/`), D1-D17.
   - Phase 2: `tools/debug/warp.py` reaches all 72 scenario parts from a cold boot (disc 2 for 14-23), shots checked.
@@ -93,11 +93,19 @@ Updated at the end of every session. Keep it to what the next session needs; his
      (`bgtext.photo`: diffusion fill + softened text; warps to 15_1/17_1 stop at a choice before them). DONE + SEEN
      IN GAME 2026-10-27: S07_1 Dr. Faust letters 310/313/316 (`bgtext.ransom`: paper regenerated, English collage;
      reached by `warp.py 07_1 --state-out` then emu.py `--state-in work/states/07_1.sstate --mash-key r1+circle`,
-     letters at ~f12400-14800). NEXT: name entry screen; in-game checks still missing for the newspaper viewer,
+     letters at ~f12400-14800). DONE 2026-10-27: name entry (`tools/namepairs.asm`, docs/re/text.md §Name pairs):
+     typed English names pack two letters per cell (6 per name, 12 per nickname), glyphs composed at draw time;
+     seen on the name + nickname screens and in dialogue. Tabs " Kanji  " / "  Done  " / "    Done" padded to the
+     Japanese 4 cells (reading screen showed "Donegana"). Not yet seen with a typed name: status screen, battle
+     unit list, save/load. Other padded JP labels whose English is shorter (prefecture list "Saga" vs 佐賀県　,
+     Month/Day/Blood) may leave leftovers the same way: check the hometown/birthday screens.
+     In-game checks still missing for the newspaper viewer,
      help pages 1732-1735, disc-swap/warning screens, plaques, blackboard (EX/S26_1), card (S04_2), letter (OL/S18_A),
      D20 photo signs except the 氷 flags (ICE seen in 15_1 via the state + r1+circle mash route, ~f20400; the same
      run on 17_1 timed out before 池袋駅).
-- **Known limits:** odd-length speaker names leave a half-cell gap before `]` (fixed 12 px cells). Pair pool may run
+- **Known limits:** odd-length speaker names leave a half-cell gap before `]` (fixed 12 px cells); so do odd-length
+  typed names before "-kun". Name entry Del clears a whole cell (two letters). Grid presses closer than ~40 frames
+  apart drop in emu.py routes (use `8 right;45 -`). Pair pool may run
   short for the full script (~2,892 codes): fallback = free level-1 kanji codes.
 - **Open bugs:** none.
 - **Waiting on the user:** nothing (D18 newspaper full pages, D19 logo redrawn in English).

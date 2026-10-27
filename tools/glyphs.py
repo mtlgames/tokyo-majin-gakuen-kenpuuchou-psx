@@ -8,6 +8,8 @@ goes in as ASCII; name variables ({pm}) stay commands.
 import re
 from pathlib import Path
 
+import font
+
 ROOT = Path(__file__).resolve().parents[1]
 LATIN_TXT = ROOT / 'font/latin.txt'
 RESERVED_TXT = ROOT / 'font/reserved.txt'
@@ -45,7 +47,7 @@ def _pool():
             ch = bytes([lead, trail]).decode('cp932')
         except UnicodeDecodeError:
             continue
-        if ch not in reserved:
+        if ch not in reserved and not any(font.jis_index(code)[1] in r for r in font.NAME_RUNS):
             pool.append(ch)
     return pool
 
