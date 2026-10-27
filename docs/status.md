@@ -98,13 +98,15 @@ Updated at the end of every session. Keep it to what the next session needs; his
      letters at ~f12400-14800). DONE 2026-10-27: name entry (`tools/namepairs.asm`, docs/re/text.md §Name pairs):
      typed English names pack two letters per cell (6 per name, 12 per nickname), glyphs composed at draw time;
      seen on the name + nickname screens and in dialogue. Tabs " Kanji  " / "  Done  " / "    Done" padded to the
-     Japanese 4 cells (reading screen showed "Donegana"). Not yet seen with a typed name: status screen, battle
-     unit list, save/load. FIXED + SEEN 2026-10-27 (cold boot): hometown list showed stale name-grid glyphs after
+     Japanese 4 cells (reading screen showed "Donegana"). SEEN 2026-10-27 with a typed name ("Hiyuu Shinya"
+     poked into the entry cells, `work/states/01_formation-typed.sstate`): unit list, status screen (its indexer
+     0x800228D4 is only called from the hooked 0x8002281C), save slot "Name" (read back from the card). Load itself
+     not run. Status screen kana readings over the name stay Japanese (ひゆう/たつま). FIXED + SEEN 2026-10-27 (cold boot): hometown list showed stale name-grid glyphs after
      short names ("Akita り"): `exe.PADDED` pads prefectures + hometown/birthday tabs to the Japanese 4 cells;
      birthday row 月日生まれ型 now English "[1] / [1]  Blood: [A]" (PACKED 13 cells). Not checked: with the
      hometown list scrolled the "Done" tab vanished (not compared with the original).
      In-game checks still missing for the newspaper viewer,
-     help pages 1732-1735, disc-swap/warning screens, plaques, blackboard (EX/S26_1), card (S04_2), letter (OL/S18_A),
+     help pages 1732-1735, disc-swap/warning screens, blackboard (EX/S26_1), card (S04_2), letter (OL/S18_A),
      D20 photo signs except the 氷 flags (ICE seen in 15_1 via the state + r1+circle mash route, ~f20400; the same
      run on 17_1 timed out before 池袋駅).
 - **Known limits:** odd-length speaker names leave a half-cell gap before `]` (fixed 12 px cells); so do odd-length
@@ -118,6 +120,9 @@ Updated at the end of every session. Keep it to what the next session needs; his
   build/... --state-out`, mash R1 only to each entry screen (circle types into name slots), there Start, circle,
   left, circle (+ left, circle on the confirm), then r1+circle mash to the formation (~100k frames);
   `work/states/01_formation-fresh.sstate` is one (stale again after the next build that changes pairs).
+- **Gotcha:** formation screen: cross opens Team/Stat/Back, Back -> pre-battle menu (Team/Save/Load/Config/
+  Battle). Save shows "Checking the Memory Card." ~2,000 frames after a state load before the slots (plaques
+  KEN PUU CHOU seen there): wait, it is not hung. Saving writes tools/pcsx/memcard1.mcd: back it up first.
 - **Gotcha:** in emu.py, R1 advances dialogue; circle/cross did nothing there (title accepts Start + circle).
   PCSX-Redux Lua bit ops are signed 32-bit: `x & 0xFFE00000 ~= 0x80000000` is always true; compare shifted bits.
 - **Gotcha:** emu.py runs without `--sav` use `tools/pcsx/memcard{1,2}.mcd`, which persist: an r1+circle mash can
