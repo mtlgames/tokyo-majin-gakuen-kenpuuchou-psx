@@ -110,7 +110,7 @@ Updated at the end of every session. Keep it to what the next session needs; his
      card at ~f2700); blackboard 1116 (`warp.py 26_1 --frames 8000`, ~f7200; warps need >= ~6000 frames or the
      state is still on the title). In-game checks still missing for the newspaper viewer,
      help pages 1732-1735, disc-swap/warning screens, letter (OL/S18_A),
-     D20 photo signs except the 氷 flags (ICE seen in 15_1 via the state + r1+circle mash route, ~f20400) and
+     D20 photo signs (墨田区 map not reached in 05_1 by f80000, compass 566 not in 10_1 by f80000) except 中華料理 104 (seen 2026-10-27 "CHINESE FOOD" noren: `warp.py 02_2 --frames 8000 --state-out`, r1+circle mash every 90, ~f21000), the 氷 flags (ICE seen in 15_1 via the state + r1+circle mash route, ~f20400) and
      池袋駅 (seen 2026-10-27: same route on 17_1, ~f66000 after the warp state; `--timeout 1800`, chunk it with
      `--state-every`).
 - **Known limits:** odd-length speaker names leave a half-cell gap before `]` (fixed 12 px cells); so do odd-length
