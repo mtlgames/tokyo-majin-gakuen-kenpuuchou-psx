@@ -40,12 +40,15 @@ TABLES = ((0x80103D60, 0x80103DF8), (0x80104E50, 0x80104EDC))
 # how each character addresses the hero (0x800FAA38 + 4*(3*char + form), read by 0x80067240) is dialogue's prNN,
 # which the scenario budgets at glyphs.PR_CELLS
 FIELDS = {(0x80103B48, 0x80103BD0): 20, (0x80010C6C, 0x80010C70): 20, (0x80104AF4, 0x80104B84): 7}
+# drawn as many cells as the Japanese (all padded with 　): shorter English is space-padded, or the bytes after its
+# NUL show as stray glyphs (hometown list "Akita り", seen 2026-10-27): prefectures, hometown/birthday tabs
+PADDED = ((0x80017AEC, 0x80017D20), (0x80017D2C, 0x80017D68))
 # battle map menu (pointer table 0x800F65E8) and its row widths in px (bytes; build.py sets them from the English)
 MAP_MENU = ('EXE-80011340', 'EXE-80011334', 'EXE-80103CE0', 'EXE-80011328', 'EXE-8001131C')
 MAP_MENU_WIDTHS = 0x80103D18
 # stay Japanese whatever script/en holds: name-entry kana/A-Z grids (typing reads the code under the cursor), the
 # digit table, column grids laid out with full-width spaces (birthday, history headers) until each is traced
-KEEP_JP = ((0x8001778C, 0x80017AD8), (0x80018338, 0x8001833C), (0x80016FF0, 0x80016FF4), (0x800176FC, 0x80017700),
+KEEP_JP = ((0x8001778C, 0x80017AD8), (0x80018338, 0x8001833C), (0x80016FF0, 0x80016FF4),
            (0x80017D68, 0x80017E14))
 # label sets drawn whole into VRAM, then blitted in 12 px slices: {id: cells of each label}. English is the labels
 # joined by '|', each padded to its cells. Untraced ones (None) stay Japanese.
@@ -58,6 +61,7 @@ PACKED = {'EXE-800112D4': (7, 4, 2),       # 敵味方切り替え 並び替え 
           'EXE-80017734': (2, 5, 2, 4),    # 苗字, 名前: the name-entry boxes sit on the spaces after each label
           'EXE-80017718': (3, 10),         # あだ名 (nickname entry)
           'EXE-800176E0': (3, 10),         # 出身地 (hometown entry)
+          'EXE-800176FC': (13,),           # 　　月　　日生まれ　　　型: month/day/blood boxes on cells 0-1, 3-4, 9-11
           # 　武器 装飾品１ 装飾品２ header, values drawn on the spaces; an icon covers each label's first cell
           'EXE-80011218': (4, 5, 4, 4, 4),
           'EXE-80016D80': (2, 3),          # はい いいえ
@@ -254,6 +258,8 @@ def _encode_en(m, en):
         return b
     if rows[0] is None:
         raise ValueError(f'{m["id"]}: {rows[1]}')
+    if any(lo <= a < hi for lo, hi in PADDED):
+        rows = [r.ljust(2 * w) for r in rows]
     n = m['text'].count('\r') + 1
     if len(rows) > n:
         raise ValueError(f'{m["id"]}: needs {len(rows)} rows, holds {n}')
@@ -273,24 +279,24 @@ def marker(m):
     return m['id'][-min(4, 2 * width(m)):]
 
 
-def rebuild(exe, new, pack=False):
+def rebuild(exe, new, pack=False, spare=()):
     """new: {message id: bytes (no NUL)} -> the EXE bytes. Each string is written over its slot, NUL-padded; one
     too long for it moves to the space the others freed (4-aligned, best fit) and its pointers are repointed.
     When the freed tails are too fragmented, pack: every movable new string gives up its slot (adjacent free runs
-    merge) and all of them are placed again, largest first."""
+    merge) and all of them are placed again, largest first. spare: more (file offset, bytes) runs nothing reads."""
     try:
-        return _rebuild(exe, new, pack)
+        return _rebuild(exe, new, pack, spare)
     except ValueError:
         if pack:
             raise
-        return _rebuild(exe, new, True)
+        return _rebuild(exe, new, True, spare)
 
 
-def _rebuild(exe, new, pack):
+def _rebuild(exe, new, pack, spare):
     msgs = {m['id']: m for m in parse(exe)}
     debug = parse(exe, debug=True)
     ptrs, exe = pointers(exe), bytearray(exe)
-    free, moving = [], []
+    free, moving = [[(o + 3) & ~3, n - ((o + 3) & ~3) + o] for o, n in spare], []
     for m in debug if any(len(b) >= msgs[i]['slot'] for i, b in new.items()) else ():
         # printf then prints whatever moved in (SJIS letter pairs, no '%'), only to the TTY
         o = offset(m['id'])

@@ -171,7 +171,17 @@ def _all():
                 errors.append(str(e))
     if errors:
         print(f'{len(errors)} messages left Japanese (overflow):', *errors[:20], sep='\n  ')
-    exe = bytearray(exe_str.rebuild(exe, new))
+    # pair-pool glyphs no pair took this build hold relocated strings (the EXE string pools are full)
+    spare = [[font.offset(int.from_bytes(c.encode('cp932'), 'big')), font.SIZE] for c in glyphs.POOL[len(glyphs.PAIRS):]]
+    runs = []
+    for o, n in spare:
+        if runs and runs[-1][0] + runs[-1][1] == o:
+            runs[-1][1] += n
+        else:
+            runs.append([o, n])
+    pairs = len(glyphs.PAIRS)
+    exe = bytearray(exe_str.rebuild(exe, new, spare=runs))
+    assert len(glyphs.PAIRS) == pairs, 'a pair code was taken after its glyph slot went to EXE strings'
     # map menu (0x8003E88C): each row blits this many px of its label, centred in 72; 集合し showed only 集合
     for i, mid in enumerate(exe_str.MAP_MENU):
         if mid in new:

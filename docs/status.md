@@ -12,7 +12,7 @@ Updated at the end of every session. Keep it to what the next session needs; his
   chapter repeats -> first English (lines under 12 chars skipped; chat choices unify only under the same question),
   plus house style (JP ！？ = "!?", captions "X -- Y" where they fit). `tm.py export` -> script/tm_ps1.json
   (36,619 PS1 lines for the NDS repo, D14). Build warnings ("needs 4 rows", "holds 7 cells") = overflow: fix them.
-  Last build 2026-10-27: 2,607 of 2,826 letter pairs used (66 codes went to the name-pair code).
+  Last build 2026-10-27: 2,608 of 2,826 letter pairs used (66 codes went to the name-pair code).
 - **Done (2026-10-25):**
   - Step 0, recon (`docs/re/`), D1-D17.
   - Phase 2: `tools/debug/warp.py` reaches all 72 scenario parts from a cold boot (disc 2 for 14-23), shots checked.
@@ -63,7 +63,9 @@ Updated at the end of every session. Keep it to what the next session needs; his
      From, Detour, <Ally>/<Foe> (item-drop box, with "  Effect "), B (Old School floor): the last four not yet seen
      on screen; ＬＶ, －－－ kept. Still Japanese: 射界/耐性 (1-cell vertical, code-fixed),
      如月骨董品店 (6 cells), emotion row, 6 untraced `exe.PACKED` sets, KEEP_JP grids. Short forms (D9 flagged):
-     "News Club" (新聞部, 3-cell VRAM label), "Enter Old School?". EXE free space is nearly gone.
+     "News Club" (新聞部, 3-cell VRAM label), "Enter Old School?". EXE string pools full: since 2026-10-27
+     relocated strings also go into pair-pool glyph slots no pair took (build.py `spare`; ~219 codes x 22 B now),
+     so more pairs shrink that space and vice versa.
   2. Phase 6 rest. Battle playtest 2026-10-26 (`work/play/battle-en2`, `work/play/kyou`): FIXED the formation
      crash on Kyouichi (EVENT names overflowed 7-byte record fields, docs/re/text.md) and clipped dialogue row
      ends (tag counted 2 short). Names over 6 letters are condensed strips; flagged short forms (D9 last resort)
@@ -97,8 +99,10 @@ Updated at the end of every session. Keep it to what the next session needs; his
      typed English names pack two letters per cell (6 per name, 12 per nickname), glyphs composed at draw time;
      seen on the name + nickname screens and in dialogue. Tabs " Kanji  " / "  Done  " / "    Done" padded to the
      Japanese 4 cells (reading screen showed "Donegana"). Not yet seen with a typed name: status screen, battle
-     unit list, save/load. Other padded JP labels whose English is shorter (prefecture list "Saga" vs 佐賀県　,
-     Month/Day/Blood) may leave leftovers the same way: check the hometown/birthday screens.
+     unit list, save/load. FIXED + SEEN 2026-10-27 (cold boot): hometown list showed stale name-grid glyphs after
+     short names ("Akita り"): `exe.PADDED` pads prefectures + hometown/birthday tabs to the Japanese 4 cells;
+     birthday row 月日生まれ型 now English "[1] / [1]  Blood: [A]" (PACKED 13 cells). Not checked: with the
+     hometown list scrolled the "Done" tab vanished (not compared with the original).
      In-game checks still missing for the newspaper viewer,
      help pages 1732-1735, disc-swap/warning screens, plaques, blackboard (EX/S26_1), card (S04_2), letter (OL/S18_A),
      D20 photo signs except the 氷 flags (ICE seen in 15_1 via the state + r1+circle mash route, ~f20400; the same

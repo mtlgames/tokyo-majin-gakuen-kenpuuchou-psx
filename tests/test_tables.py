@@ -41,6 +41,11 @@ same = b'z' * (big['slot'] + 1)
 assert len(same) < small['slot']
 out = exe.rebuild(orig, {big['id']: same, small['id']: same})
 assert int.from_bytes(out[p:p + 4], 'little') - exe.BASE == exe.offset(small['id'])
+# with no freed space, a long string goes to a spare run (unused pair glyphs in the build)
+huge = b'x' * 3000
+out = exe.rebuild(orig + bytes(4096), {big['id']: huge}, spare=[(len(orig) + 1, 4095)])
+to = int.from_bytes(out[p:p + 4], 'little') - exe.BASE
+assert to == ((len(orig) + 4) & ~3) and out[to:to + 3001] == huge + b'\0'
 
 # speaker-lookup names are strcmp'd against the dialogue tag: same bytes, no width limit
 import scenario as sc
