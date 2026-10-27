@@ -103,8 +103,9 @@ Updated at the end of every session. Keep it to what the next session needs; his
      0x800228D4 is only called from the hooked 0x8002281C), save slot "Name" (read back from the card). Load itself
      not run. Status screen kana readings over the name stay Japanese (ひゆう/たつま). FIXED + SEEN 2026-10-27 (cold boot): hometown list showed stale name-grid glyphs after
      short names ("Akita り"): `exe.PADDED` pads prefectures + hometown/birthday tabs to the Japanese 4 cells;
-     birthday row 月日生まれ型 now English "[1] / [1]  Blood: [A]" (PACKED 13 cells). Not checked: with the
-     hometown list scrolled the "Done" tab vanished (not compared with the original).
+     birthday row 月日生まれ型 now English "[1] / [1]  Blood: [A]" (PACKED 13 cells). The "Done" tab
+     hiding while the cursor is in the hometown list is original behaviour (checked 2026-10-27,
+     `work/states/01_1-hometown-jp.sstate` = original disc on that screen).
      In-game checks still missing for the newspaper viewer,
      help pages 1732-1735, disc-swap/warning screens, blackboard (EX/S26_1), card (S04_2), letter (OL/S18_A),
      D20 photo signs except the 氷 flags (ICE seen in 15_1 via the state + r1+circle mash route, ~f20400; the same
