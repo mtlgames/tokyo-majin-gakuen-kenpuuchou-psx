@@ -110,8 +110,9 @@ Updated at the end of every session. Keep it to what the next session needs; his
      card at ~f2700); blackboard 1116 (`warp.py 26_1 --frames 8000`, ~f7200; warps need >= ~6000 frames or the
      state is still on the title). In-game checks still missing for the newspaper viewer,
      help pages 1732-1735, disc-swap/warning screens, letter (OL/S18_A),
-     D20 photo signs except the 氷 flags (ICE seen in 15_1 via the state + r1+circle mash route, ~f20400; the same
-     run on 17_1 timed out before 池袋駅).
+     D20 photo signs except the 氷 flags (ICE seen in 15_1 via the state + r1+circle mash route, ~f20400) and
+     池袋駅 (seen 2026-10-27: same route on 17_1, ~f66000 after the warp state; `--timeout 1800`, chunk it with
+     `--state-every`).
 - **Known limits:** odd-length speaker names leave a half-cell gap before `]` (fixed 12 px cells); so do odd-length
   typed names before "-kun". Name entry Del clears a whole cell (two letters). Grid presses closer than ~40 frames
   apart drop in emu.py routes (use `8 right;45 -`). Pair pool may run
