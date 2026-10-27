@@ -106,8 +106,10 @@ Updated at the end of every session. Keep it to what the next session needs; his
      birthday row 月日生まれ型 now English "[1] / [1]  Blood: [A]" (PACKED 13 cells). The "Done" tab
      hiding while the cursor is in the hometown list is original behaviour (checked 2026-10-27,
      `work/states/01_1-hometown-jp.sstate` = original disc on that screen).
-     In-game checks still missing for the newspaper viewer,
-     help pages 1732-1735, disc-swap/warning screens, blackboard (EX/S26_1), card (S04_2), letter (OL/S18_A),
+     SEEN 2026-10-27: business card 177 (`warp.py 04_2 --frames 5800 --state-out`, then r1 mash every 90 frames,
+     card at ~f2700); blackboard 1116 (`warp.py 26_1 --frames 8000`, ~f7200; warps need >= ~6000 frames or the
+     state is still on the title). In-game checks still missing for the newspaper viewer,
+     help pages 1732-1735, disc-swap/warning screens, letter (OL/S18_A),
      D20 photo signs except the 氷 flags (ICE seen in 15_1 via the state + r1+circle mash route, ~f20400; the same
      run on 17_1 timed out before 池袋駅).
 - **Known limits:** odd-length speaker names leave a half-cell gap before `]` (fixed 12 px cells); so do odd-length
