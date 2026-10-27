@@ -26,8 +26,8 @@ picture text with English: reuse the wording and style.
   1467-1471 (vertical calligraphy on photos).
 - 2026-10-27: battle help pages 1732-1735 (character window, skill window, status, controls): white text inpainted
   (random nearby art pixel, never a grey), English drawn unsmoothed 11 px Liberation Narrow at the Japanese line
-  pitch; page 2's 25 attribute/type icons copied into a grid beside their names (`erase` + `copies`). Sheets only:
-  L2 in the first battle didn't open them from `01_formation-fresh` (input ignored there).
+  pitch; page 2's 25 attribute/type icons copied into a grid beside their names (`erase` + `copies`). Seen in game
+  2026-10-27: SYSTEM.ARC entries 450-453, opened by L2 during the ally phase (help menu), not on the formation screen.
 - 2026-10-27: newspaper N_SYS (D18), 15 issues: `script/news/NN.json` + shared `template.json` (masthead, logo,
   In This Issue bar, three ads, moved per issue by a measured shift); format in template.json `_`; drafting aid
   `tools/debug/news.py` (page grid, `restack` = vertical print re-laid as rows, `preview` with fit report), brief
