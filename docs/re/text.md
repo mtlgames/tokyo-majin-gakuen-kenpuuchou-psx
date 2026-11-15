@@ -103,13 +103,16 @@ op 0/10/11/12 (4 B), op 9 (12 B), op 5 = `u16 0, u32 target` (8 B), target = off
   `0x8002B4FC`: plate w at 0x8002B5C0/E4, column step 0xC8 -> 0xA8 at 0x8002B6A8, stone texture u % 64), stats
   and icons +32 px (0x800320C8..0x8003223C), name area x+9..x+63; card_name (jal at 0x800323D4) draws
   `build.card_names` in full letter pairs with `0x80021E54` (12-px cells) into 5-cell VRAM slots (x 0x280 + 15 *
-  slot, 0x8002B588 / 0x8003237C); a name over 54 px shows the other name; the hero keeps the typed record.
+  slot, 0x8002B588 / 0x8003237C). Formation help box (state 0, jump table 0x800111C4 -> 0x8002BA50): forced units
+  (record flags & 0x90) get tags at 0x8002BE04 (8-px names, VRAM 0x1C0 + u/4, y 0x124; 28 px plates, 6 a row); D24
+  draws them with card_name (tag_name) in 58 px plates, 4 a row, box 256 px at x 32. On the cards, a name over 54 px shows the other name; the hero keeps the typed record.
   Portrait (`0x800328F4`, 96 px) and caption/club centre (s4 at 0x8002B93C) follow the cursor column
   (`0x80105040` = gp+0x15E8): x 152 when the cursor is in the left column, 72 in the right. OT (ClearOTagR,
   s6 = entry 1 = cards): portrait 51 -> 1 (0x8002B8CC; added before the cards, so drawn over them), caption and
   club name 1 -> 0 (caption_mid writes the arg; 0x8002B97C / 0x8002BA20 nop). Portrait caption `0x80041664` (called by `0x8002B7B4`): VRAM
   slot cleared to 7 cells (x 0x280, 21 halfwords; club name slot follows at 0x295), sprite width from the return,
-  centred at (320-w)/2, y 0xD0; shown while the cursor is on a unit (formation state byte 0x80105054 = 4; 3 =
+  centred at (320-w)/2, y 0xD0 (D25: 0xC4 at 0x8002B954; club y 0xC2 -> 0xB6 at 0x8002B9F4; portrait 96x160 at
+  y 60, dark band y 180-220; "n/m" count `0x800331B0`, 16x12 sprites, x/y immediates at 0x80033320/3424/3520/35D4/36CC); shown while the cursor is on a unit (formation state byte 0x80105054 = 4; 3 =
   club/stat panel, club name above it; the panel's 8-px 部活勉強休息遊び話 labels sit in VRAM (0x280, 12)). D21
   (`namepairs.asm` long_draw12, glyph run 3040-3080): the caption's draw call (0x800416FC) reads the character id
   (s2+0x59) and draws a prebuilt "surname CR given" in full letter pairs, rows centred (`build.long_names`); the

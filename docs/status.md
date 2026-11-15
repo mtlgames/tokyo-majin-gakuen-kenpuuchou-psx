@@ -77,7 +77,10 @@ Updated at the end of every session. Keep it to what the next session needs; his
      letters; longer -> other name), stats +32 px; portrait + caption over the column the cursor is not in (OT
      reordered so the portrait draws over the cards). Seen on a fresh state + RAM poke: left column; right
      column forced in Lua (no right-column units this early). Not seen: club name (state 3) on the moved
-     caption, a real right-column unit (needs >13 party members). NEXT: other 12-px screens
+     caption, a real right-column unit (needs >13 party members). 2026-11-15 (D24): "must take part" tags in
+     the formation help box use the card names (12-px, 58 px plates, 4 a row), box 188 -> 256 px; SEEN (RAM poke
+     state 0). Not seen: 2 tag rows (>4 forced units). D25: portrait caption y 196 (inside
+     the portrait), club name 182, "n/m" count stacked in the column gap (0x800331B0 sprite x/y). NEXT: other 12-px screens
      with room (status header, enemy/unit info panels: trace in battle first); Takamizawa / Musashiyama can be
      spelled out in the caption table (it no longer reads the records). Still open from that playtest:
      a) FIXED 2026-10-26: scene captions and OL recaps drew tategaki; EXE_PATCH (build.py) lays both out

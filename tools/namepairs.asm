@@ -280,6 +280,28 @@ LONGTAB equ LONG + 256
     nop                         ; sw s6, 0x18(sp): caption_mid stores the OT arg
 .org 0x8002BA20
     nop                         ; sw s6, 0x18(sp)
+; D25: the two-row caption ran 12 px under the portrait (y 60..220); both rows now end on its bottom edge.
+.org 0x8002B954
+    addiu   a1, zero, 0xC4      ; caption y 0xD0
+.org 0x8002B9F4
+    addiu   a1, zero, 0xB6      ; club name y 0xC2 (state 3, above the caption)
+; D25: the "n/m" count (0x800331B0, 16x12 sprites) sat at y 24 from x 132 to 202, over the right column.
+; Now stacked in the 32 px column gap above the portrait: n at y 16, "/" at y 30, m at y 44.
+.org 0x80033320
+    addiu   a1, zero, 0x92      ; n tens x 0x84
+    addiu   a2, zero, 0x10      ; y 0x18
+.org 0x80033424
+    addiu   a1, zero, 0x9E      ; n units x 0x90
+    addiu   a2, zero, 0x10
+.org 0x80033520
+    addiu   a1, zero, 0x98      ; slash x 0xA0
+    addiu   a2, zero, 0x1E
+.org 0x800335D4
+    addiu   a1, zero, 0x92      ; m tens x 0xAE
+    addiu   a2, zero, 0x2C
+.org 0x800336CC
+    addiu   a1, zero, 0x9E      ; m units x 0xBA
+    addiu   a2, zero, 0x2C
 .org 0x8003209C
     addiu   a0, zero, 54        ; name area 0x18
 .org 0x800320C8
@@ -305,11 +327,64 @@ LONGTAB equ LONG + 256
 .org 0x800323DC
     nop                         ; sll v0, v0, 3: card_name returns the width
 
-CARDTAB equ CARDS + 192         ; build.card_names: 25 x (width px, letter pairs + NUL, 11 B)
+; "Must take part" box (formation state 0, 0x8002BA50 case): the forced units' tags were 8-px strips in 28 px
+; plates, 6 a row, box 188 px at x 66. Now the card names (12-px pairs, <= 54 px) in 58 px plates, 4 a row at a
+; 63 px pitch, box 256 px at x 32. Tag VRAM: u = 60 * i (4 a row), v 0x24 + 16 * row (was u 24 * i + 144 * row).
+.org 0x8002BD60
+    addiu   a0, zero, 0x24      ; text sprite x 0x46
+.org 0x8002BE04
+    sra     v0, s3, 2           ; VRAM x = 0x1C0 + u / 4
+    addiu   v0, v0, 0x1C0
+    sh      v0, 0x20(sp)
+    sll     v0, s5, 4
+    addiu   v0, v0, 0x124       ; VRAM y = 0x124 + 16 * row
+    sh      v0, 0x22(sp)
+    nop
+    nop
+    nop
+    nop
+    nop
+    nop
+.org 0x8002BE5C
+    jal     tag_name            ; jal 0x80021D74 (8-px cells)
+.org 0x8002BE64
+    nop                         ; sll v0, v0, 3: tag_name returns the width
+.org 0x8002BE84
+    sll     t3, s5, 4           ; sll v0, v0, 4
+    move    v0, s3              ; addu v0, s3, v0: sprite u
+    addiu   s3, s3, 60          ; u step 0x18
+    sll     s0, s4, 6           ; x step 31 -> 63
+.org 0x8002BEA0
+    addiu   v0, t3, 0x24        ; sprite v 0x24 (+ 16 * row)
+.org 0x8002BEB8
+    addiu   t2, zero, 0x20      ; box x 0x42
+.org 0x8002BEC8
+    addiu   a0, zero, 0x3A      ; centre in 58 px (0x1C)
+.org 0x8002BEF8
+    addiu   a2, zero, 0x3A      ; plate w 0x1C
+.org 0x8002BF1C
+    addiu   t2, zero, 4         ; tags a row 6
+.org 0x8002BF50                 ; "must take part" x = box + 4 + 30 * tags -> 63 * tags
+    sll     a0, s4, 6
+    subu    a0, a0, s4
+    nop
+.org 0x8002BF60
+    addiu   t3, zero, 0x20      ; box x 0x42
+.org 0x8002BFB0
+    addiu   a0, zero, 0x20      ; box x 0x42
+.org 0x8002BFC0
+    addiu   a2, zero, 0x100     ; box w 0xBC
+
+CARDTAB equ CARDS + 192        ; build.card_names: 25 x (width px, letter pairs + NUL, 11 B)
 
 .org CARDS
+tag_name:                       ; "must take part" tags: record = [0x80105454] + s7 (fills the lw delay below)
+    lw      t0, 0x19FC(gp)      ; 0x80105454 (gp 0x80103A58)
+    b       name12
+    addu    t0, t0, s7
 card_name:                      ; a0 name (record +1 or +8), a1 RECT*, [s1-8] the character record -> v0 width
     lw      t0, -8(s1)
+name12:                         ; t0 = the character record
     addiu   sp, sp, -8
     lbu     t0, 0x59(t0)
     sw      ra, 0(sp)
