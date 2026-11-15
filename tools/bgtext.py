@@ -462,10 +462,11 @@ def banner(item, spec):
     return t, bytes(px)
 
 
-def wrap(text, f, width):
+def wrap(text, f, width, length=None):
+    length = length or f.getlength
     lines = []
     for word in text.split():
-        if lines and f.getlength(lines[-1] + ' ' + word) <= width:
+        if lines and length(lines[-1] + ' ' + word) <= width:
             lines[-1] += ' ' + word
         else:
             lines.append(word)
@@ -494,21 +495,49 @@ def portrait(item, spec):
                 break
         rgb[y][x] = tuple(sum(c[i] for c in near) // len(near) for i in range(3))
     c = spec['cards'][item['portrait']]
-    fh, ft = _font('LiberationSansNarrow-Bold.ttf', 12), _font('LiberationSansNarrow-Bold.ttf', 14)
-    title = wrap(c['title'], ft, w - 6)
-    if len(title) > 2:
-        ft = _font('LiberationSansNarrow-Bold.ttf', 12)
-        title = wrap(c['title'], ft, w - 6)
+    # Regular weight, 1-bit, each letter placed by its own ink 1 px after the last one's (after the 1 px embolden
+    # below), so every stem is 2 px and every gap 1 px: the bold TTF unsmoothed gave uneven stems and glued letters.
+    ink = {}
+
+    def glyph(ch, f):       # (ink left offset, ink width incl. embolden)
+        if (ch, f) not in ink:
+            g = Image.new('1', (40, 40), 0)
+            gd = ImageDraw.Draw(g)
+            gd.fontmode = '1'
+            gd.text((10, 10), ch, font=f, fill=1)
+            b = g.getbbox()
+            ink[ch, f] = (b[0] - 10, b[2] - b[0] + 1) if b else (0, 2)     # space: 2 px (+ the 1 px gaps)
+        return ink[ch, f]
+
+    def adv(ch, f):
+        return glyph(ch, f)[1] + 1
+
+    def length(s, f):
+        return sum(adv(ch, f) for ch in s) - 1
+
+    def lines(f):       # 'save': the card's own line breaks for this screen
+        return c['save'].split('\n') if 'save' in c else wrap(c['title'], f, w - 6, lambda s: length(s, f))
+
+    fh, ft = _font('LiberationSansNarrow-Regular.ttf', 12), _font('LiberationSansNarrow-Regular.ttf', 14)
+    title = lines(ft)
+    if len(title) > 2 or any(length(ln, ft) > w - 6 for ln in title):
+        ft = _font('LiberationSansNarrow-Regular.ttf', 12)
+        title = lines(ft)
+    assert all(length(ln, ft) <= w - 4 for ln in title), (c['title'], title)
     rows = [(c['head'], fh, 13)] + [(ln, ft, 15) for ln in title]
     y = max(top, h - 4 - sum(lh for _, _, lh in rows))
     mask = Image.new('1', (w, h), 0)
     d = ImageDraw.Draw(mask)
     d.fontmode = '1'
     for text, f, lh in rows:
-        d.text((round((w - f.getlength(text)) / 2), y), text, font=f, fill=1)
+        x = (w - length(text, f)) // 2
+        for ch in text:
+            d.text((x - glyph(ch, f)[0], y), ch, font=f, fill=1)
+            x += adv(ch, f)
         y += lh
     m = mask.load()
     on = {(x, y) for y in range(h) for x in range(w) if m[x, y]}
+    on |= {(x + 1, y) for x, y in on if x + 1 < w}
     for x, y in {(x + dx, y + dy) for x, y in on for dx in (-1, 0, 1) for dy in (-1, 0, 1)} - on:
         if 0 <= x < w and 0 <= y < h:
             rgb[y][x] = (24, 16, 8)

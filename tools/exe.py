@@ -43,6 +43,7 @@ FIELDS = {(0x80103B48, 0x80103BD0): 20, (0x80010C6C, 0x80010C70): 20, (0x80104AF
 # drawn as many cells as the Japanese (all padded with 　): shorter English is space-padded, or the bytes after its
 # NUL show as stray glyphs (hometown list "Akita り", seen 2026-10-27): prefectures, hometown/birthday tabs
 PADDED = ((0x80017AEC, 0x80017D20), (0x80017D2C, 0x80017D68))
+TABS = (0x80017D2C, 0x80017D68)     # the PADDED tab labels (Hometown, Done, Blood, Day, Month): centred in the tab
 # battle map menu (pointer table 0x800F65E8) and its row widths in px (bytes; build.py sets them from the English)
 MAP_MENU = ('EXE-80011340', 'EXE-80011334', 'EXE-80103CE0', 'EXE-80011328', 'EXE-8001131C')
 MAP_MENU_WIDTHS = 0x80103D18
@@ -259,7 +260,9 @@ def _encode_en(m, en):
     if rows[0] is None:
         raise ValueError(f'{m["id"]}: {rows[1]}')
     if any(lo <= a < hi for lo, hi in PADDED):
-        rows = [r.ljust(2 * w) for r in rows]
+        # the tab box spans the string's cells + ~half a cell to the right (seen 2026-11-15): centre over 2w+1
+        pad = [min((2 * w + 2 - len(r)) // 2, 2 * w - len(r)) if TABS[0] <= a < TABS[1] else 0 for r in rows]
+        rows = [(' ' * p + r).ljust(2 * w) for p, r in zip(pad, rows)]
     n = m['text'].count('\r') + 1
     if len(rows) > n:
         raise ValueError(f'{m["id"]}: needs {len(rows)} rows, holds {n}')

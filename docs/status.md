@@ -2,6 +2,14 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
+- **Done (2026-11-15, user reports):** opening narration (fengshui) clipped at top in DuckStation: block moved to
+  ink y 16..~212 like the Japanese (top 14, lh 12); no poem screen has ink within 12 px of an edge. Birthday/hometown
+  tab labels centred (`exe.TABS`: the tab box is the string's cells + ~half a cell right). Save-screen portrait
+  chapter titles (`bgtext.portrait`): Regular, 1-bit, ink-spaced letters, 1 px embolden (even 2 px stems, 1 px
+  gaps), card `save` line breaks. SEEN cold boot: narration `work/qa/intro-top` f8700, tabs `work/qa/bday-cold`
+  (route `tools/debug/entry_route.py`, state `work/states/01_1-bday-tabs.sstate`). Portraits: sheets only (save
+  screen needs a memory-card save).
+
 - **Phase:** 6 (translate) nearly done. ALL scenario (47,106/47,108; the 2 others are empty JP), choice menus, TALK
   chats, ITEM, COMBO, EVENT (battle goals/places/unit + technique names; 629 from NDS skills/units.json via
   `tm.py fill-event`, 59 in b380) English and merged. Left Japanese: EVENT kana readings, EXE strings, graphics,
