@@ -111,6 +111,9 @@ CARDTAB = 192                   # card table offset in the card glyph run (namep
 CAPTION_CELLS = 10              # caption VRAM slot 0x280..0x29E; the club name moved to 0x2A0 (EXE_PATCH)
 
 
+FULL_NAMES = {'Takamiz.': 'Takamizawa'}   # D9 short form of the 6-byte EVENT record; these tables have room
+
+
 def party_names() -> list:
     """[(surname, given)] English per character id (EVENT entry 0 order); '' where untranslated."""
     import event, mscd
@@ -123,8 +126,8 @@ def party_names() -> list:
         if op == 8 and rid == 6:
             surname = pay.decode('cp932')
         elif op == 8 and rid == 7:
-            names.append(tuple(en.get(ids.get((k, t)), '').replace('|', '') if t else '' for k, t in
-                               (('surname', surname), ('given', pay.decode('cp932')))))
+            names.append(tuple(FULL_NAMES.get(n, n) for n in (en.get(ids.get((k, t)), '').replace('|', '') if t else '' for k, t in
+                               (('surname', surname), ('given', pay.decode('cp932'))))))
     assert len(names) == 26, len(names)
     return names
 

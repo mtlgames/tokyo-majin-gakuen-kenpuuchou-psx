@@ -110,8 +110,9 @@ Updated at the end of every session. Keep it to what the next session needs; his
      the formation help box use the card names (12-px, 58 px plates, 4 a row), box 188 -> 256 px; SEEN (RAM poke
      state 0). Not seen: 2 tag rows (>4 forced units). D25: portrait caption y 196 (inside
      the portrait), club name 182, "n/m" count stacked in the column gap (0x800331B0 sprite x/y). NEXT: other 12-px screens
-     with room (status header, enemy/unit info panels: trace in battle first); Takamizawa / Musashiyama can be
-     spelled out in the caption table (it no longer reads the records). Still open from that playtest:
+     with room (enemy/unit info panels: trace in battle first). DONE 2026-11-15: portrait caption + status header
+     spell out "Takamizawa" (build.FULL_NAMES); her unit card shows "Maiko" (10 letters > 9, D23); NOT SEEN on
+     screen (she joins later). Musashiyama is an enemy, in none of these tables. Still open from that playtest:
      a) FIXED 2026-10-26: scene captions and OL recaps drew tategaki; EXE_PATCH (build.py) lays both out
         horizontally (verified in emulator; docs/re/text.md). Captions now 19 cells (38 letters), all 171
         retranslated in p28/p29; recaps still 15 cells (could go to 20). b) battle-start banner (place + goal) is graphics, Japanese;
