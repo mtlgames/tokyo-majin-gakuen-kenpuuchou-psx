@@ -375,6 +375,18 @@ LONGTAB equ LONG + 256
 .org 0x8002BFC0
     addiu   a2, zero, 0x100     ; box w 0xBC
 
+; Save slot name line (0x80027B78 builds 名前　 + surname + 　 + given into the card header +0x1F): its 8-px cells
+; squeezed the letter pairs (N read as H). The label is dropped (EXE-80103B28 = "") and the line drawn in 12-px
+; cells, on the save screen and in the load list.
+.org 0x80027BA0                 ; D13 given name first: strcat given (record +8), 　, then surname (+1)
+    addiu   a1, a1, 8           ; addiu a1, a1, 1
+.org 0x80027BC4
+    addiu   a1, a1, 1           ; addiu a1, a1, 8
+.org 0x80027BE0
+    jal     0x80021E54          ; jal 0x80021D74 (8-px cells)
+.org 0x80027F8C
+    jal     0x80021E54
+
 CARDTAB equ CARDS + 192        ; build.card_names: 25 x (width px, letter pairs + NUL, 11 B)
 
 .org CARDS

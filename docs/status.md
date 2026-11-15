@@ -52,6 +52,11 @@ Updated at the end of every session. Keep it to what the next session needs; his
   a2 = 16 (112 px), seen Hiyuu -> Kyouichi -> Hiyuu. User's "0xDhTal Hiyuu": their DuckStation state holds the
   default given name as pair codes of an older build (E2B6..; this build's Tatsuma is E2B8..): stale state, a fresh
   game shows "Tatsuma Hiyuu". Same risk for memory-card saves across builds (default names are pool pair codes).
+- **Done (2026-11-15, D29, user report):** save slot name line read "Hawe Hiyuu Tatsuma": 0x80021D74 draws 8-px
+  cells, squeezing letter pairs (N -> H, m -> w). Label "Name" blanked, line drawn with 0x80021E54 (12-px) at save
+  (0x80027BE0) and in the load list (0x80027F8C), namepairs.asm. SEEN (fresh formation state, saved to slot 1, Load
+  list `work/qa/slot2/final.png`): "Tatsuma  Hiyuu" clear, inside the plaque, given name first (D13: strcat order
+  swapped at 0x80027BA0/0x80027BC4). Old saves keep their card line (label, surname first, may run past the plaque).
 - **Next:**
   1. Renderer checks for the tables in the marker build: battle goal/place/unit names, item and equipment
      windows, combo cut-in. Kana readings (EVENT *-kana) left Japanese until a screen shows them.
