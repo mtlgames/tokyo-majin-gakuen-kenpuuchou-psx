@@ -59,12 +59,30 @@ EXE_PATCH = [
     (0x8002B960, 0x2413000B, 0x24130018),   # addiu s3, zero, 11  -> 24              caption sprite h
     (0x8002B968, 0xA7A00022, 0xA7B30022),   # sh zero, 0x22(sp)   -> sh s3, 0x22(sp)     sprite v
     (0x8002BA10, 0xA7B30026, 0x00000000),   # sh s3, 0x26(sp)     -> nop             club h stays 11 (glyph draw sets it)
+    # Status screen header (D27): the name is the caption above, drawn at VRAM (0x280, 0) and blitted 84x11 (its
+    # first row, the surname only; row 2 at y 12 is the equipment name's slot). Now drawn at (0x280, 64) (free on
+    # this screen: VRAM dump), where namepairs.asm stat_draw writes one row "given surname" (status_names), blitted
+    # STATUS_PX wide in the middle of the box. The half-width-kana readings over it are dropped.
+    (0x8002DBA0, 0xA7A00022, 0x24020040),   # sh zero, 0x22(sp)   -> addiu v0, zero, 64  caption VRAM y
+    (0x8002DBA4, 0xA7A00024, 0xA7A20022),   # sh zero, 0x24(sp)   -> sh v0, 0x22(sp)     (w, h: set by 0x80041664)
+    (0x8002DBA8, 0xA7A00026, 0x24060010),   # sh zero, 0x26(sp)   -> addiu a2, zero, 16  ClearImage w = a2*7/4 = 28
+                                            # halfwords (112 px; a2 was inherited: 84 px, a longer name's tail stayed)
+    (0x8002DCE0, 0x0C009AFC, 0x00000000),   # jal 0x80026bf0      -> nop             surname reading
+    (0x8002DD08, 0x0C009AFC, 0x00000000),   # jal 0x80026bf0      -> nop             given reading
+    (0x8002DD20, 0x24020054, 0x3C02000B),   # addiu v0, zero, 0x54 -> lui v0, 11     sprite RECT {u 0, v 64, w 108, h 11}
+    (0x8002DD24, 0xA7A20024, 0x3442006C),   # sh v0, 0x24(sp)     -> ori v0, v0, 108 (STATUS_PX)
+    (0x8002DD28, 0x2402000B, 0xAFA20024),   # addiu v0, zero, 11  -> sw v0, 0x24(sp)     w, h
+    (0x8002DD2C, 0xA7A00020, 0x3C020040),   # sh zero, 0x20(sp)   -> lui v0, 0x40
+    (0x8002DD30, 0xA7A00022, 0xAFA20020),   # sh zero, 0x22(sp)   -> sw v0, 0x20(sp)     u, v
+    (0x8002DD38, 0xA7A20026, 0x00000000),   # sh v0, 0x26(sp)     -> nop (delay slot of jal GetTPage)
+    (0x8002DD40, 0x26650007, 0x26650003),   # addiu a1, s3, 7     -> s3 + 3          name y (box shows s3-2..s3+19)
 ]
+STATUS_PX = 108                 # status header name sprite (9 cells from x+10; the date starts just after)
 
 
-def name_pairs(exe: bytearray, captions: bytes, cards: bytes) -> bytes:
+def name_pairs(exe: bytearray, captions: bytes, cards: bytes, status: bytes) -> bytes:
     """Typed names pack two letters per cell (tools/namepairs.asm): letter-half table, then armips patches the code;
-    portrait caption and unit card tables (long_names, card_names)."""
+    portrait caption, unit card and status header tables (long_names, card_names, status_names)."""
     assert len(cards) == 25 * 12
     import font, glyphs
     letters = ' ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz'
@@ -75,15 +93,20 @@ def name_pairs(exe: bytearray, captions: bytes, cards: bytes) -> bytes:
     exe[o:o + LONG_TAB] = captions.ljust(LONG_TAB, b'\0')
     o = font.CARD_REGION + CARDTAB - font.EXE_BASE
     exe[o:o + len(cards)] = cards
+    o = font.STAT_REGION + STATTAB - font.EXE_BASE
+    exe[o:o + STAT_TAB] = status.ljust(STAT_TAB, b'\0')
     f = ROOT / 'work/namepairs.exe'
     f.write_bytes(exe)
     subprocess.run([ROOT / 'tools/armips/armips.exe', ROOT / 'tools/namepairs.asm', '-strequ', 'EXE', f.as_posix(),
                     '-equ', 'REGION', hex(font.NAME_REGION), '-equ', 'CODE', hex(font.NAME_CODE),
-                    '-equ', 'LONG', hex(font.LONG_REGION), '-equ', 'CARDS', hex(font.CARD_REGION)], check=True)
+                    '-equ', 'LONG', hex(font.LONG_REGION), '-equ', 'CARDS', hex(font.CARD_REGION),
+                    '-equ', 'STAT', hex(font.STAT_REGION)], check=True)
     return f.read_bytes()
 
 
 LONG_TAB = 902 - 256            # LONGTAB room in the caption glyph run (namepairs.asm)
+STATTAB = 240                  # status name table offset in its glyph run (namepairs.asm)
+STAT_TAB = 748 - STATTAB
 CARDTAB = 192                   # card table offset in the card glyph run (namepairs.asm), 300 B
 CAPTION_CELLS = 10              # caption VRAM slot 0x280..0x29E; the club name moved to 0x2A0 (EXE_PATCH)
 
@@ -146,6 +169,25 @@ def long_names() -> bytes:
         strs += enc[0] + b'\r' + enc[1] + b'\0'
     data = tab + strs
     assert len(data) <= LONG_TAB, f'caption table {len(data)} B, room {LONG_TAB}'
+    return data
+
+
+def status_names() -> bytes:
+    """STATTAB for namepairs.asm stat_draw: per character id, "given surname" on one row in full letter pairs
+    (D27: the Japanese header shows the two names side by side); 0 = the hero's typed name or an incomplete one."""
+    import glyphs
+    tab, strs = b'', b''
+    for k, (sur, giv) in enumerate(party_names()):
+        if k == 0 or not (sur and giv):
+            tab += b'\0\0'
+            continue
+        name = f'{giv} {sur}'
+        enc = glyphs.encode(name)
+        assert len(enc) // 2 * 12 <= STATUS_PX, f'status name {name!r}: over {STATUS_PX} px'
+        tab += (52 + len(strs)).to_bytes(2, 'little')
+        strs += enc + b'\0'
+    data = tab + strs
+    assert len(data) <= STAT_TAB, f'status name table {len(data)} B, room {STAT_TAB}'
     return data
 
 
@@ -219,6 +261,8 @@ def _all():
         (ents, _), new = mod.load(), {}
         for m in mod.parse(ents):
             text = en.get(m['id']) or (marker(m) if MARKER else None)
+            if m.get('field') == 'tech-kana':
+                text = ''       # the status screen's skill list draws this reading over the name: blank it (D26)
             if text is not None:
                 try:
                     new[m['id']] = encode(m, text)
@@ -255,7 +299,8 @@ def _all():
                 errors.append(str(e))
     if errors:
         print(f'{len(errors)} messages left Japanese (overflow):', *errors[:20], sep='\n  ')
-    captions, cards = long_names(), card_names()    # take pair codes: before the spare glyphs go to strings
+    captions, cards, status = long_names(), card_names(), status_names()    # take pair codes: before the spare
+                                                                            # glyphs go to strings
     # pair-pool glyphs no pair took this build hold relocated strings (the EXE string pools are full)
     spare =[[font.offset(int.from_bytes(c.encode('cp932'), 'big')), font.SIZE] for c in glyphs.POOL[len(glyphs.PAIRS):]]
     runs = []
@@ -278,7 +323,7 @@ def _all():
     for pair, ch in glyphs.PAIRS.items():
         o = font.offset(int.from_bytes(ch.encode('cp932'), 'big'))
         exe[o:o + font.SIZE] = font.pack(glyphs.pair_rows(pair))
-    out['SLPS_014.32'] = out['SLPS_014.33'] = name_pairs(exe, captions, cards)
+    out['SLPS_014.32'] = out['SLPS_014.33'] = name_pairs(exe, captions, cards, status)
     print(len(glyphs.PAIRS), 'letter pairs of', len(glyphs.POOL))
     left = {t['pix'] for d in out.values() for t in bgtext.tim.scan(d)} & set(table)
     assert not left, f'{len(left)} redrawn pictures back to the original (a pass rebuilt their file after bgtext)'

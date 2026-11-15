@@ -442,6 +442,9 @@ caption_mid:                    ; s4 = 2 * the portrait's centre x (caption and 
 
 .org LONG
 long_draw12:                    ; a0 string, a1 RECT*, s2 the character record; tail-calls the draw
+    lh      t0, 2(a1)
+    addiu   t1, zero, 64        ; the status screen's caption slot (EXE_PATCH)
+    beq     t0, t1, stat_draw
     lbu     t0, 0x59(s2)        ; character id
     la      t1, LONGTAB
     sll     t0, t0, 1
@@ -482,6 +485,76 @@ long_draw12:                    ; a0 string, a1 RECT*, s2 the character record; 
     nop
 .if . > LONGBUF
     .error "long_draw12 overruns its buffer"
+.endif
+
+; Status screen header (D27; build.py EXE_PATCH points its caption at VRAM y 64): one row "given surname", like the
+; Japanese's two side-by-side names. STATTAB (build.status_names): 26 u16 LE offsets from STATTAB (0 = the typed
+; name), then the NUL-terminated names. The hero's "surname　given" from 0x80041664 is reordered into STATBUF.
+STATBUF equ STAT + 224          ; given (6 B) + 　 + surname (6 B) + NUL
+STATTAB equ STAT + 240
+
+.org STAT
+stat_draw:                      ; a0 "surname　given", a1 RECT*, s2 the character record
+    lbu     t0, 0x59(s2)
+    la      t1, STATTAB
+    sll     t0, t0, 1
+    addu    t0, t0, t1
+    lbu     t2, 0(t0)
+    lbu     t3, 1(t0)
+    nop
+    sll     t3, t3, 8
+    or      t2, t2, t3
+    beqz    t2, @@typed
+    move    t4, a0
+    j       0x80021E54
+    addu    a0, t1, t2
+@@typed:                        ; t4 -> the 　 (2-byte codes)
+    lbu     t0, 0(t4)
+    lbu     t1, 1(t4)
+    beqz    t0, @@plain
+    xori    t0, t0, 0x81
+    xori    t1, t1, 0x40
+    or      t0, t0, t1
+    beqz    t0, @@sep
+    nop
+    b       @@typed
+    addiu   t4, t4, 2
+@@plain:
+    j       0x80021E54
+    nop
+@@sep:
+    la      t5, STATBUF
+    addiu   t6, t4, 2
+@@given:
+    lbu     t0, 0(t6)
+    addiu   t6, t6, 1
+    beqz    t0, @@space
+    nop
+    sb      t0, 0(t5)
+    b       @@given
+    addiu   t5, t5, 1
+@@space:
+    addiu   t0, zero, 0x81
+    sb      t0, 0(t5)
+    addiu   t0, zero, 0x40
+    sb      t0, 1(t5)
+    addiu   t5, t5, 2
+    move    t6, a0
+@@surname:
+    beq     t6, t4, @@end
+    lbu     t0, 0(t6)
+    nop
+    sb      t0, 0(t5)
+    addiu   t6, t6, 1
+    b       @@surname
+    addiu   t5, t5, 1
+@@end:
+    sb      zero, 0(t5)
+    la      a0, STATBUF
+    j       0x80021E54
+    nop
+.if . > STATBUF
+    .error "stat_draw overruns its buffer"
 .endif
 
 .close

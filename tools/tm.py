@@ -66,6 +66,11 @@ def export():
             k = key(m['speaker'], m['text'])
             if m['id'] in en and k not in tm:
                 out.setdefault(k, {'en': en[m['id']], 'ps1': m['id']})
+    # technique names (D26: translated, not romanized), keyed 'tech|' + the name without its padding spaces
+    en = json.loads((ROOT / 'script/en/EVENT.json').read_text('utf-8'))
+    for m in json.loads((ROOT / 'script/ja/EVENT.json').read_text('utf-8')):
+        if m['field'] == 'tech' and m['id'] in en:
+            out.setdefault(key('tech', m['text']), {'en': en[m['id']], 'ps1': m['id']})
     (ROOT / 'script/tm_ps1.json').write_text(json.dumps(out, ensure_ascii=False, indent=1), 'utf-8', newline='\n')
     print(len(out), 'PS1 lines -> script/tm_ps1.json')
 

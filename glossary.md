@@ -395,11 +395,11 @@ Speaker tags as the Japanese tag names them.
 | 巫女 | shrine maiden |  |
 | 龍神 | Dragon God |  |
 | 風水 | feng shui | 地相占術 = geomancy |
-| 四神 | the Four Gods | 玄武 Genbu, 朱雀 Suzaku, 青龍 Seiryuu, 白虎 Byakko |
+| 四神 | the Four Gods / Four Gods | 玄武 Genbu, 朱雀 Suzaku, 青龍 Seiryuu, 白虎 Byakko |
 | 《塔》 | <Tower> |  |
 | 白蛾翁 | Hakuga-ou |  |
 | 須佐乃男命 | Susanoo-no-Mikoto | 熊野 = Kumano |
-| 諸手上段 | Morote Joudan |  |
+| 諸手上段 | Morote Joudan / Two-Hand Overhead | technique list: Two-Hand Overhead (D26) |
 | 骨董屋 | antique shop | Kisaragi's |
 | 北区 | Kita Ward |  |
 | 鬼道五人衆 | Kidou Five | "the Kidou Five" |
@@ -501,7 +501,7 @@ Speaker tags as the Japanese tag names them.
 | 新撰組 | Shinsengumi |  |
 | 晴明様 | Haruaki / Seimei | Fuyou's 晴明様 = Haruaki-sama (Mikado); Mikado's own 晴明様 = Lord Seimei (his ancestor) |
 | 蘆屋道満 | Douman Ashiya | 道満様 = Lord Douman; 阿師谷 = Ashiya; 阿師谷導摩 = Douma Ashiya |
-| 十二神将 | Twelve Heavenly Generals | 神将 = Heavenly Generals |
+| 十二神将 | Twelve Heavenly Generals / 12 Heavenly Generals | 神将 = Heavenly Generals |
 | オカマ | queen | Tomoaki; no "drag" |
 | 綱護高校 | Tsunamori High | 江東区 = Koutou Ward; 富岡八幡宮 = Tomioka Hachimangu |
 | 皇神 | Sumegami | ruby すめがみ; 千代田皇神 = Chiyoda Sumegami |

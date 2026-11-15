@@ -120,6 +120,15 @@ op 0/10/11/12 (4 B), op 9 (12 B), op 5 = `u16 0, u32 target` (8 B), target = off
   0x295 -> 0x2A0. Seen (fresh state + RAM poke of the new code, interpreter): "Houraiji / Kyouichi" inside the
   portrait; state 3 (poked) "Kendo Club" above it intact. Technique / unit info headers `0x8003EE78` / `0x8003F1A0`: VRAM (0x280, 0x74), width
   from the return.
+- **Status header - verified (trace + emulator, 2026-11-15).** 0x8002DB60 (record [[gp+0x19D8]+0x38]): calls the
+  portrait caption 0x80041664 with RECT (0x280, 0) (0x8002DBB4), the kana readings (record +0xF / +0x18) through
+  the shadowed half-width-kana draw 0x80026BF0 (0x8002DCE0 / 0x8002DD08; given at x + 22 + 12*(strlen(surname)/2)),
+  then blits the caption sprite 84x11 from (0x280, 0) at (s4 + 10, s3 + 7) with 0x80026AEC (0x8002DD54). VRAM
+  (0x280, 12..47) holds the equipment names here; y 60-95 was free (dump). D27: caption at y 64, where long_draw12
+  branches to stat_draw (one row "given surname": build.status_names, typed hero name reordered at 　); sprite
+  108x11 at s3 + 3 (the box shows s3-2..s3+19; two 12-px rows did not fit). 0x80041664 clears a2*7/4
+  halfwords (a2 = its 3rd arg); the status caller never set a2, so it is forced to 16 (0x8002DBA8).
+  Other 0x80041664 callers: 0x8002B934 (formation, y 24), 0x8004DAD4 (RECT from fp+0x168, not traced).
 - **Display widths** (playtest 2026-10-26): formation list name ~3 cells, status header surname / given 3 cells
   each, enemy panel ~5.3 cells (surname + given), technique menu ~11 cells.
 - **Scene captions (`fi..foc`)** - verified (disasm + emulator, 2026-10-26). The parser (`fi` at 0x8006B5E4)

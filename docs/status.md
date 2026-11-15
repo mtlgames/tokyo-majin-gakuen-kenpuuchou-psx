@@ -28,6 +28,21 @@ Updated at the end of every session. Keep it to what the next session needs; his
     EVENT.ARC strings (`tools/event.py`, 1,143 distinct: techniques, char/unit names, battle goals/places; MSCD
     bytecode, jumps relocated by `tools/mscd.py`), item descriptions (`tools/item.py`, 654), combo incantations
     (`tools/combo.py`, SYSTEM.ARC 80-116, 196 lines). Widths are the widest Japanese row, not yet measured in game.
+- **Done (2026-11-15, D26):** status screen skill list: tech-kana readings blanked (build.py), 208 romanized
+  technique names translated (b396, `script/en/EVENT.json`). SEEN cold boot (`work/play/d26`, kyou route replay ->
+  Team/Stat): Palm Strike / Dragon Star Kick / Lotus Meditation, Two-Hand Overhead / Parry. b397: 25 lines that
+  named a technique by its old romanization (combo cut-ins, EXE descriptions, S08_1-0853) use the D26 names; the
+  ritual "tsuina" (mask, item text) kept. `tm.py export` now also writes technique names (`tech|<ja>` keys); the
+  NDS repo has no reader for tm_ps1.json yet. Widest (22-char) names not seen on screen.
+- **Done (2026-11-15, D27):** status screen header shows the full name on one row, given first, no kana
+  (build.py EXE_PATCH 0x8002DBA0..0x8002DD40 + status_names, namepairs.asm stat_draw in a 5th reserved glyph run
+  2618-2651, pair pool 2754 -> 2720; docs/re/text.md §Status header). SEEN cold boot (`work/play/d27d`): "Tatsuma
+  Hiyuu", "Kyouichi Houraiji" (108 px, the widest; ends just before the date). Not checked: the third caption
+  caller 0x8004DAD4 (RECT from a struct; stat_draw runs only when RECT y = 64). FIXED 2026-11-15 (user report): a
+  longer name's tail ("iji") stayed after switching unit: ClearImage width came from an inherited a2 (84 px); now
+  a2 = 16 (112 px), seen Hiyuu -> Kyouichi -> Hiyuu. User's "0xDhTal Hiyuu": their DuckStation state holds the
+  default given name as pair codes of an older build (E2B6..; this build's Tatsuma is E2B8..): stale state, a fresh
+  game shows "Tatsuma Hiyuu". Same risk for memory-card saves across builds (default names are pool pair codes).
 - **Next:**
   1. Renderer checks for the tables in the marker build: battle goal/place/unit names, item and equipment
      windows, combo cut-in. Kana readings (EVENT *-kana) left Japanese until a screen shows them.
