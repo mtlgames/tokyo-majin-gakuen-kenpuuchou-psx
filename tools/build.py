@@ -48,21 +48,105 @@ EXE_PATCH = [
     (0x80068C14, 0x00962023, 0x00000000),   # subu a0, a0, s6     -> nop
     (0x80068C20, 0x00152C03, 0x26C5000C),   # sra a1, s5, 16      -> addiu a1, s6, 12
     (0x80068C70, 0x25080012, 0x2508000E),   # addiu t0, t0, 18    -> 14                 per line
+    # Portrait caption (0x8002B7B4) on two rows, up to 10 cells (namepairs.asm long_draw12): club name VRAM slot
+    # x 0x295 -> 0x2A0; caption VRAM slot (0x280, 0) -> (0x280, 24), 24 rows (y 12-23 holds the club/stat panel's
+    # 部活.. labels, unit names start at 48)
+    (0x8002B99C, 0x24020295, 0x240202A0),   # addiu v0, zero, 0x295 -> 0x2a0          VRAM x
+    (0x8002BA00, 0x24020054, 0x24020080),   # addiu v0, zero, 0x54  -> 0x80           sprite u
+    (0x8002B928, 0xA7A00024, 0x24030018),   # sh zero, 0x24(sp)   -> addiu v1, zero, 24   (w, h: set by 0x80041664)
+    (0x8002B92C, 0xA7A00026, 0xA7A30022),   # sh zero, 0x26(sp)   -> sh v1, 0x22(sp)      VRAM y
+    (0x800416A4, 0x2402000C, 0x24020018),   # addiu v0, zero, 12  -> 24              ClearImage h
+    (0x8002B960, 0x2413000B, 0x24130018),   # addiu s3, zero, 11  -> 24              caption sprite h
+    (0x8002B968, 0xA7A00022, 0xA7B30022),   # sh zero, 0x22(sp)   -> sh s3, 0x22(sp)     sprite v
+    (0x8002BA10, 0xA7B30026, 0x00000000),   # sh s3, 0x26(sp)     -> nop             club h stays 11 (glyph draw sets it)
 ]
 
 
-def name_pairs(exe: bytearray) -> bytes:
-    """Typed names pack two letters per cell (tools/namepairs.asm): letter-half table, then armips patches the code."""
+def name_pairs(exe: bytearray, captions: bytes, cards: bytes) -> bytes:
+    """Typed names pack two letters per cell (tools/namepairs.asm): letter-half table, then armips patches the code;
+    portrait caption and unit card tables (long_names, card_names)."""
+    assert len(cards) == 25 * 12
     import font, glyphs
     letters = ' ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz'
     o = font.NAME_REGION - font.EXE_BASE
     exe[o:o + 11 * len(letters)] = bytes(sum(1 << 7 - x for x, c in enumerate(r) if c == '#')
                                          for ch in letters for r in glyphs.LATIN[ch])
+    o = font.LONG_REGION + 256 - font.EXE_BASE
+    exe[o:o + LONG_TAB] = captions.ljust(LONG_TAB, b'\0')
+    o = font.CARD_REGION + CARDTAB - font.EXE_BASE
+    exe[o:o + len(cards)] = cards
     f = ROOT / 'work/namepairs.exe'
     f.write_bytes(exe)
     subprocess.run([ROOT / 'tools/armips/armips.exe', ROOT / 'tools/namepairs.asm', '-strequ', 'EXE', f.as_posix(),
-                    '-equ', 'REGION', hex(font.NAME_REGION), '-equ', 'CODE', hex(font.NAME_CODE)], check=True)
+                    '-equ', 'REGION', hex(font.NAME_REGION), '-equ', 'CODE', hex(font.NAME_CODE),
+                    '-equ', 'LONG', hex(font.LONG_REGION), '-equ', 'CARDS', hex(font.CARD_REGION)], check=True)
     return f.read_bytes()
+
+
+LONG_TAB = 902 - 256            # LONGTAB room in the caption glyph run (namepairs.asm)
+CARDTAB = 192                   # card table offset in the card glyph run (namepairs.asm), 300 B
+CAPTION_CELLS = 10              # caption VRAM slot 0x280..0x29E; the club name moved to 0x2A0 (EXE_PATCH)
+
+
+def party_names() -> list:
+    """[(surname, given)] English per character id (EVENT entry 0 order); '' where untranslated."""
+    import event, mscd
+    f = ROOT / 'script/en/EVENT.json'
+    en = json.loads(f.read_text('utf-8')) if f.exists() else {}
+    ents = event.load()[0]
+    ids = {(m['field'], m['text']): m['id'] for m in event.parse(ents)}
+    names, surname = [], ''
+    for op, rid, pay in mscd.parse(ents[0]):
+        if op == 8 and rid == 6:
+            surname = pay.decode('cp932')
+        elif op == 8 and rid == 7:
+            names.append(tuple(en.get(ids.get((k, t)), '').replace('|', '') if t else '' for k, t in
+                               (('surname', surname), ('given', pay.decode('cp932')))))
+    assert len(names) == 26, len(names)
+    return names
+
+
+# characters whose unit card shows the given name: record +0x2E bit 0x80 (read from RAM, fresh formation state)
+GIVEN_CARD = {1, 4, 12, 13, 24}
+
+
+CARD_PX = 54                    # wide card name area x+9..x+63 (namepairs.asm card layout), 9 letters
+
+
+def card_names() -> bytes:
+    """CARDTAB for namepairs.asm card_name: characters 1-25, 12 bytes each: width in px (0 = keep the record),
+    then the name in full letter pairs + NUL. A name over CARD_PX shows the other one."""
+    import glyphs
+    out = b''
+    for k, (sur, giv) in enumerate(party_names()[1:], 1):
+        names = [n for n in ((giv, sur) if k in GIVEN_CARD else (sur, giv)) if 6 * len(n) <= CARD_PX]
+        if not all((sur, giv)) or not names:
+            out += bytes(12)
+            continue
+        b = glyphs.encode(names[0])
+        out += bytes([6 * len(glyphs.normalize(names[0]))]) + b + bytes(11 - len(b))
+    return out
+
+
+def long_names() -> bytes:
+    """LONGTAB for namepairs.asm long_draw12: per character id (EVENT entry 0 order), the portrait caption as
+    surname CR given in full letter pairs, the shorter row padded with spaces to centre it (6 px steps)."""
+    import glyphs
+    caps = [rows if all(rows) else None for rows in party_names()]
+    caps[0] = None                                  # the hero: typed name, from the record
+    tab, strs = b'', b''
+    for rows in caps:
+        if rows is None:
+            tab += b'\0\0'
+            continue
+        w = max(map(len, rows))
+        enc = [glyphs.encode(' ' * ((w - len(r)) // 2) + r) for r in rows]
+        assert max(map(len, enc)) // 2 <= CAPTION_CELLS, f'caption {rows}: over {CAPTION_CELLS} cells'
+        tab += (52 + len(strs)).to_bytes(2, 'little')
+        strs += enc[0] + b'\r' + enc[1] + b'\0'
+    data = tab + strs
+    assert len(data) <= LONG_TAB, f'caption table {len(data)} B, room {LONG_TAB}'
+    return data
 
 
 def unpack(n):
@@ -171,8 +255,9 @@ def _all():
                 errors.append(str(e))
     if errors:
         print(f'{len(errors)} messages left Japanese (overflow):', *errors[:20], sep='\n  ')
+    captions, cards = long_names(), card_names()    # take pair codes: before the spare glyphs go to strings
     # pair-pool glyphs no pair took this build hold relocated strings (the EXE string pools are full)
-    spare = [[font.offset(int.from_bytes(c.encode('cp932'), 'big')), font.SIZE] for c in glyphs.POOL[len(glyphs.PAIRS):]]
+    spare =[[font.offset(int.from_bytes(c.encode('cp932'), 'big')), font.SIZE] for c in glyphs.POOL[len(glyphs.PAIRS):]]
     runs = []
     for o, n in spare:
         if runs and runs[-1][0] + runs[-1][1] == o:
@@ -193,7 +278,7 @@ def _all():
     for pair, ch in glyphs.PAIRS.items():
         o = font.offset(int.from_bytes(ch.encode('cp932'), 'big'))
         exe[o:o + font.SIZE] = font.pack(glyphs.pair_rows(pair))
-    out['SLPS_014.32'] = out['SLPS_014.33'] = name_pairs(exe)
+    out['SLPS_014.32'] = out['SLPS_014.33'] = name_pairs(exe, captions, cards)
     print(len(glyphs.PAIRS), 'letter pairs of', len(glyphs.POOL))
     left = {t['pix'] for d in out.values() for t in bgtext.tim.scan(d)} & set(table)
     assert not left, f'{len(left)} redrawn pictures back to the original (a pass rebuilt their file after bgtext)'

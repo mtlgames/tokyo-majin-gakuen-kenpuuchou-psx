@@ -91,6 +91,32 @@ op 0/10/11/12 (4 B), op 9 (12 B), op 5 = `u16 0, u32 target` (8 B), target = off
   record's name (+0x21 for the nickname) until a NUL slot; confirm (`0x80089AFC`) packs every slot that is not 0
   or 0x8140 back into the record. A 4-code English default left slot 6 stale -> "Hi-chan 園"; event.py pads
   nicknames with 0x8140 to all 6 slots.
+- **Name containers - verified (Ghidra decompile `tools/debug/ghidra_dump.sh` + emulator draw log, 2026-10-27).** Text goes
+  to VRAM first, then a sprite copies it out: `0x80021D74` (8-px cells, `0x80022344` packs 12-px glyphs to 8) and
+  `0x80021E54` (12-px cells) take (sjis, RECT*), return the widest row in cells. Formation unit list: `0x8003230C`
+  writes surname (+1), or given (+8) when record +0x2E bit 0x80, 8-px font into VRAM slots of 6 halfwords (24 px,
+  3 cells) at x 0x280 + 6*(col + 2*(i%2)), y 0x30 + 11*(i/2); width*8 kept at plate +0x40. Plate callback
+  `0x80031E78` (plate 104 x 13 px): name sprite centred in x+9..x+33 row 1, HP icon at x+32, numbers x+40, icons
+  x+84 / numbers x+92; row 2: level x+1, fist icon x+32 (the name, 11 px tall, spans both rows, so its slot
+  can't grow past x+32). Card flag: record +0x2E bit 0x80 = given name (ids 1, 4, 12, 13, 24; static, read from
+  RAM). D23 wide cards (`namepairs.asm`, replaces the D22 24 px strips): plates 104 -> 136 px (card setup
+  `0x8002B4FC`: plate w at 0x8002B5C0/E4, column step 0xC8 -> 0xA8 at 0x8002B6A8, stone texture u % 64), stats
+  and icons +32 px (0x800320C8..0x8003223C), name area x+9..x+63; card_name (jal at 0x800323D4) draws
+  `build.card_names` in full letter pairs with `0x80021E54` (12-px cells) into 5-cell VRAM slots (x 0x280 + 15 *
+  slot, 0x8002B588 / 0x8003237C); a name over 54 px shows the other name; the hero keeps the typed record.
+  Portrait (`0x800328F4`, 96 px) and caption/club centre (s4 at 0x8002B93C) follow the cursor column
+  (`0x80105040` = gp+0x15E8): x 152 when the cursor is in the left column, 72 in the right. OT (ClearOTagR,
+  s6 = entry 1 = cards): portrait 51 -> 1 (0x8002B8CC; added before the cards, so drawn over them), caption and
+  club name 1 -> 0 (caption_mid writes the arg; 0x8002B97C / 0x8002BA20 nop). Portrait caption `0x80041664` (called by `0x8002B7B4`): VRAM
+  slot cleared to 7 cells (x 0x280, 21 halfwords; club name slot follows at 0x295), sprite width from the return,
+  centred at (320-w)/2, y 0xD0; shown while the cursor is on a unit (formation state byte 0x80105054 = 4; 3 =
+  club/stat panel, club name above it; the panel's 8-px 部活勉強休息遊び話 labels sit in VRAM (0x280, 12)). D21
+  (`namepairs.asm` long_draw12, glyph run 3040-3080): the caption's draw call (0x800416FC) reads the character id
+  (s2+0x59) and draws a prebuilt "surname CR given" in full letter pairs, rows centred (`build.long_names`); the
+  hero (id 0, typed) gets 　 -> CR. `EXE_PATCH`: caption VRAM slot (0x280, 24) x 24 rows, sprite 24 high; club slot
+  0x295 -> 0x2A0. Seen (fresh state + RAM poke of the new code, interpreter): "Houraiji / Kyouichi" inside the
+  portrait; state 3 (poked) "Kendo Club" above it intact. Technique / unit info headers `0x8003EE78` / `0x8003F1A0`: VRAM (0x280, 0x74), width
+  from the return.
 - **Display widths** (playtest 2026-10-26): formation list name ~3 cells, status header surname / given 3 cells
   each, enemy panel ~5.3 cells (surname + given), technique menu ~11 cells.
 - **Scene captions (`fi..foc`)** - verified (disasm + emulator, 2026-10-26). The parser (`fi` at 0x8006B5E4)

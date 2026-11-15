@@ -69,7 +69,17 @@ Updated at the end of every session. Keep it to what the next session needs; his
   2. Phase 6 rest. Battle playtest 2026-10-26 (`work/play/battle-en2`, `work/play/kyou`): FIXED the formation
      crash on Kyouichi (EVENT names overflowed 7-byte record fields, docs/re/text.md) and clipped dialogue row
      ends (tag counted 2 short). Names over 6 letters are condensed strips; flagged short forms (D9 last resort)
-     Takamiz. / Musashiy. (party / named-enemy surnames with no room). Still open from that playtest:
+     Takamiz. / Musashiy. (party / named-enemy surnames with no room). 2026-10-27: Ghidra set up
+     (`tools/debug/ghidra_dump.sh`); name containers mapped (docs/re/text.md §Name containers). D21 DONE + SEEN
+     (fresh formation state): portrait caption draws the full name on two centred rows inside the portrait
+     ("Houraiji / Kyouichi"; one row ran over the right unit column) from a per-character table; club slot moved.
+     D22 replaced by D23 (2026-10-28) DONE + SEEN: cards 136 px wide, names in full 12-px letter pairs (9
+     letters; longer -> other name), stats +32 px; portrait + caption over the column the cursor is not in (OT
+     reordered so the portrait draws over the cards). Seen on a fresh state + RAM poke: left column; right
+     column forced in Lua (no right-column units this early). Not seen: club name (state 3) on the moved
+     caption, a real right-column unit (needs >13 party members). NEXT: other 12-px screens
+     with room (status header, enemy/unit info panels: trace in battle first); Takamizawa / Musashiyama can be
+     spelled out in the caption table (it no longer reads the records). Still open from that playtest:
      a) FIXED 2026-10-26: scene captions and OL recaps drew tategaki; EXE_PATCH (build.py) lays both out
         horizontally (verified in emulator; docs/re/text.md). Captions now 19 cells (38 letters), all 171
         retranslated in p28/p29; recaps still 15 cells (could go to 20). b) battle-start banner (place + goal) is graphics, Japanese;

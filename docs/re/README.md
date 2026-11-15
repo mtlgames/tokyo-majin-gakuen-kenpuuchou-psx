@@ -17,4 +17,6 @@ Addresses are for the dump in `rom.sha1` unless a note says otherwise.
 | `graphics.md` | picture-text survey | preliminary |
 
 Helpers: `tools/arc.py` (ARC), `tools/jpinv.py` (SJIS inventory), `tools/vramview.py` (VRAM dump viewer),
-`tools/lua/dump.lua` (VRAM + RAM dump at a frame).
+`tools/lua/dump.lua` (VRAM + RAM dump at a frame), `tools/debug/ghidra_dump.sh` (headless Ghidra 12.1.4 + ghidra_psx_ldr
+decompile of the EXE to C, script `tools/debug/DumpC.java`; project `work/ghidra`, `--import` once, ~4 min with PsyQ
+signatures; full dump `work/ghidra/exe.c`, 2,134 functions; REA's Ghidra provider can't open PS1 MIPS).

@@ -10,9 +10,10 @@ ROOT = Path(__file__).resolve().parents[1]
 EXE_BASE = 0x8000F800           # RAM address of file offset 0
 LEVEL1, LEVEL2 = 0x800D392C, 0x800E37FC
 W, H, SIZE = 12, 11, 22
-# level-2 glyphs no text uses, kept out of the pair pool for tools/namepairs.asm: data (902 B), code (550 B)
-NAME_RUNS = range(3228, 3269), range(3276, 3301)
-NAME_REGION, NAME_CODE = (LEVEL2 + r.start * SIZE for r in NAME_RUNS)
+# level-2 glyphs no text uses, kept out of the pair pool for tools/namepairs.asm: data (902 B), code (550 B),
+# portrait captions (902 B: code, buffer, table), wide unit cards (682 B: code, table)
+NAME_RUNS = range(3228, 3269), range(3276, 3301), range(3040, 3081), range(2854, 2885)
+NAME_REGION, NAME_CODE, LONG_REGION, CARD_REGION = (LEVEL2 + r.start * SIZE for r in NAME_RUNS)
 
 
 def jis_index(code: int) -> tuple:
