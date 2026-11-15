@@ -281,6 +281,7 @@ def _all():
             new = bgtext.apply(data, table)
             if new != data:
                 out[path] = new
+    import emotions
     import exe as exe_str
     f = ROOT / 'script/en/EXE.json'
     en, new, exe = json.loads(f.read_text('utf-8')) if f.exists() else {}, {}, exe_str.load()
@@ -301,6 +302,7 @@ def _all():
         print(f'{len(errors)} messages left Japanese (overflow):', *errors[:20], sep='\n  ')
     captions, cards, status = long_names(), card_names(), status_names()    # take pair codes: before the spare
                                                                             # glyphs go to strings
+    emo = [glyphs.pair_code(r) for r in emotions.ROWS]
     # pair-pool glyphs no pair took this build hold relocated strings (the EXE string pools are full)
     spare =[[font.offset(int.from_bytes(c.encode('cp932'), 'big')), font.SIZE] for c in glyphs.POOL[len(glyphs.PAIRS):]]
     runs = []
@@ -312,6 +314,7 @@ def _all():
     pairs = len(glyphs.PAIRS)
     exe = bytearray(exe_str.rebuild(exe, new, spare=runs))
     assert len(glyphs.PAIRS) == pairs, 'a pair code was taken after its glyph slot went to EXE strings'
+    emotions.patch(exe, emo)
     # map menu (0x8003E88C): each row blits this many px of its label, centred in 72; 集合し showed only 集合
     for i, mid in enumerate(exe_str.MAP_MENU):
         if mid in new:
