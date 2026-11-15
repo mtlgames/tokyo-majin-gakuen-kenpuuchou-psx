@@ -259,6 +259,10 @@ def _encode_en(m, en):
         return b
     if rows[0] is None:
         raise ValueError(f'{m["id"]}: {rows[1]}')
+    if TABS[0] <= a < TABS[1] and len(rows) == 1 and len(rows[0]) >= 2 * w - 1:
+        # a tab label with no room for a margin ("Hometown"): condensed; its 54 px tab box starts 9 px left of the
+        # string and clips at w cells, so a <= 36 px strip from the origin sits centred (seen 2026-11-15)
+        return glyphs.strip(rows[0], w, max_px=36).encode('cp932')
     if any(lo <= a < hi for lo, hi in PADDED):
         # the tab box spans the string's cells + ~half a cell to the right (seen 2026-11-15): centre over 2w+1
         pad = [min((2 * w + 2 - len(r)) // 2, 2 * w - len(r)) if TABS[0] <= a < TABS[1] else 0 for r in rows]

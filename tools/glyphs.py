@@ -91,14 +91,15 @@ def _condensed(c: str, ink: int) -> list:
     return rows
 
 
-def strip(text: str, max_cells: int) -> str:
-    """text drawn as one condensed proportional strip (1 px gaps) over <= max_cells codes, for name fields too
-    short for letter pairs. Tries 4 px letters, then 3 px. Raises ValueError when even that is too wide."""
+def strip(text: str, max_cells: int, max_px: int = 0) -> str:
+    """text drawn as one condensed proportional strip (1 px gaps) over <= max_cells codes (and <= max_px if
+    given), for name fields too short for letter pairs. Tries 4 px letters, then 3 px. Raises ValueError when even
+    that is too wide."""
     text = normalize(text)
     for ink in (4, 3):
         glyphs = [_condensed(c, ink) for c in text]
         width = sum(len(g[0]) for g in glyphs) + len(glyphs) - 1
-        if width <= max_cells * CELL:
+        if width <= (max_px or max_cells * CELL):
             break
     else:
         raise ValueError(f'{text!r}: {width} px, a {max_cells}-cell name field holds {max_cells * CELL}')

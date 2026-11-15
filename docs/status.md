@@ -4,7 +4,8 @@ Updated at the end of every session. Keep it to what the next session needs; his
 
 - **Done (2026-11-15, user reports):** opening narration (fengshui) clipped at top in DuckStation: block moved to
   ink y 16..~212 like the Japanese (top 14, lh 12); no poem screen has ink within 12 px of an edge. Birthday/hometown
-  tab labels centred (`exe.TABS`: the tab box is the string's cells + ~half a cell right). Save-screen portrait
+  tab labels centred (`exe.TABS`: the tab box is the string's cells + ~half a cell right; the Hometown tab box
+  starts 9 px left of its string and clips at 4 cells, so "Hometown" is a 3 px condensed strip, `strip(max_px=36)`). Save-screen portrait
   chapter titles (`bgtext.portrait`): Regular, 1-bit, ink-spaced letters, 1 px embolden (even 2 px stems, 1 px
   gaps), card `save` line breaks. SEEN cold boot: narration `work/qa/intro-top` f8700, tabs `work/qa/bday-cold`
   (route `tools/debug/entry_route.py`, state `work/states/01_1-bday-tabs.sstate`). Portraits: sheets only (save
