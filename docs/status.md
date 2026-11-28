@@ -70,6 +70,12 @@ Updated at the end of every session. Keep it to what the next session needs; his
 - **Done (2026-11-29):** battle HUD "第1 Turn" -> "Turn 1": 第 was a 3-byte inline copy (gp+0x2F0 = 0x80103D48, never
   extracted), blanked; 0x8004172C strcats "Turn" before the number (2 digits, space-padded, so "Turn10" from turn
   10). SEEN via RAM poke on `work/states/01_battle-fresh.sstate` (`work/qa/poke_turn.lua`), not from a cold boot.
+- **Done (2026-11-29, bug):** battle unit list equipment page ran weapon names into garbage ("Brass Knuckles" +
+  glyph bytes, stale text after short names): exe.py wrote strings moved into spare pair-glyph slots without their
+  NUL (those slots are not zeroed). Fixed in `exe._rebuild` (test_tables now uses a non-zero spare run); affects
+  every string relocated to a spare slot since 2026-10-27. SEEN from a cold boot (`work/play/ul`): all rows clean.
+  Equipment cells are 64 px (16 letters, 8-px pairs): longer equipment names not checked. "3マス" not found on any
+  screen seen so far (unit list, skill cards, panels); not text on disc 1 either, likely a graphic.
 - **Next:**
   1. Renderer checks for the tables in the marker build: battle goal/place/unit names, item and equipment
      windows, combo cut-in. Kana readings (EVENT *-kana) left Japanese until a screen shows them.

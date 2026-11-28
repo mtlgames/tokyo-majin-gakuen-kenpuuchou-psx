@@ -339,7 +339,7 @@ def _rebuild(exe, new, pack, spare):
             if gap is None:
                 raise ValueError(f'{mid}: no free space left for {need} bytes')
             o = placed[b] = gap[0]
-            exe[o:o + len(b)] = b
+            exe[o:o + need] = b.ljust(need, b'\0')     # spare runs are glyph slots, not zeroed: write the NUL
             gap[0] += need
             gap[1] -= need
         for p in ptrs.get(offset(mid) + BASE, []):
