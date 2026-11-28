@@ -28,3 +28,9 @@ for k in range(53, 53 * 53):        # L 1-52, R 0-52
     back = (lead - 0xEB) * 188 + trail - 0x40 - (trail >= 0x80)
     assert back == k
 assert len(codes) == 53 * 52 and min(codes) > 0xEAA4      # above every level-2 kanji (the pair pool)
+
+# a condensed strip (7-letter given name in the 6-byte record) leaves each cell's last column blank: dialogue drops it
+s = glyphs.strip('Tatsuma', 3, dialogue=True)
+pairs = {v: k for k, v in glyphs.PAIRS.items()}
+for c in s:
+    assert all(r[glyphs.CELL - 1] == '.' for r in pairs[c]), pairs[c]

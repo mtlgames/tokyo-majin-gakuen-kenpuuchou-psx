@@ -31,6 +31,16 @@ rows = sc.encode_en(m, 'But after he fell, from behind him and from among the pe
 last = rows[-1].rstrip(b'_')
 cells = (len(last) - len(b'[ ') - 3 * 2 - len(b' ]')) // 2     # "Misato" = 3 pair codes in the tag
 assert cells > 5, (rows, cells)                                  # greedy left "people..." (5 cells) alone
+# narrowing alone keeps "...strange / techniques." (S06_2-0014): the word above moves down when it fits
+m = sc.Message('T-0004', 'dialog', 0, 1, '雹', '', '_', '', [6])
+rows = sc.encode_en(m, 'And you use strange techniques.', {'雹': 'Woman in a Suit'})
+body = rows[-1].rstrip(b'_').replace(sc.FW_SPACE.encode('cp932'), b'')
+assert len(rows) == 2 and len(body) > 12, rows     # "techniques." alone = 6 cells = 12 bytes
+# D32: over one box, box 1 ends at a sentence end when the box count stays the same
+en = 'I came here to drink sake in peace. Nearly spilled it all over myself, you know.'
+rows = sc.encode_en(m, en, {'雹': 'Kyouichi'})
+import glyphs
+assert len(rows) == 4 and rows[2].split(b' ]', 1)[1].startswith(glyphs.encode('Nearly')), rows
 # choice slots: replaced in place, NUL-padded; over CHOICE_MAX bytes is refused
 flow = b'\x00\x02\x00\x00' + 'はい'.encode('cp932') + b'\0' * 32 + b'\x00\x02\x00\x01' + 'いいえ'.encode('cp932') + b'\0' * 30
 assert [c[2] for c in sc.choices(flow, 'T')] == ['はい', 'いいえ']

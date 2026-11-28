@@ -33,6 +33,8 @@ Standing non-bugs, `ok`:
 - text still typing out, a box mid-fade or mid-scroll, a cursor caught mid-blink;
 - a map or scene still loading after a warp; the warp skips earlier story, so flags, party and names may be odd;
 - anything identical in the original's sheet;
+- an English line running on into one more box than the Japanese, even mid-sentence or with a 1-row last box
+  (D32); a lone word on a row, or a `<term>` split across boxes, is still an issue;
 - English is letter pairs in fixed 12-px cells: an odd-length word leaves a half-cell gap (before `]` in speaker
   tags, before "-kun" after a typed name) - not a bug;
 - in 512-px-wide screens the capture squeezes the image to 642 px, so some letters look wrong ("Hone" for None,

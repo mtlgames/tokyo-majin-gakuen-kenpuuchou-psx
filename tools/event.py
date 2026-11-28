@@ -45,7 +45,7 @@ LIMIT = {'surname': 6, 'given': 6, 'nickname': 12, 'tech': 22, 'place': 39}
 def _name(en):
     """A name as letter pairs, or as a condensed strip when pairs need more than the 6-byte field."""
     b = glyphs.encode(en)
-    return b if len(b) <= LIMIT['surname'] else glyphs.strip(en, LIMIT['surname'] // 2).encode('cp932')
+    return b if len(b) <= LIMIT['surname'] else glyphs.strip(en, LIMIT['surname'] // 2, dialogue=True).encode('cp932')
 
 
 def encode_en(m, en):

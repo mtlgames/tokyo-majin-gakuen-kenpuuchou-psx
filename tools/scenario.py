@@ -140,6 +140,21 @@ def encode_en(m: Message, en: str, speakers: dict) -> list:
                     break
             except ValueError:
                 pass
+        # greedy fill still leaves one word last ("high / schoolers?"): move the row above's last word down if it fits
+        if len(rows) > 1 and ' ' not in rows[-1] and ' ' in rows[-2]:
+            head, word = rows[-2].rsplit(' ', 1)
+            if glyphs.cells(word + ' ' + rows[-1]) <= width:
+                rows[-2:] = [head, word + ' ' + rows[-1]]
+        # D32: a line over one box ends box 1 at a sentence end when that costs no extra box
+        if len(rows) > MAX_ROWS:
+            for mt in re.finditer(r'[.!?]+["\']?\s+', en):
+                try:
+                    a, b = glyphs.wrap(en[:mt.end()].rstrip(), lambda k: width), glyphs.wrap(en[mt.end():], lambda k: width)
+                except ValueError:
+                    continue
+                if len(a) == MAX_ROWS and -(-len(a + b) // MAX_ROWS) == -(-len(rows) // MAX_ROWS):
+                    rows = a + b
+                    break
     except ValueError as e:
         raise ValueError(f'{m.id}: {e}') from None
     if len(rows) > MAX_ROWS * MAX_BOXES:

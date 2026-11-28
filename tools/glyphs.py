@@ -91,22 +91,44 @@ def _condensed(c: str, ink: int) -> list:
     return rows
 
 
-def strip(text: str, max_cells: int, max_px: int = 0) -> str:
+def strip(text: str, max_cells: int, max_px: int = 0, dialogue: bool = False) -> str:
     """text drawn as one condensed proportional strip (1 px gaps) over <= max_cells codes (and <= max_px if
     given), for name fields too short for letter pairs. Tries 4 px letters, then 3 px. Raises ValueError when even
-    that is too wide."""
+    that is too wide. dialogue: names the dialogue also draws ({pm}): keep each cell's last column blank (_layout)."""
     text = normalize(text)
-    for ink in (4, 3):
+    limit = max_px or max_cells * CELL
+    for ink, avoid in ((4, True), (3, True), (4, False), (3, False)) if dialogue else ((4, False), (3, False)):
         glyphs = [_condensed(c, ink) for c in text]
-        width = sum(len(g[0]) for g in glyphs) + len(glyphs) - 1
-        if width <= (max_px or max_cells * CELL):
+        xs = _layout([len(g[0]) for g in glyphs], limit, avoid)
+        if xs:
             break
     else:
+        width = sum(len(g[0]) for g in glyphs) + len(glyphs) - 1
         raise ValueError(f'{text!r}: {width} px, a {max_cells}-cell name field holds {max_cells * CELL}')
-    rows = ['.'.join(g[y] for g in glyphs) for y in range(11)]
+    width = xs[-1] + len(glyphs[-1][0])
+    rows = [''.join('.' * (x - (xs[k - 1] + len(glyphs[k - 1][0]) if k else 0)) + g[y] for k, (x, g) in
+                    enumerate(zip(xs, glyphs))) for y in range(11)]
     n = -(-width // CELL)
     rows = [r.ljust(n * CELL, '.') for r in rows]
     return ''.join(pair_code(tuple(r[k * CELL:(k + 1) * CELL] for r in rows)) for k in range(n))
+
+
+def _layout(widths, limit, avoid=True):
+    """Letter x positions in a strip, fewest px: 1 px gaps, or with avoid 1-3 px gaps chosen so no letter covers a
+    cell's last column (the dialogue draw drops column 11 of each 12-px cell: "Tatsuma" read "Ta:svma",
+    QA tour 2026-11-29). None if it can't fit in limit px."""
+    best = {0: (0, [])}         # end x of the letters so far -> (px of gaps, their x)
+    for k, w in enumerate(widths):
+        nxt = {}
+        for end, (cost, xs) in best.items():
+            for g in ((0,) if k == 0 else (1, 2, 3) if avoid else (1,)):
+                x = end + g
+                if x + w > limit or avoid and any(c % CELL == CELL - 1 for c in range(x, x + w)):
+                    continue
+                if x + w not in nxt or cost + g < nxt[x + w][0]:
+                    nxt[x + w] = (cost + g, xs + [x])
+        best = nxt
+    return min(best.values())[1] if best else None
 
 
 def normalize(text: str) -> str:
