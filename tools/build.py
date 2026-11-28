@@ -76,6 +76,20 @@ EXE_PATCH = [
     (0x8002DD30, 0xA7A00022, 0xAFA20020),   # sh zero, 0x22(sp)   -> sw v0, 0x20(sp)     u, v
     (0x8002DD38, 0xA7A20026, 0x00000000),   # sh v0, 0x26(sp)     -> nop (delay slot of jal GetTPage)
     (0x8002DD40, 0x26650007, 0x26650003),   # addiu a1, s3, 7     -> s3 + 3          name y (box shows s3-2..s3+19)
+    # Battle unit info panel (D31, window 0x8004D72C, contents 0x8004DA58): name was 8-px cells, surname first, in a
+    # 64 px field. Now stat_draw's "given surname" in 12-px (size arg 16), window 88 -> 136 px, field 64 -> 112.
+    (0x8004DAC4, 0x24060008, 0x24060010),   # addiu a2, zero, 8   -> 16              12-px path, ClearImage 112 px
+    (0x8004DAF4, 0x24020038, 0x00000000),   # addiu v0, zero, 0x38 -> nop            sprite w = returned px
+    (0x8004DB6C, 0x24060040, 0x24060070),   # addiu a2, zero, 0x40 -> 0x70           name field w (both sides)
+    (0x8004DB8C, 0x24060040, 0x24060070),
+    (0x8004D758, 0x24020058, 0x24020088),   # addiu v0, zero, 0x58 -> 0x88           window w
+    (0x8004D8CC, 0x240200E0, 0x240200B0),   # addiu v0, zero, 0xe0 -> 0xb0           window x on the right
+    (0x8004D9AC, 0x240200E0, 0x240200B0),
+    (0x8004D8C4, 0x28A20060, 0x28A20090),   # slti v0, a1, 0x60   -> 0x90            cursor x: panel right
+    (0x8004D9A4, 0x28A20060, 0x28A20090),
+    (0x8004D9D4, 0x28A200E1, 0x28A200B1),   # slti v0, a1, 0xe1   -> 0xb1            cursor x: panel left
+    (0x8004D910, 0x240300B2, 0x2403008C),   # addiu v1, zero, 0xb2 -> 0x8c           left panel y 178 -> 140: the
+    (0x8004D9F8, 0x240300B2, 0x2403008C),   # wider panel reached over the "Left" move counter (y 192-228)
 ]
 STATUS_PX = 108                 # status header name sprite (9 cells from x+10; the date starts just after)
 
@@ -105,7 +119,7 @@ def name_pairs(exe: bytearray, captions: bytes, cards: bytes, status: bytes) -> 
 
 
 LONG_TAB = 902 - 256            # LONGTAB room in the caption glyph run (namepairs.asm)
-STATTAB = 240                  # status name table offset in its glyph run (namepairs.asm)
+STATTAB = 272                  # status name table offset in its glyph run (namepairs.asm)
 STAT_TAB = 748 - STATTAB
 CARDTAB = 192                   # card table offset in the card glyph run (namepairs.asm), 300 B
 CAPTION_CELLS = 10              # caption VRAM slot 0x280..0x29E; the club name moved to 0x2A0 (EXE_PATCH)

@@ -128,7 +128,15 @@ op 0/10/11/12 (4 B), op 9 (12 B), op 5 = `u16 0, u32 target` (8 B), target = off
   branches to stat_draw (one row "given surname": build.status_names, typed hero name reordered at 　); sprite
   108x11 at s3 + 3 (the box shows s3-2..s3+19; two 12-px rows did not fit). 0x80041664 clears a2*7/4
   halfwords (a2 = its 3rd arg); the status caller never set a2, so it is forced to 16 (0x8002DBA8).
-  Other 0x80041664 callers: 0x8002B934 (formation, y 24), 0x8004DAD4 (RECT from fp+0x168, not traced).
+  Other 0x80041664 callers: 0x8002B934 (formation, y 24, size arg 12), 0x8004DAD4 (battle info panel, below).
+  long_draw12 sends size arg 16 (status, panel) to stat_draw; ids >= 26 (enemies) take its reorder path.
+- **Battle unit info panel - verified (trace + emulator, 2026-11-29, D31).** Window `0x8004D72C` (88x50, x 0xE0 when
+  the cursor x < 0x60, else x 8 / y 0xB2; second panel (attack target) 0x36 lower / higher); contents callback
+  `0x8004DA58`: 0x80041664 with size arg 8 (8-px cells) into VRAM (0x280, 48) / (0x280, 60) for the second panel,
+  sprite 56x11 (fixed w at 0x8004DAF4) at x+0x16, y+3; name field 0x8001FF08 at x+0x14, 64x14 (colour 3 if record
+  byte 0 bit 0x80, else 4). Record +0x59: hero 0, enemies 67 etc. D31 (build.py EXE_PATCH): size arg 16, sprite w =
+  returned px, field 112, window 136 at x 0xB0 (cursor thresholds 0x90 / 0xB1), left-side y 0x8C (the wide panel
+  covered the "Left" move counter at y 192-228). The stats below stay at their x (blank strip right of the grid).
 - **Display widths** (playtest 2026-10-26): formation list name ~3 cells, status header surname / given 3 cells
   each, enemy panel ~5.3 cells (surname + given), technique menu ~11 cells.
 - **Scene captions (`fi..foc`)** - verified (disasm + emulator, 2026-10-26). The parser (`fi` at 0x8006B5E4)

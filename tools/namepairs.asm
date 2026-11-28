@@ -454,9 +454,9 @@ caption_mid:                    ; s4 = 2 * the portrait's centre x (caption and 
 
 .org LONG
 long_draw12:                    ; a0 string, a1 RECT*, s2 the character record; tail-calls the draw
-    lh      t0, 2(a1)
-    addiu   t1, zero, 64        ; the status screen's caption slot (EXE_PATCH)
-    beq     t0, t1, stat_draw
+    nop
+    addiu   t1, zero, 16        ; size arg (s1 in 0x80041664): 16 = status header and battle info panel (EXE_PATCH)
+    beq     s1, t1, stat_draw
     lbu     t0, 0x59(s2)        ; character id
     la      t1, LONGTAB
     sll     t0, t0, 1
@@ -502,13 +502,16 @@ long_draw12:                    ; a0 string, a1 RECT*, s2 the character record; 
 ; Status screen header (D27; build.py EXE_PATCH points its caption at VRAM y 64): one row "given surname", like the
 ; Japanese's two side-by-side names. STATTAB (build.status_names): 26 u16 LE offsets from STATTAB (0 = the typed
 ; name), then the NUL-terminated names. The hero's "surname　given" from 0x80041664 is reordered into STATBUF.
-STATBUF equ STAT + 224          ; given (6 B) + 　 + surname (6 B) + NUL
-STATTAB equ STAT + 240
+STATBUF equ STAT + 256          ; given (6 B) + 　 + surname (6 B) + NUL
+STATTAB equ STAT + 272
 
 .org STAT
 stat_draw:                      ; a0 "surname　given", a1 RECT*, s2 the character record
     lbu     t0, 0x59(s2)
     la      t1, STATTAB
+    sltiu   t3, t0, 26          ; enemies (battle panel, D31) have ids past the table: reorder their record
+    beqz    t3, @@typed
+    move    t4, a0
     sll     t0, t0, 1
     addu    t0, t0, t1
     lbu     t2, 0(t0)
@@ -535,6 +538,10 @@ stat_draw:                      ; a0 "surname　given", a1 RECT*, s2 the charact
     j       0x80021E54
     nop
 @@sep:
+    lbu     t0, 2(t4)
+    nop
+    beqz    t0, @@plain         ; no given name ("Thug　"): as is
+    nop
     la      t5, STATBUF
     addiu   t6, t4, 2
 @@given:

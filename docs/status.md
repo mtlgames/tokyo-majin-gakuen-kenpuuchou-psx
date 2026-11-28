@@ -57,6 +57,14 @@ Updated at the end of every session. Keep it to what the next session needs; his
   (0x80027BE0) and in the load list (0x80027F8C), namepairs.asm. SEEN (fresh formation state, saved to slot 1, Load
   list `work/qa/slot2/final.png`): "Tatsuma  Hiyuu" clear, inside the plaque, given name first (D13: strcat order
   swapped at 0x80027BA0/0x80027BC4). Old saves keep their card line (label, surname first, may run past the plaque).
+- **Done (2026-11-29, D31):** battle unit info panel (top right / left, Lv + HP) name was 8-px cells, surname first
+  ("Hiyuu  Γatsuma"): now "given surname" in 12-px pairs (stat_draw, size arg 16), panel 88 -> 136 px; enemies
+  reordered from their record ("Izou Sakuma", "Thug"). SEEN (cold-boot formation state -> battle,
+  `work/states/01_battle-fresh.sstate`, session `work/play/panel2`/`panel3`): hero, Kyouichi Houraiji (108 px, widest),
+  Thug, Izou Sakuma on the left-side panel, two panels at once (attack target), status header unchanged. Left-side
+  panel raised to y 140 (it covered the "Left" counter): seen via RAM poke (`work/qa/poke_paneldy.lua`), not from a
+  cold boot. Not seen: formation portrait caption after the long_draw12 dispatch change (size arg 12 falls through).
+  Look: stats keep their x, so a blank strip sits right of the HP grid.
 - **Next:**
   1. Renderer checks for the tables in the marker build: battle goal/place/unit names, item and equipment
      windows, combo cut-in. Kana readings (EVENT *-kana) left Japanese until a screen shows them.
@@ -110,7 +118,7 @@ Updated at the end of every session. Keep it to what the next session needs; his
      the formation help box use the card names (12-px, 58 px plates, 4 a row), box 188 -> 256 px; SEEN (RAM poke
      state 0). Not seen: 2 tag rows (>4 forced units). D25: portrait caption y 196 (inside
      the portrait), club name 182, "n/m" count stacked in the column gap (0x800331B0 sprite x/y). NEXT: other 12-px screens
-     with room (enemy/unit info panels: trace in battle first). DONE 2026-11-15: portrait caption + status header
+     with room (unit info panel DONE D31; technique / unit info headers 0x8003EE78 / 0x8003F1A0 not checked). DONE 2026-11-15: portrait caption + status header
      spell out "Takamizawa" (build.FULL_NAMES); her unit card shows "Maiko" (10 letters > 9, D23); NOT SEEN on
      screen (she joins later). Musashiyama is an enemy, in none of these tables. Still open from that playtest:
      a) FIXED 2026-10-26: scene captions and OL recaps drew tategaki; EXE_PATCH (build.py) lays both out
