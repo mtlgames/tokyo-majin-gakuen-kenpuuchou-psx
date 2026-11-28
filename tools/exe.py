@@ -66,12 +66,13 @@ PACKED = {'EXE-800112D4': (7, 4, 2),       # 敵味方切り替え 並び替え 
           # 　武器 装飾品１ 装飾品２ header, values drawn on the spaces; an icon covers each label's first cell
           'EXE-80011218': (4, 5, 4, 4, 4),
           'EXE-80016D80': (2, 3),          # はい いいえ
+          'EXE-80011090': (2, 4),          # 決定 取り消し (pitch window 0x8002FE88: blits u 0 w 24, u 24 w 48)
           'EXE-80017578': None,            # 愛同喜友悩悲怒冷無 emotion row
           # 0x80092660 strcpys 福袋・ then strcats a god into a 16-byte stack buffer, drawn in a 7-cell field:
           # 4 + 3 cells keep it to 14 bytes
           'EXE-80104DC0': (4,), 'EXE-80104DC8': (3,), 'EXE-80104DD0': (3,), 'EXE-80104DD8': (3,),
           'EXE-80104DE0': (3,),
-          'EXE-80010B10': None, 'EXE-80010F0C': None, 'EXE-80011090': None, 'EXE-80017178': None,
+          'EXE-80010B10': None, 'EXE-80010F0C': None, 'EXE-80017178': None,
           'EXE-8001758C': None, 'EXE-80103C38': None}
 
 

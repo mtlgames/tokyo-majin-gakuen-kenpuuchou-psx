@@ -117,7 +117,37 @@ EXE_PATCH = [
     (0x80041790, 0x24A53D4C, 0x8FA5001C),   # addiu a1, a1, 0x3d4c -> lw a1, 0x1c(sp)
     (0x80041798, 0x02002021, 0x27A40028),   # move a0, s0         -> addiu a0, sp, 0x28
     (0x8004179C, 0x02002021, 0x27A40028),   # move a0, s0         -> addiu a0, sp, 0x28  the draw's string
+    # Status header birthday / blood (0x8002DD5C, 6-px ASCII font whose { | } are 月 日 型): "%2d{%2d|" -> "%2d/%d"
+    # ending where the Japanese did (x+0x94); blood (BLOOD) 7 chars from x+0x6A, same right edge
+    (0x80010FDC, 0x7B643225, 0x2F643225),   # "%2d{"  -> "%2d/"
+    (0x80010FE0, 0x7C643225, 0x00006425),   # "%2d|"  -> "%d"
+    (0x80103C10, 0x207B3F20, 0x202F3F20),   # " ?{ ?|" (no birthday) -> " ?/ ?"
+    (0x80103C14, 0x00007C3F, 0x0000003F),
+    (0x8002DD94, 0x26840070, 0x26840076),   # addiu a0, s4, 0x70  -> 0x76            date x (both paths)
+    (0x8002DDA8, 0x26840070, 0x26840076),
+    (0x8002DDE4, 0x26840082, 0x2684006A),   # addiu a0, s4, 0x82  -> 0x6a            blood x
 ]
+# blood strings (table 0x800F6504 by type, 4 = unknown via lui/addiu at 0x8002DE10): " B型" -> " Type B"
+BLOOD = (' Type A', ' Type B', ' Type O', 'Type AB', ' Type ?')
+BLOOD_TABLE, BLOOD_OLD = 0x800F6504, (0x80103C04, 0x80103C00, 0x80103BFC, 0x80103BF8)
+
+
+def blood(exe: bytearray, slots):
+    """Write BLOOD into spare glyph slots (2 per 22-byte slot) and point the status header at them."""
+    import font
+    at = []
+    for i, s in enumerate(BLOOD):
+        o = slots[i // 2] + 8 * (i % 2)
+        exe[o:o + 8] = s.encode('ascii').ljust(8, b'\0')
+        at.append(o + font.EXE_BASE)
+    for i, (old, new) in enumerate(zip(BLOOD_OLD, at)):
+        o = BLOOD_TABLE - font.EXE_BASE + 4 * i
+        assert exe[o:o + 4] == old.to_bytes(4, 'little'), hex(BLOOD_TABLE + 4 * i)
+        exe[o:o + 4] = new.to_bytes(4, 'little')
+    o = 0x8002DE10 - font.EXE_BASE    # lui a2, 0x8010 / addiu a2, a2, 0x3c18
+    assert exe[o:o + 8] == bytes.fromhex('1080063c183cc624')
+    exe[o:o + 8] = ((0x3C060000 | (at[4] + 0x8000) >> 16).to_bytes(4, 'little') +
+                    (0x24C60000 | at[4] & 0xFFFF).to_bytes(4, 'little'))
 STATUS_PX = 108                 # status header name sprite (9 cells from x+10; the date starts just after)
 
 
@@ -350,6 +380,7 @@ def _all():
     emo = [glyphs.pair_code(r) for r in emotions.ROWS]
     # pair-pool glyphs no pair took this build hold relocated strings (the EXE string pools are full)
     spare =[[font.offset(int.from_bytes(c.encode('cp932'), 'big')), font.SIZE] for c in glyphs.POOL[len(glyphs.PAIRS):]]
+    blood_slots, spare = [o for o, _ in spare[-3:]], spare[:-3]
     runs = []
     for o, n in spare:
         if runs and runs[-1][0] + runs[-1][1] == o:
@@ -368,6 +399,7 @@ def _all():
         o = addr - font.EXE_BASE
         assert exe[o:o + 4] == old.to_bytes(4, 'little'), hex(addr)
         exe[o:o + 4] = new.to_bytes(4, 'little')
+    blood(exe, blood_slots)
     for pair, ch in glyphs.PAIRS.items():
         o = font.offset(int.from_bytes(ch.encode('cp932'), 'big'))
         exe[o:o + font.SIZE] = font.pack(glyphs.pair_rows(pair))
