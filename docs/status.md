@@ -2,6 +2,15 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
+- **Done (2026-11-29, full visual QA):** warp tour of all 72 scenes on the build + JP reference tour
+  (`work/qa/tour_jp`), 4 reviewer rounds; `qa_gate.py check` passes (144 sheets ok, build abfa754+). Fixed: dialogue
+  rows wrap to 20 cells (engine drops cells 21-22), balanced rows + one-word last rows pulled up (`scenario._fit`),
+  D32 box spills accepted with sentence-end box breaks, schedule help (EXE-80010D60) in the JP 3/2/2/2/3 row layout,
+  no kana reading on item cards (0x8005CD78/0x8005CE3C nop), hero name strip clear of the dialogue's dropped 12th
+  pixel column (`glyphs.strip(dialogue=True)`), a few long lines shortened. Re-run the tour + gate after text or
+  layout changes (`warp.py all --cue "build/tmgk-en-disc{disc}.cue" -j 4`, then qa_gate init/todo/check).
+  Open: "3マス" range label still not found; odd-length strings sit a half cell left of centre (known non-bug).
+
 - **Done (2026-11-15, user reports):** opening narration (fengshui) clipped at top in DuckStation: block moved to
   ink y 16..~212 like the Japanese (top 14, lh 12); no poem screen has ink within 12 px of an edge. Birthday/hometown
   tab labels centred (`exe.TABS`: the tab box is the string's cells + ~half a cell right; the Hometown tab box
