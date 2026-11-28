@@ -100,6 +100,18 @@ EXE_PATCH = [
     (0x8004E20C, 0x25290022, 0x2529003A),   # addiu t1, t1, 0x22  -> 0x3a            2nd column icons
     (0x8004E298, 0x2524002A, 0x25240042),   # addiu a0, t1, 0x2a  -> 0x42            2nd column number, row 4
     (0x8004E3A4, 0x25240030, 0x25240048),   # addiu a0, t1, 0x30  -> 0x48            2nd column number, row 5
+    # Battle HUD turn label (0x8004172C): 第 + number + ターン -> "Turn" + number (2 digits, space-padded: "Turn 1"). The 第 prefix (3-byte inline
+    # copy from gp+0x2F0, not an extracted string) is blanked; the suffix strcat runs before the number's.
+    (0x80103D48, 0x0000E691, 0x00000000),   # "第\0\0" -> empty
+    # strcat leaves a0 at the string's end, so a0 is reloaded before each call and the draw (s0 is not read again).
+    (0x8004177C, 0x27B00028, 0x27A40028),   # addiu s0, sp, 0x28  -> addiu a0, sp, 0x28
+    (0x80041780, 0x02002021, 0xAFA2001C),   # move a0, s0         -> sw v0, 0x1c(sp)   number ptr
+    (0x80041784, 0x0C02CA62, 0x3C058010),   # jal strcat          -> lui a1, 0x8010
+    (0x80041788, 0x00402821, 0x0C02CA62),   # move a1, v0         -> jal strcat
+    (0x8004178C, 0x3C058010, 0x24A53D4C),   # lui a1, 0x8010      -> addiu a1, a1, 0x3d4c  "Turn"
+    (0x80041790, 0x24A53D4C, 0x8FA5001C),   # addiu a1, a1, 0x3d4c -> lw a1, 0x1c(sp)
+    (0x80041798, 0x02002021, 0x27A40028),   # move a0, s0         -> addiu a0, sp, 0x28
+    (0x8004179C, 0x02002021, 0x27A40028),   # move a0, s0         -> addiu a0, sp, 0x28  the draw's string
 ]
 STATUS_PX = 108                 # status header name sprite (9 cells from x+10; the date starts just after)
 

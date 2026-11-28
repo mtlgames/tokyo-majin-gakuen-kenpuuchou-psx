@@ -67,6 +67,9 @@ Updated at the end of every session. Keep it to what the next session needs; his
   Stats spread over the wider panel (user ask): grid to the right edge, 2nd stat column +24 px, HP bar 98 px, EXP
   bar 112 px (status screen EXP bar unchanged). SEEN from a cold-boot state (`work/play/panel5`, `panel6`): hero,
   hero + Thug (two panels), Izou Sakuma on the left-side panel at y 140 with "Left" visible, status screen.
+- **Done (2026-11-29):** battle HUD "第1 Turn" -> "Turn 1": 第 was a 3-byte inline copy (gp+0x2F0 = 0x80103D48, never
+  extracted), blanked; 0x8004172C strcats "Turn" before the number (2 digits, space-padded, so "Turn10" from turn
+  10). SEEN via RAM poke on `work/states/01_battle-fresh.sstate` (`work/qa/poke_turn.lua`), not from a cold boot.
 - **Next:**
   1. Renderer checks for the tables in the marker build: battle goal/place/unit names, item and equipment
      windows, combo cut-in. Kana readings (EVENT *-kana) left Japanese until a screen shows them.
@@ -74,8 +77,7 @@ Updated at the end of every session. Keep it to what the next session needs; his
      menu, skill list, technique and equipment descriptions, unit list, unit/terrain info boxes all fit. FIXED: map
      menu rows blit a per-row px width (bytes 0x80103D18, `exe.MAP_MENU`): build sets them from the English
      ("Gath" -> "Gather", stray glyph after Retry gone); unit-list header icon covers cell 0 ("  Weapon").
-     Not checked: item list / item descriptions (hero has no items in battle 1). Still Japanese: HUD 第 of
-     "第1 Turn" (not an EXE string: the 第 xrefs are struct offsets), "3マス" range unit (not in EXE), 弱点/強弱
+     Not checked: item list / item descriptions (hero has no items in battle 1). Still Japanese: "3マス" range unit (not in EXE), 弱点/強弱
      (PACKED None), birthday/blood. "Hone"/"Γatsuma" in shots = 512-px mode squeezed to 642 px by the capture.
      Chat: DONE 2026-10-25 (marker shows tag, opening, 3 choices, reply; schedule list shows EVENT name ids):
      `warp.py 01_2 --party 0,1,2,3,4 --frames 30000 --state-out` ends on the schedule screen, route in
