@@ -136,7 +136,11 @@ op 0/10/11/12 (4 B), op 9 (12 B), op 5 = `u16 0, u32 target` (8 B), target = off
   sprite 56x11 (fixed w at 0x8004DAF4) at x+0x16, y+3; name field 0x8001FF08 at x+0x14, 64x14 (colour 3 if record
   byte 0 bit 0x80, else 4). Record +0x59: hero 0, enemies 67 etc. D31 (build.py EXE_PATCH): size arg 16, sprite w =
   returned px, field 112, window 136 at x 0xB0 (cursor thresholds 0x90 / 0xB1), left-side y 0x8C (the wide panel
-  covered the "Left" move counter at y 192-228). The stats below stay at their x (blank strip right of the grid).
+  covered the "Left" move counter at y 192-228). Lower rows (callback, X = window x): Lv label X+5 / number X+4;
+  icons X+4 and X+0x22 (2nd column, from sp+0x48), numbers X+0xC and X+0x2A / X+0x30; HP bar X+0xC, Y+0x1A,
+  HP*50/max (back 50); grid 0x8004EBD4 / 0x8004F450 at X+0x3E, Y+0x11; EXP 0x8004E83C (X+3, Y+0x2B: label, bar
+  x+16 68 px; also called by the status screen at 0x8002EE9C). D31 spread: grid +48, 2nd column +24, HP bar 98,
+  EXP bar 112 for the panel only (namepairs.asm exp_wide sets EXPW around the call; exp_scale / exp_back read it).
 - **Display widths** (playtest 2026-10-26): formation list name ~3 cells, status header surname / given 3 cells
   each, enemy panel ~5.3 cells (surname + given), technique menu ~11 cells.
 - **Scene captions (`fi..foc`)** - verified (disasm + emulator, 2026-10-26). The parser (`fi` at 0x8006B5E4)

@@ -90,6 +90,16 @@ EXE_PATCH = [
     (0x8004D9D4, 0x28A200E1, 0x28A200B1),   # slti v0, a1, 0xe1   -> 0xb1            cursor x: panel left
     (0x8004D910, 0x240300B2, 0x2403008C),   # addiu v1, zero, 0xb2 -> 0x8c           left panel y 178 -> 140: the
     (0x8004D9F8, 0x240300B2, 0x2403008C),   # wider panel reached over the "Left" move counter (y 192-228)
+    # Its stats spread over the 48 px: grid x+0x3E -> +0x6E, second stat column +24, HP bar 50 -> 98 px (EXP bar
+    # 68 -> 112: namepairs.asm exp_wide)
+    (0x8004DE9C, 0x000738C0, 0x00073900),   # sll a3, a3, 3       -> 4               HP bar = HP * 49 * 2 / max
+    (0x8004DF18, 0x24070032, 0x24070062),   # addiu a3, zero, 0x32 -> 0x62           HP bar back
+    (0x8004DFF8, 0x2624003E, 0x2624006E),   # addiu a0, s1, 0x3e  -> 0x6e            grid (two paths)
+    (0x8004E02C, 0x2624003E, 0x2624006E),
+    (0x8004E074, 0x2445003E, 0x2445006E),   # addiu a1, v0, 0x3e  -> 0x6e
+    (0x8004E20C, 0x25290022, 0x2529003A),   # addiu t1, t1, 0x22  -> 0x3a            2nd column icons
+    (0x8004E298, 0x2524002A, 0x25240042),   # addiu a0, t1, 0x2a  -> 0x42            2nd column number, row 4
+    (0x8004E3A4, 0x25240030, 0x25240048),   # addiu a0, t1, 0x30  -> 0x48            2nd column number, row 5
 ]
 STATUS_PX = 108                 # status header name sprite (9 cells from x+10; the date starts just after)
 

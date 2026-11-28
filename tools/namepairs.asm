@@ -234,6 +234,26 @@ pair_letter:
 @@done:
     jr      t8
     nop
+
+; EXP bar width (D31, exp_wide): v0 = exp -> v1 = 68 * exp, or 112 * exp for the battle panel. Uses t1, t2.
+exp_scale:
+    lui     t1, hi(EXPW)
+    lw      t1, lo(EXPW)(t1)
+    sll     v1, v0, 4
+    addu    v1, v1, v0
+    addiu   t2, zero, 0x44
+    beq     t1, t2, @@ret
+    sll     v1, v1, 2
+    sll     v1, v0, 3
+    subu    v1, v1, v0
+    sll     v1, v1, 4
+@@ret:
+    jr      ra
+    nop
+exp_back:                       ; a3 = the bar's back width
+    lui     a3, hi(EXPW)
+    jr      ra
+    lw      a3, lo(EXPW)(a3)
 .if . > CODE + 550
     .error "namepairs code overruns its glyph run"
 .endif
@@ -249,6 +269,15 @@ LONGTAB equ LONG + 256
 
 .org 0x800416FC                 ; jal 0x80021E54 (draw string, 12-px cells)
     jal     long_draw12
+
+.org 0x8004DFA8                 ; battle panel: jal 0x8004E83C (EXP row)
+    jal     exp_wide
+.org 0x8004E8C4                 ; sll v1, v0, 4 / addu v1, v1, v0 / sll v1, v1, 2   (68 * exp)
+    jal     exp_scale
+    nop
+    nop
+.org 0x8004E964                 ; addiu a3, zero, 0x44 (the next instruction runs in the delay slot)
+    jal     exp_back
 
 ; Wide unit cards (formation screen, D22; docs/re/text.md §Name containers). Plates 104 -> 136 px, right column
 ; x 208 -> 176; the stats move right 32 px, the name area becomes x+9..x+63 (build.CARD_PX) in 12-px letters.
@@ -494,6 +523,27 @@ long_draw12:                    ; a0 string, a1 RECT*, s2 the character record; 
     sb      zero, 0(t5)
     la      a0, LONGBUF
     j       0x80021E54
+    nop
+
+; Battle info panel EXP bar (D31): 0x8004E83C draws it 68 px wide for the panel and the status screen; the panel's
+; call goes through exp_wide, which sets EXPW to 112 for that call (exp_scale / exp_back read it).
+.align 4
+EXPW:
+    .word   0x44
+EXPSAVE:
+    .word   0
+exp_wide:                       ; args and stack as 0x8004E83C (reads 0x10(sp) as 0x68 after its frame)
+    la      t0, EXPW
+    addiu   t1, zero, 0x70
+    sw      t1, 0(t0)
+    sw      ra, 4(t0)           ; not in the jal's delay slot: ra already holds the new return address there
+    jal     0x8004E83C
+    nop
+    la      t0, EXPW
+    addiu   t1, zero, 0x44
+    sw      t1, 0(t0)
+    lw      ra, 4(t0)
+    jr      ra
     nop
 .if . > LONGBUF
     .error "long_draw12 overruns its buffer"

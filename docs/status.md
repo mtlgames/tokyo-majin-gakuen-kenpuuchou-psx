@@ -64,7 +64,9 @@ Updated at the end of every session. Keep it to what the next session needs; his
   Thug, Izou Sakuma on the left-side panel, two panels at once (attack target), status header unchanged. Left-side
   panel raised to y 140 (it covered the "Left" counter): seen via RAM poke (`work/qa/poke_paneldy.lua`), not from a
   cold boot. Not seen: formation portrait caption after the long_draw12 dispatch change (size arg 12 falls through).
-  Look: stats keep their x, so a blank strip sits right of the HP grid.
+  Stats spread over the wider panel (user ask): grid to the right edge, 2nd stat column +24 px, HP bar 98 px, EXP
+  bar 112 px (status screen EXP bar unchanged). SEEN from a cold-boot state (`work/play/panel5`, `panel6`): hero,
+  hero + Thug (two panels), Izou Sakuma on the left-side panel at y 140 with "Left" visible, status screen.
 - **Next:**
   1. Renderer checks for the tables in the marker build: battle goal/place/unit names, item and equipment
      windows, combo cut-in. Kana readings (EVENT *-kana) left Japanese until a screen shows them.
