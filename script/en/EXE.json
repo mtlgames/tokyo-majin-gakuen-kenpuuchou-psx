@@ -45,7 +45,7 @@
  "EXE-80010CC8": "Wrestling",
  "EXE-80010CD8": "Choose up to 10 characters\nto join the battle.",
  "EXE-80010D18": "Choose characters for battle:\n? more can be chosen.\n must take part.",
- "EXE-80010D60": "Set each character's schedule.\n[Club] Club activities. Changes different stats per character.\n[Stdy] Study.\nMainly changes Spirit.\n[Rest] Rest.\nMainly changes HP.\n[Play] Go out and have fun.\nMainly changes AP.\n[Talk] Talk with a character.\nTalking with the one you pick\nchanges their feelings.",
+ "EXE-80010D60": "Set each character's schedule.\n[Club] Club activities.\n      Changes different stats\n      per character.\n[Stdy] Study.\n      Mainly changes Spirit.\n[Rest] Rest.\n      Mainly changes HP.\n[Play] Go out and have fun.\n      Mainly changes AP.\n[Talk] Talk with a character.\n      Talking with your pick\n      changes their feelings.",
  "EXE-80010EDC": "TeamStatDown",
  "EXE-80010EEC": "TeamStatBack",
  "EXE-80010EFC": "PlanStatBack",

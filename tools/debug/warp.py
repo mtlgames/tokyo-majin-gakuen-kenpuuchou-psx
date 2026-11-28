@@ -2,6 +2,8 @@
 
     python -X utf8 tools/debug/warp.py 08_1 [--frames 12000] [--cue BUILD.cue] [--state-out] [--every 600]
     python -X utf8 tools/debug/warp.py all [-j 4]       # every scene, shots + sheet each (regenerates work/states)
+    python -X utf8 tools/debug/warp.py all --cue "build/tmgk-en-disc{disc}.cue"    # the build ({disc}: 1 or 2)
+    python -X utf8 tools/debug/warp.py all --out work/qa/tour_jp                    # original discs, no states
     python -X utf8 tools/debug/warp.py --list
     python -X utf8 tools/debug/warp.py 01_2 --party 0,1,2,3,4    # party for the schedule screen / chats
 -> work/qa/warp/<scene>/sheet.png (+ work/states/<scene>.sstate with --state-out, taken at the last frame).
@@ -31,9 +33,10 @@ def disc(scene):
     return 2 if 14 <= int(scene[:2]) <= 23 else 1
 
 
-def run(scene, frames=12000, cue=None, state_out=False, every=600, party=()):
-    out = ROOT / 'work/qa/warp' / scene
-    cmd = [sys.executable, '-X', 'utf8', f'{SKILL}/scripts/emu.py', cue or DISC[disc(scene)], '--out', str(out),
+def run(scene, frames=12000, cue=None, state_out=False, every=600, party=(), out='work/qa/warp'):
+    out = ROOT / out / scene
+    cue = cue.format(disc=disc(scene)) if cue else DISC[disc(scene)]
+    cmd = [sys.executable, '-X', 'utf8', f'{SKILL}/scripts/emu.py', cue, '--out', str(out),
            '--route', 'tools/routes/boot.txt', '--script', 'tools/debug/warp.lua',
            '--var', f'CHAPTER={int(scene[:2]) - 1}', '--var', f'PART={SCENES.index(scene)}',
            '--mash', '60', '--mash-key', 'r1', '--frames', str(frames), '--shot-every', str(every),
@@ -54,19 +57,21 @@ if __name__ == '__main__':
     ap.add_argument('--list', action='store_true')
     ap.add_argument('--frames', type=int, default=12000)
     ap.add_argument('--every', type=int, default=600)
-    ap.add_argument('--cue', help='a built disc instead of the original (must be the right disc for the scene)')
+    ap.add_argument('--cue', help='a built disc instead of the original; {disc} is replaced by the scene\'s disc '
+                                  '(all: --cue "build/tmgk-en-disc{disc}.cue")')
     ap.add_argument('--state-out', action='store_true')
     ap.add_argument('--party', type=lambda s: [int(k) for k in s.split(',')], default=(),
                     help='character ids to add to the party, e.g. 0,1,2,3,4 (0 hero, 1 京一 ..; table in warp.lua)')
     ap.add_argument('-j', type=int, default=4)
+    ap.add_argument('--out', help='sheets dir instead of work/qa/warp; no savestates (e.g. the original-disc tour)')
     a = ap.parse_args()
     if a.list or not a.scene:
         print(' '.join(SCENES)); sys.exit()
     todo = SCENES if a.scene == 'all' else [a.scene]
     assert all(s in SCENES for s in todo), f'unknown scene {a.scene}'
     with ThreadPoolExecutor(a.j) as ex:
-        res = list(ex.map(lambda s: run(s, a.frames, a.cue, a.state_out or a.scene == 'all', a.every, a.party),
-                          todo))
+        res = list(ex.map(lambda s: run(s, a.frames, a.cue, not a.out and (a.state_out or a.scene == 'all'),
+                                        a.every, a.party, a.out or 'work/qa/warp'), todo))
     bad = [r for r in res if not r[1]]
     for s, ok, tail in res:
         print(s, 'ok' if ok else 'FAIL', *tail)

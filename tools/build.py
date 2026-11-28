@@ -103,6 +103,11 @@ EXE_PATCH = [
     # Battle HUD turn label (0x8004172C): 第 + number + ターン -> "Turn" + number (2 digits, space-padded: "Turn 1"). The 第 prefix (3-byte inline
     # copy from gp+0x2F0, not an extracted string) is blanked; the suffix strcat runs before the number's.
     (0x80103D48, 0x0000E691, 0x00000000),   # "第\0\0" -> empty
+    # Item card (item get / list, 0x8005CXXX): the half-width kana reading over the name ("こうぎょく" over Ruby
+    # Ring, QA tour 13_1) is not drawn, as D26/D27 dropped the technique and status readings. Readings stay in the
+    # EXE (the record table at 0x800F9xxx may feed the kana sort).
+    (0x8005CD78, 0x0C009AFC, 0x00000000),   # jal 0x80026bf0      -> nop             reading (2nd table)
+    (0x8005CE3C, 0x0C009AFC, 0x00000000),   # jal 0x80026bf0      -> nop             reading (item record +4)
     # strcat leaves a0 at the string's end, so a0 is reloaded before each call and the draw (s0 is not read again).
     (0x8004177C, 0x27B00028, 0x27A40028),   # addiu s0, sp, 0x28  -> addiu a0, sp, 0x28
     (0x80041780, 0x02002021, 0xAFA2001C),   # move a0, s0         -> sw v0, 0x1c(sp)   number ptr

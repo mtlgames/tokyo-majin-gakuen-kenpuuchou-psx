@@ -15,11 +15,22 @@ m = sc.Message('T-0001', 'dialog', 0, 1, '京一', '', '_', '', [6])
 lines = sc.encode_en(m, 'word ' * 20, {'京一': 'Kyouichi'})     # 16 cells = 32 letters a row -> 4 rows
 assert len(lines) == 4 and lines[1].endswith(b'wc') and lines[2].startswith(b'[ ') and lines[3].endswith(b'_'), lines
 # the engine shows ROW_CELLS chars a row and counts each ASCII byte of '[ name ]' as one (S01_1-0091 lost "Aoi,")
-m = sc.Message('T-0002', 'dialog', 0, 1, '美里', '', '_', '', [6])
-for line in sc.encode_en(m, 'Misato, "beautiful hometown." Aoi, the hollyhock--', {'美里': 'Misato'}):
-    body = line.rstrip(b'_').removesuffix(b'r')
-    chars = sum(1 for b in body if b < 0x80) + sum(1 for b in body if b >= 0x80) // 2
-    assert chars <= sc.ROW_CELLS, (line, chars)
+# indented rows show 20 chars incl. the indent (S17_1-0013 lost " ya." at 22, QA tour 2026-11-29)
+for jp, name, en in (('美里', 'Misato', 'Misato, "beautiful hometown." Aoi, the hollyhock--'),
+                     ('中国人青年', 'Chinese Youth', 'Good chance. Lemme knock some sense into ya.')):
+    m = sc.Message('T-0002', 'dialog', 0, 1, jp, '', '_', '', [6])
+    for line in sc.encode_en(m, en, {jp: name}):
+        body = line.rstrip(b'_').removesuffix(b'r').removesuffix(b'wc')
+        chars, i = 0, 0
+        while i < len(body):        # SJIS: a lead byte >= 0x80 takes the next byte along
+            i, chars = i + (2 if body[i] >= 0x80 else 1), chars + 1
+        assert chars <= (sc.ROW_CELLS if body.startswith(b'[') else sc.ROW_CELLS - 2), (line, chars)
+# the wrap is balanced: no last row of one word when the rows before it can give one up
+m = sc.Message('T-0003', 'dialog', 0, 1, '美里', '', '_', '', [6])
+rows = sc.encode_en(m, 'But after he fell, from behind him and from among the people...', {'美里': 'Misato'})
+last = rows[-1].rstrip(b'_')
+cells = (len(last) - len(b'[ ') - 3 * 2 - len(b' ]')) // 2     # "Misato" = 3 pair codes in the tag
+assert cells > 5, (rows, cells)                                  # greedy left "people..." (5 cells) alone
 # choice slots: replaced in place, NUL-padded; over CHOICE_MAX bytes is refused
 flow = b'\x00\x02\x00\x00' + 'はい'.encode('cp932') + b'\0' * 32 + b'\x00\x02\x00\x01' + 'いいえ'.encode('cp932') + b'\0' * 30
 assert [c[2] for c in sc.choices(flow, 'T')] == ['はい', 'いいえ']

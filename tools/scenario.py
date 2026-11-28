@@ -108,7 +108,7 @@ def encode_ja(m: Message) -> list:
 
 ROW_CELLS = 22          # widest Japanese row incl. the speaker tag (measured over all scripts); the box has 23
 MAX_ROWS = 2
-MAX_BOXES = 3           # shortcut: a style cap, not an engine limit (S01_1 grown 1.9x plays); raise if lines need it
+MAX_BOXES = 4           # shortcut: a style cap, not an engine limit (S01_1 grown 1.9x plays); raise if lines need it
 # caption: 21 shadow quads hold 19 chars + 2 fade ends (build.py EXE_PATCH draws them across); recap: widest JP line
 LIMIT = {'caption': 19, 'recap': 15}
 
@@ -128,8 +128,18 @@ def encode_en(m: Message, en: str, speakers: dict) -> list:
         tag = b'[ ' + (glyphs.encode(name) if name else m.speaker.encode('cp932')) + b' ]'
         tag_cells = 2 + (glyphs.cells(name) if name else len(m.speaker))
     try:
-        # the engine counts each ASCII byte of '[ name ]' as a char: tag rows hold 2 fewer than the indented ones
-        rows = glyphs.wrap(en, lambda k: ROW_CELLS - tag_cells - (2 if tag and k % MAX_ROWS == 0 else 0))
+        # Tag rows: 22 chars, each ASCII byte of '[ name ]' counted. Indented rows hold 20 chars incl. the indent (the
+        # Japanese never passes 20; the engine dropped the 21st-22nd: QA tour 2026-11-29). Both = 20 - tag cells.
+        width = ROW_CELLS - tag_cells - (2 if tag else 0)
+        rows = glyphs.wrap(en, lambda k: width)
+        # balance: the narrowest width that needs no more rows, so no row is left with one word
+        for w in range(max(1, width - 12), width):
+            try:
+                if len(alt := glyphs.wrap(en, lambda k: w)) == len(rows):
+                    rows = alt
+                    break
+            except ValueError:
+                pass
     except ValueError as e:
         raise ValueError(f'{m.id}: {e}') from None
     if len(rows) > MAX_ROWS * MAX_BOXES:
