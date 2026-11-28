@@ -113,6 +113,26 @@ MAX_BOXES = 4           # shortcut: a style cap, not an engine limit (S01_1 grow
 LIMIT = {'caption': 19, 'recap': 15}
 
 
+def _fit(en, width):
+    """Rows of at most width cells, balanced, no one-word last row where the row above can give a word."""
+    import glyphs
+    rows = glyphs.wrap(en, lambda k: width)
+    # balance: the narrowest width that needs no more rows, so no row is left with one word
+    for w in range(max(1, width - 12), width):
+        try:
+            if len(alt := glyphs.wrap(en, lambda k: w)) == len(rows):
+                rows = alt
+                break
+        except ValueError:
+            pass
+    # greedy fill still leaves one word last ("high / schoolers?"): move the row above's last word down if it fits
+    if len(rows) > 1 and ' ' not in rows[-1] and ' ' in rows[-2]:
+        head, word = rows[-2].rsplit(' ', 1)
+        if glyphs.cells(word + ' ' + rows[-1]) <= width:
+            rows[-2:] = [head, word + ' ' + rows[-1]]
+    return rows
+
+
 def encode_en(m: Message, en: str, speakers: dict) -> list:
     """English for one message -> its script lines (pair-encoded, wrapped). Raises ValueError when it doesn't fit."""
     import glyphs
@@ -131,27 +151,16 @@ def encode_en(m: Message, en: str, speakers: dict) -> list:
         # Tag rows: 22 chars, each ASCII byte of '[ name ]' counted. Indented rows hold 20 chars incl. the indent (the
         # Japanese never passes 20; the engine dropped the 21st-22nd: QA tour 2026-11-29). Both = 20 - tag cells.
         width = ROW_CELLS - tag_cells - (2 if tag else 0)
-        rows = glyphs.wrap(en, lambda k: width)
-        # balance: the narrowest width that needs no more rows, so no row is left with one word
-        for w in range(max(1, width - 12), width):
-            try:
-                if len(alt := glyphs.wrap(en, lambda k: w)) == len(rows):
-                    rows = alt
-                    break
-            except ValueError:
-                pass
-        # greedy fill still leaves one word last ("high / schoolers?"): move the row above's last word down if it fits
-        if len(rows) > 1 and ' ' not in rows[-1] and ' ' in rows[-2]:
-            head, word = rows[-2].rsplit(' ', 1)
-            if glyphs.cells(word + ' ' + rows[-1]) <= width:
-                rows[-2:] = [head, word + ' ' + rows[-1]]
-        # D32: a line over one box ends box 1 at a sentence end when that costs no extra box
+        rows = _fit(en, width)
+        # D32: a line over one box ends box 1 at a sentence end when that costs no extra box (a 1-row sentence pads
+        # box 1 with an empty row)
         if len(rows) > MAX_ROWS:
             for mt in re.finditer(r'[.!?]+["\']?\s+', en):
                 try:
-                    a, b = glyphs.wrap(en[:mt.end()].rstrip(), lambda k: width), glyphs.wrap(en[mt.end():], lambda k: width)
+                    a, b = _fit(en[:mt.end()].rstrip(), width), _fit(en[mt.end():], width)
                 except ValueError:
                     continue
+                a += [''] * (MAX_ROWS - len(a))
                 if len(a) == MAX_ROWS and -(-len(a + b) // MAX_ROWS) == -(-len(rows) // MAX_ROWS):
                     rows = a + b
                     break
