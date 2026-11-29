@@ -15,6 +15,7 @@ Addresses are for the dump in `rom.sha1` unless a note says otherwise.
 | `disc.md` | disc layout, identity rebuild, ARC container, scenario archives | verified |
 | `text.md` | script dialect, flow entry, message box, font in EXE, draw routines, text inventory | partly guessed (flow keying, heap room) |
 | `graphics.md` | picture-text survey | preliminary |
+| `battle.md` | battle units, command states, combo table | verified (combo cut-ins staged) |
 
 Helpers: `tools/arc.py` (ARC), `tools/jpinv.py` (SJIS inventory), `tools/vramview.py` (VRAM dump viewer),
 `tools/lua/dump.lua` (VRAM + RAM dump at a frame), `tools/debug/ghidra_dump.sh` (headless Ghidra 12.1.4 + ghidra_psx_ldr
