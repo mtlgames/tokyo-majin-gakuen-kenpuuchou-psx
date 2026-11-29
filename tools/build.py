@@ -375,6 +375,8 @@ def _all():
                 errors.append(str(e))
     if errors:
         print(f'{len(errors)} messages left Japanese (overflow):', *errors[:20], sep='\n  ')
+    (ROOT / 'build').mkdir(exist_ok=True)
+    (ROOT / 'build/overflow.txt').write_text(''.join(e + '\n' for e in errors), 'utf-8')     # romcheck.py fails on it
     captions, cards, status = long_names(), card_names(), status_names()    # take pair codes: before the spare
                                                                             # glyphs go to strings
     emo = [glyphs.pair_code(r) for r in emotions.ROWS]
@@ -390,23 +392,51 @@ def _all():
         else:
             runs.append([o, n])
     pairs = len(glyphs.PAIRS)
+    orig = prev = bytes(exe)
+    writes = []
+
+    def logged(by):     # each stage's changed bytes -> the write log (romdiff.py --writes: overlaps, stray bytes)
+        nonlocal prev
+        cur = bytes(exe)
+        k = 0
+        while k < len(cur):
+            if cur[k] == prev[k]:
+                k += 1
+                continue
+            e = k
+            while e < len(cur) and cur[e] != prev[e]:
+                e += 1
+            writes.append(f'{k:X} {orig[k:e].hex()} {cur[k:e].hex()} {by}')
+            k = e
+        prev = cur
     exe = bytearray(exe_str.rebuild(exe, new, spare=runs))
+    logged('exe strings')
     assert len(glyphs.PAIRS) == pairs, 'a pair code was taken after its glyph slot went to EXE strings'
     emotions.patch(exe, emo)
+    logged('emotions')
     # map menu (0x8003E88C): each row blits this many px of its label, centred in 72; 集合し showed only 集合
     for i, mid in enumerate(exe_str.MAP_MENU):
         if mid in new:
             exe[exe_str.MAP_MENU_WIDTHS - font.EXE_BASE + i] = min(72, len(new[mid]) // 2 * 12)
+    logged('map menu widths')
     for addr, old, new in EXE_PATCH:
         o = addr - font.EXE_BASE
         assert exe[o:o + 4] == old.to_bytes(4, 'little'), hex(addr)
         exe[o:o + 4] = new.to_bytes(4, 'little')
+    logged('EXE_PATCH')
     blood(exe, blood_slots)
+    logged('blood')
     statlabels.patch(exe, marks, mark_slots)
+    logged('statlabels')
     for pair, ch in glyphs.PAIRS.items():
         o = font.offset(int.from_bytes(ch.encode('cp932'), 'big'))
         exe[o:o + font.SIZE] = font.pack(glyphs.pair_rows(pair))
-    out['SLPS_014.32'] = out['SLPS_014.33'] = name_pairs(exe, captions, cards, status)
+    logged('pair glyphs')
+    exe = bytearray(name_pairs(exe, captions, cards, status))
+    logged('namepairs.asm')
+    (ROOT / 'build').mkdir(exist_ok=True)
+    (ROOT / 'build/writes-exe.txt').write_text('\n'.join(writes) + '\n', 'utf-8')
+    out['SLPS_014.32'] = out['SLPS_014.33'] = bytes(exe)
     print(len(glyphs.PAIRS), 'letter pairs of', len(glyphs.POOL))
     left = {t['pix'] for d in out.values() for t in bgtext.tim.scan(d)} & set(table)
     assert not left, f'{len(left)} redrawn pictures back to the original (a pass rebuilt their file after bgtext)'

@@ -1,0 +1,9 @@
+# batches.py check: reviewed false positives, one id and reason per line (phase-6 review 2026-11-29)
+S09_3-0005	ジル here is the verb 閉ジル, not Jill
+S13_3-0001	"Kozu... nu" stutter spells the name across a pause
+S22_1-0128	plural "<Vessels>" for 《器》
+S22_1-0286	"east exit of Shinjuku Station" in running text
+S22_A-0008	{pm} moved to the next recap row (split sentence, 0010)
+S22_A-0010	{pm} comes from the previous recap row (0008)
+EXE-80103C30	射界: drawn by statlabels.py (D33), no script/en entry
+EXE-80103C40	耐性: drawn by statlabels.py (D33), no script/en entry

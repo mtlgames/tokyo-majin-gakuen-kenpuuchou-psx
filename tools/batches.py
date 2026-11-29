@@ -295,6 +295,9 @@ def check(name, current=False):
                     break       # 院長センセー = "the Director", ラーメン屋さん = "ramen shop": titles and common nouns take none
                 if re.search(re.escape(a) + f'(?:{jh})', jp) and eh not in en.lower():
                     errs.append(f'{i}: {a}+honorific -> "{eh}" missing')
+    f = ROOT / 'script/lint_ok.txt'
+    ok = {l.split('\t')[0] for l in f.read_text('utf-8').splitlines() if l and not l.startswith('#')} if f.exists() else set()
+    errs = [e for e in errs if e.split(':')[0].removeprefix('missing ') not in ok]
     for e in errs:
         print('ERROR', e)
     for w in warn:

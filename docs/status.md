@@ -45,9 +45,18 @@ Updated at the end of every session. Keep it to what the next session needs; his
   (route `tools/debug/entry_route.py`, state `work/states/01_1-bday-tabs.sstate`). Portraits: sheets only (save
   screen needs a memory-card save).
 
-- **Phase:** 7. Insert, fit, check (phase 6 done 2026-11-29). Done-when: width/overflow lint clean, control codes
-  matched, `romdiff.py` shows no writes outside allowed ranges. Last build 2026-11-29: no overflow warnings, 2,653 of
-  2,720 letter pairs (pool nearly full: fallback = free level-1 kanji codes).
+- **Phase:** 8. QA in the emulator (phase 7 done 2026-11-29). Next: smoke + warp tour of changed scenes (S02_1,
+  S02_2, S03_1, S05_1, S08_1, S14_1 text changed after the 2026-11-29 tour), graphics-text cold-boot shots, inkbox,
+  stress saves, `textcover.py` (phase 8 done-when in SKILL.md). 2,653 of 2,720 letter pairs (pool nearly full).
+- **Done (2026-11-29, phase 7):** `tools/romcheck.py` (after build.py; exit 0): build/overflow.txt empty (encoders'
+  width/row limits), dumped build discs = original except the files the build wrote, scenario ARCs change only
+  text/flow/TIM entries, control codes matched per script (command lines, name vars, terminators; flows only in
+  choice slots), EXE `romdiff.py --writes build/writes-exe.txt` (per-stage write log, no overlaps) + per-writer
+  regions. Text lint on current script/en: `batches.py check <batches> --current` = 0 errors over b001-b397
+  (false positives waived in `script/lint_ok.txt`; slow, ~10 min). Smoke ok (English opening narration).
+- **Done (2026-11-29, phase 6 review fixes):** polish.md pre-story Minors ticked, praise bullets removed (collector
+  skips id-less bullets); D34 "you lot"; S02_1-0231 SPEAKER_FIX 京一; S08_1-0856 Sword Palm: Whirl; story gate 49/49
+  after re-review of S02, S03-1, S05-1, S08-1, S14-1 (old reports kept as `reports/<id>.r1.md`).
 - **Done (2026-11-29, story pass = end of phase 6):** all 49 chapter files (`tools/story.py`, 26 chapters) reviewed
   by the claude review agent (`tools/debug/story_review.py` ids -> reports, `tools/debug/story_collect.py` ->
   verdicts + Minors under "## Story pass" in `docs/polish.md`); Importants fixed; `qa_gate.py check
