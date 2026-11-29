@@ -60,7 +60,16 @@ need an eye check. SYSTEM.ARC pictures: `--keys SYSTEM.ARC` on any run dir.
 - Defeat / game over verse 1438 "Song of the Road to Yomi": SEEN 2026-11-30 from `work/states/01_battle-fresh.sstate`
   (remade this day from the cold-boot `fresh_formation.py` state) with `tools/debug/hp.lua --var HERO=1` and End Turn
   x5 (route in docs/status.md): `work/qa/defeat/f006000.png`, zoomed, English. Then back to the title.
-- Victory verse 1437: NOT reached (hp.lua FOES=1 GOD=1 + Skill presses: enemies don't die by 60k frames).
+- Victory verse 1437: SEEN 2026-11-30 (`tools/debug/victory.lua`: battle state [0x80105418] = 0x2D victory / 0x2B
+  defeat, from `01_battle-fresh.sstate`, verse ~f1700: `work/qa/verse_0x2D`, `work/qa/verse_0x2B`). FIXED: the
+  battle snapshot covers x 8..188, y 16..146; both verses' English started at x 170 and lost letters under it.
+  Text boxes now x 192..319 (JP columns start at 190), verse size 12, defeat title on 2 lines.
+- 40 battle banners 1530-1569: ALL SEEN 2026-11-30 (`tools/debug/banners.py` + `banner.lua`: the banner is
+  SYSTEM.ARC entry 0x76 + a0 of FUN_8005a76c (arg = byte [0x801053B4]+0x3E2); setting a0 on entry shows banner n
+  in battle 1; poking the byte itself sends New Game to the Hall of Battle). Sheets `work/qa/banners/sheet_0..3.png`.
+- Disc-swap prompts 1431-1436: ALL 6 SEEN 2026-11-30 (`tools/debug/discprompt.lua`, routes in its header): per disc,
+  insert / wrong disc / please wait, Yang on the disc-2 cue, Yin on the disc-1 cue via warp.lua CHAPTER=13.
+  Shots `work/qa/discprompt/{01_1,14_1}/final.png`, `work/qa/discp_show{1,2}`, `work/qa/discp_yin{1,2}`.
 - S08_1 poems (one TIM per line, drawn at their own y): eye check `work/qa/gfx/08_1/f008240.png` (Baudelaire, full),
   `f014160.png` (2nd poem), chapter 8 card `f013500.png`.
 - Run 2026-11-30 (2) on build 18a15b2f+: `warp.py 26_1,05_2,22_1,05_1,10_1,15_1,17_1,02_2 --cover --every 20 --frames
@@ -75,8 +84,7 @@ need an eye check. SYSTEM.ARC pictures: `--keys SYSTEM.ARC` on any run dir.
 - MAJINOP.STR: SEEN in game, whole OP in English (Director .. Music cards, title logo, Produced by): a card whose save
   has chapter != 1 plays the OP at boot before auto-loading (`work/qa/discp1`, card `work/qa/portraits/save14/memcard1.mcd`).
   Then the chapter synopsis waits (circle does not advance it): disc-swap prompt not reached that way yet.
-- Not yet seen: 40 banners 1530-1569 (battle 1's seen 2026-10-27), victory verse 1437, disc-swap prompts 1431-1436
-  (emu.py has no disc swap: only the "insert" prompts are reachable), newspaper N_SYS (behind the destination menu).
+- Not yet seen: newspaper N_SYS (behind the destination menu).
 
 ## Static sweep (2026-10-26, `tools/tim.py sweep work/gfx/sweep`)
 

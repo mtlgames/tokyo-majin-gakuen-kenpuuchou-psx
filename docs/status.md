@@ -101,10 +101,12 @@ Updated at the end of every session. Keep it to what the next session needs; his
   Save writes the save (card edits fail its checksum), then Load), Hall of Battle 1430 SEEN, MAJINOP OP SEEN in game
   in English (boot a card saved at chapter != 1). Chapter menu (from mc_saved: route MENU in portraits.py): Team,
   Synopsis, Save, Load, Config, Battle; side stories: Save, Load, Config, Battle, Team. Details: docs/re/graphics.md.
+- **Done (2026-11-30, graphics gate 3):** all 40 battle banners SEEN (`tools/debug/banners.py`), victory verse SEEN
+  (`tools/debug/victory.lua`), all 6 disc prompts SEEN (`tools/debug/discprompt.lua`). FIXED: victory/defeat verse
+  English ran under the battle snapshot (lost first letters); boxes moved to x 192. Build f456b670 / 8a09f550,
+  check/romcheck/smoke both discs ok, qa_gate waived (verse-only change). Details docs/re/graphics.md.
 - **Phase:** 8. QA in the emulator (phase 7 done 2026-11-29; review fixes 2026-11-29). NEXT (in order): graphics
-  gate per docs/re/graphics.md "Seen in game": 40 banners (idea: Hall of Battle per poked chapter may change the map,
-  check `work/qa/hall2` frames ~10500-11100 for a banner; else per-scene formation routes), victory 1437, disc
-  prompts (insert only; a disc-2 save booted on disc 1 played OP + synopsis, then stuck), newspaper, S05_2 whispers /
+  gate per docs/re/graphics.md "Seen in game": newspaper, S05_2 whispers /
   S05_1 / S10_1 pictures; then stress saves' menu sheets. Older list:
   (c) remaining Japanese list below; then the done-when items not yet met: graphics rows (chapter cards, game
   over, credits/ending) seen in a zoomed cold-boot shot reached by warping; stress saves' menu sheets. Done this phase so far:

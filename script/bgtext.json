@@ -1307,7 +1307,7 @@
    "boxes": [
     {
      "box": [
-      150,
+      192,
       10,
       319,
       34
@@ -1315,11 +1315,11 @@
      "lines": [
       "Song of Victory"
      ],
-     "size": 18
+     "size": 17
     },
     {
      "box": [
-      150,
+      192,
       35,
       319,
       55
@@ -1331,7 +1331,7 @@
     },
     {
      "box": [
-      150,
+      192,
       56,
       319,
       200
@@ -1344,7 +1344,7 @@
       "the echo of the moon",
       "in the empty sky."
      ],
-     "size": 13,
+     "size": 12,
      "gap": 4
     },
     {
@@ -1391,20 +1391,20 @@
    "boxes": [
     {
      "box": [
-      150,
+      192,
       8,
       319,
       50
      ],
      "lines": [
-      "Song of the Road",
-      "to Yomi"
+      "Song of the",
+      "Road to Yomi"
      ],
-     "size": 18
+     "size": 17
     },
     {
      "box": [
-      150,
+      192,
       51,
       319,
       71
@@ -1412,11 +1412,11 @@
      "lines": [
       "Yomotsukuni Yuki no Uta"
      ],
-     "size": 11
+     "size": 10
     },
     {
      "box": [
-      150,
+      192,
       72,
       319,
       212
@@ -1429,7 +1429,7 @@
       "souls laid in a row",
       "become your grave."
      ],
-     "size": 13,
+     "size": 12,
      "gap": 4
     }
    ]
