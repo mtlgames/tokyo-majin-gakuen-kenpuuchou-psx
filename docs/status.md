@@ -60,13 +60,12 @@ Updated at the end of every session. Keep it to what the next session needs; his
   circle*20 (gap 60, wait 2400) -> place/goal panels at ~f2500, player turn after +300 (state
   `work/states/01_battle-fresh.sstate`, this build). Item window: circle > Status > down to Wristband > square.
   Recap: `warp.py 02_1 --recap` (S01_A; chapter byte = scene chapter - 1). Next, in order:
-  1. Combo cut-in shot. `tools/debug/combos.lua` marks all 37 combos known (state +0x4D9+k, list at 0x80035888)
-     but battle 1 (hero + Kyouichi) shows no combo in the Skill list: no 2-member combo there, or members must stand
-     in a formation. Combo records ([0x801053F0], dump `tools/debug/combo_dump.lua`) hold attack/type/area, no member
-     list (member table not found; 0x800F5E77 maps state+0x3C to a combo index). Try a later battle with the full
-     party (warp + `--party`, formation screen lets you pick members) with combos.lua; Four Gods Formation = combo 0
-     (hero, attack 220). Then add `boxes_export.py` to tools/check.py.
-     Seen in battle 1: the "Left" counter reads "LeH" (8-px squeeze of the "ft" pair?), item 2 below.
+  1. DONE 2026-11-29 (session 2): combo cut-in shot `docs/boxes/combo.png`; box gate passes and runs in check.py.
+     Member table found (0x800F6808, docs/re/battle.md). `tools/debug/combo_stage.lua` (play.py --script, state
+     01_battle-fresh, `--var ACTOR=id --var PARTNER=id`) stands hero + Kyouichi next to an enemy with poked char ids
+     -> Combo in the command menu (down down circle, circle, circle, circle). Combo 23 + 27 performed; 3 rows of 42
+     units fit; rows draw over portraits as in JP (`work/qa/combo/jp_107.png`, JP state
+     `work/states/01_formation-jp.sstate` from `fresh_formation.py --save`). "LeH" counter there = stale state.
   2. DONE 2026-11-29: schedule icons + stat-change row label (EXE-80010F0C, `exe.PACKED` (1,)*9 + SMALL: icon k
      blits 8-px cell 2k, the row cells 2k..2k+1; "Cl St Re Pl Ta" / "Play", SEEN cold-boot warp `work/qa/sched2`);
      battle "Left" counter (SYSTEM.ARC@0x10a800, Anton read "Lefl") now LiberationSansNarrow-Bold, SEEN
@@ -93,6 +92,13 @@ Updated at the end of every session. Keep it to what the next session needs; his
      name (美里 葵, 桜井 小蒔, 蓬莱寺 京一 ..) + a quote in a box inside the picture, ends 発売 株式会社アスミック;
      where it plays is unknown (title idle 16k frames shows nothing). Disc 2: MAJINEND.STR (ending), MAJINPRM.STR
      not indexed yet (`fmv.py frames NAME --disc 2` after adding the spec entry). ASMIK15.STR = ASMIK logo only.
+     SCANNED 2026-11-29 (frames extracted to work/fmv/disc*/NAME_STR/orig, sheets every 60th frame
+     `work/fmv/scan/{end,prm}/sheet.png`): MAJINEND.STR (6,860 frames) = scrolling staff roll over a rotating red
+     dragon mandala from ~frame 600 to the end: ~100 screens (cast + CV, staff roles, songs 「風読みて水流れし都」,
+     companies, 監督 今井秋芳 last). D16 = translate: needs a scrolling mode in fmv.py (per-line y(t) tracking;
+     onion-peel works since text moves) and the full credit list transcribed + romanized. MAJINPRM.STR (2,990)
+     = promo trailer: vertical poem, taglines (呪法の御龍脈の力, 陽と陰のジュヴナイル, 東京を包む壮大なる傳奇繪巻),
+     staff/cast cards, title logo; where it plays unknown (title attract?). MAJINKOU frames extracting/extracted.
   3. `textcover.py`: PASS 2 (2026-11-29 night): warp runs now boot with a blank formatted card
      (`warp.blank_card()` -> work/qa/blank.mcd): tools/pcsx/memcard1.mcd holds a save now, and with it New Game took
      another path (team screen, no scenario text). textcover_poll.lua: `CHOICE=k` / `-s` forces scenario choice
@@ -133,7 +139,13 @@ Updated at the end of every session. Keep it to what the next session needs; his
      config text-speed byte 自動遅速, and poke them in textcover.lua), skip `wNN`/effect waits, then force each
      choice option (flow choice records) per run; battles/name entry block warps (use states). Not covered yet:
      CHOICE lines, TALK chats, EXE/table strings (need their own keys in strings.tsv).
-  4. Stress saves (emulator-qa.md §Stress saves), `inkbox.py` on every choice / centred menu box.
+     PASS 3 (2026-11-29 session 2, `cover_runs.py --rounds 10 --per 12 --frames 8000 -j 10`, then the last 50
+     labels `--rounds 3 --per 25`): 46,417 / 47,108 (691 left: S01_1 164, S21_2 84, S21_1 77, S11_1 74, S08_1 68,
+     S03_1 61, S14_1 32, S04_1 25, S17_1 24, S20_1 22, S22_1 19, ...; `--plan` has no untried labels). NEXT: per leftover label, check its run's final.png / log (TAB logged
+     but no TEXT = segment needs scene state or opens a battle) and waive real dead text in docs/text_unshown.tsv.
+  4. DONE 2026-11-29 (session 2): stress cases in `docs/stress.md` (no save editor: fixed pair cells make max
+     names = JP max; encoders + box gate cover lengths). inkbox: scenario choice 07_2 centred (75/73, 53/53,
+     `--ink 255,255,255`, `work/qa/choice72r`). Not shot: a max-length typed name on a fresh build.
   2,662 of 2,720 letter pairs (pool nearly full). States 01_formation-fresh, 01_battle-fresh, sched_party remade
   on the 2026-11-29 late build. Schedule state with party: `work/states/sched_party.sstate`
   (warp 01_2 --party 0,1,2,3,4 --frames 30000, this build). Chat route from it: circle (help), circle (Plan), down,
