@@ -104,7 +104,15 @@ Updated at the end of every session. Keep it to what the next session needs; his
      round). Side stories 25/26: their chapter opens on a pre-battle menu (circle mash loops Save/overwrite?/No);
      cover runs warp them as chapter 23 (same EX folder) and the text plays. Recaps: `warp.py 02_1,.. --recap
      --cover` (dirs <scene>_A). Report: `textcover.py work/qa/cover build/strings.tsv`.
-     PASS 2 RESULT: see below (RESULT line). Hook history: 2026-11-29 later: `tools/debug/textcover_poll.lua` replaces the exec
+     PASS 2 RESULT (build 9d1dde9 keys = pass-1 keys; 6 rounds `--per 4 --frames 20000 -j 8`, ~714 runs, plus all 24
+     recaps): 4,088 / 47,108 unshown (was 17,453), report `work/qa/cover_report.txt`. All recaps shown. Left by
+     part: S21_2 930, S01_1 846, S21_1 659, S04_1 233, S03_1 212, S15_1 209, S20_1 175, S14_1 165, S08_1 157,
+     S17_1 144, S11_1 122, S17_2 64, S22_1 46, S06_1 44, S14_2 44, S10_1 26, S19_1 8, S09_2 4. `--plan --per 99`
+     = 609 untried labels (S01_1 133-167 ..: short segments), so NEXT: `cover_runs.py --rounds 10 --per 12
+     --frames 8000 -j 10`, then look at what still won't show (a START run whose label logs no TEXT: check its
+     sheet; segments may need the scene state or end in a battle at once) and waive only real dead text in
+     docs/text_unshown.tsv with a reason. 26_1_L12-14 runs "FAIL" (no warp line? check log). Old pass-1 dirs
+     (work/qa/cover/<scene>) still count. Hook history: 2026-11-29 later: `tools/debug/textcover_poll.lua` replaces the exec
      hook (warp.py --cover): reads the parser state once a frame, no --debugger (dynarec), logs every line start
      passed since the last frame, and skips `wNN` script waits ([b+0x156CE] = tick counter, set to NN-1). 08_1
      20k frames: 102 messages (exec hook: 55). What's left per message (~140 frames): XA voice + CD loads (`mi`/`si`
