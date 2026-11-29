@@ -84,9 +84,15 @@ need an eye check. SYSTEM.ARC pictures: `--keys SYSTEM.ARC` on any run dir.
 - MAJINOP.STR: SEEN in game, whole OP in English (Director .. Music cards, title logo, Produced by): a card whose save
   has chapter != 1 plays the OP at boot before auto-loading (`work/qa/discp1`, card `work/qa/portraits/save14/memcard1.mcd`).
   Then the chapter synopsis waits (circle does not advance it): disc-swap prompt not reached that way yet.
-- S05_2 whispers x4 (Sagano's farewell, after the boss battle): still unseen 2026-11-30: `warp.py 05_2 --cover
-  --start 25..28` (flow labels) all end on the schedule screen without them (`work/qa/gfx3`). Same white-line
-  whisper format as the S08/S21 whispers seen in game; sheets only.
+- S05_2 whispers x4 (Sagano's farewell): ALL SEEN 2026-11-30 (`warp.py 05_2 --cover --start 9 --every 20 --frames
+  30000 --out work/qa/gfx4`, gfxseen 4/4 en, f8320-f10540). Finding a picture's scene: script command
+  `ef01..s3bi<n>bg<id>` shows picture `bg<id>`; ARC entry k (offset table index, 0 = 0x800) = the k-th distinct
+  bg id in script order (S05_2 entry 5 = bg1568); map the command's text offset to a flow label with the run log's
+  `TAB` lines, then `--start <label>`.
+- S05_1@0x19f000 墨田区 map and S10_1@0x1e7000 compass: SEEN 2026-11-30 by eye (gfxseen misses them: the scene
+  draws them sepia-tinted). Map: `work/qa/gfx/pairs/A1_S05_1.ARC_0x19f000.png` (SUMIDA, gfx2 run f71480);
+  compass: `warp.py 10_1 --cover --start 110`, `work/qa/gfx4/10_1_L110/f007240.png` (N/W/E/S; small kanji = D20 art).
+  With these every graphics row of the survey is seen in game except the FMV parts noted in status.md.
 - Newspaper N_SYS: viewer reached 2026-11-30: top-level mode [0x80104FDC] = 8 (`tools/debug/mode.lua`) opens the
   newspaper club room from a formation state; `tools/debug/news.lua` swaps the issue loaded by FUN_80063884
   ([[0x80105488]+0x122F]); runner `tools/debug/newsview.py` (all 15 issues, 5 pan shots each). ALL 15 SEEN in

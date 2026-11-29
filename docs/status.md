@@ -112,13 +112,15 @@ Updated at the end of every session. Keep it to what the next session needs; his
   one-row warnings now end in 2 blank cells and fit (SEEN "Hero can't make plans!" `work/qa/warnen`, "Unit is
   required!" `work/qa/news4`). Route to that warning: `warp.py 05_2 --cover --start 28`, ~f12000. Build 9c20bbce /
   fbd43ea1: smoke both discs, check, romcheck ok; qa_gate waived (EXE strings only). Formation state remade on it.
-- **Phase:** 8. QA in the emulator (phase 7 done 2026-11-29; review fixes 2026-11-29). NEXT (in order): graphics
-  gate per docs/re/graphics.md "Seen in game": left only S05_2 whispers x4 (labels 25-28 tried; idea: hook the
-  scenario picture load like banner.lua/news.lua), S05_1@0x19f000 map, S10_1 compass (D20 minor art); every
-  other graphics row is seen (chapter cards, portraits, banners, verses, disc prompts, newspaper, OP/PRM/KOU/END
-  FMVs decoded). Then the stress case still unshot (docs/stress.md): a max-length typed name on a fresh build;
-  then a full tour re-run + qa_gate init on the final build (the gate is on waivers since d9c94ad3), then phase 9.
-  Older list:
+- **Done (2026-11-30, graphics gate end + stress):** S05_2 whispers x4 SEEN (flow label 9; how to find a picture's
+  label: docs/re/graphics.md), S05_1 map + S10_1 compass SEEN by eye (sepia-drawn). Max-length name
+  (`tools/debug/maxname.lua`, docs/stress.md) shot on status + recap. Full tour re-run on 9c20bbce/fbd43ea1
+  (`work/qa/tour_final.log`, 72/72 ok), qa_gate init --build (2 changed 13_2 sheets reviewed ok by the claude
+  review agent): `qa_gate.py check` exit 0 with no waiver; textcover 47,108/47,108 exit 0; check.py ok. PHASE 8 DONE.
+- **Phase:** 9. Release (phase 8 done 2026-11-30). NEXT: phase 9 done-when (SKILL.md): story-pass verdicts still
+  current, docs/polish.md no unticked line, release script running qa_gate/textcover/boxes, jp_left.py on the
+  build, debug off, xdelta per .bin built + re-applied, README hashes, zip = patch + README. Never publish.
+  Phase 8 history (older list):
   (c) remaining Japanese list below; then the done-when items not yet met: graphics rows (chapter cards, game
   over, credits/ending) seen in a zoomed cold-boot shot reached by warping; stress saves' menu sheets. Done this phase so far:
   smoke ok (English opening, build 4b04f57+); warp tour of all 72 scenes re-run on the current build, `qa_gate.py
