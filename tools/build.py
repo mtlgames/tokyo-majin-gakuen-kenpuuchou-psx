@@ -378,9 +378,11 @@ def _all():
     captions, cards, status = long_names(), card_names(), status_names()    # take pair codes: before the spare
                                                                             # glyphs go to strings
     emo = [glyphs.pair_code(r) for r in emotions.ROWS]
+    import statlabels
+    marks = [glyphs.pair_code(g) for g in statlabels.GLYPHS]
     # pair-pool glyphs no pair took this build hold relocated strings (the EXE string pools are full)
     spare =[[font.offset(int.from_bytes(c.encode('cp932'), 'big')), font.SIZE] for c in glyphs.POOL[len(glyphs.PAIRS):]]
-    blood_slots, spare = [o for o, _ in spare[-3:]], spare[:-3]
+    blood_slots, mark_slots, spare = [o for o, _ in spare[-3:]], [o for o, _ in spare[-5:-3]], spare[:-5]
     runs = []
     for o, n in spare:
         if runs and runs[-1][0] + runs[-1][1] == o:
@@ -400,6 +402,7 @@ def _all():
         assert exe[o:o + 4] == old.to_bytes(4, 'little'), hex(addr)
         exe[o:o + 4] = new.to_bytes(4, 'little')
     blood(exe, blood_slots)
+    statlabels.patch(exe, marks, mark_slots)
     for pair, ch in glyphs.PAIRS.items():
         o = font.offset(int.from_bytes(ch.encode('cp932'), 'big'))
         exe[o:o + font.SIZE] = font.pack(glyphs.pair_rows(pair))
