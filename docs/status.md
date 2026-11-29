@@ -78,14 +78,21 @@ Updated at the end of every session. Keep it to what the next session needs; his
      margins 15/15 and 3/3, were 20/1 and 9/4 in `work/qa/talkc`). Scenario choice menus not shot (same cell
      centring). The engine path that draws chat text is not 0x8002281C / the EXE font (a font-read watch during the
      chat saw no reads): unknown. 28 story chapters lost their verdict by this; re-reviewed (see story gate).
-  0. NEW 2026-11-29 (tour re-run on build 25dd4aa, gate: 146 sheets, 1 issue): `01_2/sheet_3` = opening FMV
-     (MAJINOP.STR) with staff credits (監督 今井敏方 ..) and the 東京魔人學園剣風帖 logo baked into the video. The
-     answers want credits and graphics text in English: needs STR frame replacement. jPSXdec v2.0 downloaded to
-     `tools/jpsxdec/jpsxdec_v2.0/` (gitignored); running it (`java -jar ... -f <disc.bin> -x work/video/disc1.idx`)
-     was refused by the auto-mode permission classifier, so not indexed yet. Also check MAJINEND.STR (ending, 160 MB,
-     likely credits), MAJINPRM.STR, MAJINKOU.STR, ASMIK15.STR (publisher logo) for baked text. Plan: index, export
-     frames with text, redraw (bgtext style), `-replaceframes` (keeps sector sizes; lower quality if a frame grows),
-     build.py copies the patched STR into the tree.
+  0. FMV text. MAJINOP.STR (opening) DONE 2026-11-29: `tools/fmv.py` + `script/fmv.json` (cards: frame range, JP
+     box wiped by colour mask + `erase` rects + onion-peel inpaint, English in Pagella/Anton fading with the JP
+     letter energy, jPSXdec `-replaceframes` partial-replace; `fmv.py frames|make|check`, ~3 min per make).
+     build.py copies the patched STR (`fmv.patched(n)`, refuses a stale one); romcheck compares STRs without
+     form-1 EDC/ECC (jPSXdec leaves them stale, mkpsxiso rewrites them). 10 cards: Director .. Music, title logo
+     "TOKYO / MAJIN GAKUEN / KENPUUCHOU" (D19), "Produced by SHOUT! DESIGNWORKS Co., Ltd. / Majin Project".
+     Checked by decoding the patched STR (`work/fmv/disc1/MAJINOP_STR/check.png`), NOT seen in game: warp 01_2
+     without a memcard save goes straight to dialogue; with the save (tools/pcsx/memcard1.mcd) the OP starts after
+     "Loading the last saved data" but stops at video frame ~300 (original disc too) before the credits. The old
+     tour (sheet_3) did show the credits: find that path (load a save made at a chapter end?). Faint residue of the
+     logo's red glow (partial-replace tolerance 6: try 2). 気 殺 闘 single kanji (video 1940-1980) left as art.
+     LEFT: MAJINKOU.STR (disc 1, 3935 frames) = character promo: school plaque 真神学園高等学校, per character a
+     name (美里 葵, 桜井 小蒔, 蓬莱寺 京一 ..) + a quote in a box inside the picture, ends 発売 株式会社アスミック;
+     where it plays is unknown (title idle 16k frames shows nothing). Disc 2: MAJINEND.STR (ending), MAJINPRM.STR
+     not indexed yet (`fmv.py frames NAME --disc 2` after adding the spec entry). ASMIK15.STR = ASMIK logo only.
   3. `textcover.py`: hook DONE 2026-11-29. 2026-11-29 later: `tools/debug/textcover_poll.lua` replaces the exec
      hook (warp.py --cover): reads the parser state once a frame, no --debugger (dynarec), logs every line start
      passed since the last frame, and skips `wNN` script waits ([b+0x156CE] = tick counter, set to NN-1). 08_1
@@ -308,9 +315,9 @@ Updated at the end of every session. Keep it to what the next session needs; his
   apart drop in emu.py routes (use `8 right;45 -`). Pair pool may run
   short for the full script (~2,892 codes): fallback = free level-1 kanji codes.
 - **Open bugs:** none.
-- **Waiting on the user:** (not blocking) allow running jPSXdec (`java -jar tools/jpsxdec/jpsxdec_v2.0/jpsxdec.jar`,
-  downloaded from github m35/jpsxdec v2.0): the auto-mode classifier refused it; needed to replace the FMV credits
-  (Next item 0). Earlier: D18 newspaper full pages, D19 logo redrawn in English.
+- **Waiting on the user:** (not blocking) OP credit ムービー監修 name (video frame 1660, blurry: 鞘?木 哲?) shown
+  as "Movie Supervisor / S. Tetsu", a guess: correct reading welcome. jPSXdec ran fine this session. Earlier: D18
+  newspaper full pages, D19 logo redrawn in English.
 - **Gotcha:** a savestate keeps the EXE in RAM (font, pair glyphs, EXE strings): one made on an older build shows
   wrong glyphs (pair codes move between builds) and old menus. Test from a cold boot: `warp.py 01_1 --cue
   build/... --state-out`, mash R1 only to each entry screen (circle types into name slots), there Start, circle,

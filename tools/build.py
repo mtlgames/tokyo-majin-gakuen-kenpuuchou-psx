@@ -16,6 +16,8 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / 'tools'))
 import check_rom
+import fmv
+import shutil
 
 MKPSX = ROOT / 'tools/mkpsxiso/mkpsxiso-2.30-win64'
 CUE = {1: 'rom/Tokyo Majin Gakuen - Kenpuuchou (Japan) (Disc 1) (You).cue',
@@ -476,6 +478,11 @@ def build(n, identity=False):
         f = out / f'files/disc{n}' / path
         f.parent.mkdir(parents=True, exist_ok=True)
         f.write_bytes(data)
+        files[path] = f
+    for path, p in ({} if identity else fmv.patched(n)).items():     # FMVs with English text (tools/fmv.py make)
+        f = out / f'files/disc{n}' / path
+        f.parent.mkdir(parents=True, exist_ok=True)
+        shutil.copyfile(p, f)
         files[path] = f
     xml = out / f'disc{n}.xml'
     xml.write_text(layout(work, files), encoding='utf-8')

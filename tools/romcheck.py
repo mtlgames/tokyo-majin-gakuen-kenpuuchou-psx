@@ -41,6 +41,11 @@ def files(tree):
     return {p.relative_to(tree).as_posix(): p for p in tree.rglob('*') if p.is_file()}
 
 
+def str_body(b):
+    """A mixed-mode file (2336-byte sectors) without form-1 EDC/ECC: jPSXdec leaves them stale, mkpsxiso rewrites them."""
+    return b''.join(b[i:i + 2056] if not b[i + 2] & 0x20 else b[i:i + 2332] for i in range(0, len(b), 2336))
+
+
 def leaves(n):
     orig, built = ROOT / f'work/disc{n}/tree', ROOT / f'work/romcheck/disc{n}'
     if built.exists():
@@ -59,7 +64,8 @@ def leaves(n):
                 ERR.append(f'disc{n}:{p}: changed but the build did not write it')
             continue
         changed += 1
-        if new != want.read_bytes():
+        if (str_body if p.endswith('.STR') else bytes)(new) != (str_body if p.endswith('.STR') else bytes)(
+                want.read_bytes()):
             ERR.append(f'disc{n}:{p}: differs from build/files')
         if p.endswith('.ARC'):
             arc_leaves(f'disc{n}:{p}', a[p].read_bytes(), new)
