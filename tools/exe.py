@@ -72,8 +72,16 @@ PACKED = {'EXE-800112D4': (7, 4, 2),       # 敵味方切り替え 並び替え 
           # 4 + 3 cells keep it to 14 bytes
           'EXE-80104DC0': (4,), 'EXE-80104DC8': (3,), 'EXE-80104DD0': (3,), 'EXE-80104DD8': (3,),
           'EXE-80104DE0': (3,),
-          'EXE-80010B10': None, 'EXE-80010F0C': None, 'EXE-80017178': None,
+          # save-slot panel (0x80029A1C, square held on the load/save screen): rows strcat'd into 8-px cells and
+          # blitted at fixed cell offsets, so each string keeps its Japanese cells. 出身地, 所持金￥, 回方陣技,
+          # 種類習得 未習得, 回戦闘やり直し, 回 (ロード/セーブ: 3 cells, also the screen header)
+          'EXE-80103B3C': (3,), 'EXE-80010AF8': (3, 1), 'EXE-80010B04': (1, 3), 'EXE-80010B10': (4, 3),
+          'EXE-80010B20': (1, 6), 'EXE-80103B44': (1,),
+          'EXE-80010F0C': None, 'EXE-80017178': None,
           'EXE-8001758C': None, 'EXE-80103C38': None}
+# PACKED sets drawn in 8-px cells (0x80021D74 packs each 12-px glyph): letter pairs lose columns there ("m" read
+# "H"), so each label is a condensed strip laid out at 8 px a cell (glyphs.strip cell=8)
+SMALL = {'EXE-80103B3C', 'EXE-80010AF8', 'EXE-80010B04', 'EXE-80010B10', 'EXE-80010B20', 'EXE-80103B44'}
 
 
 def load(tree=ROOT / 'work/disc1/tree'):
@@ -231,6 +239,9 @@ def _encode_en(m, en):
         if cells is None or len(labels) != len(cells):
             raise ValueError(f'{m["id"]}: packed labels of {cells} cells, got {en!r}')
         try:        # a label too wide for pairs becomes a condensed strip on its cells
+            if m['id'] in SMALL:
+                return b''.join((glyphs.strip(t, c, cell=8) if t else '').ljust(c, '　').encode('cp932')
+                                for t, c in zip(labels, cells))
             return b''.join(glyphs.encode(t.ljust(2 * c)) if glyphs.cells(t) <= c else
                             glyphs.strip(t, c).ljust(c, '　').encode('cp932') for t, c in zip(labels, cells))
         except ValueError as e:

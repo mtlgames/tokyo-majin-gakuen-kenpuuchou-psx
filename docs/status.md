@@ -2,6 +2,16 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
+- **Done (2026-11-29, remaining Japanese, part 2):** 種類習得未習得 is not the technique list: 0x80029A1C is the
+  save-slot info panel (load/save screen, shown while square is held). SEEN (`work/qa/ldpanel`: `emu.py --sav
+  work/qa/mc_saved.mcd --route-str "5600 -;6 down;20 -;6 down;20 -;6 circle;150 -;900 -;120 square"`; cold boot
+  with that card lands on the Team/Save/Load menu). Its rows are strcat'd into 8-px cells and blitted at fixed cell
+  offsets: "Load"/"Save" (2 cells vs ロード 3) shifted every row ("0 Com|bos"). Now " Load "/" Save " (header
+  checked, same box) and the other strings keep their Japanese cells as `exe.PACKED` + new `exe.SMALL`: condensed
+  strips laid out at 8 px a cell (`glyphs.strip(cell=8)`; pairs turned "m" into "H": "Honey"). Reads From / Money /
+  Load 0x / Combo None / Save 1x / Retries 0x. Not seen: "n learned" (save with a Combo). Save card header name
+  "AexyX omu>t." on that card = card saved on an older build (pair codes moved), not checked on a fresh save.
+
 - **Done (2026-11-29, remaining Japanese, part 1):** status screen (SEEN from a cold boot, `work/play/st4`; route
   from `01_formation-fresh`: cross*10, cross*10, right circle, down*10, circle, circle). Header birthday/blood: the
   6-px ASCII font (0x80026B7C) has 月 日 型 on `{ | }`; now "1/24" and " Type B" (build.py EXE_PATCH + `blood`,
@@ -11,8 +21,7 @@ Updated at the end of every session. Keep it to what the next session needs; his
   3k|3k+1, px 2k+1 = col 3k+2), `statlabels.small` designs glyphs through it: reuse for the 8-px sets below.
   Left Japanese (all `exe.PACKED` None or not extracted), with what was traced:
   - 部活勉強休息遊び話 (EXE-80010F0C): 8-px into VRAM (0x280, 12) by 0x8002B7B4 (formation club/stat panel, state 3);
-    blits not traced. 種類習得未習得 (EXE-80010B10): 8-px, strcat'd at 0x80029C2C (technique list, 0x80029A1C).
-    History header 回数 開始→終了 .. (EXE-80016FF0, KEEP_JP): 8-px at 0x80060D6C (0x80060C68).
+    blits not traced (use `exe.SMALL` once traced). History header 回数 開始→終了 .. (EXE-80016FF0, KEEP_JP): 8-px at 0x80060D6C (0x80060C68).
   - 自動遅速ログ (EXE-8001758C): 12-px into VRAM (0x250, 0x100) by 0x80072DDC (dialogue init); its blits are not
     0x80026AEC (none in 0x80068000-0x80076000; a draw log on `01_chat` saw none either).
   - Emotion rows EXE-80017178/80017578: D28 icons replace the glyphs, nothing left. 如月骨董品店 (EXE-80018300):

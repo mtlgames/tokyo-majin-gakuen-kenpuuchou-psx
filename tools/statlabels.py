@@ -6,6 +6,8 @@ each 12-px glyph row to 8 px) at VRAM x 0x2B3 and blitted three times: bar left 
 (u 0xD4, register s7), 弱点 = cells 1-2 (u s7, 16 px). The bar's right end and the label share s7, so the English
 string has 4 cells (S, W, WE, AK), moves to a spare slot, and the label's u comes from a 3-instruction cave.
 """
+from glyphs import small
+
 ADDR_RANGE, ADDR_RESIST, ADDR_MARKS = 0x80103C30, 0x80103C40, 0x80103C38
 MARKS_LUI = 0x8002E288      # lui a0, 0x8010 / addiu a0, a0, 0x3c38: the 強弱点 string
 LABEL_U = 0x8002E2CC        # sh s7, 0x20(sp): the 弱点 blit's u
@@ -32,17 +34,6 @@ def column(word):
     assert all(p == '.' for p in g[11]), word
     rows = [''.join(r) for r in g]
     return tuple(rows[:11]), tuple(rows[12:])
-
-
-def small(pattern):
-    """8x11 pattern -> the 12x11 glyph 0x80022344 packs to it (px 2k = col 3k | 3k+1, px 2k+1 = col 3k+2)."""
-    out = []
-    for row in pattern:
-        cols = ['.'] * 12
-        for j, p in enumerate(row):
-            cols[3 * (j // 2) + (2 if j % 2 else 0)] = p
-        out.append(''.join(cols))
-    return tuple(out)
 
 
 def big(ch):

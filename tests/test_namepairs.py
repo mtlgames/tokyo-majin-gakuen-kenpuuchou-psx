@@ -34,3 +34,9 @@ s = glyphs.strip('Tatsuma', 3, dialogue=True)
 pairs = {v: k for k, v in glyphs.PAIRS.items()}
 for c in s:
     assert all(r[glyphs.CELL - 1] == '.' for r in pairs[c]), pairs[c]
+
+# an 8-px strip (save-slot panel) only inks the columns the 12->8 px pack keeps: 3k and 3k+2, never 3k+1
+s = glyphs.strip('Combo', 3, cell=8)
+pairs = {v: k for k, v in glyphs.PAIRS.items()}
+assert len(s) == 3 and all(r[x] == '.' for c in s for r in pairs[c] for x in range(1, 12, 3))
+assert any('#' in r for r in pairs[s[2]])     # 'Combo' (22 px) reaches the third cell

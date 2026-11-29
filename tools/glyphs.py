@@ -91,12 +91,25 @@ def _condensed(c: str, ink: int) -> list:
     return rows
 
 
-def strip(text: str, max_cells: int, max_px: int = 0, dialogue: bool = False) -> str:
+def small(pattern):
+    """8x11 pattern -> the 12x11 glyph 0x80022344 / 0x80021D74 pack to it (px 2k = col 3k | 3k+1, px 2k+1 = col
+    3k+2): labels the game draws in 8-px cells."""
+    out = []
+    for row in pattern:
+        cols = ['.'] * 12
+        for j, p in enumerate(row):
+            cols[3 * (j // 2) + (2 if j % 2 else 0)] = p
+        out.append(''.join(cols))
+    return tuple(out)
+
+
+def strip(text: str, max_cells: int, max_px: int = 0, dialogue: bool = False, cell: int = CELL) -> str:
     """text drawn as one condensed proportional strip (1 px gaps) over <= max_cells codes (and <= max_px if
     given), for name fields too short for letter pairs. Tries 4 px letters, then 3 px. Raises ValueError when even
-    that is too wide. dialogue: names the dialogue also draws ({pm}): keep each cell's last column blank (_layout)."""
+    that is too wide. dialogue: names the dialogue also draws ({pm}): keep each cell's last column blank (_layout).
+    cell=8: laid out for an 8-px cell draw (small())."""
     text = normalize(text)
-    limit = max_px or max_cells * CELL
+    limit = max_px or max_cells * cell
     for ink, avoid in ((4, True), (3, True), (4, False), (3, False)) if dialogue else ((4, False), (3, False)):
         glyphs = [_condensed(c, ink) for c in text]
         xs = _layout([len(g[0]) for g in glyphs], limit, avoid)
@@ -104,13 +117,14 @@ def strip(text: str, max_cells: int, max_px: int = 0, dialogue: bool = False) ->
             break
     else:
         width = sum(len(g[0]) for g in glyphs) + len(glyphs) - 1
-        raise ValueError(f'{text!r}: {width} px, a {max_cells}-cell name field holds {max_cells * CELL}')
+        raise ValueError(f'{text!r}: {width} px, a {max_cells}-cell name field holds {max_cells * cell}')
     width = xs[-1] + len(glyphs[-1][0])
     rows = [''.join('.' * (x - (xs[k - 1] + len(glyphs[k - 1][0]) if k else 0)) + g[y] for k, (x, g) in
                     enumerate(zip(xs, glyphs))) for y in range(11)]
-    n = -(-width // CELL)
-    rows = [r.ljust(n * CELL, '.') for r in rows]
-    return ''.join(pair_code(tuple(r[k * CELL:(k + 1) * CELL] for r in rows)) for k in range(n))
+    n = -(-width // cell)
+    rows = [r.ljust(n * cell, '.') for r in rows]
+    chunks = (tuple(r[k * cell:(k + 1) * cell] for r in rows) for k in range(n))
+    return ''.join(pair_code(small(c) if cell == 8 else c) for c in chunks)
 
 
 def _layout(widths, limit, avoid=True):
