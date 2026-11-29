@@ -40,6 +40,22 @@ picture text with English: reuse the wording and style.
   grey dots, nothing legible), S07_1 Dr. Faust ransom letters 310/313/316 (collage of cut-out kanji; the text is
   also the dialogue, in English): todo.
 
+## Seen in game (phase 8 gate)
+
+Scenario pictures: `warp.py <scenes> --cue "build/tmgk-en-disc{disc}.cue" --every 20 --frames 40000 --out work/qa/gfx -j 4`
+(the 35 parts whose ARC holds a picture), then `tools/debug/gfxseen.py work/qa/gfx/<scene>..` matches every frame
+against each English and original picture (text pixels only: overlays and black whisper screens can't fool it) ->
+`work/qa/gfx/seen.tsv` (en / JP / unseen) + `work/qa/gfx/pairs/<key>.png` (frame | English, 2x). It assumes a
+full-screen picture 8 px down; pictures drawn elsewhere (one-line poem TIMs, battle overlays, banners, portraits)
+need an eye check. SYSTEM.ARC pictures: `--keys SYSTEM.ARC` on any run dir.
+
+- Defeat / game over verse 1438 "Song of the Road to Yomi": SEEN 2026-11-30 from `work/states/01_battle-fresh.sstate`
+  (remade this day from the cold-boot `fresh_formation.py` state) with `tools/debug/hp.lua --var HERO=1` and End Turn
+  x5 (route in docs/status.md): `work/qa/defeat/f006000.png`, zoomed, English. Then back to the title.
+- Victory verse 1437: NOT reached (hp.lua FOES=1 GOD=1 + Skill presses: enemies don't die by 60k frames).
+- S08_1 poems (one TIM per line, drawn at their own y): eye check `work/qa/gfx/08_1/f008240.png` (Baudelaire, full),
+  `f014160.png` (2nd poem), chapter 8 card `f013500.png`.
+
 ## Static sweep (2026-10-26, `tools/tim.py sweep work/gfx/sweep`)
 
 2,031 unique TIMs (6,892 with copies) in both discs' DATA, 85 numbered sheets + `index.tsv` (number, file, offset,
