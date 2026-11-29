@@ -33,20 +33,45 @@ def disc(scene):
     return 2 if 14 <= int(scene[:2]) <= 23 else 1
 
 
-def run(scene, frames=12000, cue=None, state_out=False, every=600, party=(), out='work/qa/warp', recap=False, cover=False):
-    out = ROOT / out / scene
+def blank_card(path=ROOT / 'work/qa/blank.mcd'):
+    """A formatted, empty memory card: with a save on the shared tools/pcsx card, New Game takes another path."""
+    if not path.exists():
+        def frame(b):
+            b = bytearray(b.ljust(127, b'\0'))
+            x = 0
+            for c in b:
+                x ^= c
+            return bytes(b) + bytes([x])
+        card = frame(b'MC')
+        card += b''.join(frame(b'\xA0\0\0\0' + b'\0' * 4 + b'\xFF\xFF') for _ in range(15))
+        card += b''.join(frame(b'\xFF\xFF\xFF\xFF' + b'\0' * 4 + b'\xFF\xFF') for _ in range(20))
+        card = card.ljust(63 * 128, b'\0') + frame(b'MC')   # frame 63 = copy of the header
+        path.parent.mkdir(parents=True, exist_ok=True)
+        path.write_bytes(card.ljust(128 * 1024, b'\0'))
+    return path
+
+
+def run(scene, frames=12000, cue=None, state_out=False, every=600, party=(), out='work/qa/warp', recap=False, cover=False,
+        choice=None, start=None):
+    out = ROOT / out / (scene + ('_A' if recap else '') + (f'_c{choice}' if choice is not None else '')
+                        + (f'_L{start}' if start is not None else ''))
     cue = cue.format(disc=disc(scene)) if cue else DISC[disc(scene)]
     cmd = [sys.executable, '-X', 'utf8', f'{SKILL}/scripts/emu.py', cue, '--out', str(out),
            '--route', 'tools/routes/boot.txt', '--script', 'tools/debug/warp.lua',
-           '--var', f'CHAPTER={int(scene[:2]) - 1}', '--var', f'PART={SCENES.index(scene)}',
+           # cover: side stories (25/26) as chapter 23 (same EX folder): their own chapter opens on a pre-battle
+           # menu that a circle mash loops on (Save -> overwrite? -> No)
+           '--var', f'CHAPTER={min(int(scene[:2]) - 1, 23) if cover and not recap else int(scene[:2]) - 1}',
+           '--var', f'PART={SCENES.index(scene)}',
            '--mash', '16' if cover else '60', '--mash-key', 'r1+circle' if cover else 'r1', '--frames', str(frames), '--shot-every', str(every),
-           '--sheet', '--timeout', '1800']
+           '--sheet', '--timeout', '1800', '--sav', str(blank_card())]
     if party:
         cmd += ['--var', f'PARTY={sum(1 << k for k in party)}']
     if recap:
         cmd += ['--var', 'RECAP=1']
     if cover:   # TEXT lines in log.txt for textcover.py (polled once a frame: no debugger, dynarec speed)
-        cmd += ['--script', 'tools/debug/textcover_poll.lua']
+        cmd += ['--script', 'tools/debug/textcover_poll.lua', '--var', f'CHOICE={choice or 0}']
+        if start is not None:
+            cmd += ['--var', f'START={start}']
     if state_out:
         (ROOT / 'work/states').mkdir(parents=True, exist_ok=True)
         cmd += ['--state-out', str(ROOT / 'work/states' / f'{scene}.sstate')]
@@ -69,16 +94,20 @@ if __name__ == '__main__':
     ap.add_argument('--recap', action='store_true', help='Old School "story so far" (OL/Sxx_A, xx = chapter byte = '
                                                           'scene chapter - 1): 02_1 -> S01_A, full page ~f9000')
     ap.add_argument('--cover', action='store_true', help='log scenario lines read (tools/debug/textcover_poll.lua)')
+    ap.add_argument('--choice', type=int, help='with --cover: choice menus take option k (last present if fewer); '
+                                               '-s = pseudo-random per menu, seed s. Out dir gets _c<k>')
+    ap.add_argument('--start', type=int, help='with --cover: jump to text label i at the scene start (past battles '
+                                              'and flags; textcover_poll.lua START); out dir gets _L<i>')
     ap.add_argument('-j', type=int, default=4)
     ap.add_argument('--out', help='sheets dir instead of work/qa/warp; no savestates (e.g. the original-disc tour)')
     a = ap.parse_args()
     if a.list or not a.scene:
         print(' '.join(SCENES)); sys.exit()
-    todo = SCENES if a.scene == 'all' else [a.scene]
+    todo = SCENES if a.scene == 'all' else a.scene.split(',')
     assert all(s in SCENES for s in todo), f'unknown scene {a.scene}'
     with ThreadPoolExecutor(a.j) as ex:
         res = list(ex.map(lambda s: run(s, a.frames, a.cue, not a.out and (a.state_out or a.scene == 'all'),
-                                        a.every, a.party, a.out or 'work/qa/warp', a.recap, a.cover), todo))
+                                        a.every, a.party, a.out or 'work/qa/warp', a.recap, a.cover, a.choice, a.start), todo))
     bad = [r for r in res if not r[1]]
     for s, ok, tail in res:
         print(s, 'ok' if ok else 'FAIL', *tail)

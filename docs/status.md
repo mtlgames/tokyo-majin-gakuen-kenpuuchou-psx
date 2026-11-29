@@ -93,7 +93,18 @@ Updated at the end of every session. Keep it to what the next session needs; his
      name (美里 葵, 桜井 小蒔, 蓬莱寺 京一 ..) + a quote in a box inside the picture, ends 発売 株式会社アスミック;
      where it plays is unknown (title idle 16k frames shows nothing). Disc 2: MAJINEND.STR (ending), MAJINPRM.STR
      not indexed yet (`fmv.py frames NAME --disc 2` after adding the spec entry). ASMIK15.STR = ASMIK logo only.
-  3. `textcover.py`: hook DONE 2026-11-29. 2026-11-29 later: `tools/debug/textcover_poll.lua` replaces the exec
+  3. `textcover.py`: PASS 2 (2026-11-29 night): warp runs now boot with a blank formatted card
+     (`warp.blank_card()` -> work/qa/blank.mcd): tools/pcsx/memcard1.mcd holds a save now, and with it New Game took
+     another path (team screen, no scenario text). textcover_poll.lua: `CHOICE=k` / `-s` forces scenario choice
+     menus (cursor [b+0x25655], slots [b+0x2556E+0x26i], open [b+0x256C8], step [b+0x256C4]=1; flow interpreter
+     FUN_80077724, op 2 = menu slot, op 5 = next-label slots [b+0x25548]); `START=i` jumps to text label i at scene
+     start ([b+0x156DE]=i, [b+0x156C0]=0) and every script logs `TAB <script> i offset`. Battles sit between label
+     segments (formation screen loops under the mash), so `tools/debug/cover_runs.py` maps each unshown line to its
+     label and runs `warp.py SCENE --cover --start L` rounds (-> work/qa/cover/<scene>_L<L>; `--plan` lists the next
+     round). Side stories 25/26: their chapter opens on a pre-battle menu (circle mash loops Save/overwrite?/No);
+     cover runs warp them as chapter 23 (same EX folder) and the text plays. Recaps: `warp.py 02_1,.. --recap
+     --cover` (dirs <scene>_A). Report: `textcover.py work/qa/cover build/strings.tsv`.
+     PASS 2 RESULT: see below (RESULT line). Hook history: 2026-11-29 later: `tools/debug/textcover_poll.lua` replaces the exec
      hook (warp.py --cover): reads the parser state once a frame, no --debugger (dynarec), logs every line start
      passed since the last frame, and skips `wNN` script waits ([b+0x156CE] = tick counter, set to NN-1). 08_1
      20k frames: 102 messages (exec hook: 55). What's left per message (~140 frames): XA voice + CD loads (`mi`/`si`
