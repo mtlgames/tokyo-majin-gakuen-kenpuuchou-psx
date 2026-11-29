@@ -2,6 +2,11 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
+- **Done (2026-11-29, perfect guide):** official strategy guide (99 scans, `work/ref/perfect-guide/`) translated:
+  per page `work/ref/perfect-guide-en/*.md`, combined `work/ref/perfect-guide-en.md` (gitignored). Names from
+  glossary/game script; guide misprints marked [sic], unsure readings [?]. Guide 第N話 = Chapter N, 第N章 = Section N.
+  ~23 system/enemy/place rows added to glossary.md Terms (and NDS glossary). Item tables p.86-95 use EXE English.
+
 - **Done (2026-11-29, remaining Japanese, part 2):** 種類習得未習得 is not the technique list: 0x80029A1C is the
   save-slot info panel (load/save screen, shown while square is held). SEEN (`work/qa/ldpanel`: `emu.py --sav
   work/qa/mc_saved.mcd --route-str "5600 -;6 down;20 -;6 down;20 -;6 circle;150 -;900 -;120 square"`; cold boot

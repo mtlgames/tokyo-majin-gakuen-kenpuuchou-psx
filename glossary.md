@@ -531,6 +531,28 @@ Speaker tags as the Japanese tag names them.
 | 品川公園 | Shinagawa Park |  |
 | 新宿駅東口 | Shinjuku Station East Exit | 新宿駅西口 = Shinjuku West Exit |
 | 逢魔ヶ淵高校 | Oumagafuchi High |  |
+| 生命力 / 行動力 / 攻撃力 / 防御力 / 精神力 | Life / AP / Attack / Defense / Spirit | stat names, EXE menu |
+| 属性 / ＋属性 / －属性 | Element / + Element / − Element | − = weakness; perfect guide p.6 |
+| 射界 / 射程 / 範囲 / 吹飛 / 攻撃箇所 | Attack Zone / Range / Area / Knockback / Target Area | technique-table columns (guide) |
+| 拳 / 剄 / 武器 / 術 / 飛 (technique type) | Fist / Kei / Weapon / Art / Projectile | guide technique tables |
+| 回 / 状 (technique element) | Recovery / Status Recovery | guide abbreviations |
+| 羅刹 / 金剛 / 孔雀 / 祝福 (status) | Rasetsu / Adamant / Peacock / Blessing | ITEM descriptions; tags RAS KON KUJ BLS |
+| 凍 / 氷 / 吸 / 気 / 雷 / 闇 / 光 (element) | Freeze / Freeze / Drain / Ki / Thunder / Darkness / Light |  |
+| 見切り技 | evasion technique | (P) in guide tables; (G) = ignores weak points (弱点無効) |
+| 印象値 | Impression Value | hidden affinity per character |
+| 援軍 / 編成画面 | reinforcements / Team screen | EXE |
+| 倒数 | KOs | EXE |
+| 鬼道衆篇 / 龍脈を守る者篇 | Kidoushuu Arc / Guardians of the Dragon Vein Arc | guide sections; 第N章 = Section N, 第N話 = Chapter N |
+| 外伝 | Side Story | bgtext |
+| 新井龍山 | Ryuuzan Arai |  |
+| 那雲明 / 那雲摩紀 | Akira Nagumo / Maki Nagumo |  |
+| 炎角 / 岩角 / 雷角 / 風角 / 水角 / 九角 | Enkaku / Gankaku / Raikaku / Fuukaku / Suikaku / Kozunu | Kidoushuu oni |
+| 剣鬼 / 狂犬 / 邪霊 / 亡者 / 鬼火 / 死神 | Kenki / Mad Dog / Wicked Spirit / Wraith / Will-o'-Wisp / Reaper | enemies, EVENT |
+| 盲目の者 / 式鬼 / 式鴉 / 獣憑き | Blind One / Shiki Oni / Shiki Crow / the beast-possessed | enemies |
+| 体育館裏 / 夢の砂漠 / 異空間 / 地下生物研究所 | Behind the Gym / Desert of Dreams / Void / Underground Bio Lab | battle maps |
+| Ｒクロイツ学院 | Rosenkreuz Academy |  |
+| 等々力不動尊境内 / 富岡八幡宮境内 | Todoroki Fudou Grounds / Tomioka Hachimangu Grounds |  |
+| 結界 | barrier | EXE menu uses "Ward" |
 
 ## Decisions from earlier batches
 
