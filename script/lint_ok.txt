@@ -7,3 +7,9 @@ S22_A-0008	{pm} moved to the next recap row (split sentence, 0010)
 S22_A-0010	{pm} comes from the previous recap row (0008)
 EXE-80103C30	射界: drawn by statlabels.py (D33), no script/en entry
 EXE-80103C40	耐性: drawn by statlabels.py (D33), no script/en entry
+EXE-80011730	見切り技 "Evasion skills": battle warning in the game's own command wording
+EXE-80012744	見切り技 described as "A parry": technique description names what it does
+EXE-800129C8	見切り技 described as "A parry": technique description names what it does
+EXE-80013CAC	見切り技 described as "A parry": technique description names what it does
+EXE-80016AEC	Ｒクロイツ学院屋上 "Rosenkreuz Roof": place label fits its cells without "Academy"
+EXE-80016B00	Ｒクロイツ学院地下 "Rosenkreuz Cellar": place label fits its cells without "Academy"
