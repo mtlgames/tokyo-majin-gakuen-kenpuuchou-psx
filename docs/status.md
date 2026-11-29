@@ -113,8 +113,12 @@ Updated at the end of every session. Keep it to what the next session needs; his
   required!" `work/qa/news4`). Route to that warning: `warp.py 05_2 --cover --start 28`, ~f12000. Build 9c20bbce /
   fbd43ea1: smoke both discs, check, romcheck ok; qa_gate waived (EXE strings only). Formation state remade on it.
 - **Phase:** 8. QA in the emulator (phase 7 done 2026-11-29; review fixes 2026-11-29). NEXT (in order): graphics
-  gate per docs/re/graphics.md "Seen in game": S05_2 whispers (tried, see graphics.md) /
-  S05_1 / S10_1 pictures; then stress saves' menu sheets. Older list:
+  gate per docs/re/graphics.md "Seen in game": left only S05_2 whispers x4 (labels 25-28 tried; idea: hook the
+  scenario picture load like banner.lua/news.lua), S05_1@0x19f000 map, S10_1 compass (D20 minor art); every
+  other graphics row is seen (chapter cards, portraits, banners, verses, disc prompts, newspaper, OP/PRM/KOU/END
+  FMVs decoded). Then the stress case still unshot (docs/stress.md): a max-length typed name on a fresh build;
+  then a full tour re-run + qa_gate init on the final build (the gate is on waivers since d9c94ad3), then phase 9.
+  Older list:
   (c) remaining Japanese list below; then the done-when items not yet met: graphics rows (chapter cards, game
   over, credits/ending) seen in a zoomed cold-boot shot reached by warping; stress saves' menu sheets. Done this phase so far:
   smoke ok (English opening, build 4b04f57+); warp tour of all 72 scenes re-run on the current build, `qa_gate.py
