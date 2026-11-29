@@ -45,9 +45,35 @@ Updated at the end of every session. Keep it to what the next session needs; his
   (route `tools/debug/entry_route.py`, state `work/states/01_1-bday-tabs.sstate`). Portraits: sheets only (save
   screen needs a memory-card save).
 
-- **Phase:** 8. QA in the emulator (phase 7 done 2026-11-29). Next: smoke + warp tour of changed scenes (S02_1,
-  S02_2, S03_1, S05_1, S08_1, S14_1 text changed after the 2026-11-29 tour), graphics-text cold-boot shots, inkbox,
-  stress saves, `textcover.py` (phase 8 done-when in SKILL.md). 2,653 of 2,720 letter pairs (pool nearly full).
+- **Phase:** 8. QA in the emulator (phase 7 done 2026-11-29; review fixes 2026-11-29). Done this phase so far:
+  smoke ok (English opening, build 4b04f57+); warp tour of all 72 scenes re-run on the current build, `qa_gate.py
+  check work/qa/manifest.tsv work/qa/verdicts` passes (144 sheets; 6 changed sheets re-reviewed by the claude review
+  agent via `tools/debug/visual_review.py <chunk files>`, 03_1 "missing lines" = tour timing, re-checked at 120-frame
+  steps in `work/qa/w031`). Box gate: `tools/boxes_export.py` + `docs/boxes.tsv` + shots in `docs/boxes/`: every
+  English line fits; fails only on 5 missing shots (item description window, combo cut-in, battle place, battle
+  goal, Old School recap). Next, in order:
+  1. Box shots for those 5 (battle: `work/states/01_formation-fresh.sstate` is fresh on this build, made by
+     `tools/debug/fresh_formation.py`; its Team/Save/Load/Config/Battle menu "Battle" goes to the Hall of Battle side
+     mode, not the story battle: find the route to battle 1 (old sessions work/play/panel*, itemwin started from
+     states of older builds), then item detail view, place/goal banner text, a combo; recap: add an OL floor to
+     warp.lua). Then add `boxes_export.py` to tools/check.py.
+  2. Graphics text still Japanese, seen this session: schedule activity icons 部勉休遊話 and the stat-change row label
+     遊び (EXE-80010F0C, `work/play/boxchat/0006.png`), battle "残り" counter (graphic), "3マス".
+  3. `textcover.py`: needs a text-read hook (scenario parser 0x8006BCxx reads from a heap copy of the script, so log
+     scene id + offset) and runs that reach every message (the 12,000-frame warp shows a fraction; branches need
+     forced choices): multi-session job.
+  4. Stress saves (emulator-qa.md §Stress saves), `inkbox.py` on every choice / centred menu box.
+  2,653 of 2,720 letter pairs (pool nearly full). Schedule state with party: `work/states/sched_party.sstate`
+  (warp 01_2 --party 0,1,2,3,4 --frames 30000, this build). Chat route from it: circle (help), circle (Plan), down,
+  L1/R1 to 話, circle; the chat opens ~300 frames later.
+- **Done (2026-11-29, phase 7 review fixes):** EXE writes go through `font.put()` (offset, clean-original bytes, new
+  bytes, writer; `expect=` asserts the replaced bytes against the original); only the string repacker and armips are
+  logged as diff runs. romcheck: per-writer allowed regions (`writer_regions()`, namepairs.asm from armips' `-temp`
+  listing build/namepairs.lst), branch-target check (`TARGET_OK` 0x8002B61C by hand), fails on a stale build/,
+  dumpsxiso `-s` (no stray XMLs). check.py (pre-commit): tests + lint over batches of changed script/en files
+  (`--full`: all, ~10 min) + romcheck when build/ is fresh. Build fails on armips warnings (load-delay nop added).
+  Not done (review Minors): disc-leaf check still compares against build/files (intended-files list), per-table
+  "all entries written" counts.
 - **Done (2026-11-29, phase 7):** `tools/romcheck.py` (after build.py; exit 0): build/overflow.txt empty (encoders'
   width/row limits), dumped build discs = original except the files the build wrote, scenario ARCs change only
   text/flow/TIM entries, control codes matched per script (command lines, name vars, terminators; flows only in

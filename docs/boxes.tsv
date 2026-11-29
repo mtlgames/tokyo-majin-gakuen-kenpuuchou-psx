@@ -1,0 +1,21 @@
+# Box gate: python -X utf8 tools/boxes_export.py (exports every string per box -> $SKILL/scripts/boxes.py; exit 0 = pass).
+# Units: a 12-px cell = 2 (a kanji, or a letter pair). Shots in docs/boxes/ (all English build, 2026-11-29).
+# Missing shots (gate fails until taken): item description window, combo cut-in, battle place/goal, Old School recap.
+# group	wrap	line_max	shot	note
+dialog-tag	stored	44	docs/boxes/dialog.png	speaker row of a box: tag + text; 22 cells (widest JP row incl. tag). Shot 03_1 f9240
+dialog-indent	stored	40	docs/boxes/dialog.png	rows 2+ under the tag: the engine drops cells 21-22 (QA tour 2026-11-29)
+narration	stored	44	docs/boxes/narration.png	the dialogue box without a tag (same box as dialog.png), 22 cells
+caption	none	38	docs/boxes/caption.png	21 shadow quads: 19 chars + 2 fade ends. Shot 03_1 f6960 "Shinjuku Ward -- Central Park"
+recap	none	30	docs/boxes/recap.png	Old School "story so far" lines (OL/ not in the warp list yet)
+choice	none	34	docs/boxes/choice.png	scenario choice slot: 34 text bytes; menu ~22 cells. Shot 07_2 f12000 (Voodoo menu)
+talk	stored	44	docs/boxes/talk.png	chat rows: 【tag】 row + 2 indented rows; schedule -> Kyouichi -> Talk (work/play/boxchat)
+talk-choice	none	14	docs/boxes/talk-choice.png	chat answer box ("I hate school" = 13 fits; same shot)
+item	stored	36	docs/boxes/item.png	item / equipment description, 3 rows; JP rows run to 18 cells (hanging 。)
+combo	stored	42	docs/boxes/combo.png	combo incantation cut-in
+event-tech	none	22	docs/boxes/event-tech.png	technique name: status screen skill list ("Two-Hand Overhead")
+event-place	none	39	docs/boxes/event-place.png	battle place
+event-goal	px	-	docs/boxes/event-goal.png	battle goal: encoder fits the field
+event-surname	px	-	docs/boxes/event-name.png	unit names: condensed strips (glyphs.strip), encoder fits px. Shot: battle unit list
+event-given	px	-	docs/boxes/event-name.png	as surname
+event-nickname	px	-	docs/boxes/event-name.png	name entry: 6 slots
+exe	px	-	docs/boxes/exe.png	EXE strings: exe.encode_en fits each slot / row layout per string. Shot: status screen
