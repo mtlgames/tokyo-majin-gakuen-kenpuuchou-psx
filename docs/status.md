@@ -67,8 +67,14 @@ Updated at the end of every session. Keep it to what the next session needs; his
      party (warp + `--party`, formation screen lets you pick members) with combos.lua; Four Gods Formation = combo 0
      (hero, attack 220). Then add `boxes_export.py` to tools/check.py.
      Seen in battle 1: the "Left" counter reads "LeH" (8-px squeeze of the "ft" pair?), item 2 below.
-  2. Graphics text still Japanese, seen this session: schedule activity icons 部勉休遊話 and the stat-change row label
-     遊び (EXE-80010F0C, `work/play/boxchat/0006.png`), battle "残り" counter (graphic), "3マス".
+  2. DONE 2026-11-29: schedule icons + stat-change row label (EXE-80010F0C, `exe.PACKED` (1,)*9 + SMALL: icon k
+     blits 8-px cell 2k, the row cells 2k..2k+1; "Cl St Re Pl Ta" / "Play", SEEN cold-boot warp `work/qa/sched2`);
+     battle "Left" counter (SYSTEM.ARC@0x10a800, Anton read "Lefl") now LiberationSansNarrow-Bold, SEEN
+     `work/qa/battle2`. Left: "3マス" (never seen on any screen).
+     Choice centring (inkbox): menus and chat choices are centred by whole cells, so odd-length English (328 of 709
+     scenario choices, plus odd TALK choices) sits 3 px off centre; a leading space only moves it to the other side
+     (tried, measured, reverted: `work/qa/talkc`). Fix = make each odd choice even-length in the wording (translator
+     pass on the odd ones), then inkbox every choice box.
   3. `textcover.py`: hook DONE 2026-11-29. build.py writes `build/strings.tsv` (47,108 scenario messages; key =
      `scenario.cover_key`: script length 5 hex + byte sum 4 hex + first-line offset 5 hex, from `rebuild(keys=)`);
      `tools/debug/textcover.lua` (exec hook 0x8006A0B0, script byte = [b+0x21790] + flow offset + [b+0x156C0])
@@ -80,7 +86,8 @@ Updated at the end of every session. Keep it to what the next session needs; his
      choice option (flow choice records) per run; battles/name entry block warps (use states). Not covered yet:
      CHOICE lines, TALK chats, EXE/table strings (need their own keys in strings.tsv).
   4. Stress saves (emulator-qa.md §Stress saves), `inkbox.py` on every choice / centred menu box.
-  2,653 of 2,720 letter pairs (pool nearly full). Schedule state with party: `work/states/sched_party.sstate`
+  2,662 of 2,720 letter pairs (pool nearly full). States 01_formation-fresh, 01_battle-fresh, sched_party remade
+  on the 2026-11-29 late build. Schedule state with party: `work/states/sched_party.sstate`
   (warp 01_2 --party 0,1,2,3,4 --frames 30000, this build). Chat route from it: circle (help), circle (Plan), down,
   L1/R1 to 話, circle; the chat opens ~300 frames later.
 - **Done (2026-11-29, phase 7 review fixes):** EXE writes go through `font.put()` (offset, clean-original bytes, new
