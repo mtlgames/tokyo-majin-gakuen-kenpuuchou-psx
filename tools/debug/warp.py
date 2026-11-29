@@ -33,7 +33,7 @@ def disc(scene):
     return 2 if 14 <= int(scene[:2]) <= 23 else 1
 
 
-def run(scene, frames=12000, cue=None, state_out=False, every=600, party=(), out='work/qa/warp'):
+def run(scene, frames=12000, cue=None, state_out=False, every=600, party=(), out='work/qa/warp', recap=False):
     out = ROOT / out / scene
     cue = cue.format(disc=disc(scene)) if cue else DISC[disc(scene)]
     cmd = [sys.executable, '-X', 'utf8', f'{SKILL}/scripts/emu.py', cue, '--out', str(out),
@@ -43,6 +43,8 @@ def run(scene, frames=12000, cue=None, state_out=False, every=600, party=(), out
            '--sheet', '--timeout', '1800']
     if party:
         cmd += ['--var', f'PARTY={sum(1 << k for k in party)}']
+    if recap:
+        cmd += ['--var', 'RECAP=1']
     if state_out:
         (ROOT / 'work/states').mkdir(parents=True, exist_ok=True)
         cmd += ['--state-out', str(ROOT / 'work/states' / f'{scene}.sstate')]
@@ -62,6 +64,8 @@ if __name__ == '__main__':
     ap.add_argument('--state-out', action='store_true')
     ap.add_argument('--party', type=lambda s: [int(k) for k in s.split(',')], default=(),
                     help='character ids to add to the party, e.g. 0,1,2,3,4 (0 hero, 1 京一 ..; table in warp.lua)')
+    ap.add_argument('--recap', action='store_true', help='Old School "story so far" (OL/Sxx_A, xx = chapter byte = '
+                                                          'scene chapter - 1): 02_1 -> S01_A, full page ~f9000')
     ap.add_argument('-j', type=int, default=4)
     ap.add_argument('--out', help='sheets dir instead of work/qa/warp; no savestates (e.g. the original-disc tour)')
     a = ap.parse_args()
@@ -71,7 +75,7 @@ if __name__ == '__main__':
     assert all(s in SCENES for s in todo), f'unknown scene {a.scene}'
     with ThreadPoolExecutor(a.j) as ex:
         res = list(ex.map(lambda s: run(s, a.frames, a.cue, not a.out and (a.state_out or a.scene == 'all'),
-                                        a.every, a.party, a.out or 'work/qa/warp'), todo))
+                                        a.every, a.party, a.out or 'work/qa/warp', a.recap), todo))
     bad = [r for r in res if not r[1]]
     for s, ok, tail in res:
         print(s, 'ok' if ok else 'FAIL', *tail)

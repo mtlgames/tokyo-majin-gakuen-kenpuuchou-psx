@@ -55,13 +55,18 @@ Updated at the end of every session. Keep it to what the next session needs; his
   check work/qa/manifest.tsv work/qa/verdicts` passes (144 sheets; 6 changed sheets re-reviewed by the claude review
   agent via `tools/debug/visual_review.py <chunk files>`, 03_1 "missing lines" = tour timing, re-checked at 120-frame
   steps in `work/qa/w031`). Box gate: `tools/boxes_export.py` + `docs/boxes.tsv` + shots in `docs/boxes/`: every
-  English line fits; fails only on 5 missing shots (item description window, combo cut-in, battle place, battle
-  goal, Old School recap). Next, in order:
-  1. Box shots for those 5 (battle: `work/states/01_formation-fresh.sstate` is fresh on this build, made by
-     `tools/debug/fresh_formation.py`; its Team/Save/Load/Config/Battle menu "Battle" goes to the Hall of Battle side
-     mode, not the story battle: find the route to battle 1 (old sessions work/play/panel*, itemwin started from
-     states of older builds), then item detail view, place/goal banner text, a combo; recap: add an OL floor to
-     warp.lua). Then add `boxes_export.py` to tools/check.py.
+  English line fits; fails only on the combo cut-in shot (item, place, goal, recap shots taken 2026-11-29).
+  Battle 1 from `01_formation-fresh`: play.py presses cross*20 cross*20 right*10 right*10 cross*20 up*10 circle*20
+  circle*20 (gap 60, wait 2400) -> place/goal panels at ~f2500, player turn after +300 (state
+  `work/states/01_battle-fresh.sstate`, this build). Item window: circle > Status > down to Wristband > square.
+  Recap: `warp.py 02_1 --recap` (S01_A; chapter byte = scene chapter - 1). Next, in order:
+  1. Combo cut-in shot. `tools/debug/combos.lua` marks all 37 combos known (state +0x4D9+k, list at 0x80035888)
+     but battle 1 (hero + Kyouichi) shows no combo in the Skill list: no 2-member combo there, or members must stand
+     in a formation. Combo records ([0x801053F0], dump `tools/debug/combo_dump.lua`) hold attack/type/area, no member
+     list (member table not found; 0x800F5E77 maps state+0x3C to a combo index). Try a later battle with the full
+     party (warp + `--party`, formation screen lets you pick members) with combos.lua; Four Gods Formation = combo 0
+     (hero, attack 220). Then add `boxes_export.py` to tools/check.py.
+     Seen in battle 1: the "Left" counter reads "LeH" (8-px squeeze of the "ft" pair?), item 2 below.
   2. Graphics text still Japanese, seen this session: schedule activity icons 部勉休遊話 and the stat-change row label
      遊び (EXE-80010F0C, `work/play/boxchat/0006.png`), battle "残り" counter (graphic), "3マス".
   3. `textcover.py`: needs a text-read hook (scenario parser 0x8006BCxx reads from a heap copy of the script, so log

@@ -157,7 +157,8 @@ op 0/10/11/12 (4 B), op 9 (12 B), op 5 = `u16 0, u32 target` (8 B), target = off
   `lo` ends. Drawn by 0x800687A4 (0x80068B24 loop): line c at x 0x127 - 18c, char k at y 40 + 14k, red.
   `build.py EXE_PATCH` lays lines out as rows: x 70 + 12k, y 12 + 14c (15 cells, centred). The scenario loader
   0x80065944 reads OL\S%02d_A.ARC (chapter byte) when word 0x80104D80 is set; to see one, set it at the warp
-  (chapter 1 part 2 shows S01_A).
+  (sprintf with the chapter byte, which is scene chapter - 1: `warp.py 02_1 --recap` shows S01_A, full page
+  ~f9000; byte 0 -> S00_A, no such file, black screen).
 
 ## ITEM.ARC - guess (structure only)
 

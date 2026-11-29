@@ -25,5 +25,7 @@ L.on_frame(function(n)
   local st = rd32(0x1053B4) & 0x1FFFFF
   mem[st + 0x34] = chapter
   mem[st + 0x72] = part
+  -- RECAP=1: word 0x80104D80 makes the scenario loader read OL\S%02d_A.ARC (Old School "story so far")
+  if RECAP then mem[0x104D80] = 1 end
   L.log(string.format("f%d warp: chapter %d, part %d", n, chapter, part))
 end)
