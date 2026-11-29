@@ -15,7 +15,7 @@ import arc
 ROOT = Path(__file__).resolve().parents[1]
 PATH = 'DATA/SYSTEM.ARC'
 ENTRIES = range(80, 117)
-ROW_CELLS = 21         # widest Japanese row; shortcut: cut-in box width not yet measured in game
+ROW_CELLS = 21         # widest Japanese row; centred, a 21-cell row x3 seen in game (docs/boxes/combo.png)
 
 
 def load(tree=ROOT / 'work/disc1/tree'):

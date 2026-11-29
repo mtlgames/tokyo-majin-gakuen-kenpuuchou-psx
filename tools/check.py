@@ -3,7 +3,8 @@
 1. tests/test_*.py
 2. text lint (`batches.py check --current`) over the batches holding a script/en file changed against HEAD (staged
    or not); --full: all batches (~10 min).
-3. tools/romcheck.py when build/ is newer than script/en and tools/ (else it says the build is stale and is skipped:
+3. box gate (tools/boxes_export.py: every line per text group within its measured box, docs/boxes.tsv)
+4. tools/romcheck.py when build/ is newer than script/en and tools/ (else it says the build is stale and is skipped:
    build, then run it).
 """
 import subprocess
@@ -36,6 +37,11 @@ if names:
     if r.returncode:
         sys.exit(f'text lint failed:\n{r.stdout[-3000:]}{r.stderr[-2000:]}')
 print(f'lint: {len(names)} batches')
+
+r = run(ROOT / 'tools/boxes_export.py')
+if r.returncode:
+    sys.exit(f'box gate failed:\n{r.stdout[-3000:]}{r.stderr[-2000:]}')
+print('boxes ok')
 
 if (ROOT / 'build/tmgk-en-disc2.bin').exists():
     r = run(ROOT / 'tools/romcheck.py')

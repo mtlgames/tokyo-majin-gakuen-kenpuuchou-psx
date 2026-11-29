@@ -26,12 +26,21 @@ STEPS = [  # (mash frames with R1, route) in order from the 01_1 warp
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument('--cue', default='build/tmgk-en-disc1.cue')
+    ap.add_argument('--save', default='work/states/01_formation-fresh.sstate',
+                    help='e.g. work/states/01_formation-jp.sstate with the original disc as --cue')
     a = ap.parse_args()
+    out = ROOT / 'work/qa/fresh' / Path(a.save).stem
+    shutil.rmtree(out, ignore_errors=True)
+    out.mkdir(parents=True)
+    keep = ROOT / 'work/states/01_1.sstate'   # warp --state-out writes here: keep the build's copy
+    if keep.exists():
+        shutil.copy(keep, out / 'keep.sstate')
     subprocess.run([sys.executable, '-X', 'utf8', str(ROOT / 'tools/debug/warp.py'), '01_1', '--cue', a.cue,
                     '--state-out'], cwd=ROOT, check=True, capture_output=True)
-    out = ROOT / 'work/qa/fresh'
-    shutil.rmtree(out, ignore_errors=True)
-    state = ROOT / 'work/states/01_1.sstate'
+    state = out / '01_1.sstate'
+    shutil.move(keep, state)
+    if (out / 'keep.sstate').exists():
+        shutil.move(out / 'keep.sstate', keep)
     steps = STEPS + [(100000, 'r1+circle')]
     for k, (frames, route) in enumerate(steps):
         nxt = out / f'{k}.sstate'
@@ -43,8 +52,8 @@ def main():
             cmd += ['--frames', str(frames), '--mash', '30', '--mash-key', route or 'r1']
         subprocess.run(cmd, cwd=ROOT, check=True, capture_output=True)
         state = nxt
-    shutil.copy(state, ROOT / 'work/states/01_formation-fresh.sstate')
-    print('work/states/01_formation-fresh.sstate', '(check', out / f'{len(steps) - 1}' / 'final.png', ')')
+    shutil.copy(state, ROOT / a.save)
+    print(a.save, '(check', out / f'{len(steps) - 1}' / 'final.png', ')')
 
 
 if __name__ == '__main__':
