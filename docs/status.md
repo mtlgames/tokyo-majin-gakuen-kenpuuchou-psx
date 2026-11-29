@@ -2,6 +2,22 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
+- **Done (2026-11-29, remaining Japanese, part 1):** status screen (SEEN from a cold boot, `work/play/st4`; route
+  from `01_formation-fresh`: cross*10, cross*10, right circle, down*10, circle, circle). Header birthday/blood: the
+  6-px ASCII font (0x80026B7C) has 月 日 型 on `{ | }`; now "1/24" and " Type B" (build.py EXE_PATCH + `blood`,
+  strings in spare glyph slots; "Type AB" starts 6 px left, may touch a 9-cell name's tail: not seen). D33 panel
+  labels (`tools/statlabels.py`): RANGE / RESIST sideways, WEAK, S / W. Pitch window 決定取り消し = PACKED (2, 4)
+  "OK|Cancel" (blits traced, screen not seen). 8-px labels: 0x80022344 packs each 12-px row to 8 px (px 2k = col
+  3k|3k+1, px 2k+1 = col 3k+2), `statlabels.small` designs glyphs through it: reuse for the 8-px sets below.
+  Left Japanese (all `exe.PACKED` None or not extracted), with what was traced:
+  - 部活勉強休息遊び話 (EXE-80010F0C): 8-px into VRAM (0x280, 12) by 0x8002B7B4 (formation club/stat panel, state 3);
+    blits not traced. 種類習得未習得 (EXE-80010B10): 8-px, strcat'd at 0x80029C2C (technique list, 0x80029A1C).
+    History header 回数 開始→終了 .. (EXE-80016FF0, KEEP_JP): 8-px at 0x80060D6C (0x80060C68).
+  - 自動遅速ログ (EXE-8001758C): 12-px into VRAM (0x250, 0x100) by 0x80072DDC (dialogue init); its blits are not
+    0x80026AEC (none in 0x80068000-0x80076000; a draw log on `01_chat` saw none either).
+  - Emotion rows EXE-80017178/80017578: D28 icons replace the glyphs, nothing left. 如月骨董品店 (EXE-80018300):
+    pointer at 0x800FB6EC, screen unknown. "3マス" not found.
+
 - **Done (2026-11-29, full visual QA):** warp tour of all 72 scenes on the build + JP reference tour
   (`work/qa/tour_jp`), 4 reviewer rounds; `qa_gate.py check` passes (144 sheets ok, build abfa754+). Fixed: dialogue
   rows wrap to 20 cells (engine drops cells 21-22), balanced rows + one-word last rows pulled up (`scenario._fit`),
@@ -117,7 +133,7 @@ Updated at the end of every session. Keep it to what the next session needs; his
      where 0x80029B84 copies them (save screen header); `exe.inline_copies` now pins such strings and caps their
      English at the copied size. 8 $gp-only labels newly extracted; translated Name (verified on a fresh save),
      From, Detour, <Ally>/<Foe> (item-drop box, with "  Effect "), B (Old School floor): the last four not yet seen
-     on screen; ＬＶ, －－－ kept. Still Japanese: 射界/耐性 (1-cell vertical, code-fixed),
+     on screen; ＬＶ, －－－ kept. Still Japanese (射界/耐性 done 2026-11-29, D33):
      如月骨董品店 (6 cells), emotion row, 6 untraced `exe.PACKED` sets, KEEP_JP grids. Short forms (D9 flagged):
      "News Club" (新聞部, 3-cell VRAM label), "Enter Old School?". EXE string pools full: since 2026-10-27
      relocated strings also go into pair-pool glyph slots no pair took (build.py `spare`; ~219 codes x 22 B now),
