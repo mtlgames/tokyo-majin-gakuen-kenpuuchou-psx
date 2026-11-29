@@ -19,6 +19,12 @@ your final message, ending with the Assessment line.
 
 
 def review(i):
+    old = REP / f'{i}.md'
+    if old.exists():  # keep earlier passes' reports (their Importants) as <id>.rN.md
+        n = 1
+        while (REP / f'{i}.r{n}.md').exists():
+            n += 1
+        old.rename(REP / f'{i}.r{n}.md')
     with open(REP / f'{i}.log', 'w', encoding='utf-8') as log:
         r = subprocess.run([sys.executable, '-X', 'utf8', f'{SK}/scripts/review_agent.py', 'claude',
                             '--out', str(REP / f'{i}.md')], input=PROMPT.format(id=i), text=True,

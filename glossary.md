@@ -538,7 +538,8 @@ Speaker tags as the Japanese tag names them.
 - Address forms: 美里ちゃん = Misato-chan, ミサちゃん = Misa-chan, アン子ちゃん = Anko-chan, 雨紋クン = Umon-kun,
   醍醐君 = Daigo-kun, 犬神センセー = Inugami-sensei; a student's bare センセ/せんせー to a teacher = "Sensei".
 - ネエちゃん / お姉ちゃん as a noun for women (not an address) = English ("babes", "older girls").
-- Kyouko's drawn-out ～ is dropped (only Urami and Takamizawa keep "~"). Urami's うふふ～ = "Hee hee~".
+- Kyouko's drawn-out ～ is dropped (only Urami and Takamizawa keep "~"). Urami's うふふ～ = "Hee hee~"; Misato's うふふ = "Hee hee".
+- お前ら/お前たち = "you lot" for Inugami and Shigure only (D34); anyone else "you guys"/"you kids".
 - Recaps (Old School "story so far", 15 cells): inverted order is fine to fit ("To Magami Academy in Shinjuku /
   transfers {pn} {pm}.").
 - Captions (one line across the top, 38 letters, measured): "Place -- Sub-place" for ｜｜｜ (or ｜｜), e.g.

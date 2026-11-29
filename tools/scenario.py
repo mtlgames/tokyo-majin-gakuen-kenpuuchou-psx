@@ -134,7 +134,7 @@ def _fit(en, width):
 
 
 # Source speaker-tag bugs (story pass): Amano's line tagged 如月 before Kisaragi enters the scene
-SPEAKER_FIX = {'S08_2-0220': '天野'}
+SPEAKER_FIX = {'S08_2-0220': '天野', 'S02_1-0231': '京一'}  # source tag slips (voice + reply order)
 
 
 def encode_en(m: Message, en: str, speakers: dict) -> list:

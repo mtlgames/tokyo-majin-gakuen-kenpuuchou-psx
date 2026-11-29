@@ -11,6 +11,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
 ST = ROOT / 'work/qa/story'
+ID = re.compile(r'(S\d\d_[0-9A-Z]+|TALK|ITEM|COMBO|EVENT|CHOICE|EXE)-|\b\d{4}\b')
 
 
 def section(text, name):
@@ -33,7 +34,8 @@ def main(ids):
                 if not l.lower().startswith('none'):
                     print(f'  {sev[0]} {l}')
         for l in section(t, 'Minor'):
-            if l.lower().startswith('none') or l in polish:
+            # no line id = the reviewer's praise/summary bullet, not a task
+            if l.lower().startswith('none') or l in polish or not ID.search(l):
                 continue
             add.append(f'- [ ] {l}')
         (ST / f'verdicts/{i}.tsv').write_text(f'{i}\t{word}\t{a.group(2).strip()[:200]}\n', 'utf-8')

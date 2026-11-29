@@ -235,11 +235,17 @@ def term_in(term, jp):
     return term in jp
 
 
-def check(name):
+def check(name, current=False):
+    """current: lint the batch's ids as they stand in script/en (after polish), not its .out.tsv."""
     sp, terms = glossary()
     byid = {m['id']: m for m in all_msgs({file_of(r[0]) for r in read_in(name)})}
     ids = [r[0] for r in read_in(name)]
-    out, dup = read_out(name)
+    if current:
+        out, dup = {}, []
+        for f in {file_of(i) for i in ids}:
+            out.update({i: e for i, e in english(f).items() if i in ids})
+    else:
+        out, dup = read_out(name)
     errs, warn = [], []
     errs += [f'duplicate id {i}' for i in dup]
     errs += [f'missing {i}' for i in ids if i not in out]
@@ -386,13 +392,14 @@ if __name__ == '__main__':
     ap.add_argument('--source', default='scenario', choices=list(SOURCES))
     ap.add_argument('--only', type=lambda s: set(s.split(',')))
     ap.add_argument('--partial', action='store_true', help='merge: skip failing ids instead of refusing')
+    ap.add_argument('--current', action='store_true', help='check: lint script/en instead of the .out.tsv')
     ap.add_argument('--max-chars', type=int, default=3500)
     ap.add_argument('--max', type=int, default=150)
     a = ap.parse_args()
     if a.cmd == 'split':
         split(a.source, a.only, a.max_chars, a.max)
     elif a.cmd == 'check':
-        sys.exit(1 if any([check(b) for b in a.batches]) else 0)
+        sys.exit(1 if any([check(b, a.current) for b in a.batches]) else 0)
     elif a.cmd == 'merge':
         merge(a.batches, a.partial)
     elif a.cmd == 'pairs':
