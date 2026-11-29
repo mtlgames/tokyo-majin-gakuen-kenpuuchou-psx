@@ -39,14 +39,14 @@ def run(scene, frames=12000, cue=None, state_out=False, every=600, party=(), out
     cmd = [sys.executable, '-X', 'utf8', f'{SKILL}/scripts/emu.py', cue, '--out', str(out),
            '--route', 'tools/routes/boot.txt', '--script', 'tools/debug/warp.lua',
            '--var', f'CHAPTER={int(scene[:2]) - 1}', '--var', f'PART={SCENES.index(scene)}',
-           '--mash', '16' if cover else '60', '--mash-key', 'r1', '--frames', str(frames), '--shot-every', str(every),
+           '--mash', '16' if cover else '60', '--mash-key', 'r1+circle' if cover else 'r1', '--frames', str(frames), '--shot-every', str(every),
            '--sheet', '--timeout', '1800']
     if party:
         cmd += ['--var', f'PARTY={sum(1 << k for k in party)}']
     if recap:
         cmd += ['--var', 'RECAP=1']
-    if cover:   # TEXT lines in log.txt for textcover.py (exec hook: interpreter, slower)
-        cmd += ['--script', 'tools/debug/textcover.lua', '--debugger']
+    if cover:   # TEXT lines in log.txt for textcover.py (polled once a frame: no debugger, dynarec speed)
+        cmd += ['--script', 'tools/debug/textcover_poll.lua']
     if state_out:
         (ROOT / 'work/states').mkdir(parents=True, exist_ok=True)
         cmd += ['--state-out', str(ROOT / 'work/states' / f'{scene}.sstate')]
@@ -68,7 +68,7 @@ if __name__ == '__main__':
                     help='character ids to add to the party, e.g. 0,1,2,3,4 (0 hero, 1 京一 ..; table in warp.lua)')
     ap.add_argument('--recap', action='store_true', help='Old School "story so far" (OL/Sxx_A, xx = chapter byte = '
                                                           'scene chapter - 1): 02_1 -> S01_A, full page ~f9000')
-    ap.add_argument('--cover', action='store_true', help='log scenario lines read (tools/debug/textcover.lua)')
+    ap.add_argument('--cover', action='store_true', help='log scenario lines read (tools/debug/textcover_poll.lua)')
     ap.add_argument('-j', type=int, default=4)
     ap.add_argument('--out', help='sheets dir instead of work/qa/warp; no savestates (e.g. the original-disc tour)')
     a = ap.parse_args()

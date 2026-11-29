@@ -78,7 +78,19 @@ Updated at the end of every session. Keep it to what the next session needs; his
      margins 15/15 and 3/3, were 20/1 and 9/4 in `work/qa/talkc`). Scenario choice menus not shot (same cell
      centring). The engine path that draws chat text is not 0x8002281C / the EXE font (a font-read watch during the
      chat saw no reads): unknown. 28 story chapters lost their verdict by this; re-reviewed (see story gate).
-  3. `textcover.py`: hook DONE 2026-11-29. build.py writes `build/strings.tsv` (47,108 scenario messages; key =
+  0. NEW 2026-11-29 (tour re-run on build 25dd4aa, gate: 146 sheets, 1 issue): `01_2/sheet_3` = opening FMV
+     (MAJINOP.STR) with staff credits (監督 今井敏方 ..) and the 東京魔人學園剣風帖 logo baked into the video. The
+     answers want credits and graphics text in English: needs STR frame replacement. jPSXdec v2.0 downloaded to
+     `tools/jpsxdec/jpsxdec_v2.0/` (gitignored); running it (`java -jar ... -f <disc.bin> -x work/video/disc1.idx`)
+     was refused by the auto-mode permission classifier, so not indexed yet. Also check MAJINEND.STR (ending, 160 MB,
+     likely credits), MAJINPRM.STR, MAJINKOU.STR, ASMIK15.STR (publisher logo) for baked text. Plan: index, export
+     frames with text, redraw (bgtext style), `-replaceframes` (keeps sector sizes; lower quality if a frame grows),
+     build.py copies the patched STR into the tree.
+  3. `textcover.py`: hook DONE 2026-11-29. 2026-11-29 later: `tools/debug/textcover_poll.lua` replaces the exec
+     hook (warp.py --cover): reads the parser state once a frame, no --debugger (dynarec), logs every line start
+     passed since the last frame, and skips `wNN` script waits ([b+0x156CE] = tick counter, set to NN-1). 08_1
+     20k frames: 102 messages (exec hook: 55). What's left per message (~140 frames): XA voice + CD loads (`mi`/`si`
+     lines). Cover mash = r1+circle every 16. build.py writes `build/strings.tsv` (47,108 scenario messages; key =
      `scenario.cover_key`: script length 5 hex + byte sum 4 hex + first-line offset 5 hex, from `rebuild(keys=)`);
      `tools/debug/textcover.lua` (exec hook 0x8006A0B0, script byte = [b+0x21790] + flow offset + [b+0x156C0])
      logs the same keys; `warp.py SCENE --cover --cue "build/tmgk-en-disc{disc}.cue" --out work/qa/cover` (adds
