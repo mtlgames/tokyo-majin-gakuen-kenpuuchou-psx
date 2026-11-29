@@ -63,6 +63,20 @@ need an eye check. SYSTEM.ARC pictures: `--keys SYSTEM.ARC` on any run dir.
 - Victory verse 1437: NOT reached (hp.lua FOES=1 GOD=1 + Skill presses: enemies don't die by 60k frames).
 - S08_1 poems (one TIM per line, drawn at their own y): eye check `work/qa/gfx/08_1/f008240.png` (Baudelaire, full),
   `f014160.png` (2nd poem), chapter 8 card `f013500.png`.
+- Run 2026-11-30 (2) on build 18a15b2f+: `warp.py 26_1,05_2,22_1,05_1,10_1,15_1,17_1,02_2 --cover --every 20 --frames
+  80000 --out work/qa/gfx2 -j 8` (--cover: side stories warp as chapter 23 and the mash is faster) -> 107/134. ALL 26
+  chapter cards now en (26_1 card seen). Still unseen: S05_1@0x19f000, S05_2 whispers x4 (not reached in 80k),
+  S07_1 ransom x3 (seen 2026-10-27), S08_1 one-line poems x17 (eye-checked above), S10_1 compass; S25_1@0x241000 "JP" =
+  dim fade of an English date card (false positive).
+- Portraits 1477-1502: ALL 26 SEEN in English on the Load screen, `tools/debug/portraits.py` (pokes the chapter byte,
+  the game saves at that chapter, then Load): `work/qa/portraits/loadNN.png`, sheet `work/qa/portraits/sheet.png`.
+- 鬪戦之間 1430 "Hall of Battle": SEEN (`work/qa/hall/final.png`): chapter menu > Battle (route in status.md); it goes
+  straight into a free battle (no banner shot yet: frames every 40 in `work/qa/hall2`, not looked at).
+- MAJINOP.STR: SEEN in game, whole OP in English (Director .. Music cards, title logo, Produced by): a card whose save
+  has chapter != 1 plays the OP at boot before auto-loading (`work/qa/discp1`, card `work/qa/portraits/save14/memcard1.mcd`).
+  Then the chapter synopsis waits (circle does not advance it): disc-swap prompt not reached that way yet.
+- Not yet seen: 40 banners 1530-1569 (battle 1's seen 2026-10-27), victory verse 1437, disc-swap prompts 1431-1436
+  (emu.py has no disc swap: only the "insert" prompts are reachable), newspaper N_SYS (behind the destination menu).
 
 ## Static sweep (2026-10-26, `tools/tim.py sweep work/gfx/sweep`)
 

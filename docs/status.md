@@ -96,9 +96,16 @@ Updated at the end of every session. Keep it to what the next session needs; his
   NOT reached. Remaining Japanese: dialogue log plate ログ (select in dialogue) was Japanese: 自動遅速ログ now PACKED
   "Auto|Lo|Hi|Log", Log SEEN (`work/qa/dlglog`, cold-boot warp state); 如月骨董品店 -> "Antique Shop" (unseen).
   Build 18a15b2f (romcheck, smoke, check.py ok); qa_gate waived for this EXE-only change (08_1 re-run identical).
+- **Done (2026-11-30, graphics gate 2):** all 26 chapter cards seen en (gfx2 run), all 26 load-screen portraits SEEN
+  (`tools/debug/portraits.py` + `chap.lua`: poke chapter byte [0x801053B4]+0x34 on the chapter menu, the game's own
+  Save writes the save (card edits fail its checksum), then Load), Hall of Battle 1430 SEEN, MAJINOP OP SEEN in game
+  in English (boot a card saved at chapter != 1). Chapter menu (from mc_saved: route MENU in portraits.py): Team,
+  Synopsis, Save, Load, Config, Battle; side stories: Save, Load, Config, Battle, Team. Details: docs/re/graphics.md.
 - **Phase:** 8. QA in the emulator (phase 7 done 2026-11-29; review fixes 2026-11-29). NEXT (in order): graphics
-  gate per docs/re/graphics.md "Seen in game" (unseen scenario pictures, SYSTEM rows: portraits 1477-1502 on the
-  save screen, 40 banners, victory 1437, 1430, disc prompts, newspaper), then stress saves' menu sheets. Older list:
+  gate per docs/re/graphics.md "Seen in game": 40 banners (idea: Hall of Battle per poked chapter may change the map,
+  check `work/qa/hall2` frames ~10500-11100 for a banner; else per-scene formation routes), victory 1437, disc
+  prompts (insert only; a disc-2 save booted on disc 1 played OP + synopsis, then stuck), newspaper, S05_2 whispers /
+  S05_1 / S10_1 pictures; then stress saves' menu sheets. Older list:
   (c) remaining Japanese list below; then the done-when items not yet met: graphics rows (chapter cards, game
   over, credits/ending) seen in a zoomed cold-boot shot reached by warping; stress saves' menu sheets. Done this phase so far:
   smoke ok (English opening, build 4b04f57+); warp tour of all 72 scenes re-run on the current build, `qa_gate.py
