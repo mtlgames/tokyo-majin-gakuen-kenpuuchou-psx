@@ -49,6 +49,14 @@ against each English and original picture (text pixels only: overlays and black 
 full-screen picture 8 px down; pictures drawn elsewhere (one-line poem TIMs, battle overlays, banners, portraits)
 need an eye check. SYSTEM.ARC pictures: `--keys SYSTEM.ARC` on any run dir.
 
+- Run 2026-11-30 on build d9c94ad3 (35 parts): 92/134 scenario pictures matched English, 0 Japanese (the one "JP",
+  S25_1@0x241000, is a dim fade of another English date card: the JP test needs a not-dark frame). All chapter cards
+  whose part ran, opening narration, whispers, dates, S13_4 credits + end card seen. Unseen (not reached in 40k frames
+  or drawn off the 8-px geometry): S02_2@0x7f000 (CHINESE FOOD sign, seen 2026-10-27), S05_1 map/0x19f000, S05_2
+  whispers x4, S07_1 ransom letters x3 (seen 2026-10-27), S08_1 one-line poems x17 (eye-checked below), S10_1 compass,
+  S15_1 x4 (ICE flags seen 2026-10-27), S17_1 x3 (Ikebukuro seen 2026-10-27), S22_1 x5, S26_1@0x145000. Next: look at
+  the S22_1 / S05_2 / S26_1 pairs, run those parts longer (`--frames 80000`), and check each chapter card (26) is
+  in seen.tsv as en.
 - Defeat / game over verse 1438 "Song of the Road to Yomi": SEEN 2026-11-30 from `work/states/01_battle-fresh.sstate`
   (remade this day from the cold-boot `fresh_formation.py` state) with `tools/debug/hp.lua --var HERO=1` and End Turn
   x5 (route in docs/status.md): `work/qa/defeat/f006000.png`, zoomed, English. Then back to the title.

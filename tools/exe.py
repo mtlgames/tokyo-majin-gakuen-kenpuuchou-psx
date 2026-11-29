@@ -81,7 +81,7 @@ PACKED = {'EXE-800112D4': (7, 4, 2),       # 敵味方切り替え 並び替え 
           # the stat-change row blits cells 2k..2k+1 (w 16, not for 話). Each cell its own strip: icon "Cl", row "Club"
           'EXE-80010F0C': (1,) * 9, 'EXE-80017178': None,
           # 自動遅速ログ, 12-px into VRAM (0x250, 0x100) at dialogue init; ログ = the dialogue log screen's plate
-          # (select in dialogue). 遅/速 not seen: 1-cell strips
+          # (select in dialogue). 遅/速 (speed, not seen): "Lo"/"Hi", 1 cell holds 12 px
           'EXE-8001758C': (2, 1, 1, 2), 'EXE-80103C38': None}
 # PACKED sets drawn in 8-px cells (0x80021D74 packs each 12-px glyph): letter pairs lose columns there ("m" read
 # "H"), so each label is a condensed strip laid out at 8 px a cell (glyphs.strip cell=8)

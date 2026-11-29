@@ -87,7 +87,18 @@ Updated at the end of every session. Keep it to what the next session needs; his
   (looked at: names, quotes, end cards ok). Open: check frame ~3543 (Fuyou, 0.9) decodes blocky (name box grey,
   quote smeared): likely jPSXdec bit budget on that frame; inspect frames 3530-3566. Any fmv.py edit stales all
   STRs (stamp hashes the script): `fmv.py make` all four (~40 min) before build. Build ok, romcheck, check.py, smoke ok.
-- **Phase:** 8. QA in the emulator (phase 7 done 2026-11-29; review fixes 2026-11-29). NEXT (in order):
+- **Done (2026-11-30, graphics gate start):** `tools/debug/gfxseen.py` finds which redrawn pictures a warp run showed
+  (frame vs English/original on text pixels) -> work/qa/gfx/seen.tsv; scenario run results, unseen list and next
+  steps in docs/re/graphics.md "Seen in game". Game over (defeat verse 1438) SEEN via `tools/debug/hp.lua` (battle HP
+  poke, HP at unit data +0x18E, max +0x36) on `01_battle-fresh.sstate` (remade from a cold-boot fresh_formation this
+  day): emu.py --var HERO=1, route "60 -;6 triangle;40 -;6 down;40 -;6 circle;40 -;6 circle;2500 -" then x4 "6 up;30
+  -" x4 + "6 triangle;40 -;6 circle;40 -;6 circle;2500 -" (map menu remembers End Turn) -> verse ~f6000. Victory 1437
+  NOT reached. Remaining Japanese: dialogue log plate ログ (select in dialogue) was Japanese: 自動遅速ログ now PACKED
+  "Auto|Lo|Hi|Log", Log SEEN (`work/qa/dlglog`, cold-boot warp state); 如月骨董品店 -> "Antique Shop" (unseen).
+  Build 18a15b2f (romcheck, smoke, check.py ok); qa_gate waived for this EXE-only change (08_1 re-run identical).
+- **Phase:** 8. QA in the emulator (phase 7 done 2026-11-29; review fixes 2026-11-29). NEXT (in order): graphics
+  gate per docs/re/graphics.md "Seen in game" (unseen scenario pictures, SYSTEM rows: portraits 1477-1502 on the
+  save screen, 40 banners, victory 1437, 1430, disc prompts, newspaper), then stress saves' menu sheets. Older list:
   (c) remaining Japanese list below; then the done-when items not yet met: graphics rows (chapter cards, game
   over, credits/ending) seen in a zoomed cold-boot shot reached by warping; stress saves' menu sheets. Done this phase so far:
   smoke ok (English opening, build 4b04f57+); warp tour of all 72 scenes re-run on the current build, `qa_gate.py
