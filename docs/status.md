@@ -71,10 +71,13 @@ Updated at the end of every session. Keep it to what the next session needs; his
      blits 8-px cell 2k, the row cells 2k..2k+1; "Cl St Re Pl Ta" / "Play", SEEN cold-boot warp `work/qa/sched2`);
      battle "Left" counter (SYSTEM.ARC@0x10a800, Anton read "Lefl") now LiberationSansNarrow-Bold, SEEN
      `work/qa/battle2`. Left: "3マス" (never seen on any screen).
-     Choice centring (inkbox): menus and chat choices are centred by whole cells, so odd-length English (328 of 709
-     scenario choices, plus odd TALK choices) sits 3 px off centre; a leading space only moves it to the other side
-     (tried, measured, reverted: `work/qa/talkc`). Fix = make each odd choice even-length in the wording (translator
-     pass on the odd ones), then inkbox every choice box.
+     Choice centring DONE 2026-11-29: menus and chat choices are centred by whole cells, so odd-length English sat
+     3 px off centre. Batch `work/tl/c01` (858 lines: 328 scenario choices + 530 TALK choices, 204 + 210 distinct)
+     reworded every odd choice to an even letter count (no new trailing periods: they mixed punctuation inside a
+     menu); now 0 odd choices in CHOICE.json / TALK.json -03..-05. Chat sample SEEN + inkbox ok (`work/qa/talke`:
+     margins 15/15 and 3/3, were 20/1 and 9/4 in `work/qa/talkc`). Scenario choice menus not shot (same cell
+     centring). The engine path that draws chat text is not 0x8002281C / the EXE font (a font-read watch during the
+     chat saw no reads): unknown. 28 story chapters lost their verdict by this; re-reviewed (see story gate).
   3. `textcover.py`: hook DONE 2026-11-29. build.py writes `build/strings.tsv` (47,108 scenario messages; key =
      `scenario.cover_key`: script length 5 hex + byte sum 4 hex + first-line offset 5 hex, from `rebuild(keys=)`);
      `tools/debug/textcover.lua` (exec hook 0x8006A0B0, script byte = [b+0x21790] + flow offset + [b+0x156C0])
