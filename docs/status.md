@@ -45,7 +45,16 @@ Updated at the end of every session. Keep it to what the next session needs; his
   (route `tools/debug/entry_route.py`, state `work/states/01_1-bday-tabs.sstate`). Portraits: sheets only (save
   screen needs a memory-card save).
 
-- **Phase:** 6 (translate) nearly done. ALL scenario (47,106/47,108; the 2 others are empty JP), choice menus, TALK
+- **Phase:** 7. Insert, fit, check (phase 6 done 2026-11-29). Done-when: width/overflow lint clean, control codes
+  matched, `romdiff.py` shows no writes outside allowed ranges. Last build 2026-11-29: no overflow warnings, 2,653 of
+  2,720 letter pairs (pool nearly full: fallback = free level-1 kanji codes).
+- **Done (2026-11-29, story pass = end of phase 6):** all 49 chapter files (`tools/story.py`, 26 chapters) reviewed
+  by the claude review agent (`tools/debug/story_review.py` ids -> reports, `tools/debug/story_collect.py` ->
+  verdicts + Minors under "## Story pass" in `docs/polish.md`); Importants fixed; `qa_gate.py check
+  work/qa/story/manifest.tsv work/qa/story/verdicts` passes (49 ok). Any script edit: `tools/story.py`, `qa_gate.py
+  init`, re-review the changed chapters (release gate checks it). Story-pass Minors in polish.md are unticked: phase 9
+  needs them ticked.
+- **Phase 6 notes:** ALL scenario (47,106/47,108; the 2 others are empty JP), choice menus, TALK
   chats, ITEM, COMBO, EVENT (battle goals/places/unit + technique names; 629 from NDS skills/units.json via
   `tm.py fill-event`, 59 in b380) English and merged. Left Japanese: EVENT kana readings, EXE strings, graphics,
   disc-swap prompt (陽之盤(DISC 1)を入れて下さい). Reviews: ALL batches b001-b379 reviewed (2026-10-26);

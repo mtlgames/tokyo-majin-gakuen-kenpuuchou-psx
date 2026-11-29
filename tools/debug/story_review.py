@@ -28,5 +28,5 @@ def review(i):
 
 if __name__ == '__main__':
     REP.mkdir(parents=True, exist_ok=True)
-    with ThreadPoolExecutor(4) as ex:
+    with ThreadPoolExecutor(3) as ex:  # 4 at once hit 0xC0000142 (process start failed) on Windows
         list(ex.map(review, sys.argv[1:]))

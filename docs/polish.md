@@ -481,3 +481,202 @@ Wave 4 Minors (reviewer ids; see review notes):
 - [ ] S19_3-0284–0289 - Ryuuzan: "the time has come to tell you the truth... the tale of the battle 17 years ago in the Hakka village... and of your birth" - the English turns the battle into a standalone sentence ("there unfolded a battle"), so the following "And of how you..." has nothing to attach its "of" to. - 0285 "in a Hakka village in Fujian Province, China--" / 0286 "of the battle fought there, with the survival of the world of men at stake--" (keep 0287–0289 as they are).
 - [ ] TALK-18-16-23 - 本郷: 大宇宙学園 entrance exam - the glossary has 大宇宙学園 = Oozora Academy (Oozora High is 大宇宙高校) - "Oozora Academy's entrance exam is just an essay and interview! Only kids with big dreams get in."
 - [ ] TALK-18-05-00 - 高見沢: "is something worrying you? can I do anything?" - reads neutral, not like Maiko's bubbly, childish voice - "Is something bugging you? Is there anything Maiko can do~?"
+- [ ] S11_1-1313 - 仲間が斃れていって私たちだけになって…それでも闘わなければならないとしたら: Misato is imagining what might happen - The English states it as something already happening, though only Daigo is missing. The "if" doesn't arrive until the next line. - "What if our friends fall, one after another, until it's only us..."
+- [ ] S11_1-1521 / S11_1-1582 - 良かろう、俺様が相手をしてやるぜ: Enkaku being cocky with 俺様 - "Very well, I'll be your opponent" is stiff and formal. His other lines are rough (おめェ, てめェ), and the English of those reads rough too, so this one sticks out. - "Fine. I'll take you on myself."
+- [ ] S11_1-1543 / S11_1-1604 - 野郎は九角様の元へ連れていく: "that bastard" means Daigo - "The guy goes to Lord Kozunu" sounds flat. - "That one comes with me to Lord Kozunu."
+- [ ] S11_1-0942-0943 - 見つかるものも見つからない: an idiom for "you'll miss even what you could find" - "they won't find what's right in front of them" adds an image the Japanese doesn't have. Harmless, but looser than needed. - "they won't find him even if he's there to be found..."
+- [ ] The White Moth clue holds up. Amano names Hakuga-sensei at 0109, Misato's next line ties that name to Ryuuzan, and 1194 pays it off.
+- [ ] Gankaku's broken "Me..." speech stays consistent throughout.
+- [ ] Ryuu's Kansai voice works, and so do Urami's "~" endings.
+- [ ] Kyouichi's slow fall into gloom and his recovery come through intact.
+- [ ] Kisaragi's flashback and the Byakko explanation keep the continuity, and nothing is revealed too early.
+- [ ] Daigo's waking scene and the rescue beat keep their emotional weight.
+- [ ] S17_1-0752/0753 - JP: "ツイてる" ("lucky") comes from a tsukimono (憑く) working in your favour - problem: the pun linking "lucky" to "possessed" is mostly lost, and 0753 no longer explains where the saying comes from - suggested EN: 0752 "See, people say Lady Luck's *with* them today, right~?" / 0753 "That comes from a spirit attached to you, working in your favor~."
+- [ ] S17_1-1268 - JP: the cemetery is the resting place (憩いの場) of 《彼ら》 - problem: "come to relax" sounds casual and misses that "they" means the dead - suggested EN: "This is where <they> rest!!"
+- [ ] S17_1-1320 - JP: "そう、人間なら―――ね。" - problem: "--." is a clumsy ending for the line where Amano's mask slips - suggested EN: "That is... if you're human."
+- [ ] S17_1-1328 - JP: さっきの公園 - problem: the attack happened at Zoushigaya Cemetery and they are now in Minami-Ikebukuro Park, so "back in the park" can read as the park they're standing in (the JP says 公園 too) - suggested EN: "Those people back at the cemetery..."
+- [ ] S17_1-0881/0886 - JP: そうですかッ！！ - problem: "Is that so!!" sounds stiff for Kirishima, who is eager and earnest - suggested EN: "Really!? ...Thank goodness." / "Really!!"
+- [ ] S17_1-0590 - JP: ヤブヘビ - problem: "poking that snake sure backfired" reads awkwardly - suggested EN: "Jeez, talk about asking for trouble."
+- [ ] **Ryuu:** his Kansai voice ("ain't", "folks", "Lemme") stays the same all chapter, and he stays unnamed in S17_1. He is named only in the recap, which names him in the Japanese too.
+- [ ] **Callbacks:** Komaki's "doing your time" gag, Aoyama Cemetery, Kirishima's "Kyouichi-senpai fever", "Boss" for Daigo (matches the glossary) and Urami's 憑いてる/付いてる pun ("haunting you... hanging with you") all land.
+- [ ] **Foreshadowing:** the Inugami/Maria interruption and the build-up to Amano being possessed are both intact.
+- [ ] **Repeated lines:** they are branch replies to choices, not continuity breaks.
+- [ ] S17_2-0499/0500 - でも本当はわかってるんじゃないの？／この世界には…現象が - The question mark closes 0499, so 0500's "that this world holds..." starts a new box hanging off nothing. Amano's earlier 0490/0491 pair reads fine. - 0499: "But, {pr34}, deep down, don't you already know" (no "?"); 0501 keeps the "?" at the end: "far too many of them...?"
+- [ ] S17_3-0083..0086 / 0092 - Ryuu whines with drawn-out ～ (そらヒドイわァ～, 恐いやなんてェ～ッ); Komaki then says ウソ泣きしたな - The English drops the sobbing cue, so "you were fake crying!!" comes out of nowhere. - 0086: "Calling a sweet, playful guy like me scary... *sniff*" (or "Waaah, that's just cruel..." at 0083)
+- [ ] S17_2-0698 - …みくびっていたかもな - The box continues 0697's sentence but starts with a capital. - "maybe I underestimated this <Power> of yours a bit."
+- [ ] S17_1-1375 / S17_2-0529 - Daigo's あァ is "Yes..." in one and "Yeah." in the other. Daigo uses "Yeah" elsewhere in the chapter (0290). - 1375: "Yeah..."
+- [ ] **Gags and setups:** the tsukkomi/"comeback" gag runs through 0357/0363/0474/0578. These setups are kept:
+- [ ] **No early reveals.** Branch duplicates (0234ff, 0734ff) are alternatives, not breaks.
+- [ ] S19_A-0003/0004 - 同じく∧力∨を持つ秋月と、それに従う陰陽師、御門 - the word order is clumsy ("led the group to another with <Power>, Akizuki, and to his...") - "led the group to Akizuki, another with <Power>, / and his onmyouji retainer, Mikado."
+- [ ] S19_1-0966 / S19_1-0970 vs S19_2-0002 - 写真顔負けの似顔絵 / あいつの絵 - this is the hint that the picture of the hero is Akizuki's work. "Sketch" in two lines and "PAINTING" in the third weakens the link to the painter Anko and Yukino praise - use "portrait" in 0966/0970: "a portrait better than any photo".
+- [ ] S19_2-0207 vs S19_1-0258 - 中央区 - the same ward is spelled two ways: "Chuuou Ward" in the caption, "Chuo Ward" in Anko's line - pick one spelling (the house style suggests "Chuuou") and fix the other.
+- [ ] S19_1-0732 - 子供の頃から草飛び越えたりしてた - the ninja-training gag reads flat - "Bet you trained jumping over plants as a kid, right!?"
+- [ ] S19_1-0943 - 千代田皇神 - "Chiyoda Sumegami" with no "High" is unclear before Daigo names the school at S19_2-0097 - "Shikou Murasame of Sumegami High in Chiyoda--".
+- [ ] **Voices:** they stay in character all chapter: Kyouichi brash, Komaki teasing, Urami's trailing "~", Ryuu's Kansai, Alan's broken English, Mibu cold, Kisaragi curt, Hinano polite, Fuyou flat and formal.
+- [ ] **Running gags:** the sneezes, the summer uniform, the underwear photo and the ramen-shop guesses all land.
+- [ ] **Setups:** the setups carry through to their payoffs: the transfer-student hunt, the Douman talisman and onmyouji, the Seiman callback, the Nihonbashi exhibition, the "luck-sucking" line that pays off as Murasame's Power, the Sumegami talk and "you don't know anything YET".
+- [ ] **Out-of-order lines:** Urami's shikigami lines at S19_1-0983..1003 are branch lines out of story order, not a break.
+- [ ] **Reveals:** no reveal leaks early. The recap's "hidden past revealed" is the game's own text.
+- [ ] **0354**: Murasame says おいおい ("Hey now"), but "Hey now" is Ryuu's marker in the style reference. Suggested: "Whoa there, {pr21}. Masaki may not look it, but he's a guy."
+- [ ] **1218**: 東の棟梁 is "the master of the East" here but "Head of the East" at 0391/0385. Suggested: "...is the JOB of the Head of the East: this guy here."
+- [ ] **1191 / 1192**: "for now, you guys" / "die for me." doesn't read as a sentence. Suggested 1191: "Mmm. So that's how it is, and for now, I'll have you guys..." (to match 1080).
+- [ ] **0887**: 御門 フッ is "Hmph..." here and "Heh" everywhere else. Suggested: "Heh..."
+- [ ] **0692, 1008, 1209 and others**: Tomoaki's laugh オーホホホ is spelled three ways ("Ohohohoho", "Oh-ho-ho-ho", "Oh ho ho ho"). Pick one, e.g. "Oh-ho-ho-ho".
+- [ ] **1063, 0953, 0966, 0974, 0958**: these end in "--." (dash then period). Elsewhere the style is "--" with no period. Suggested: "Indeed--", "No--", "As you wish--".
+- [ ] **S19_3-0111 / 0182 / 1066**: "the Shiyuuki" has an article here but "<Shiyuuki>" has none at 0586/0597. Suggested: "...change the position of Shiyuuki."
+- [ ] S20_1-0022: JP 「あ・の・子にも」 puts emphasis dots on あの子 ("that child"). EN "That child, too, has nothing left now..." drops the emphasis, while the chapter shows the same dots as caps elsewhere (MAGAMI, SAKURA, WAS, GUESTS). Suggested EN: "THAT child, too, has nothing left now..."
+- [ ] S20_1-0926/0927: Daigo jokes 「足が見えない」 ("you can't see his feet"), the Japanese ghost cliché. Western players may not know ghosts have no feet, so the joke can fall flat. Suggested EN: "No, if we're going there, 'he's got no feet, like a ghost' would be the wittier line."
+- [ ] S20_1-0335/0336: JP 私のこの《力》は、この東京と、そして――あなたを、護るためにある. EN says "to protect" twice ("...is here to protect this city of Tokyo, and-- / to protect you..."), which blunts the confession. Suggested EN: "This <Power> of mine exists to protect Tokyo, and--" / "to protect you..."
+- [ ] S20_2-0086/0087: JP: he called it fun because Daigo is the second person ever to tell him "that'd be a problem". EN "I called it a riot 'cause, of folks saying that to me, he's only the second one ever." reads clumsily. Suggested EN: "I called it a riot 'cause" / "he's only the second one ever to tell me that'd be a problem."
+- [ ] S20_2-0052: JP 龍山とこの醍醐雄矢 means Ryuuzan's student. EN "Yuuya Daigo from Ryuuzan's place" sounds like Daigo lives there. Suggested EN: "The boys are Kyouichi Houraiji, and Ryuuzan's boy, Yuuya Daigo--"
+- [ ] S20_1-0979–0983: Ryuu's entrance in Kansai dialect (間にあったんやな, 任しとき, ほな行ッくでー) comes out fairly neutral, missing his folksy style-reference voice. Suggested EN for 0982: "Never mind, never mind, just leave this one to me, hey now!!"
+- [ ] **Fake-name gag:** Sakura/Saigou/Misaki/Hououji/Magamigahara works, with the 「きょ―― / こ――」 slips and the "empty head" callback in 0956/0968 kept.
+- [ ] **Choice-branch chats:** Kyouichi's China-trip invite, Daigo's Ryuuzan-regret callback, Komaki's "bound by fate" line and Misato's confession all keep their emotion.
+- [ ] **Reveals and terms:** the origin and Vessel of Light/Shadow reveals come only where the script states them. Doushin stays a gruff drunk and Ryuuzan a measured sage throughout. "One of the Evil Star" is used consistently (S20_1-0006, S20_2-0347).
+- [ ] S20_3-0171 - 何もかも―――な (it's too late for everything) - "For everything, that is--" reads clumsily after "it is too late now" and loses Yagyuu's menace - "Too late for everything--"
+- [ ] S20_2-0404 - ふッ。いつも通り・・・だな (Daigo's short snort: same as always) - "Heh." drifts toward Kyouichi's voice; Daigo's style row says "Hmph" - "Hmph. Same as always... huh."
+- [ ] S20_3-0002 - 今更、鬼なんて・・・タチが悪すぎるぜッ (oni now of all times, that's a nasty trick) - "way too nasty" is vague, and Kyouichi's line loses its "bad joke" bite - "Oni, now of all times... That's a sick joke!!"
+- [ ] S20_2-0390 - おめェみてェなお人好しは、どうにも不安で仕方ねェ (a soft touch like you makes me worry, that's why I'm giving you this) - "makes me too damn uneasy" is stiff for Doushin's gruff-but-caring line - "Softies like you make me worry like hell."
+- [ ] S21_1-0019 - 桜ヶ丘中央病院 caption - says "Sakuragaoka Hospital", but 0093 says "Sakuragaoka Central Hospital" - "Sakuragaoka Central Hospital -- Sickroom" (if it fits).
+- [ ] S21_A-0001/0002 - "Munetaka Yagyuu, who seeks the Dragon Vein's power sleeping in Tokyo" - word order is clunky: "After the Dragon Vein's power in Tokyo: Munetaka Yagyuu--." - "Seeking the Dragon Vein / sleeping beneath Tokyo: Munetaka Yagyuu--."
+- [ ] S21_1-0726 - あたし～、これから黒逆十字会のサバトに行くの～ - in this branch it comes after 0724 "Then that makes this quick~" and a pause, so the opening "but" doesn't follow - "I'm off to a Sabbath of the Black Inverted Cross Society now~".
+- [ ] S21_1-0736/0919/1012 - 新宿区｜｜｜西新宿一丁目 caption - these drop "Shinjuku Ward --", but 1117 keeps it ("Shinjuku Ward -- Shinjuku 1-chome") - "Shinjuku Ward -- Nishi-Shinjuku 1-chome" (if it fits).
+- [ ] S21_1-1066 - 当然・・・だよね (reply after the hero admits he is disappointed) - "Of course... you are." reads vague - "Of course... who wouldn't be."
+- [ ] S21_2-0141 - she wasn't sure she could say it right, so she bought the flower at the shop - "and" drops the reason the flower stands in for the words - "I wasn't sure I could say it right... so I got this at the flower shop earlier."
+- [ ] S21_2-0387 (also 0369) - "you led me up from that darkness... (because you're) my guiding light" - the "who is my guiding light..." fragment doesn't attach to 0386 "You-- led me up...", so Fujisaki's confession climax reads broken - 0387 "You're my guiding light..."; 0368-0369 "You alone... are my guiding light..."
+- [ ] S21_2-0342/0347/0376/0389 vs 0328 - ふふ is rendered "Fufu" in some Fujisaki lines and "Hehe" in others - pick one for her (Kyouko uses "Hehe").
+- [ ] S21_2-1388 - Komaki's えへへ - "Heh heh..." here, "Ehehe" elsewhere in the chapter (0119, 0132, 0157) - "Ehehe... You say that, but".
+- [ ] S21_2-0370/0390/0443/0463/0576/0594 and 0656/0679/0739/0759/0816/0834 - closing `{prNN}――――――。` - rendered "------" or "------." here, but "--" in the Komaki/Kyouko/Amano/Maria routes; the style rule is ――― -> "--" - "{prNN}--".
+- [ ] S21_2-1114 - それでも、ワタシは・・・ starts a new utterance after 1113 - lowercase "even so, I..." - "Even so, I..."
+- [ ] S21_2-0923 - Amano says the dinner *was* fun as she says goodbye - wrong tense - "Thanks to {pr34}, that was my first fun dinner in ages."
+- [ ] S21_2-1202/1216 - これからもよろしくな, Kyouichi's warm Christmas line to his partner - "Let's keep it up from here on" is stiff - "Here's to plenty more, {pr00}." or "Count on me from here on too, {pr00}."
+- [ ] S21_3-0085/0086 - 記憶の方も混乱したままなので、/わからないトコロが多くて… (one sentence across two boxes) - 0085 ends "so..." and 0086 starts a new sentence, so the split doesn't read on - 0085 "The shock left his memory a little confused, too," / 0086 "so there's a lot he won't know, and he may feel lost,"
+- [ ] S21_3-0011 - あたし・・・、あなたを・・・・・・。 - "I'm going to" is added and sounds clumsy; the JP breaks off unsaid - "I... I'll... you......"
+- [ ] S21_3-0346 - 行こうぜ、亮・一 (emphasis dots: in this world Umon is friends with Karasu) - the dots are lost, though 0620 and S21_2-1649 keep theirs - "Let's go, RYOUICHI."
+- [ ] S21_3-0290 - 尋常じゃなかったぜ――― - "---" has 3 hyphens; house style is `--` - "She was in a real panic, too--"
+- [ ] S22_1-0857 - 明日の午前零時に龍脈の力が放出される - Komaki says "12 AM tomorrow". A player can read that as tomorrow night. Every other line keeps it at tonight: the boys' branch has 0611/0636 "midnight tonight", and Hinano says "it is finally tonight" at 1103. - "So the Dragon Vein's power gets released at midnight tonight?"
+- [ ] S22_1-1043/1044 - 僕も{pr17}や京一先輩や醍醐さんや皆さんのように強くなれるように頑張ります - The split reads awkwardly ("Me too... like X... / like all of you, I'll keep working hard"). - "I'll keep working hard too, so I can be strong like {pr17}, Kyouichi-senpai, Daigo-san... / like all of you!!"
+- [ ] S22_1-0137 - お主と仲間たちの力を、わしは信じておる - This repeats the previous line's "I believe in your strength" word for word. The JP repeats it as well, but in English two identical sentences in a row read like a copy error. - "In you, and in the friends who gather around you. In all your strength, I believe."
+- [ ] S22_1-0336 - ボクと一緒に、ハツモーデ、ヒメハジーメ、行きましょーうネ - "Let us go together for..." sounds stiff and textbook-like. It is not Alan's mangled voice (compare 0353 "You are being well?"). - "Let's go to Hatsumoude and Himehajime together, the year's first lovemaking, okay!"
+- [ ] **Continuity:** The opening rooftop scene with Maria is a flash-forward. It pays off at 1224/1225, where Maria asks him to "come to the school alone". The Mikado and Urami prophecies match each other, and Shiyuuki is named the same in both. The "Shinjuku, the town where you are" callback carries from 0455 to 0822/0825. Kyouichi's line about doing it "on their home turf" (0555) is echoed by Komaki at 0815.
+- [ ] **Reveals:** Maria's monologue (0942-0948, 1186) stays veiled. Hirasaka's tie to Shirou is not hinted. Yagyuu's "other half of the great Vessel" (1260) matches the two Vessels Ryuuzan mentions at 0128.
+- [ ] **Voices:** Alan's mangling follows the glossary (Kyochi). Ryuu keeps his Kansai voice, and his car pun at 0603 works. Mikado stays haughty, Fuyou stiff, Urami keeps her "~", and Daigo calls Komaki "Sakurai".
+- [ ] **Jokes:** The steak wish, Kyouichi praying to graduate, "another year, huh", the Cosmo Green suit and Himehajime all keep their punchlines.
+- [ ] S22_2-0124/0125 - JP: マリア¦先«・»¦生«・»と同様に, with emphasis dots on 先生. Inugami corrects "her" to "Maria-SENSEI", stressing that she was a teacher. The English loses the stress, while other dotted words in this part are capitalised (1450 HUMAN, 0136 ALL). Suggested EN: `like Maria-SENSEI, have thought of you kids as my dear students.`
+- [ ] S22_2-0292 - JP: 本当に・・・これが最後だな. "this really is... the last one" is vague. Suggested EN: `this really is... the end of the road.` or `...the final fight.`
+- [ ] S22_1-1303 - JP: 岩山先生と約束がありますから (an appointment). "I promised Iwayama-sensei" sounds as if she owes Iwayama something. Suggested EN: `Yes... I'm due to meet Iwayama-sensei.`
+- [ ] Maria's monologue, the hand-grab choice, her goodbye and the closing "I loved you..." are strong, and her voice stays formal and steady throughout.
+- [ ] The Inugami "man's voice" lines stay anonymous, so his true nature isn't revealed early.
+- [ ] The Kyouko farewell, Daigo's running fear of ghosts (1322-1325), the per-friend "you're not alone" branches and all the TALK voices match the style reference.
+- [ ] S23_1-0098 - 《器たる者》に龍脈の力が流れ込めば - "<the one who is the Vessel>" reads clunky and makes a long line - "When the Dragon Vein's power gathered beneath this ground flows into <the Vessel>,"
+- [ ] S23_2-0014 - 《菩薩眼の娘》 - S23_1-0067 says "the girl of the Bodhisattva Eye", but this line says "<Bodhisattva Eye Girl>". Pick one form. - "the <Girl of the Bodhisattva Eye>--"
+- [ ] S23_2-0015 - 《選ばれし者》共 - "you <Chosen One> rabble" is singular but means a group. Glossary has <Chosen One>; plural it here. - "and you rabble, the <Chosen Ones>, their guardians--"
+- [ ] S23_2-0037 - かおすゥ？ - the kanji name 渦王須 is a pun on "chaos", and it echoes Yagyuu's 混沌 at S23_1-0103. Kyouichi's mocking repeat drops the pun, so the English player never gets it. - "Kaosu? ...Like 'chaos'?"
+- [ ] S23_4-0018 - 柳生«やつら»の様な者たち - "people like Yagyuu and his kind" says the same thing twice - "more people like Yagyuu will keep appearing."
+- [ ] S23_1-0056/0057/0058, S23_4-0024/0025/0033/0038, S23_2-0014 - punctuation: stray "--," and "--." endings, and a literal " / " inside the EN at S23_2-0014 - drop the trailing comma/period after "--". Check that the " / " is meant to be a manual row break.
+- [ ] TALK-22-02-37 - ははは、やっぱりそうか？ (reply to "Not like you") - "is that so?" misses the "so it shows, huh?" tone - "Hahaha, so it shows, huh? Guess my worrying never got cured, right up to the very end."
+- [ ] S23_A recap - it summarises the Karasu/Umon chapter, not the lead-in to the finale. The Japanese is the same, so this isn't a translation fault. Noting it so nobody reports it as a bug.
+- [ ] TALK-24-24-09 - お礼なんていわないで。それよりも今は、あなたの側にいたい - "More than that, right now..." reads stiff against Sayo's soft voice - "...No, don't thank me. Right now... I just want to be by your side..."
+- [ ] TALK-24-24-37 - うん・・・ - the same うん is "Yeah" in TALK-24-24-23 but "Yes" here, and "Yes" sounds stiffer than Sayo usually does - "Mm... You're going to come back safe, I know it... I believe in you."
+- [ ] TALK-24-23-09 - どうやら…願っているようです - "It seems I am wishing" is a bit awkward, though it still fits Fuyou's flat, formal voice - "N-No... It seems I wish for your safety..."
+- [ ] S24_1-0423: JP 男の客に対する虫除けには、なるか. Akira's point is that Kyouichi keeps men from hitting on his sister. "Keep the male customers away" sounds like Kyouichi is bad for business. Suggested EN: `At least you'll work as bug spray against guys sniffing around Nee-chan.`
+- [ ] S24_1-0573/0574: JP 人が目に見えないというのは…目の前に出す事ができない. The lines mix "you" and "them" ("you can't grasp it… in front of them"). Suggested EN: `"Unseen" only means people can't grasp it and give it form` / `right here in front of their eyes.`
+- [ ] S24_2-0059/0060: JP 京一兄ちゃん. The suffix is unhyphenated ("Kyouichi nii-chan"), unlike how the ruling treats honorifics on names. Suggested EN: `Kyouichi... Kyouichi-niichan!!` / `...Just like you, Kyouichi-niichan--`
+- [ ] S24_1-0063: JP 外道に堕ちる道. "Fall into wickedness" is a bit flat for the stall man's warning about a demon's path. Suggested EN: `that's-- the road down to becoming a monster.`
+- [ ] The master's lines "Don't forget… this scenery… the radiance that dwells in your heart" (0402-0410) come back word for word in Kyouichi's farewell to Akira (S24_2-0052-0056).
+- [ ] "Before I even try" (0469) is echoed by Akira at 0503.
+- [ ] Akira's "loser" jab carries through the chapter, then turns into "Kyouichi-niichan".
+- [ ] Yatsurugi's taunting "boy", the young Kyouichi flashback, and Maki's warmth all stay consistent.
+- [ ] Lines that look like jumps (0278/0279, 0332-0337, 0486/0487, 0545) are alternative choice replies, not breaks.
+- [ ] S25_1-0234 - かっこ付きの《転校生》 ("a capital-T Transfer Student") - "BRACKETS and all" reads as a literal note about punctuation, so the joke doesn't land - "Either way, he's a <Transfer Student>, capital letters and all..."
+- [ ] S25_1-0754 - 犬神さ・・・ん・・・？ (Amano trailing off as she comes round) - "Inugami... -san...?" splits the honorific off awkwardly - "Inugami-sa... n...?"
+- [ ] S25_1-0886 - ふふふッ (Amano) - "Fufu." is the only one of its kind; this chapter renders ふふ/うふふ as "Hee hee" everywhere else (S25_2-0100, 0104) - "Hee hee."
+- [ ] S25_1-0443 / 0457 - お前ら (Inugami to the students) - "you guys" is a bit friendly for his terse, dry voice - "What's all this, you lot?" / "The other evening, you lot went into..."
+- [ ] S25_2-0093 - この間の約束、まだだったな (we never did keep that promise) - "still stands" hides the joke that he is calling the dinner he turned down a "promise" - "That reminds me, we never did keep that promise from the other day..."
+- [ ] S25_2-0003 / 0010 / 0036 / 0041 / 0043 / 0044 / 0056 / 0078 / 0088 / 0089 / 0109 - ――― at the end of a line - these lines end in "--." or "--,", while S25_1 ends the same beat with a bare "--" - drop the trailing "." or ",".
+- [ ] TALK-24-17-37 - 先輩や京一先輩の足手纏いに (Kirishima) - "hold back you or Kyouichi-senpai" is clumsy and drops his "Senpai" for the hero - "I'll be careful not to hold you back, Senpai, or Kyouichi-senpai."
+- [ ] Moon-age timeline holds through the chapter (10 → 12 → past full → new → 15).
+- [ ] The transfer-day count matches (two days; brawl and argument "the day before yesterday").
+- [ ] Cherry blossoms go from bud to full bloom in order.
+- [ ] Maria's hints ("KIN") come before her open reveal.
+- [ ] Inugami's wolf hints build up to "my true form".
+- [ ] Amano's arc pays off ("Only human, after all" → "I won't write about it").
+- [ ] Recurring voices match their style-reference rows: Komaki, Misato, Kyouko, Kyouichi, Urami (~ kept) and Iwayama.
+- [ ] S26_1-0089 - シッポマデ・アン子 (a pun on taiyaki stuffed with red-bean anko right to the tail) - "Anko Filled-to-the-Tail" won't read as a joke to most players - "Anko, Bean-Paste to the Tail" or "Anko, Stuffed-to-the-Tail Taiyaki".
+- [ ] S26_1-C09/C11 - 花の桜 vs 桜花の桜 - "cherry blossom" and "cherry flower" read as the same answer, so the trick is lost. 0117 does match Komaki's S01 intro (S01_1-0125). - Keep C09; C11 "1: "Sakura" as in sakura-flower" or another wording that's clearly different.
+- [ ] S26_1-0125/C12-C14 - 俺 / 俺様 / オレ - "Ore / Ore-sama / Ore (in katakana)" works for fansub style, but option 3 is a joke about writing script that English players can't see - fine as is; maybe "Ore (katakana)" if the menu is tight.
+- [ ] S26_2-0019 - それだけでいいんだって思えなくなって - "couldn't believe" is a bit stiff for Misato's confession - "that I couldn't feel that was enough anymore...".
+- [ ] Q1: "Hello." matches S01_1-0087.
+- [ ] Q2: "Sakura as in cherry blossom" matches S01_1-0125.
+- [ ] Q4: "New guy" matches S01_1-0238.
+- [ ] Kyouichi: brash.
+- [ ] Kyouko: hammy host, old-man act, Kansai "Zat so?".
+- [ ] Urami: keeps the ~.
+- [ ] Misato and Komaki: confessions keep their emotional build, both accept and reject branches.
+- [ ] Daigo: defends Sakurai, which keeps his crush on her.
+- [ ] S19_2-1136 - あの方の元には…十一の神将をおいてきました - "with that person": this chapter also uses "THAT PERSON" / "that person" for the villain (0754, 1178, 1207, 3-0016), so a player can read it as the villain - "I left the eleven Heavenly Generals other than Fuyou with Akizuki-sama."
+- [ ] S19_3-0096 / S19_3-0167 - あの方さえ無事なら - same clash with the villain's "that person" - "so long as Akizuki-sama is safe," (or "that one", as 3-0122 already uses).
+- [ ] S19_2-1178 → 1180 - Douma: あの方の助力 / Murasame: あの御方とかいう奴 - Murasame quotes "great one" back, but in this branch Douma just said "that person", so the callback misses. The other branch (1066) says "that great one" - "...and the aid of that great one..."
+- [ ] S19_2-1176 - 滾々と重なる我が一族の怨恨 - the first sentence is complete, so 1177's "that I should at last avenge it" has nothing to attach to - match 1064: "The grudge of my clan, welling up layer upon layer since the bitter regret of our founder, Lord Douman--"
+- [ ] S19_2-1191/1192 - とりあえずあんたちには / 死んでもらおうかしら - "for now, you guys / die for me" isn't grammatical - "for now, I'll have you guys / die for me." (as in 1080)
+- [ ] S19_2-0694 / 1221 / 1245 - 星神の呪い - "star gods" (plural) in 0694, then Kyouichi's callback in 1221 says "star god's" - use one form in both: "cursed by the star god".
+- [ ] S19_2-1242/1243 - 啓司 (=啓示) が天に現れた - "a message that... / such a revelation appeared" says the same thing twice - "A few years ago, a revelation appeared in the heavens: someone... dear to me would die with their dreams unfulfilled."
+- [ ] S19_2-0803 / 0829 - 《あの方》ってのは - "And this <that person>..." reads awkwardly - 'And this "that person" he mentioned...'
+- [ ] S19_2-0841/0842 - 武蔵山 …でごわす - his sumo-speak verbal tic is lost; the lines sound neutral - add a light marker, e.g. "Even I was surprised, I tell ya."
+- [ ] S19_2-0887 - 御門 フッ - "Hmph...", while every other Mikado フッ is "Heh." - "Heh..."
+- [ ] S19_2-0958/0966/0974/0953 - "Mikado--." "No--." "As you wish--." "then I--." - stray full stop after the dash - drop the "."
+- [ ] S19_2-1030 vs 1129 - ごあんな～い - "right this waaay--" in one branch, "right this way--" in the other - use "waaay" in both.
+- [ ] Tomoaki's laugh is spelled three ways: "Ohohoho" (0692), "Oh-ho-ho" (1008), "Oh ho ho" (1208) - pick one spelling.
+- [ ] The Masaki reveal at 0948 ("The woman I fell for") and 0967 ("my lady") matches the Japanese, which marks it with emphasis dots.
+- [ ] The party head-counts (7 / 6 / 8) agree within each branch.
+- [ ] The "queen" gag keeps its punchlines.
+- [ ] Mikado (haughty), Murasame (easy-going, cocky) and Fuyou (formal) keep their voices all chapter.
+- [ ] TALK-18-09-04 / TALK-18-09-23 - 自信をくれ, and Kisaragi's reply 自信とは、自分を信じると書く - the choice says "nerve" but the reply explains "confidence", so the reply no longer follows from the choice - choice: `Give me confidence` (or `Confidence`, if the cell limit is tight).
+- [ ] S19_3-0284..0289 - Ryuuzan: "(I will tell you of) the battle 17 years ago... and of your birth" - 0287 "And of how you--" hangs, because no line before it says "tell you of" - 0283 `It seems the time has come to tell you the truth...`, 0284 `Of what happened 17 years ago--`.
+- [ ] TALK-18-16-23 - 大宇宙学園 - EN says "Oozora High", but the glossary has 大宇宙学園 = Oozora Academy - `Oozora Academy's entrance exam is just an essay and interview!...`.
+- [ ] TALK-18-15-09 - Kurosaki, そ・・・そうかそうかッ！！ - "R-Really, really!!" reads stiff, and his hammy pride gets lost - `S-So that's how it is!! So you're a fan of mine...`.
+- [ ] **Voices:** Murasame's easy cockiness, Ryuuzan's measured old-man speech, Mikado's haughtiness and the archaic speech of the man who kills Douma all hold.
+- [ ] **Continuity:** Kyouichi's "old geezer" is the same in the scene and in TALK. The Murasame and Mikado branches repeat lines as alternatives, which is expected.
+- [ ] **Reveal:** the hero's birth is only foreshadowed, and Ryuuzan's telling cuts off before anything is said.
+- [ ] S21_3-0011 - あたし・・・あなたを・・・ - the EN adds "I'm going to", which states an intent the JP only hints at, and it reads clumsily - `I... you......`
+- [ ] S21_3-0023/0024 - そいつがいうの。あたしに・・・あなたを―― - "telling me to...... You... you------" breaks the grammar across the two lines - `She keeps telling me... telling me...... / To... you------`
+- [ ] S21_3-0085/0086 - 記憶も混乱…わからないトコロが多くてとまどう - two "so" clauses in a row and "confused" twice - `The shock left his memory a little muddled, / so there's a lot he won't know, and he may feel lost.`
+- [ ] S21_3-0346 - 亮・一 (emphasis dots) - in this other world Umon and Karasu are friends, and the dots flag that to the player. The emphasis is lost; this chapter puts emphasised words in caps elsewhere (0649 "THIS me") - `Let's go, RYOUICHI.`
+- [ ] S21_3-0620/0622/0630 - 兄・さ・ん, も・の, あ・い・つ・ら (emphasis dots) - the dots mark the twist that her brother is Shirou, and the EN drops them - `Stop it... NII-SAN.` / `I'm not your PROPERTY, Nii-san!` / `you're being deceived by THEM!`
+- [ ] S21_3-0302 - あらら・・・大丈夫？ - "Oh dear" sounds too prim for Komaki - `Yikes... you okay?`
+- [ ] S21_3-0290 - 尋常じゃなかったぜ――― - uses "---" where the rest of the chapter uses "--" - `She was in a real / panic, too--`
+- [ ] Lines replayed from the prologue match the S01 English: the name explanations, Madonna, crash and burn, rotten fruit.
+- [ ] The hero's name order follows the ruling.
+- [ ] The S21_2-1628..1632 jumps are alternative replies to a choice, not continuity breaks.
+- [ ] The ending scene exists in two versions (Sayo's lines in one, Misato's in the other); both are consistent.
+- [ ] Shirou switching to archaic speech at 0663-0666 matches the JP shift.
+- [ ] Rikudou's possessed speech uses no thou.
+- [ ] S22_2-0125 - マリア¦先«・»¦生«・»と同様に (先生 marked with emphasis dots) - Inugami corrects himself from "her" to "Maria-sensei" to honour her as a teacher, but the stress is lost. The chapter already shows emphasis dots in caps ("HUMAN" 1450, "ALL" 0136). - "like Maria-SENSEI, have thought of you kids as my dear students."
+- [ ] S22_2-0121 - 無にするつもりか - "make it count for nothing" is awkward. - "are you going to let it all be for nothing...?"
+- [ ] S22_2-0059 - 最後に・・・ひとつだけ聞かせて - "One last thing... let me hear just one thing--" says "one thing" twice. - "Before the end... tell me just one thing--"
+- [ ] S22_2-0292 - 本当に・・・これが最後だな - "the last one" is vague. - "this really is... the last time."
+- [ ] **Continuity:** Sayo's exit, Anko's parting, the meeting time, the Maria reveal and death, the masked "男の声" then Inugami, and the four reunion branches all follow.
+- [ ] **Callbacks:** "that man" (Yagyuu) is kept apart from あの男«ひと» = "that person" (0013), which Inugami answers in 0104. The "for the sake of my/your wish" motif holds through 0079. The closing "I loved you..." lands.
+- [ ] **Voices:** Kyouichi, Komaki, Misato, Daigo and Inugami all stay in character.
+- [ ] S24_1-0145 - おっと、逃がさねェぜ (the punk's line, word for word Yatsurugi's line at S24_1-0028) - the Japanese repeats Yatsurugi's line on purpose, but the two English lines differ, so the echo is lost - "Whoa, you're not getting away." (same as 0028)
+- [ ] S24_1-0423 - 男の客に対する虫除けには、なるか (at least he'll keep men from pestering my sister) - "keep the male customers away" sounds like he's driving away business, so the joke is muddled - "At least you'll work as bug spray against guys hitting on her."
+- [ ] S24_1-0573..0575 - 人が目に見えないというのは… (when people call something "unseen"…) - the subject flips from "you" (0573) to "them/they" (0574-0575) - 0573 "When people say a thing's unseen, it only means they can't grasp it and give it form" / 0574 "right here in front of their eyes."
+- [ ] S24_2-0026 - 摩紀ちゃんに、よろしくな (give Maki-chan my regards) - "I said hi" is too light for a farewell he's slipping away from - "Give Maki-chan my best. Tell her the food was great--"
+- [ ] TALK-23-17-37 - 先輩や京一先輩の足手纏いにならないように (not to be a burden to Senpai or Kyouichi-senpai) - "hold back you" is ungrammatical - "I'll be careful not to slow you or Kyouichi-senpai down."
+- [ ] S24_A (recap) - not a translation issue. The Japanese recap is the Karasu/Umon recap from the early Shibuya arc, which doesn't match this Kyouichi side chapter. Worth checking whether the game really shows this recap here or `tools/story.py` mapped the wrong recap.
+- [ ] The master's "Don't forget, Kyouichi… this scenery… the radiance that dwells in your heart" (0402-0410) comes back word for word as Kyouichi's farewell to Akira (S24_2-0052..0056).
+- [ ] Kyouichi's "it's obvious before I even try" (0469) is echoed in Akira's "you've already lost before you even try" (0503).
+- [ ] 護る is translated "protect" throughout, so that thread holds.
+- [ ] 負け犬 is "loser" every time.
+- [ ] The "pochitive" gag and the nurse-uniform joke both land.
+- [ ] All choice replies match their choices.
+- [ ] **S22_1-1413** - JP: ワタシは、アナタを・・・・・・ (her cut-off confession) - "I... you......" reads as garbled. This is the setup that S22_2-0314 "I loved you..." pays off, so it should read as a clear confession left unfinished. - Suggest: "I... I've always... you......" or "I... toward you, I......"
+- [ ] **S22_1-1303** - JP: 岩山先生と約束がありますから (she has an appointment with Iwayama) - "I promised Iwayama-sensei." doesn't say what she promised, so it hangs. - Suggest: "Yes... I have plans with Iwayama-sensei."
+- [ ] **S22_2-0099** - JP: 人の《想いの力》 - "human" was dropped. Inugami, a creature of darkness, is marvelling at what *humans* can do, which is the theme of 0109, 0118 and 0128. - Suggest: "Who'd have thought the <Power of Feeling> in humans could be this strong."
+- [ ] **S22_2-0125** - JP: マリア¦先«・»¦生«・» (emphasis dots on 先生) - He corrects "her" to "Maria-*sensei*", but the emphasis is lost. The chapter shows dot-emphasis in caps elsewhere (1450 HUMAN, 0136 ALL). - Suggest: "like Maria-sensei-- a TEACHER-- have thought of you kids as my dear students." Or leave as is.
+- [ ] **S22_2-0292** - JP: 本当に・・・これが最後だな (Daigo) - "the last one" is vague. - Suggest: "this really is... the end of the road." or "...the final fight."
+- [ ] Branch replies (Sayo's yes/no, Kyouko's answers, the Misa/Mikado alternates, the Kyouichi/Misato/Komaki/Daigo meet-ups) don't read as continuity breaks.
+- [ ] Maria's arc holds together: the reveal, her "good teacher" callback and "I loved you".
+- [ ] あの男«ひと» (0013) is kept vague ("that person").
+- [ ] 男の声 (the unnamed male voice) only becomes Inugami at 0096, and his voice matches before and after.
+- [ ] Each friend's voice stays true in their goodbye scene (Kyouichi slangy, Misato soft, Komaki bubbly, Daigo steady).
