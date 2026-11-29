@@ -10,9 +10,13 @@
 - Scenario control codes: per script, the command lines (ASCII-only) are the same sequence, the name variables the
   same multiset, every terminator kind but the added box break 'wc' the same count; a flow changes only inside its
   choice slots.
-- EXE: romdiff.py with build/writes-exe.txt (no overlapping or stray writes) and per-writer regions: string pools and
-  spare glyph slots for strings, code writes only inside one word (pointer immediates) for the string repointer.
+- EXE: romdiff.py with build/writes-exe.txt (no overlapping or stray writes; direct writers log through font.put() with
+  the bytes they expect, the string repacker and armips as their changed runs) and per-writer allowed regions
+  (writer_regions(): tables, hook sites, namepairs.asm's armips listing; strings: pools, spare glyph slots, pointer
+  immediates). No original branch or jump lands strictly inside a code write (TARGET_OK: checked by hand).
+- Fails when build/ is older than script/en or tools/ (a stale build would pass).
 """
+import bisect
 import collections
 import re
 import subprocess
@@ -41,8 +45,9 @@ def leaves(n):
     orig, built = ROOT / f'work/disc{n}/tree', ROOT / f'work/romcheck/disc{n}'
     if built.exists():
         subprocess.run(['cmd', '/c', 'rmdir', '/s', '/q', str(built)], check=True)
-    subprocess.run([MKPSX / 'dumpsxiso.exe', '-x', built, ROOT / f'build/tmgk-en-disc{n}.cue'], check=True,
-                   capture_output=True)
+    # -s: the layout XML goes under work/, not into the cwd
+    subprocess.run([MKPSX / 'dumpsxiso.exe', '-x', built, '-s', ROOT / f'work/romcheck/disc{n}.xml',
+                    ROOT / f'build/tmgk-en-disc{n}.cue'], check=True, capture_output=True)
     a, b = files(orig), files(built)
     ERR.extend(f'disc{n}: file set differs: {sorted(set(a) ^ set(b))[:5]}' for _ in [0] if set(a) != set(b))
     changed = 0
@@ -68,7 +73,8 @@ def arc_leaves(name, old, new):
         return
     if not re.match(r'S\d\d_[0-9A-Z]+$', Path(name).stem):
         return      # text tables (EVENT, ITEM, TALK, COMBO): every entry may hold text
-    text = {len(eo) - 1, len(eo) - 2}
+    ti = TEXT_INDEX[Path(name.split(':', 1)[1]).as_posix()]
+    text = {ti, ti - 1}     # text and flow (control_codes() reads the same indices)
     for i, (x, y) in enumerate(zip(eo, en)):
         if x.rstrip(b'\0') != y.rstrip(b'\0') and i not in text and not tim.scan(x):
             ERR.append(f'{name}: entry {i} changed (not text, flow or picture)')
@@ -126,29 +132,118 @@ def exe_writes():
                         ROOT / 'build/writes-exe.txt'], capture_output=True, text=True)
     if r.returncode:
         ERR.append('romdiff: ' + (r.stdout + r.stderr).strip()[-600:])
-    offs = [font.offset(int.from_bytes(c.encode('cp932'), 'big')) for c in glyphs.POOL]
-    glyph = range(min(offs), max(offs) + font.SIZE)
     data = orig.read_bytes()
-    n = 0
-    for line in (ROOT / 'build/writes-exe.txt').read_text('utf-8').splitlines():
-        o, a, _, by = line.split(' ', 3)
-        o, k = int(o, 16), len(a) // 2
-        pool = any(p <= o and (q is None or o + k <= q) for p, q in exe.POOLS)
-        in_glyphs = o in glyph and o + k - 1 in glyph
-        if by == 'exe strings' and not (pool or in_glyphs):
+    slots = {font.offset(int.from_bytes(c.encode('cp932'), 'big')) for c in glyphs.POOL}
+    base = font.LEVEL2 - font.EXE_BASE    # pool slots are level-2 glyphs: a write may span adjacent spare slots
+    in_slot = lambda o, k: all(x - (x - base) % font.SIZE in slots for x in range(o, o + k))     # noqa: E731
+    allowed = {by: merged(r) for by, r in writer_regions().items()}
+    log = [(int(o, 16), len(a) // 2, by) for o, a, _, by in
+           (line.split(' ', 3) for line in (ROOT / 'build/writes-exe.txt').read_text('utf-8').splitlines())]
+    for o, k, by in log:
+        if by == 'exe strings':
+            if any(p <= o and o + k <= q for p, q in exe.POOLS) or in_slot(o, k):
+                continue
             w = int.from_bytes(data[o & ~3:(o & ~3) + 4], 'little')
             # a repointed reference: lui/addiu/ori immediate, or a pointer word in a table
             if o // 4 != (o + k - 1) // 4 or not (w >> 26 in (0x0F, 0x09, 0x0D, 0x08) or w >> 24 == 0x80):
                 ERR.append(f'exe strings: write at {o:X} (+{k}) is not a string, glyph slot or pointer')
-        if by == 'pair glyphs' and not in_glyphs:
-            ERR.append(f'pair glyphs: write at {o:X} outside the glyph table')
-        n += 1
-    print(f'EXE: {n} logged writes')
+        elif by not in allowed:
+            ERR.append(f'{by}: writer has no allowed regions in romcheck.py')
+        elif not (any(p <= o and o + k <= q for p, q in allowed[by]) or by in SLOT_WRITERS and in_slot(o, k)):
+            ERR.append(f'{by}: write at {o + font.EXE_BASE:X} (+{k}) outside its allowed regions')
+    branch_targets(data, log, allowed['namepairs.asm'])
+    print(f'EXE: {len(log)} logged writes, {len(allowed)} writers region-checked')
+
+
+def merged(regions):
+    out = []
+    for p, q in sorted(regions):
+        if out and p <= out[-1][1]:
+            out[-1][1] = max(out[-1][1], q)
+        else:
+            out.append([p, q])
+    return out
+
+
+SLOT_WRITERS = {'pair glyphs', 'blood', 'statlabels'}   # writers that may fill spare pair-pool glyph slots
+
+
+def writer_regions():
+    """{writer: [(start, end) file offsets]}: the tables and hook sites each EXE writer may touch."""
+    import build
+    import emotions
+    import statlabels as sl
+    f = lambda a, n: (a - font.EXE_BASE, a - font.EXE_BASE + n)      # noqa: E731
+    np = [f(font.LEVEL2 + r.start * font.SIZE, len(r) * font.SIZE) for r in font.NAME_RUNS]
+    # namepairs.asm: its glyph runs, plus every instruction armips emitted outside them (build/namepairs.lst)
+    for line in (ROOT / 'build/namepairs.lst').read_text('utf-8-sig').splitlines():
+        m = re.match(r'([0-9A-F]{8}) {4}(\S+)', line)
+        if not m:
+            continue
+        a = int(m.group(1), 16)
+        if not any(p <= a - font.EXE_BASE < q for p, q in np):
+            if m.group(2).startswith('.'):
+                ERR.append(f'namepairs.asm: data directive at {a:X} outside its glyph runs')
+            np.append(f(a, 4))
+    return {
+        'emotions': [f(emotions.ADDR, 18)],
+        'statlabels': [f(sl.ADDR_RANGE, 5), f(sl.ADDR_RESIST, 5), f(sl.MARKS_LUI, 8), f(sl.LABEL_U, 4)],
+        'blood': [f(build.BLOOD_TABLE, 4 * len(build.BLOOD_OLD)), f(0x8002DE10, 8)],
+        'map menu widths': [f(exe.MAP_MENU_WIDTHS, len(exe.MAP_MENU))],
+        'EXE_PATCH': [f(a, 4) for a, _, _ in build.EXE_PATCH],
+        'pair glyphs': [],
+        'namepairs.asm': np,
+    }
+
+
+# branch targets inside a write span checked by hand: the span keeps an instruction at each target
+TARGET_OK = {0x8002B61C: 'namepairs.asm stone texture u: instruction-for-instruction rewrite'}
+
+
+def branch_targets(data, log, asm):
+    """A code hook must not swallow a branch target: no branch or jump in the original EXE whose own word is kept may
+    land strictly inside a code write span (not its first word)."""
+    # string repointing rewrites single immediates; from the font tables (LEVEL1) on, the EXE is data. armips is
+    # logged per changed byte run, so its spans are its listing's instruction blocks instead
+    code = [(o, o + k) for o, k, by in log if by not in ('exe strings', 'namepairs.asm')] + \
+        [tuple(r) for r in asm]
+    code = [(o, e) for o, e in code if o < font.LEVEL1 - font.EXE_BASE]
+    written = set()
+    for o, k, _ in log:
+        written.update(range(o // 4, (o + k + 3) // 4))
+    starts = sorted(code)
+    data_start = font.LEVEL1 - font.EXE_BASE
+    hits = set()
+    for pc in range(0x800, data_start, 4):
+        if pc // 4 in written:
+            continue
+        w = int.from_bytes(data[pc:pc + 4], 'little')
+        op = w >> 26
+        if op in (2, 3):
+            t = ((pc + font.EXE_BASE + 4) & 0xF0000000 | (w & 0x3FFFFFF) << 2) - font.EXE_BASE
+        elif op in (1, 4, 5, 6, 7, 20, 21, 22, 23):
+            t = pc + 4 + ((w & 0xFFFF) ^ 0x8000) * 4 - 0x20000
+        else:
+            continue
+        i = bisect.bisect_left(starts, (t, 0)) - 1     # the last span starting strictly before t
+        if i >= 0 and t < starts[i][1]:
+            hits.add((t + font.EXE_BASE, pc + font.EXE_BASE))
+    for t, pc in sorted(hits):
+        if t not in TARGET_OK:
+            ERR.append(f'branch at {pc:X} lands inside a code write at {t:X} (hook swallows a target)')
+    print(f'branch targets: {len(hits)} inside code writes, all checked' if all(t in TARGET_OK for t, _ in hits)
+          else f'branch targets: {len(hits)} inside code writes')
 
 
 if __name__ == '__main__':
     if sys.argv[1:]:
         sys.exit(__doc__)
+    TEXT_INDEX = {path: ti for _, path, _, ti in sc.scripts()}
+    built = min((ROOT / f'build/tmgk-en-disc{d}.bin').stat().st_mtime for d in (1, 2))
+    src = max(p.stat().st_mtime for g in ('script/en/*.json', 'tools/*.py', 'tools/*.asm', 'tools/*.tbl')
+              for p in ROOT.glob(g) if p.name not in ('romcheck.py', 'check.py'))
+    if src > built:
+        sys.exit('romcheck: build/ is older than script/en or tools/: run tools/build.py first')
     ERR += [f'overflow (left Japanese): {e}' for e in (ROOT / 'build/overflow.txt').read_text('utf-8').splitlines()]
     for d in (1, 2):
         leaves(d)

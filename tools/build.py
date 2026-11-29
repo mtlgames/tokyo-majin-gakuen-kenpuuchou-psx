@@ -138,16 +138,14 @@ def blood(exe: bytearray, slots):
     at = []
     for i, s in enumerate(BLOOD):
         o = slots[i // 2] + 8 * (i % 2)
-        exe[o:o + 8] = s.encode('ascii').ljust(8, b'\0')
+        font.put(exe, o, s.encode('ascii').ljust(8, b'\0'), 'blood')
         at.append(o + font.EXE_BASE)
     for i, (old, new) in enumerate(zip(BLOOD_OLD, at)):
-        o = BLOOD_TABLE - font.EXE_BASE + 4 * i
-        assert exe[o:o + 4] == old.to_bytes(4, 'little'), hex(BLOOD_TABLE + 4 * i)
-        exe[o:o + 4] = new.to_bytes(4, 'little')
-    o = 0x8002DE10 - font.EXE_BASE    # lui a2, 0x8010 / addiu a2, a2, 0x3c18
-    assert exe[o:o + 8] == bytes.fromhex('1080063c183cc624')
-    exe[o:o + 8] = ((0x3C060000 | (at[4] + 0x8000) >> 16).to_bytes(4, 'little') +
-                    (0x24C60000 | at[4] & 0xFFFF).to_bytes(4, 'little'))
+        font.put(exe, BLOOD_TABLE - font.EXE_BASE + 4 * i, new.to_bytes(4, 'little'), 'blood',
+                 expect=old.to_bytes(4, 'little'))
+    font.put(exe, 0x8002DE10 - font.EXE_BASE, (0x3C060000 | (at[4] + 0x8000) >> 16).to_bytes(4, 'little') +
+             (0x24C60000 | at[4] & 0xFFFF).to_bytes(4, 'little'), 'blood',
+             expect=bytes.fromhex('1080063c183cc624'))      # lui a2, 0x8010 / addiu a2, a2, 0x3c18
 STATUS_PX = 108                 # status header name sprite (9 cells from x+10; the date starts just after)
 
 
@@ -168,10 +166,14 @@ def name_pairs(exe: bytearray, captions: bytes, cards: bytes, status: bytes) -> 
     exe[o:o + STAT_TAB] = status.ljust(STAT_TAB, b'\0')
     f = ROOT / 'work/namepairs.exe'
     f.write_bytes(exe)
-    subprocess.run([ROOT / 'tools/armips/armips.exe', ROOT / 'tools/namepairs.asm', '-strequ', 'EXE', f.as_posix(),
-                    '-equ', 'REGION', hex(font.NAME_REGION), '-equ', 'CODE', hex(font.NAME_CODE),
-                    '-equ', 'LONG', hex(font.LONG_REGION), '-equ', 'CARDS', hex(font.CARD_REGION),
-                    '-equ', 'STAT', hex(font.STAT_REGION)], check=True)
+    (ROOT / 'build').mkdir(exist_ok=True)
+    # -temp: the listing (address per emitted line) romcheck.py takes namepairs' allowed regions from
+    r = subprocess.run([ROOT / 'tools/armips/armips.exe', ROOT / 'tools/namepairs.asm', '-strequ', 'EXE', f.as_posix(),
+                        '-equ', 'REGION', hex(font.NAME_REGION), '-equ', 'CODE', hex(font.NAME_CODE),
+                        '-equ', 'LONG', hex(font.LONG_REGION), '-equ', 'CARDS', hex(font.CARD_REGION),
+                        '-equ', 'STAT', hex(font.STAT_REGION), '-temp', ROOT / 'build/namepairs.lst'],
+                       capture_output=True, text=True)
+    assert r.returncode == 0 and 'warning' not in r.stdout + r.stderr, 'armips: ' + r.stdout + r.stderr
     return f.read_bytes()
 
 
@@ -392,50 +394,43 @@ def _all():
         else:
             runs.append([o, n])
     pairs = len(glyphs.PAIRS)
-    orig = prev = bytes(exe)
-    writes = []
+    font.ORIG, font.WRITES = bytes(exe), []
 
-    def logged(by):     # each stage's changed bytes -> the write log (romdiff.py --writes: overlaps, stray bytes)
-        nonlocal prev
+    def diffed(before, by):
+        """Log a black-box stage (string repacker, armips) as its changed runs; romcheck.py checks them against the
+        stage's allowed regions. Every other writer logs itself through font.put()."""
         cur = bytes(exe)
         k = 0
         while k < len(cur):
-            if cur[k] == prev[k]:
+            if cur[k] == before[k]:
                 k += 1
                 continue
             e = k
-            while e < len(cur) and cur[e] != prev[e]:
+            while e < len(cur) and cur[e] != before[e]:
                 e += 1
-            writes.append(f'{k:X} {orig[k:e].hex()} {cur[k:e].hex()} {by}')
+            font.WRITES.append(f'{k:X} {font.ORIG[k:e].hex()} {cur[k:e].hex()} {by}')
             k = e
-        prev = cur
     exe = bytearray(exe_str.rebuild(exe, new, spare=runs))
-    logged('exe strings')
+    diffed(font.ORIG, 'exe strings')
     assert len(glyphs.PAIRS) == pairs, 'a pair code was taken after its glyph slot went to EXE strings'
     emotions.patch(exe, emo)
-    logged('emotions')
     # map menu (0x8003E88C): each row blits this many px of its label, centred in 72; 集合し showed only 集合
     for i, mid in enumerate(exe_str.MAP_MENU):
         if mid in new:
-            exe[exe_str.MAP_MENU_WIDTHS - font.EXE_BASE + i] = min(72, len(new[mid]) // 2 * 12)
-    logged('map menu widths')
+            font.put(exe, exe_str.MAP_MENU_WIDTHS - font.EXE_BASE + i, bytes([min(72, len(new[mid]) // 2 * 12)]),
+                     'map menu widths')
     for addr, old, new in EXE_PATCH:
-        o = addr - font.EXE_BASE
-        assert exe[o:o + 4] == old.to_bytes(4, 'little'), hex(addr)
-        exe[o:o + 4] = new.to_bytes(4, 'little')
-    logged('EXE_PATCH')
+        font.put(exe, addr - font.EXE_BASE, new.to_bytes(4, 'little'), 'EXE_PATCH', expect=old.to_bytes(4, 'little'))
     blood(exe, blood_slots)
-    logged('blood')
     statlabels.patch(exe, marks, mark_slots)
-    logged('statlabels')
     for pair, ch in glyphs.PAIRS.items():
-        o = font.offset(int.from_bytes(ch.encode('cp932'), 'big'))
-        exe[o:o + font.SIZE] = font.pack(glyphs.pair_rows(pair))
-    logged('pair glyphs')
+        font.put(exe, font.offset(int.from_bytes(ch.encode('cp932'), 'big')), font.pack(glyphs.pair_rows(pair)),
+                 'pair glyphs')
+    before = bytes(exe)
     exe = bytearray(name_pairs(exe, captions, cards, status))
-    logged('namepairs.asm')
+    diffed(before, 'namepairs.asm')
     (ROOT / 'build').mkdir(exist_ok=True)
-    (ROOT / 'build/writes-exe.txt').write_text('\n'.join(writes) + '\n', 'utf-8')
+    (ROOT / 'build/writes-exe.txt').write_text('\n'.join(font.WRITES) + '\n', 'utf-8')
     out['SLPS_014.32'] = out['SLPS_014.33'] = bytes(exe)
     print(len(glyphs.PAIRS), 'letter pairs of', len(glyphs.POOL))
     left = {t['pix'] for d in out.values() for t in bgtext.tim.scan(d)} & set(table)

@@ -120,7 +120,5 @@ assert all(len(r) == 11 and all(len(x) == 12 for x in r) for r in ROWS)
 
 def patch(exe: bytearray, codes):
     """codes: the 9 borrowed kanji (glyphs.pair_code(r) for r in ROWS), taken before the spare glyphs go to strings."""
-    from font import EXE_BASE
-    o = ADDR - EXE_BASE
-    assert exe[o:o + 18].decode('cp932') == '愛同喜友悩悲怒冷無', 'emotion row moved'
-    exe[o:o + 18] = ''.join(codes).encode('cp932')
+    from font import EXE_BASE, put
+    put(exe, ADDR - EXE_BASE, ''.join(codes).encode('cp932'), 'emotions', expect='愛同喜友悩悲怒冷無'.encode('cp932'))

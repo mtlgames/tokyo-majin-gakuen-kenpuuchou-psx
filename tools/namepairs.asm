@@ -543,6 +543,7 @@ exp_wide:                       ; args and stack as 0x8004E83C (reads 0x10(sp) a
     addiu   t1, zero, 0x44
     sw      t1, 0(t0)
     lw      ra, 4(t0)
+    nop                         ; load delay: jr would read the stale ra
     jr      ra
     nop
 .if . > LONGBUF

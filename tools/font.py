@@ -15,6 +15,18 @@ W, H, SIZE = 12, 11, 22
 # (748 B: code, buffer, table; D27)
 NAME_RUNS = range(3228, 3269), range(3276, 3301), range(3040, 3081), range(2854, 2885), range(2618, 2652)
 NAME_REGION, NAME_CODE, LONG_REGION, CARD_REGION, STAT_REGION = (LEVEL2 + r.start * SIZE for r in NAME_RUNS)
+ORIG = b''      # the clean original EXE (build.py sets it): put() logs against it, never the work buffer
+WRITES = []     # build/writes-exe.txt lines (romdiff.py --writes)
+
+
+def put(exe: bytearray, off: int, data: bytes, by: str, expect: bytes = None):
+    """Every direct EXE write: logs offset, the original's bytes, the new bytes and the writer. expect: the bytes the
+    writer means to replace, checked against the clean original (a moved or already-patched site fails here)."""
+    old = ORIG[off:off + len(data)]
+    assert len(old) == len(data), f'{by}: write at {off:X} past the end'
+    assert expect is None or old == expect, f'{by}: {off:X} holds {old.hex()}, expected {bytes(expect).hex()}'
+    WRITES.append(f'{off:X} {old.hex()} {bytes(data).hex()} {by}')
+    exe[off:off + len(data)] = data
 
 
 def jis_index(code: int) -> tuple:

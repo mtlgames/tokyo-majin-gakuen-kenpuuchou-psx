@@ -64,32 +64,30 @@ GLYPHS = [*column('RANGE'), *column('RESIST'), big('S'), big('W'), *label(WEAK)]
 def patch(exe: bytearray, codes, slots):
     """codes: glyphs.pair_code(g) for g in GLYPHS (taken before the spare glyphs go to strings); slots: 2 spare glyph
     slots (file offsets, 22 bytes each) for the 4-cell string and the cave."""
-    from font import EXE_BASE
+    from font import EXE_BASE, put
     for addr, ja, (a, b) in ((ADDR_RANGE, '射\r界', codes[0:2]), (ADDR_RESIST, '耐\r性', codes[2:4])):
-        o = addr - EXE_BASE
-        assert exe[o:o + 5].decode('cp932') == ja, f'{ja!r} moved'
-        exe[o:o + 5] = f'{a}\r{b}'.encode('cp932')
+        put(exe, addr - EXE_BASE, f'{a}\r{b}'.encode('cp932'), 'statlabels', expect=ja.encode('cp932'))
     o = ADDR_MARKS - EXE_BASE
     assert exe[o:o + 7].decode('cp932') == '強弱点\0'
     s = slots[0]
-    exe[s:s + 9] = ''.join(codes[4:8]).encode('cp932') + b'\0'
+    put(exe, s, ''.join(codes[4:8]).encode('cp932') + b'\0', 'statlabels')
     _hilo(exe, MARKS_LUI, 4, s + EXE_BASE)
     c = (slots[1] + 3) & ~3
     assert c + 12 <= slots[1] + 22
-    for i, w in enumerate((0x240300DC, 0x03E00008, 0xA7A30020)):   # addiu v1, zero, 0xdc / jr ra / sh v1, 0x20(sp)
-        exe[c + 4 * i:c + 4 * i + 4] = w.to_bytes(4, 'little')
-    o = LABEL_U - EXE_BASE
-    assert exe[o:o + 4] == (0xA7B70020).to_bytes(4, 'little')      # sh s7, 0x20(sp) -> jal cave (v1 is free here)
-    exe[o:o + 4] = (0x0C000000 | (c + EXE_BASE) >> 2 & 0x3FFFFFF).to_bytes(4, 'little')
+    # addiu v1, zero, 0xdc / jr ra / sh v1, 0x20(sp)
+    put(exe, c, b''.join(w.to_bytes(4, 'little') for w in (0x240300DC, 0x03E00008, 0xA7A30020)), 'statlabels')
+    # sh s7, 0x20(sp) -> jal cave (v1 is free here)
+    put(exe, LABEL_U - EXE_BASE, (0x0C000000 | (c + EXE_BASE) >> 2 & 0x3FFFFFF).to_bytes(4, 'little'), 'statlabels',
+        expect=(0xA7B70020).to_bytes(4, 'little'))
 
 
 def _hilo(exe, at, reg, addr):
     """Repoint a lui reg / addiu reg, reg pair at `at` to addr."""
-    from font import EXE_BASE
+    from font import EXE_BASE, put
     o = at - EXE_BASE
     assert exe[o + 2:o + 4] == bytes([reg, 0x3C]) and exe[o + 6:o + 8] == bytes([0x84 if reg == 4 else 0, 0x24])
-    exe[o:o + 4] = (0x3C000000 | reg << 16 | (addr + 0x8000) >> 16 & 0xFFFF).to_bytes(4, 'little')
-    exe[o + 4:o + 8] = (0x24000000 | reg << 21 | reg << 16 | addr & 0xFFFF).to_bytes(4, 'little')
+    put(exe, o, (0x3C000000 | reg << 16 | (addr + 0x8000) >> 16 & 0xFFFF).to_bytes(4, 'little') +
+        (0x24000000 | reg << 21 | reg << 16 | addr & 0xFFFF).to_bytes(4, 'little'), 'statlabels', expect=exe[o:o + 8])
 
 
 if __name__ == '__main__':      # preview: python tools/statlabels.py

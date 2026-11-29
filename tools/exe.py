@@ -19,7 +19,7 @@ ROOT = Path(__file__).resolve().parents[1]
 PATH = 'SLPS_014.32'
 BASE = 0x8000F800                                   # RAM address = file offset + BASE
 GP = 0x80103A58                                     # set at 0x800B1F3C
-POOLS = ((0x800, 0x9000), (0xF4000, None))          # file offsets
+POOLS = ((0x800, 0x9000), (0xF4000, 0xF5800))       # file offsets (the second runs to the end of the EXE)
 STR = re.compile(rb'[^\0]+\0')
 FULL = re.compile(r'[　-ヿ一-鿿！-～]')
 HALF_KANA = re.compile(r'[｡-ﾟ]')
