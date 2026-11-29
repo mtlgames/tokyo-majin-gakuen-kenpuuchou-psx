@@ -90,7 +90,14 @@ Updated at the end of every session. Keep it to what the next session needs; his
      hook (warp.py --cover): reads the parser state once a frame, no --debugger (dynarec), logs every line start
      passed since the last frame, and skips `wNN` script waits ([b+0x156CE] = tick counter, set to NN-1). 08_1
      20k frames: 102 messages (exec hook: 55). What's left per message (~140 frames): XA voice + CD loads (`mi`/`si`
-     lines). Cover mash = r1+circle every 16. build.py writes `build/strings.tsv` (47,108 scenario messages; key =
+     lines). Cover mash = r1+circle every 16.
+     COVERAGE PASS 1 (2026-11-29, build 25dd4aa, `warp.py all --cover --out work/qa/cover --frames 150000 -j 4`,
+     ~1.5 h; keys `work/qa/strings_cover1.tsv`, report `work/qa/cover_report.txt`): 29,655 / 47,108 shown. Full:
+     most _2/_3/_4 parts, S23, S24. Gaps: S01_1 50/1466 (stops at name entry: start from an entry state), all
+     `_A` recaps 0 (OL "story so far": `warp.py --recap` runs, not --cover yet), S25_1/S25_2/S26_1/S26_2 0 (check
+     why: wrong disc, key mismatch or stuck), S21_1-3 / S19_3 / S20_3 low (battles or choices block: final.png per
+     run dir). The rest = branches not taken: force each choice option per run (flow choice records) next. Then
+     CHOICE / TALK / EXE keys in strings.tsv. build.py writes `build/strings.tsv` (47,108 scenario messages; key =
      `scenario.cover_key`: script length 5 hex + byte sum 4 hex + first-line offset 5 hex, from `rebuild(keys=)`);
      `tools/debug/textcover.lua` (exec hook 0x8006A0B0, script byte = [b+0x21790] + flow offset + [b+0x156C0])
      logs the same keys; `warp.py SCENE --cover --cue "build/tmgk-en-disc{disc}.cue" --out work/qa/cover` (adds
@@ -301,7 +308,9 @@ Updated at the end of every session. Keep it to what the next session needs; his
   apart drop in emu.py routes (use `8 right;45 -`). Pair pool may run
   short for the full script (~2,892 codes): fallback = free level-1 kanji codes.
 - **Open bugs:** none.
-- **Waiting on the user:** nothing (D18 newspaper full pages, D19 logo redrawn in English).
+- **Waiting on the user:** (not blocking) allow running jPSXdec (`java -jar tools/jpsxdec/jpsxdec_v2.0/jpsxdec.jar`,
+  downloaded from github m35/jpsxdec v2.0): the auto-mode classifier refused it; needed to replace the FMV credits
+  (Next item 0). Earlier: D18 newspaper full pages, D19 logo redrawn in English.
 - **Gotcha:** a savestate keeps the EXE in RAM (font, pair glyphs, EXE strings): one made on an older build shows
   wrong glyphs (pair codes move between builds) and old menus. Test from a cold boot: `warp.py 01_1 --cue
   build/... --state-out`, mash R1 only to each entry screen (circle types into name slots), there Start, circle,
