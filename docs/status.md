@@ -105,8 +105,15 @@ Updated at the end of every session. Keep it to what the next session needs; his
   (`tools/debug/victory.lua`), all 6 disc prompts SEEN (`tools/debug/discprompt.lua`). FIXED: victory/defeat verse
   English ran under the battle snapshot (lost first letters); boxes moved to x 192. Build f456b670 / 8a09f550,
   check/romcheck/smoke both discs ok, qa_gate waived (verse-only change). Details docs/re/graphics.md.
+- **Done (2026-11-30, newspaper + schedule warnings):** newspaper viewer reached (`tools/debug/mode.lua` MODE=8 from
+  the formation state, `news.lua` + `newsview.py`): all 15 issues SEEN in English. FIXED: issue picker stray glyphs
+  after 12/14 (PADDED), club plaque "News Clut" -> "Press". Schedule warning window (EXE-80010F20..F90) is sized from
+  the string but the text starts after a warning icon, so the last ~1.5 cells clip (JP too: "できませ|"): the
+  one-row warnings now end in 2 blank cells and fit (SEEN "Hero can't make plans!" `work/qa/warnen`, "Unit is
+  required!" `work/qa/news4`). Route to that warning: `warp.py 05_2 --cover --start 28`, ~f12000. Build 9c20bbce /
+  fbd43ea1: smoke both discs, check, romcheck ok; qa_gate waived (EXE strings only). Formation state remade on it.
 - **Phase:** 8. QA in the emulator (phase 7 done 2026-11-29; review fixes 2026-11-29). NEXT (in order): graphics
-  gate per docs/re/graphics.md "Seen in game": newspaper, S05_2 whispers /
+  gate per docs/re/graphics.md "Seen in game": S05_2 whispers (tried, see graphics.md) /
   S05_1 / S10_1 pictures; then stress saves' menu sheets. Older list:
   (c) remaining Japanese list below; then the done-when items not yet met: graphics rows (chapter cards, game
   over, credits/ending) seen in a zoomed cold-boot shot reached by warping; stress saves' menu sheets. Done this phase so far:

@@ -42,7 +42,11 @@ TABLES = ((0x80103D60, 0x80103DF8), (0x80104E50, 0x80104EDC))
 FIELDS = {(0x80103B48, 0x80103BD0): 20, (0x80010C6C, 0x80010C70): 20, (0x80104AF4, 0x80104B84): 7}
 # drawn as many cells as the Japanese (all padded with 　): shorter English is space-padded, or the bytes after its
 # NUL show as stray glyphs (hometown list "Akita り", seen 2026-10-27): prefectures, hometown/birthday tabs
-PADDED = ((0x80017AEC, 0x80017D20), (0x80017D2C, 0x80017D68))
+# + newspaper issue picker 拾伍..拾壱 (2 cells; "12" left "12oo", seen 2026-11-30)
+PADDED = ((0x80017AEC, 0x80017D20), (0x80017D2C, 0x80017D68), (0x80104838, 0x80104860))
+# strips whose draw drops each cell's last pixel column like dialogue. The destination plaque 新聞部 does too ("News
+# Clut", 2026-11-30): only "Press" fits its 3 cells that way, as pairs, so it needs no entry here.
+DROP_COL = set()
 TABS = (0x80017D2C, 0x80017D68)     # the PADDED tab labels (Hometown, Done, Blood, Day, Month): centred in the tab
 # battle map menu (pointer table 0x800F65E8) and its row widths in px (bytes; build.py sets them from the English)
 MAP_MENU = ('EXE-80011340', 'EXE-80011334', 'EXE-80103CE0', 'EXE-80011328', 'EXE-8001131C')
@@ -268,7 +272,7 @@ def _encode_en(m, en):
     if len(rows) > 1 and (w <= 4 or any(lo <= a < hi for lo, hi in STRIPS)) and '\r' not in m['text']:
         # item / place name too wide for pairs: one condensed strip (unique codes per cell, so only these)
         try:
-            b = glyphs.strip(en, w).encode('cp932')
+            b = glyphs.strip(en, w, dialogue=m['id'] in DROP_COL).encode('cp932')
         except ValueError as e:
             raise ValueError(f'{m["id"]}: {e}') from None
         if len(b) >= m['slot'] and m['fixed']:

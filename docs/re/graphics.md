@@ -84,7 +84,15 @@ need an eye check. SYSTEM.ARC pictures: `--keys SYSTEM.ARC` on any run dir.
 - MAJINOP.STR: SEEN in game, whole OP in English (Director .. Music cards, title logo, Produced by): a card whose save
   has chapter != 1 plays the OP at boot before auto-loading (`work/qa/discp1`, card `work/qa/portraits/save14/memcard1.mcd`).
   Then the chapter synopsis waits (circle does not advance it): disc-swap prompt not reached that way yet.
-- Not yet seen: newspaper N_SYS (behind the destination menu).
+- S05_2 whispers x4 (Sagano's farewell, after the boss battle): still unseen 2026-11-30: `warp.py 05_2 --cover
+  --start 25..28` (flow labels) all end on the schedule screen without them (`work/qa/gfx3`). Same white-line
+  whisper format as the S08/S21 whispers seen in game; sheets only.
+- Newspaper N_SYS: viewer reached 2026-11-30: top-level mode [0x80104FDC] = 8 (`tools/debug/mode.lua`) opens the
+  newspaper club room from a formation state; `tools/debug/news.lua` swaps the issue loaded by FUN_80063884
+  ([[0x80105488]+0x122F]); runner `tools/debug/newsview.py` (all 15 issues, 5 pan shots each). ALL 15 SEEN in
+  English 2026-11-30 (`work/qa/newsview/sheet_0..4.png`; L1 Wide / R1 Zoom hints English). Fixed on the way: issue
+  picker "12oo"/"14 |" (2-cell numbers now padded, exe.PADDED), club plaque "News Clut" (fixed 3-cell plaque that
+  drops each cell's last column: now "Press", pairs).
 
 ## Static sweep (2026-10-26, `tools/tim.py sweep work/gfx/sweep`)
 
