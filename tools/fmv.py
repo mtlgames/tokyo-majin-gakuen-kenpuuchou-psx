@@ -23,6 +23,8 @@ column at a time: English lines appear in order until the peak frame). Per frame
 Japanese it replaces (letter energy / the card's peak).
 A "scroll" card (px per frame, refined to the sharpest stack) is one white line running right to left across the
 band "box" (full width, ruby rows included): see scroll_frames; "centre_y" places the English.
+A "quotes" card is an in-picture dialogue box typing quotes too faint to mask (MAJINKOU): see quote_frames.
+Cards may share frames (a name card and a quotes card): each works on the frame as the earlier cards left it.
 build.py takes the patched STRs (patched(n)) and refuses stale ones (spec or this file changed since make).
 """
 import argparse
@@ -52,7 +54,12 @@ KIND = {
 
 
 def spec():
-    return json.loads(SPEC.read_text(encoding='utf-8'))['files']
+    files = json.loads(SPEC.read_text(encoding='utf-8'))['files']
+    for entry in files.values():    # "cards_file": cards kept in their own file (many, generated once)
+        if 'cards_file' in entry:
+            entry['cards'] = entry.get('cards', []) + json.loads((ROOT / entry['cards_file']).read_text(
+                encoding='utf-8'))
+    return files
 
 
 def stamp(name, entry):
@@ -103,7 +110,12 @@ def frames(name, disc):
     return o
 
 
+EDITED = {}     # frame -> image already redrawn by an earlier card of this make (cards can share frames)
+
+
 def load(o, k):
+    if k in EDITED:
+        return EDITED[k].astype(np.int32)
     return np.asarray(Image.open(o / f'{k:04d}.png').convert('RGB')).astype(np.int32)
 
 
@@ -194,6 +206,44 @@ def card_frames(o, card):
         if shift[k] < 0:
             base[shift[k]:] = orig[k][shift[k]:]
         out[k] = np.clip(base.round(), 0, 255).astype(np.uint8)
+    return out
+
+
+def quote_frames(o, card):
+    """{frame: new RGB uint8 array} for a "quotes" card: an in-picture dialogue box whose letters are too faint to
+    mask (dim yellow over the art). "box" (speaker tag + both rows) is wiped whole in every frame and darkened like
+    a box; each quote [first, last, text] types in at "cps" letters a frame after "[tag]", wrapped to two rows."""
+    x0, y0, x1, y1 = card['box']
+    f = bgtext._font(card.get('font', 'LiberationSansNarrow-Regular.ttf'), card.get('size', 11))
+    ink = np.array(card.get('ink', (150, 150, 60)), dtype=np.float64)
+    tag = f'[{card["tag"]}] '
+    tx = x0 + 2 + round(f.getlength(tag))
+    rows_of = {}
+    for _, _, text in card['quotes']:
+        rows_of[text] = bgtext.wrap(text, f, x1 - tx)
+        assert len(rows_of[text]) <= 2, (text, rows_of[text])
+    first, last = card['frames']
+    hole = np.zeros((FH, FW), bool)
+    hole[y0:y1 + 1, x0:x1 + 1] = True
+    out = {}
+    cy0, cy1, cx0, cx1 = max(0, y0 - 2), y1 + 3, max(0, x0 - 2), x1 + 3     # inpaint only around the box (speed)
+    for k in range(first, last + 1):
+        im = load(o, k)
+        base = im.astype(np.float64)
+        base[cy0:cy1, cx0:cx1] = inpaint(im[cy0:cy1, cx0:cx1], hole[cy0:cy1, cx0:cx1])
+        base[y0:y1 + 1, x0:x1 + 1] *= card.get('dim', 0.55)
+        mask = Image.new('L', (im.shape[1], im.shape[0]), 0)
+        d = ImageDraw.Draw(mask)
+        for a, b, text in card['quotes']:
+            if a <= k <= b:
+                d.text((x0 + 2, y0 + 1), tag, font=f, fill=255)
+                # typed by 60% of the quote's time at the latest, so it can be read before it goes
+                n = round((k - a + 1) * max(card.get('cps', 1.0), len(text) / (0.6 * (b - a + 1))))
+                for r, line in enumerate(rows_of[text]):
+                    d.text((tx, y0 + 1 + r * card.get('pitch', 14)), line[:max(0, n)], font=f, fill=255)
+                    n -= len(line) + 1
+        al = (np.asarray(mask, dtype=np.float64) / 255)[..., None]
+        out[k] = np.clip((base * (1 - al) + ink * al).round(), 0, 255).astype(np.uint8)
     return out
 
 
@@ -457,6 +507,8 @@ def make(name, entry):
     shutil.rmtree(new, ignore_errors=True)
     new.mkdir()
     rows = []
+    EDITED.clear()
+    rects = {}
     for card in entry['cards']:
         x0, y0, x1, y1 = card['box']
         tb = card.get('text_box', card['box'])
@@ -464,11 +516,17 @@ def make(name, entry):
         rx0, ry0 = max(rx0, 0), max(ry0, 0)
         if card.get('move') or card.get('scroll'):
             rx0, ry0, rx1, ry1 = 0, 0, FW - 1, FH - 1
-        for k, im in (scroll_frames if card.get('scroll') else card_frames)(o, card).items():
-            Image.fromarray(im).save(new / f'{k:04d}.png')
+        fn = scroll_frames if card.get('scroll') else quote_frames if 'quotes' in card else card_frames
+        for k, im in fn(o, card).items():
+            EDITED[k] = im
             h, w, _ = im.shape
-            rect = f'{rx0},{ry0},{min(rx1, w - 1) - rx0 + 1},{min(ry1, h - 1) - ry0 + 1}'
-            rows.append(f'  <partial-replace frame="{k}" rect="{rect}" tolerance="6">new/{k:04d}.png</partial-replace>')
+            r = rects.get(k, (rx0, ry0, rx1, ry1))
+            rects[k] = (min(r[0], rx0), min(r[1], ry0), min(max(r[2], rx1), w - 1), min(max(r[3], ry1), h - 1))
+    for k in sorted(EDITED):
+        Image.fromarray(EDITED[k]).save(new / f'{k:04d}.png')
+        rx0, ry0, rx1, ry1 = rects[k]
+        rows.append(f'  <partial-replace frame="{k}" rect="{rx0},{ry0},{rx1 - rx0 + 1},{ry1 - ry0 + 1}" '
+                    f'tolerance="6">new/{k:04d}.png</partial-replace>')
     if 'roll' in entry:
         done = {int(r.split('frame="')[1].split('"')[0]) for r in rows}
         for k, im in roll_frames(o, name, entry).items():

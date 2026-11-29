@@ -33,6 +33,7 @@
    {"frames": [2900, 2970], "kind": "white", "box": [98, 95, 212, 132], "erase": [[99, 96, 211, 131]], "text_box": [70, 96, 250, 131], "role": "Published by", "lines": ["ASMIK Co., Ltd."], "font": "LiberationSansNarrow-Regular.ttf", "size": 11, "role_size": 10, "glow": 1},
    {"frames": [1800, 1922], "scroll": 8.9, "box": [0, 76, 319, 136], "centre_y": 114, "size": 26, "lines": ["Fierce demon arts clash, technique against technique"]},
    {"frames": [1950, 2075], "scroll": 8.9, "box": [0, 76, 319, 136], "centre_y": 116, "size": 26, "lines": ["Meeting, drawn together: those who hold Power"]}
-  ]}
+  ]},
+  "MAJINKOU.STR": {"disc": 1, "cards_file": "script/fmv_kou.json"}
  }
 }

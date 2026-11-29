@@ -74,13 +74,22 @@ Updated at the end of every session. Keep it to what the next session needs; his
   with Japanese dialogue boxes (1800-1920), the 東京を包む card's rotate-in frames 2520-2539 (Japanese, ~0.7 s).
   Build: disc1 d9c94ad3 (same), disc2 1c9b8fc3; romcheck, check.py, smoke both discs ok.
 
+- **Done (2026-11-30, MAJINKOU):** character promo (disc 1, plays at chapter 25 'G') in English: `script/fmv_kou.json`
+  (55 cards, referenced from fmv.json by `cards_file`; hand-edit it from now on, it was generated once by
+  `work/fmv/scan/kou/gen.py` from per-character frame/bbox measures in `work/fmv/scan/kou/cards.tsv`). "Cast" card,
+  26 white name cards (glossary names, Cosmo sub-lines), 26 `quotes` cards (new fmv.py mode `quote_frames`: the
+  dim yellow in-picture dialogue box can't be colour-masked over the art, so both text rows are wiped whole per
+  frame, darkened like a box, and the English types in after "[Speaker]"; quote frame ranges from tag on/off
+  detection + 10-frame sheets), Produced/Published cards as PRM. Cards may now share frames (make composes them).
+  Quotes are paraphrases of game lines, read off blurry video: S01_1/S03_1/S04_2.. lines reused where matched,
+  the rest translated from the reading (Komaki q3, Yukino, Murasame q2, Hinano q2 least sure). Plaque = art (D20).
+  NOT seen in game (chapter 25 node G). Check: `fmv.py check MAJINKOU.STR` -> work/fmv/disc1/MAJINKOU_STR/check.png
+  (looked at: names, quotes, end cards ok). Open: check frame ~3543 (Fuyou, 0.9) decodes blocky (name box grey,
+  quote smeared): likely jPSXdec bit budget on that frame; inspect frames 3530-3566. Any fmv.py edit stales all
+  STRs (stamp hashes the script): `fmv.py make` all four (~40 min) before build. Build ok, romcheck, check.py, smoke ok.
 - **Phase:** 8. QA in the emulator (phase 7 done 2026-11-29; review fixes 2026-11-29). NEXT (in order):
-  (b) MAJINKOU.STR (disc 1, 3935 frames, plays at chapter 25 'G'): character promo, ~30 cards, sheet every 90
-  frames = `sheet.py` on work/fmv/disc1/MAJINKOU_STR/orig. Per character a white name (right, ~y 80) + a one-line
-  quote in a small dialogue-style box at the bottom left (look the quote up in script/ja for its English); plaque
-  真神学園高等学校 at start = stone art (keep, D20); ends with 制作/発売 cards (copy the PRM ones). Scratch helpers
-  used for PRM (energy profile per box, grid sheet, card preview without jPSXdec) are worth promoting into
-  `tools/fmv.py` (`preview` command) if KOU needs many iterations. (c) remaining Japanese list below. Done this phase so far:
+  (c) remaining Japanese list below; then the done-when items not yet met: graphics rows (chapter cards, game
+  over, credits/ending) seen in a zoomed cold-boot shot reached by warping; stress saves' menu sheets. Done this phase so far:
   smoke ok (English opening, build 4b04f57+); warp tour of all 72 scenes re-run on the current build, `qa_gate.py
   check work/qa/manifest.tsv work/qa/verdicts` passes (144 sheets; 6 changed sheets re-reviewed by the claude review
   agent via `tools/debug/visual_review.py <chunk files>`, 03_1 "missing lines" = tour timing, re-checked at 120-frame
