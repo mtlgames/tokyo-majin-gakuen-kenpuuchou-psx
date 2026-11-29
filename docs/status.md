@@ -50,7 +50,23 @@ Updated at the end of every session. Keep it to what the next session needs; his
   (route `tools/debug/entry_route.py`, state `work/states/01_1-bday-tabs.sstate`). Portraits: sheets only (save
   screen needs a memory-card save).
 
-- **Phase:** 8. QA in the emulator (phase 7 done 2026-11-29; review fixes 2026-11-29). Done this phase so far:
+- **Done (2026-11-30, textcover + ending FMV):** `textcover.py work/qa/cover build/strings.tsv` = 47,108/47,108, exit
+  0 (no waivers): the 70 pass-3 labels that ran out of frames re-run at 30k frames (old dirs kept in
+  `work/qa/cover_p3`), and S01_1 0051-0077 (behind name entry) by a cold-boot entry route + `textcover_poll.lua`
+  (`work/qa/entry_cover.txt` = `entry_route.py` + 3 more entries + r1 mash; out `work/qa/cover/01_1_entry`).
+  MAJINEND.STR (disc 2 ending staff roll) DONE: `fmv.py roll` (scroll mode, docstring) measured 274 lines ->
+  `script/fmv_roll/MAJINEND.json`, English in `script/fmv_roll/MAJINEND.tsv` (cast from glossary/NDS staff roll,
+  unsure given names as initials; Latin lines like "(ASMIK)" and art kept); logo card (move -5 px/frame) + final
+  Director card. `fmv.py check MAJINEND.STR` checked (decoded patched STR). OP: "S. Tetsu" -> "Tetsu Suzuki", "A. Kono" ->
+  "A. Kouno" (the roll's own "TETSU SUZUKI DESIGNROOM"). Left: logo flash frames 835-840 (dark logo on white, 6
+  frames) still Japanese; ending not seen in game (needs the last scene's warp to play through). Build d9c94ad3,
+  romcheck ok, smoke ok.
+
+- **Phase:** 8. QA in the emulator (phase 7 done 2026-11-29; review fixes 2026-11-29). NEXT (in order): (a) re-run
+  the warp tour on this build (`warp.py all --cue "build/tmgk-en-disc{disc}.cue" -j 4`), `qa_gate.py init --build`,
+  review changed chunks (`tools/debug/visual_review.py`); the gate now fails STALE + an old ISSUE on 01_2/sheet_3
+  (OP credits Japanese: that sheet predates the OP patch; check the OP credits play in the new tour). (b) MAJINKOU /
+  MAJINPRM promo FMVs: find where they play; translate if reachable. (c) remaining Japanese list below. Done this phase so far:
   smoke ok (English opening, build 4b04f57+); warp tour of all 72 scenes re-run on the current build, `qa_gate.py
   check work/qa/manifest.tsv work/qa/verdicts` passes (144 sheets; 6 changed sheets re-reviewed by the claude review
   agent via `tools/debug/visual_review.py <chunk files>`, 03_1 "missing lines" = tour timing, re-checked at 120-frame
@@ -99,7 +115,7 @@ Updated at the end of every session. Keep it to what the next session needs; his
      onion-peel works since text moves) and the full credit list transcribed + romanized. MAJINPRM.STR (2,990)
      = promo trailer: vertical poem, taglines (呪法の御龍脈の力, 陽と陰のジュヴナイル, 東京を包む壮大なる傳奇繪巻),
      staff/cast cards, title logo; where it plays unknown (title attract?). MAJINKOU frames extracting/extracted.
-  3. `textcover.py`: PASS 2 (2026-11-29 night): warp runs now boot with a blank formatted card
+  3. DONE 2026-11-30 (see top: 47,108/47,108). `textcover.py`: PASS 2 (2026-11-29 night): warp runs now boot with a blank formatted card
      (`warp.blank_card()` -> work/qa/blank.mcd): tools/pcsx/memcard1.mcd holds a save now, and with it New Game took
      another path (team screen, no scenario text). textcover_poll.lua: `CHOICE=k` / `-s` forces scenario choice
      menus (cursor [b+0x25655], slots [b+0x2556E+0x26i], open [b+0x256C8], step [b+0x256C4]=1; flow interpreter

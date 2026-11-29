@@ -3,11 +3,23 @@
   fmv.py frames NAME [--disc N]   original frames -> work/fmv/discN/NAME/orig/NNNN.png (jPSXdec, ~1 min)
   fmv.py make [NAME]              new frames + replace.xml -> patched work/fmv/discN/NAME (jPSXdec -replaceframes)
   fmv.py check NAME               patched STR decoded at 3 points of each card -> work/fmv/discN/NAME/check.png
+  fmv.py roll NAME                scrolling credits: measure every line -> script/fmv_roll/STEM.json + strips to read
+                                  (work/fmv/discN/NAME/strips/); English goes in script/fmv_roll/STEM.tsv (i, ja, en)
+
+Scrolling text ("roll": [first, last] frames in the spec): white letters scroll up at a constant speed per section
+(sections = runs of frames with letters, split at blank gaps). Per section the speed is the median of the tracked
+lines' speeds; stacking the frames shifted by it gives one sharp strip, cut into lines (section, speed, y in the
+strip, x extent). A line with English is wiped in every frame it crosses (holes filled from the nearest frame where
+that pixel has no letters, the background moves slowly) and redrawn on the same path; lines with no English (Latin
+already, art) stay.
 
 Spec: script/fmv.json {"files": {"MAJINOP.STR": {"disc": 1, "cards": [card ...]}}}. A card: "frames" [first, last]
 (inclusive, jPSXdec frame index), "box" [x0, y0, x1, y1] (the Japanese letters, all wiped), "lines" (English),
 optional "text_box" (where the English goes, default box), "role" (smaller first line), "size", "gap", "font",
-"kind" (letter colour test, default red), "erase" (rects wiped whole: labels in another colour). Per frame the English fades with the Japanese it replaces (letter energy / the card's peak).
+"kind" (letter colour test, default red), "erase" (rects wiped whole: labels in another colour), "move" (vertical
+px per frame, the card scrolls), "letters_from" [a, b] (frames whose letters set the wiped pixels and the peak:
+when the others sit on a bright flash). Per frame the English fades with the Japanese it replaces (letter energy /
+the card's peak).
 build.py takes the patched STRs (patched(n)) and refuses stale ones (spec or this file changed since make).
 """
 import argparse
@@ -19,7 +31,7 @@ import sys
 from pathlib import Path
 
 import numpy as np
-from PIL import Image, ImageFilter
+from PIL import Image, ImageDraw, ImageFilter
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import bgtext  # noqa: E402
@@ -43,6 +55,9 @@ def spec():
 def stamp(name, entry):
     h = hashlib.sha1(json.dumps(entry, sort_keys=True, ensure_ascii=False).encode())
     h.update(Path(__file__).read_bytes())
+    if 'roll' in entry:
+        for p in roll_files(name):
+            h.update(p.read_bytes())
     h.update(name.encode())
     return h.hexdigest()
 
@@ -116,19 +131,27 @@ def card_frames(o, card):
     x0, y0, x1, y1 = card['box']
     first, last = card['frames']
     test = KIND[card.get('kind', 'red')]
-    imgs = {k: load(o, k) for k in range(first, last + 1)}
+    # "move": the card scrolls (px per frame, vertical); each frame is shifted back to the first frame's position,
+    # worked on there and shifted again (rows that came from above the screen stay black)
+    shift = {k: round(card.get('move', 0) * (k - first)) for k in range(first, last + 1)}
+    orig = {k: load(o, k) for k in range(first, last + 1)}
+    imgs = {k: np.roll(im, -shift[k], axis=0) for k, im in orig.items()}
+    for k, im in imgs.items():
+        if shift[k] < 0:
+            im[:-shift[k]] = 0
     h, w, _ = imgs[first].shape
     inbox = np.zeros((h, w), bool)
     inbox[y0:y1 + 1, x0:x1 + 1] = True
     letters = {k: test(*im.transpose(2, 0, 1)) & inbox for k, im in imgs.items()}
-    hole = dilate(np.logical_or.reduce(list(letters.values())), 2) & inbox
+    la, lb = card.get('letters_from', card['frames'])   # letters only from these frames (others: bright background)
+    hole = dilate(np.logical_or.reduce([m for k, m in letters.items() if la <= k <= lb]), 2) & inbox
     for ex0, ey0, ex1, ey1 in card.get('erase', ()):     # labels in another colour: wiped whole
         hole[ey0:ey1 + 1, ex0:ex1 + 1] = True
     energy = {k: float((im[..., 0] - np.maximum(im[..., 1], im[..., 2]) if card.get('kind', 'red') == 'red'
                         else im.min(axis=2))[hole].clip(0).sum()) for k, im in imgs.items()}
     # the card's full strength: median of the frames that show letters (a max would pick a flash or a cut)
-    ref = float(np.median([e for e in energy.values() if e > 0]))
-    peak = min(energy, key=lambda k: abs(energy[k] - ref))
+    ref = float(np.median([e for k, e in energy.items() if e > 0 and la <= k <= lb]))
+    peak = min((k for k in energy if la <= k <= lb), key=lambda k: abs(energy[k] - ref))
     # ink: the brightest tenth of the peak frame's letters, and a darker glow
     pk = imgs[peak][letters[peak]]
     lum = pk.sum(axis=1)
@@ -148,10 +171,198 @@ def card_frames(o, card):
     for k, im in imgs.items():
         base = inpaint(im, hole)
         t = min(1.0, energy[k] / energy[peak]) if energy[peak] else 0
+        if card.get('move'):    # a scrolling card loses letters off the screen edge, not strength
+            t = 1.0
         for a, col in ((a_glow, ink * 0.45), (a_txt, ink)):
             a = (a * t)[..., None]
             base = base * (1 - a) + col * a
+        base = np.roll(base, shift[k], axis=0)
+        if shift[k] < 0:
+            base[shift[k]:] = orig[k][shift[k]:]
         out[k] = np.clip(base.round(), 0, 255).astype(np.uint8)
+    return out
+
+
+ROLL = ROOT / 'script' / 'fmv_roll'
+FH, FW = 224, 320
+ROLL_INK = np.array([214, 210, 189], np.float64)      # brightest tenth of the Japanese roll letters
+ROLL_EDGE = np.array([16, 6, 4], np.float64)          # their dark rim
+
+
+def roll_files(name):
+    stem = name.split('.')[0]
+    return ROLL / f'{stem}.json', ROLL / f'{stem}.tsv'
+
+
+def white(im):
+    mn, mx = im.min(axis=2), im.max(axis=2)
+    return (mn >= 110) & (mx - mn <= 90)
+
+
+def row_bands(m, min_px=2):
+    """Row bands of letters in a mask (gaps under 3 rows join): [[y0, y1, x0, x1]]."""
+    rows = m.sum(axis=1) >= min_px
+    out, y, n = [], 0, len(rows)
+    while y < n:
+        if rows[y]:
+            y0 = y
+            while y < n and rows[y:y + 3].any():
+                y += 1
+            cols = np.nonzero(m[y0:y].sum(axis=0))[0]
+            out.append([y0, y - 1, int(cols[0]), int(cols[-1])])
+        y += 1
+    return out
+
+
+def measure(name, entry):
+    """Scrolling lines -> script/fmv_roll/STEM.json, strips of the stacked roll (numbered) for transcription."""
+    disc = entry['disc']
+    o = frames(name, disc)
+    first, last = entry['roll']
+    skip = [range(a, b + 1) for a, b in entry.get('roll_skip', ())]     # art moving on its own (no letters)
+    per, count = {}, {}
+    for f in range(first, last + 1):
+        m = white(load(o, f))
+        per[f], count[f] = row_bands(m), int(m.sum())
+    # track each band frame to frame: 1..8 px higher, same x extent (+-6); a track's speed = fit of its tops
+    tracks, live = [], []
+    for f in range(first, last + 1):
+        nxt, used = [], set()
+        for t in live:
+            _, y0, y1, x0, x1 = t[-1]
+            for i, b in enumerate(per[f]):
+                if i in used:
+                    continue
+                dy = (y1 - b[1]) if b[1] < FH - 1 and y1 < FH - 1 else (y0 - b[0])
+                if 1 <= dy <= 8 and abs(b[2] - x0) <= 6 and abs(b[3] - x1) <= 6:
+                    used.add(i)
+                    t.append((f, *b))
+                    nxt.append(t)
+                    break
+        for i, b in enumerate(per[f]):
+            if i not in used:
+                t = [(f, *b)]
+                tracks.append(t)
+                nxt.append(t)
+        live = nxt
+    speeds = []
+    for t in tracks:
+        full = [p for p in t if p[1] > 0 and p[2] < FH - 1]
+        if len(t) >= 45 and len(full) >= 3:
+            speeds.append((t[0][0], t[-1][0], -np.polyfit([p[0] for p in full], [p[1] for p in full], 1)[0]))
+    present = [f for f in range(first, last + 1) if count[f] >= 30 and not any(f in r for r in skip)]
+    segs = []
+    for f in present:
+        if segs and f - segs[-1][1] <= 2:
+            segs[-1][1] = f
+        else:
+            segs.append([f, f])
+    segs = [s for s in segs if s[1] - s[0] >= 20]
+    lines, crops = [], []
+    for a, b in segs:
+        vs = [v for f0, f1, v in speeds if a <= f0 and f1 <= b + 1]
+        v = float(np.median(vs if vs else [v for _, _, v in speeds]))
+        n = int(v * (b - a)) + FH + 2
+        acc, cnt = np.zeros((n, FW)), np.zeros((n, 1))
+        for f in range(a, b + 1):
+            k = round(v * (f - a))
+            acc[k:k + FH] += load(o, f).min(axis=2)
+            cnt[k:k + FH] += 1
+        img = acc / np.maximum(cnt, 1)
+        for y0, y1, x0, x1 in row_bands(img >= 95):
+            if y1 - y0 >= 4:
+                lines.append(dict(seg=[a, b], v=round(v, 4), y=y0, y1=y1, x0=x0, x1=x1))
+                crops.append(np.clip(img[max(0, y0 - 2):y1 + 3] * 1.6, 0, 255).astype(np.uint8))
+    pj, _ = roll_files(name)
+    pj.parent.mkdir(exist_ok=True)
+    pj.write_text('[\n' + ',\n'.join(json.dumps(x) for x in lines) + '\n]\n', encoding='utf-8')
+    sd = out_dir(name, disc) / 'strips'
+    shutil.rmtree(sd, ignore_errors=True)
+    sd.mkdir()
+    for p in range(0, len(crops), 30):
+        ch = crops[p:p + 30]
+        im = Image.new('L', (60 + 2 * FW, sum(c.shape[0] * 2 for c in ch)))
+        dr = ImageDraw.Draw(im)
+        yy = 0
+        for i, c in enumerate(ch):
+            im.paste(Image.fromarray(c).resize((2 * FW, c.shape[0] * 2)), (60, yy))
+            dr.text((2, yy + 2), str(p + i), fill=255)
+            yy += c.shape[0] * 2
+        im.save(sd / f'L{p:03d}.png')
+    print(pj, len(lines), 'lines;', sd)
+
+
+def roll_lines(name):
+    """Measured lines that have English, each with 'i' and 'en'."""
+    pj, pt = roll_files(name)
+    lines = json.loads(pj.read_text(encoding='utf-8'))
+    # i<TAB>ja<TAB>en; a line kept as it is (Latin already, art) has no en (editors drop the trailing tab)
+    rows = [(r.split('\t') + [''])[:3] for r in pt.read_text(encoding='utf-8').splitlines()[1:] if r.strip()]
+    assert [int(r[0]) for r in rows] == list(range(len(lines))), f'{pt}: one row per measured line, in order'
+    return [dict(lines[int(i)], i=int(i), en=en) for i, ja, en in rows if en]
+
+
+def roll_frames(o, name, entry):
+    """{frame: new RGB uint8 array} for every frame a translated roll line crosses."""
+    font = entry.get('roll_font', 'texgyrepagella-bold.otf')
+    lines = roll_lines(name)
+    for ln in lines:
+        big = ln['y1'] - ln['y'] >= 12           # names / roles vs the small character names and companies
+        f, lh = bgtext.layout([ln['en']], font, entry.get('roll_size', [12, 17])[big], FW - 16)
+        m = Image.new('L', (FW, lh + 8), 0)
+        cx = min(max((ln['x0'] + ln['x1']) / 2, 8 + f.getlength(ln['en']) / 2), FW - 8 - f.getlength(ln['en']) / 2)
+        ImageDraw.Draw(m).text((round(cx - f.getlength(ln['en']) / 2), 4), ln['en'], font=f, fill=255)
+        a = np.asarray(m, np.float64) / 255
+        ink = np.nonzero(a.max(axis=1) > 0.3)[0]
+        ln['mask'] = a
+        ln['dy'] = round((ln['y1'] - ln['y']) / 2 - (ink[0] + ink[-1]) / 2)   # mask row at the band top: ink centred
+        ln['rim'] = np.asarray(m.filter(ImageFilter.MaxFilter(3)), np.float64) / 255
+    at = {}         # frame -> [(line, top of the Japanese band in that frame)]
+    for ln in lines:
+        a, v = ln['seg'][0], ln['v']
+        for f in range(a + int((ln['y'] - FH - 8) / v) - 1, a + int((ln['y1'] + 8) / v) + 2):
+            top = ln['y'] - round(v * (f - a))
+            if top + (ln['y1'] - ln['y']) >= -4 and top <= FH + 4:
+                at.setdefault(f, []).append((ln, top))
+    last = max(int(p.stem) for p in o.glob('*.png'))
+    cache = {}
+
+    def get(k):
+        if k not in cache:
+            im = load(o, k)
+            cache[k] = (im, dilate(white(im), 2))
+            for old in [j for j in cache if j < k - 20]:
+                del cache[old]
+        return cache[k]
+
+    out = {}
+    for f in sorted(at):
+        im, txt = get(f)
+        zone = np.zeros((FH, FW), bool)
+        for ln, top in at[f]:
+            zone[max(0, top - 3):max(0, top + ln['y1'] - ln['y'] + 4), max(0, ln['x0'] - 3):ln['x1'] + 4] = True
+        hole = txt & zone
+        base = im.astype(np.float64)
+        left = hole.copy()
+        for k in range(1, 16):              # the background moves slowly: take each pixel from the nearest clear frame
+            for g in (f - k, f + k):
+                if 0 <= g <= last and left.any():
+                    gi, gt = get(g)
+                    take = left & ~gt
+                    base[take] = gi[take]
+                    left &= ~take
+        if left.any():
+            base = inpaint(base, left)
+        for ln, top in at[f]:
+            y = top + ln['dy']
+            h = ln['mask'].shape[0]
+            r0, r1 = max(0, y), min(FH, y + h)
+            if r0 >= r1:
+                continue
+            for a, col in ((ln['rim'] * 0.8, ROLL_EDGE), (ln['mask'], ROLL_INK)):
+                a = a[r0 - y:r1 - y][..., None]
+                base[r0:r1] = base[r0:r1] * (1 - a) + col * a
+        out[f] = np.clip(base.round(), 0, 255).astype(np.uint8)
     return out
 
 
@@ -168,11 +379,20 @@ def make(name, entry):
         tb = card.get('text_box', card['box'])
         rx0, ry0, rx1, ry1 = min(x0, tb[0]) - 8, min(y0, tb[1]) - 8, max(x1, tb[2]) + 8, max(y1, tb[3]) + 8
         rx0, ry0 = max(rx0, 0), max(ry0, 0)
+        if card.get('move'):
+            rx0, ry0, rx1, ry1 = 0, 0, FW - 1, FH - 1
         for k, im in card_frames(o, card).items():
             Image.fromarray(im).save(new / f'{k:04d}.png')
             h, w, _ = im.shape
             rect = f'{rx0},{ry0},{min(rx1, w - 1) - rx0 + 1},{min(ry1, h - 1) - ry0 + 1}'
             rows.append(f'  <partial-replace frame="{k}" rect="{rect}" tolerance="6">new/{k:04d}.png</partial-replace>')
+    if 'roll' in entry:
+        done = {int(r.split('frame="')[1].split('"')[0]) for r in rows}
+        for k, im in roll_frames(o, name, entry).items():
+            assert k not in done, f'{name}: frame {k} is in a card and the roll'
+            Image.fromarray(im).save(new / f'{k:04d}.png')
+            rows.append(f'  <partial-replace frame="{k}" rect="0,0,{FW},{FH}" tolerance="6">new/{k:04d}.png'
+                        '</partial-replace>')
     (d / 'replace.xml').write_text('<?xml version="1.0"?>\n<str-replace version="0.3">\n' + '\n'.join(rows)
                                    + '\n</str-replace>\n', encoding='utf-8')
     shutil.copyfile(d / 'orig.STR', d / 'patched.STR')
@@ -211,7 +431,14 @@ def check(name, entry, at=(0.1, 0.5, 0.9)):
         for k in ks:
             jpsx('-x', 'patched.idx', '-i', 0, '-vf', 'png', '-noaud', '-start', k, '-end', k, '-dir', 'chk', cwd=d)
         rows.append(ks)
-    got = {int(p.stem.rsplit('[', 1)[1].rstrip(']')): p for p in (d / 'chk').rglob('*.png')}
+    if 'roll' in entry:         # 3 rows through the roll
+        first, last = entry['roll']
+        for r in range(3):
+            ks = [round(first + (last - first) * (r * len(at) + j + 0.5) / (3 * len(at))) for j in range(len(at))]
+            for k in ks:
+                jpsx('-x', 'patched.idx', '-i', 0, '-vf', 'png', '-noaud', '-start', k, '-end', k, '-dir', 'chk', cwd=d)
+            rows.append(ks)
+    got ={int(p.stem.rsplit('[', 1)[1].rstrip(']')): p for p in (d / 'chk').rglob('*.png')}
     im = Image.new('RGB', (320 * len(at), 224 * len(rows)))
     for i, ks in enumerate(rows):
         for j, k in enumerate(ks):
@@ -222,7 +449,7 @@ def check(name, entry, at=(0.1, 0.5, 0.9)):
 
 if __name__ == '__main__':
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    ap.add_argument('cmd', choices=('frames', 'make', 'check'))
+    ap.add_argument('cmd', choices=('frames', 'make', 'check', 'roll'))
     ap.add_argument('name', nargs='?')
     ap.add_argument('--disc', type=int, default=1)
     a = ap.parse_args()
@@ -233,5 +460,7 @@ if __name__ == '__main__':
         for name, entry in sp.items():
             if a.name in (None, name):
                 make(name, entry)
+    elif a.cmd == 'roll':
+        measure(a.name, sp[a.name])
     else:
         check(a.name, sp[a.name])

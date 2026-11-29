@@ -6,12 +6,16 @@
    {"frames": [981, 1029], "box": [225, 55, 305, 205], "text_box": [206, 70, 316, 190], "role": "Planning", "lines": ["Chikara Saito"]},
    {"frames": [1051, 1114], "box": [204, 45, 305, 205], "text_box": [206, 70, 316, 190], "role": "Script", "lines": ["Akiyoshi Imai", "A. Kawasaki"]},
    {"frames": [1136, 1184], "box": [203, 45, 300, 205], "text_box": [206, 70, 316, 190], "role": "Artists", "lines": ["Hitoshi Aoki", "Yoshiyuki Hirano"]},
-   {"frames": [1250, 1290], "box": [110, 45, 215, 200], "erase": [[192, 42, 212, 102]], "text_box": [95, 60, 230, 190], "role": "Programmers", "lines": ["A. Kono", "T. Ueshima"]},
+   {"frames": [1250, 1290], "box": [110, 45, 215, 200], "erase": [[192, 42, 212, 102]], "text_box": [95, 60, 230, 190], "role": "Programmers", "lines": ["A. Kouno", "T. Ueshima"]},
    {"frames": [1541, 1591], "box": [45, 30, 130, 223], "text_box": [8, 60, 165, 190], "role": "Character Design", "lines": ["M. Kobayashi"]},
-   {"frames": [1635, 1677], "box": [140, 75, 185, 155], "erase": [[168, 76, 182, 130]], "text_box": [100, 95, 210, 150], "role": "Movie Supervisor", "lines": ["S. Tetsu"], "size": 15},
+   {"frames": [1635, 1677], "box": [140, 75, 185, 155], "erase": [[168, 76, 182, 130]], "text_box": [100, 95, 210, 150], "role": "Movie Supervisor", "lines": ["Tetsu Suzuki"], "size": 15},
    {"frames": [1738, 1787], "box": [125, 40, 200, 215], "text_box": [90, 60, 235, 190], "role": "Music", "lines": ["Takashi Nitta"]},
    {"frames": [2073, 2235], "kind": "white", "box": [40, 2, 285, 222], "erase": [[40, 2, 285, 222]], "text_box": [30, 40, 290, 185], "lines": ["TOKYO", "MAJIN GAKUEN", "KENPUUCHOU"], "font": "Anton-Regular.ttf", "size": 44, "gap": 4},
    {"frames": [2252, 2298], "kind": "white", "box": [80, 80, 240, 138], "erase": [[82, 82, 238, 136]], "text_box": [60, 82, 260, 136], "role": "Produced by", "lines": ["SHOUT! DESIGNWORKS Co., Ltd.", "Majin Project"], "font": "LiberationSansNarrow-Regular.ttf", "size": 11, "role_size": 10, "glow": 1}
-  ]}
+  ]},
+  "MAJINEND.STR": {"disc": 2, "cards": [
+   {"frames": [841, 882], "move": -5, "kind": "white", "box": [55, 0, 262, 212], "text_box": [40, 20, 280, 200], "lines": ["TOKYO", "MAJIN GAKUEN", "KENPUUCHOU"], "font": "Anton-Regular.ttf", "size": 44, "gap": 4},
+   {"frames": [6786, 6841], "letters_from": [6795, 6838], "kind": "white", "box": [108, 86, 208, 140], "text_box": [80, 86, 240, 140], "role": "Director", "lines": ["Akiyoshi Imai"], "size": 17}
+  ], "roll": [891, 6758], "roll_skip": [[3862, 3932]]}
  }
 }
