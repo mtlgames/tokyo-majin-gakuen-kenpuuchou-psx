@@ -16,6 +16,23 @@
   "MAJINEND.STR": {"disc": 2, "cards": [
    {"frames": [841, 882], "move": -5, "kind": "white", "box": [55, 0, 262, 212], "text_box": [40, 20, 280, 200], "lines": ["TOKYO", "MAJIN GAKUEN", "KENPUUCHOU"], "font": "Anton-Regular.ttf", "size": 44, "gap": 4},
    {"frames": [6786, 6841], "letters_from": [6795, 6838], "kind": "white", "box": [108, 86, 208, 140], "text_box": [80, 86, 240, 140], "role": "Director", "lines": ["Akiyoshi Imai"], "size": 17}
-  ], "roll": [891, 6758], "roll_skip": [[3862, 3932]]}
+  ], "roll": [891, 6758], "roll_skip": [[3862, 3932]]},
+  "MAJINPRM.STR": {"disc": 2, "cards": [
+   {"frames": [40, 538], "letters_from": [470, 538], "reveal": true, "box": [70, 10, 262, 216], "erase": [[70, 10, 262, 216]], "text_box": [12, 12, 308, 214], "font": "LiberationSansNarrow-Regular.ttf", "size": 13, "lines": ["Feng shui———", "An ancient Chinese art of reading the land.", "Through yin-yang and the Five Elements", "(wood, fire, earth, metal, water)", "it reads the lie of the land and its directions,", "and foretells fortune by how the elements", "nurture and overcome one another.", "Its source is the flow of <Ki>———", "called the Dragon Vein. The places where", "its currents gather were called Dragon Lairs.", "And———", "it was said that whoever ruled the Dragon Vein", "would know the Taiji, born of yin and yang,", "and hold sway over all creation..."]},
+   {"frames": [930, 1048], "scroll": 8.9, "box": [0, 126, 319, 196], "size": 26, "lines": ["A city of sorcery, the power of the Dragon Vein"]},
+   {"frames": [1415, 1467], "box": [45, 50, 265, 152], "role": "Director", "lines": ["Akiyoshi Imai"], "size": 30},
+   {"frames": [1472, 1520], "box": [0, 26, 319, 198], "text_box": [4, 40, 316, 180], "lines": ["A Juvenile of", "Light and Shadow"], "size": 36, "gap": 6},
+   {"frames": [1560, 1609], "box": [240, 60, 302, 200], "text_box": [196, 70, 316, 190], "role": "Planning", "lines": ["Chikara Saito"]},
+   {"frames": [1630, 1694], "box": [205, 60, 302, 200], "text_box": [196, 70, 316, 190], "role": "Script", "lines": ["Akiyoshi Imai", "A. Kawasaki"]},
+   {"frames": [2121, 2171], "box": [45, 35, 115, 200], "text_box": [4, 60, 150, 190], "role": "Character Design", "lines": ["M. Kobayashi"]},
+   {"frames": [2214, 2258], "box": [136, 60, 180, 160], "text_box": [104, 90, 212, 145], "role": "Movie Supervisor", "lines": ["Tetsu Suzuki"], "size": 14},
+   {"frames": [2318, 2367], "box": [122, 34, 198, 186], "text_box": [90, 60, 235, 170], "role": "Music", "lines": ["Takashi Nitta"]},
+   {"frames": [2540, 2606], "letters_from": [2560, 2604], "box": [0, 0, 319, 210], "erase": [[0, 0, 319, 210]], "text_box": [4, 45, 316, 200], "lines": ["Enfolding Tokyo,", "a grand scroll of", "dark legend"], "size": 32, "gap": 4},
+   {"frames": [2653, 2789], "kind": "white", "box": [40, 2, 285, 222], "erase": [[40, 2, 285, 222]], "text_box": [30, 40, 290, 185], "lines": ["TOKYO", "MAJIN GAKUEN", "KENPUUCHOU"], "font": "Anton-Regular.ttf", "size": 44, "gap": 4},
+   {"frames": [2832, 2878], "kind": "white", "box": [85, 82, 235, 135], "erase": [[86, 84, 234, 134]], "text_box": [60, 84, 260, 134], "role": "Produced by", "lines": ["SHOUT! DESIGNWORKS Co., Ltd.", "Majin Project"], "font": "LiberationSansNarrow-Regular.ttf", "size": 11, "role_size": 10, "glow": 1},
+   {"frames": [2900, 2970], "kind": "white", "box": [98, 95, 212, 132], "erase": [[99, 96, 211, 131]], "text_box": [70, 96, 250, 131], "role": "Published by", "lines": ["ASMIK Co., Ltd."], "font": "LiberationSansNarrow-Regular.ttf", "size": 11, "role_size": 10, "glow": 1},
+   {"frames": [1800, 1922], "scroll": 8.9, "box": [0, 76, 319, 136], "centre_y": 114, "size": 26, "lines": ["Fierce demon arts clash, technique against technique"]},
+   {"frames": [1950, 2075], "scroll": 8.9, "box": [0, 76, 319, 136], "centre_y": 116, "size": 26, "lines": ["Meeting, drawn together: those who hold Power"]}
+  ]}
  }
 }

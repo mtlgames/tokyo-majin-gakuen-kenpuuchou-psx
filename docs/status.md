@@ -62,11 +62,25 @@ Updated at the end of every session. Keep it to what the next session needs; his
   frames) still Japanese; ending not seen in game (needs the last scene's warp to play through). Build d9c94ad3,
   romcheck ok, smoke ok.
 
-- **Phase:** 8. QA in the emulator (phase 7 done 2026-11-29; review fixes 2026-11-29). NEXT (in order): (a) re-run
-  the warp tour on this build (`warp.py all --cue "build/tmgk-en-disc{disc}.cue" -j 4`), `qa_gate.py init --build`,
-  review changed chunks (`tools/debug/visual_review.py`); the gate now fails STALE + an old ISSUE on 01_2/sheet_3
-  (OP credits Japanese: that sheet predates the OP patch; check the OP credits play in the new tour). (b) MAJINKOU /
-  MAJINPRM promo FMVs: find where they play; translate if reachable. (c) remaining Japanese list below. Done this phase so far:
+- **Done (2026-11-30, gate + MAJINPRM):** tour re-run on d9c94ad3; 01_2/sheet_3-4 were leftovers of an old run
+  (the tour no longer reaches the OP; moved to work/qa/stale, dropped from the manifest): `qa_gate.py check` exit 0
+  (144 sheets). Movie triggers traced (docs/re/disc.md): MAJINPRM = the disc-2 "opening" after loading a save;
+  MAJINKOU = chapter 25 (side story) node G. MAJINPRM DONE (`script/fmv.json`, 15 cards): fengshui poem (bgtext
+  English, `reveal`: lines appear as the JP columns do), 3 white taglines scrolling right-to-left at ~8.9 px/frame
+  (new `scroll` card mode in fmv.py: rigid-line stack vote, fill from nearby frames of the same shot), staff cards
+  as the OP, "A Juvenile of / Light and Shadow", "Enfolding Tokyo, / a grand scroll of / dark legend", title logo,
+  Produced by / Published by ASMIK Co., Ltd. Checked by decoding (`work/fmv/disc2/MAJINPRM_STR/check.png`), NOT
+  seen in game (needs a disc-2 save to load). Left as art: emblem/kanji cards (気, fire, bird), in-game footage
+  with Japanese dialogue boxes (1800-1920), the 東京を包む card's rotate-in frames 2520-2539 (Japanese, ~0.7 s).
+  Build: disc1 d9c94ad3 (same), disc2 1c9b8fc3; romcheck, check.py, smoke both discs ok.
+
+- **Phase:** 8. QA in the emulator (phase 7 done 2026-11-29; review fixes 2026-11-29). NEXT (in order):
+  (b) MAJINKOU.STR (disc 1, 3935 frames, plays at chapter 25 'G'): character promo, ~30 cards, sheet every 90
+  frames = `sheet.py` on work/fmv/disc1/MAJINKOU_STR/orig. Per character a white name (right, ~y 80) + a one-line
+  quote in a small dialogue-style box at the bottom left (look the quote up in script/ja for its English); plaque
+  真神学園高等学校 at start = stone art (keep, D20); ends with 制作/発売 cards (copy the PRM ones). Scratch helpers
+  used for PRM (energy profile per box, grid sheet, card preview without jPSXdec) are worth promoting into
+  `tools/fmv.py` (`preview` command) if KOU needs many iterations. (c) remaining Japanese list below. Done this phase so far:
   smoke ok (English opening, build 4b04f57+); warp tour of all 72 scenes re-run on the current build, `qa_gate.py
   check work/qa/manifest.tsv work/qa/verdicts` passes (144 sheets; 6 changed sheets re-reviewed by the claude review
   agent via `tools/debug/visual_review.py <chunk files>`, 03_1 "missing lines" = tour timing, re-checked at 120-frame

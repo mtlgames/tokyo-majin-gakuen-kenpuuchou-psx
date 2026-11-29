@@ -18,8 +18,11 @@ Spec: script/fmv.json {"files": {"MAJINOP.STR": {"disc": 1, "cards": [card ...]}
 optional "text_box" (where the English goes, default box), "role" (smaller first line), "size", "gap", "font",
 "kind" (letter colour test, default red), "erase" (rects wiped whole: labels in another colour), "move" (vertical
 px per frame, the card scrolls), "letters_from" [a, b] (frames whose letters set the wiped pixels and the peak:
-when the others sit on a bright flash). Per frame the English fades with the Japanese it replaces (letter energy /
-the card's peak).
+when the others sit on a bright flash), "top" (first line's y instead of centred), "reveal" (the Japanese appears a
+column at a time: English lines appear in order until the peak frame). Per frame the English fades with the
+Japanese it replaces (letter energy / the card's peak).
+A "scroll" card (px per frame, refined to the sharpest stack) is one white line running right to left across the
+band "box" (full width, ruby rows included): see scroll_frames; "centre_y" places the English.
 build.py takes the patched STRs (patched(n)) and refuses stale ones (spec or this file changed since make).
 """
 import argparse
@@ -163,23 +166,103 @@ def card_frames(o, card):
     if 'role' in card:      # role line above the names, smaller, like the Japanese
         lines = [card['role']] + lines
         fl = [bgtext.layout([card['role']], font, card.get('role_size', round(size * 0.7)), width)] + fl
-    mask = bgtext.render(lines, fl, tb, (w, h), gap=card.get('gap', 0))
-    a_txt = np.asarray(mask, dtype=np.float64) / 255
-    a_glow = np.asarray(mask.filter(ImageFilter.GaussianBlur(card.get('glow', 2.5))), dtype=np.float64) / 255
-    a_glow = np.clip(a_glow * 1.6, 0, 1) * 0.55
+    def alphas(only=None):
+        ls = lines if only is None else [t if i == only else '' for i, t in enumerate(lines)]
+        mask = bgtext.render(ls, fl, tb, (w, h), top=card.get('top'), gap=card.get('gap', 0))
+        a_txt = np.asarray(mask, dtype=np.float64) / 255
+        a_glow = np.asarray(mask.filter(ImageFilter.GaussianBlur(card.get('glow', 2.5))), dtype=np.float64) / 255
+        return a_txt, np.clip(a_glow * 1.6, 0, 1) * 0.55
+    a_txt, a_glow = alphas()
+    # "reveal": the Japanese appears a column at a time; the English lines appear in order as its energy grows
+    per_line = [alphas(i) for i in range(len(lines))] if card.get('reveal') else None
     out = {}
     for k, im in imgs.items():
         base = inpaint(im, hole)
         t = min(1.0, energy[k] / energy[peak]) if energy[peak] else 0
         if card.get('move'):    # a scrolling card loses letters off the screen edge, not strength
             t = 1.0
-        for a, col in ((a_glow, ink * 0.45), (a_txt, ink)):
-            a = (a * t)[..., None]
+        layers = ((a_glow * t, ink * 0.45), (a_txt * t, ink))
+        if per_line and k < peak:
+            n = len(lines)
+            ts = [min(1.0, max(0.0, t * n - j)) for j in range(n)]
+            layers = ((sum(g * tj for (_, g), tj in zip(per_line, ts)), ink * 0.45),
+                      (sum(a * tj for (a, _), tj in zip(per_line, ts)), ink))
+        for a, col in layers:
+            a = np.clip(a, 0, 1)[..., None]
             base = base * (1 - a) + col * a
         base = np.roll(base, shift[k], axis=0)
         if shift[k] < 0:
             base[shift[k]:] = orig[k][shift[k]:]
         out[k] = np.clip(base.round(), 0, 255).astype(np.uint8)
+    return out
+
+
+def scroll_frames(o, card):
+    """{frame: new RGB uint8 array} for a white line scrolling left ("scroll": px per frame; box = its band).
+
+    The line is rigid: frames are stacked in strip coordinates (screen x + v * (k - first)) and a pixel is a letter
+    where most frames see white there (backgrounds move at other speeds and lose the vote). v is refined around the
+    given value to the sharpest strip. Holes are filled from nearby frames of the same shot, the rest inpainted."""
+    first, last = card['frames']
+    x0, y0, x1, y1 = card['box']
+    imgs = {k: load(o, k) for k in range(first, last + 1)}
+    h, w, _ = imgs[first].shape
+    def pale(im):       # white letters and their greyer ruby
+        mn, mx = im.min(axis=2), im.max(axis=2)
+        return (mn >= 80) & (mx - mn <= 40)        # pink blossoms have more spread
+    band = {k: pale(im[y0:y1 + 1]) for k, im in imgs.items()}
+
+    def strip(v):
+        off = {k: round(v * (k - first)) for k in imgs}
+        width = w + max(off.values()) + 1
+        acc, cnt = np.zeros((y1 - y0 + 1, width)), np.zeros(width)
+        for k, m in band.items():
+            acc[:, off[k]:off[k] + w] += m
+            cnt[off[k]:off[k] + w] += 1
+        return off, np.where(cnt >= 15, acc / np.maximum(cnt, 1), 0)    # strip ends seen by few frames: no vote
+
+    v = max(np.arange(card['scroll'] - 0.3, card['scroll'] + 0.31, 0.02), key=lambda v: (strip(v)[1] ** 2).sum())
+    off, vote = strip(v)
+    sure = vote >= 0.5
+    cols = np.nonzero(sure.sum(axis=0) >= 2)[0]
+    runs = np.split(cols, np.nonzero(np.diff(cols) > 45)[0] + 1)    # the line = the widest run (gaps < 45 px)
+    run = max(runs, key=lambda r: r[-1] - r[0])
+    sure[:, :run[0]] = sure[:, run[-1] + 1:] = False
+    letters = dilate(sure, 2)
+    cols = np.nonzero(letters.any(axis=0))[0]
+    rows = np.nonzero(sure.any(axis=1))[0]
+    # English: one line centred on the Japanese, letters as tall as the Japanese (ruby rows excluded by size)
+    font = card.get('font', 'texgyrepagella-bold.otf')
+    f, lh = bgtext.layout(card['lines'], font, card.get('size', 24), 10 ** 4)
+    tw = f.getlength(card['lines'][0])
+    m = Image.new('L', (letters.shape[1], y1 - y0 + 1), 0)
+    cy = (rows[0] + rows[-1]) / 2 if card.get('centre_y') is None else card['centre_y'] - y0
+    bb = f.getbbox(card['lines'][0])
+    ImageDraw.Draw(m).text((round((cols[0] + cols[-1]) / 2 - tw / 2), round(cy - (bb[1] + bb[3]) / 2)),
+                           card['lines'][0], font=f, fill=255)
+    txt = np.asarray(m, np.float64) / 255
+    rim = np.asarray(m.filter(ImageFilter.MaxFilter(3)), np.float64) / 255
+    ink = ROLL_INK
+    holes = {k: letters[:, off[k]:off[k] + w] for k in imgs}
+    out = {}
+    for k, im in imgs.items():
+        hole = holes[k]
+        base = im[y0:y1 + 1].astype(np.float64)
+        left = hole.copy()
+        for d in range(1, 9):       # same shot only: a frame that differs a lot is across a cut
+            for g in (k - d, k + d):
+                if g in imgs and left.any() and np.abs(imgs[g] - im).mean() < 20:
+                    take = left & ~holes[g]
+                    base[take] = imgs[g][y0:y1 + 1][take]
+                    left &= ~take
+        if left.any():
+            base = inpaint(base, left)
+        for a, col in ((rim[:, off[k]:off[k] + w] * 0.8, ROLL_EDGE), (txt[:, off[k]:off[k] + w], ink)):
+            base = base * (1 - a[..., None]) + col * a[..., None]
+        new = im.copy()
+        new[y0:y1 + 1] = base.round()
+        out[k] = np.clip(new, 0, 255).astype(np.uint8)
+    print(f'scroll {card["frames"]}: v {v:.2f}, letters x {cols[0]}..{cols[-1]} rows {y0 + rows[0]}..{y0 + rows[-1]}')
     return out
 
 
@@ -379,9 +462,9 @@ def make(name, entry):
         tb = card.get('text_box', card['box'])
         rx0, ry0, rx1, ry1 = min(x0, tb[0]) - 8, min(y0, tb[1]) - 8, max(x1, tb[2]) + 8, max(y1, tb[3]) + 8
         rx0, ry0 = max(rx0, 0), max(ry0, 0)
-        if card.get('move'):
+        if card.get('move') or card.get('scroll'):
             rx0, ry0, rx1, ry1 = 0, 0, FW - 1, FH - 1
-        for k, im in card_frames(o, card).items():
+        for k, im in (scroll_frames if card.get('scroll') else card_frames)(o, card).items():
             Image.fromarray(im).save(new / f'{k:04d}.png')
             h, w, _ = im.shape
             rect = f'{rx0},{ry0},{min(rx1, w - 1) - rx0 + 1},{min(ry1, h - 1) - ry0 + 1}'

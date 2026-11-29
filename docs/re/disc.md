@@ -10,6 +10,11 @@ Two discs, Mode 2/2352, one data track each (no CDDA). `dumpsxiso -x work/discN/
   `DATA/A2/*` scenarios. Patch shared files identically on both discs.
 - Videos: `ASMIK15.STR` (logo), `MAJINOP.STR` (opening), `MAJINKOU.STR`; XA voice/music in `XA/`. `DUMMY` = 34 MB
   padding file.
+- Movie player FUN_800255bc(i), table 0x800F5CE4 (7 words each: path, ...): 0 ASMIK15, 1 MAJINOP, 2 MAJINKOU,
+  3 MAJINEND, 4 MAJINPRM. Callers (main loop ~0x80024A08, exe.c): 0 at boot; after the title, Continue/load of a
+  save with chapter byte [0x801053B4+0x34] != 0 plays 1 on disc 1 and 4 (MAJINPRM, the promo) on disc 2
+  (DAT_801053B8 != 0); in play, chapter 1 + node [+0x72] 2 -> 1 (OP), chapter 0x17 + 'B' -> 3 (ending),
+  chapter 0x19 (25, side story) + 'G' -> 2 (MAJINKOU character promo).
 
 ## ARC container (`tools/arc.py`) - verified
 
