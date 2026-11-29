@@ -357,3 +357,127 @@ Wave 4 Minors (reviewer ids; see review notes):
 - [ ] **Branch replies:** the duplicate lines in the Rangers farewell and in the Inugami, Kyouko and Maria scenes are alternative branches.
 - [ ] **Voices:** the Rangers stay hammy, Kyouichi stays slangy, Ryuuzan stays measured and Misato stays soft all chapter.
 - [ ] **Emotion:** Kozunu's death and Misato's grief come through as strongly as the Japanese.
+- [ ] S01_A-0009/0010: 学園の聖女 is "its saint" in the recap, but in dialogue it is the school's "Madonna" (0259, 0301), from the ruby マドンナ. The recap should use the name the player sees in the scenes. Suggested: "Even the one called the school's Madonna, Aoi Misato,"
+- [ ] S01_1-0117: 男に興味を示してくれた is "finally showing interest in boys". "Finally likes boys" can read as a joke about her orientation, which isn't the gag here. Suggested: "Our council president's finally taking an interest in boys, huh?"
+- [ ] S01_1-0153: 寂しいヤツ here means pathetic or sad, a jab at a guy who refuses to be friends. "Lonely" sounds more like pity than a jab. Suggested: "You're kind of a sad guy, huh?"
+- [ ] S01_1-0354: 新聞部の部室 "the room of Magami's most notorious club: the paper." The phrasing is clumsy, and the setup for Anko's "Who's notorious?" comes out weak. Suggested: "the room of Magami's most notorious club: the newspaper club."
+- [ ] S01_1-0644/0693: 連れてきてもらった. Maria says "I had him bring the boy" while the hero is standing right there, which sounds cold for her warm voice. Suggested: "...and there was paperwork, so I asked him to bring {pm}-kun along."
+- [ ] S01_1-0927: Urami introduces herself again here as 魔界の愛の伝導師, but this time the EN drops "from the demon realm" (0523 and 1282 keep it). Her catchphrase should read the same every time. Suggested: "I'm Misa-chan~ the evangelist of love from the demon realm~"
+- [ ] S01_1-0984/0985: 彼の者、罪を知らず. The prophecy says "That one knows no sin", then switches to "it knows no sin". Suggested: "Though fate defies those white hands, that one knows no sin."
+- [ ] S01_1-0988: 龍は沈黙を、沈黙は大極の力を… The line is squeezed so hard the prophecy becomes hard to follow. Suggested: "The dragon keeps silence; silence holds the power of Taikyoku, its strength the jaws of five dragons."
+- [ ] S01_1-1016/1344: {pm}屋、おぬしもワルよの～ parodies the corrupt-merchant scenes from period TV dramas. That flavour is lost in the EN. Suggested: "Heh heh heh heh... {pm}-ya, you're quite the villain yourself~"
+- [ ] S01_2-0020 - 私刑(リンチ)の事は目をつぶってやろう - in English, "lynching" means a mob killing someone. The Japanese リンチ only means a gang beating, so the line reads too extreme - "Stop now, and I'll turn a blind / eye to this beating." (or "...to you lot ganging up on him.")
+- [ ] S01_2-0085 - もうッ、醍醐くん。 - "Geez" is a little slangy for Misato, whose voice should be soft and polite. Here she is embarrassed and protesting - "Oh, Daigo-kun, really..."
+- [ ] S01_2-0083 - あの慌て方は尋常じゃなかったぜ - the "too" doesn't connect to anything, and the line runs on into 0084 - "You should've seen / her panic---"
+- [ ] S01_2-0003 - 俺も容赦しないぜ - "either" sounds a bit off, since Sakuma was never going easy - "Keep this up and / I won't hold back."
+- [ ] S01_2-0054 - シャレの通じねェヤツだな - this is fine, but it could be a touch more Kyouichi - "Can't take a joke, huh? / Don't overthink it."
+- [ ] S01_2-0100 - 魔人学園―――とな - the title drop stands, but the reader never learns what "Majin" means. An optional gloss: "Majin Academy... / the Academy of Demons."
+- [ ] S04_1-1019 - 京一 そうだな (agrees to walk on to Yoyogi Park) - "Well..." sounds unsure, but he agrees and runs for the light in the next line - "Yeah."
+- [ ] S04_1-0459 - 醍醐 {pr02}も{pr02}だぞ。まったく (you're just as bad) - the name appears twice and reads clumsily - "And you're no better, {pr02}. Honestly..."
+- [ ] S04_1-0843 - 京一 そのままじゃねェか (her "deduction" is just the obvious) - "taking it at face value" is wordy and weakens the jab - "Well, duh... That's just the obvious answer..."
+- [ ] S04_2-0246 - 京一 天野 絵莉ちゃん・・・か (dreamy over her full name) - "Eri Amano-chan" puts the honorific on the surname and reads oddly - "Eri-chan... huh." (or "Eri Amano... huh.")
+- [ ] Note, no EN change: Umon introduces himself by name in the alley (S04_1-1124..1128, tag 雨紋 from 1130). In S04_2 the party still doesn't know who Amano's "blond boy" is (0145, 0153), and at the park he is the nameless 金髪の男 asking names. The Japanese has the same mismatch, and the alley block (and the ramen lines at 1135-1152) may be another route. Not a translation fault; flag it only if a playtest shows both on one route.
+- [ ] Voices hold for the whole part: Kyouichi's swagger and fake "yours truly" gentleman act; Daigo calm and big-brotherly; Komaki blunt; Misato soft; Kyouko pushy and money-minded; Inugami dry; Maria warm.
+- [ ] Karasu and the Man in Black are formal and archaic, with no "thou".
+- [ ] Jokes land: だい→好き ("A total... sweetheart"), the "juicy" ruby pun, "Big spender / Just Sakurai", "only blond I know is Maria-sensei", "You're drooling".
+- [ ] Setups are kept: the cherry-blossom callback, Urami's beast/bird omen (both versions), and the auburn-haired girl's "long ago... somewhere" plus the perfume. Nothing gives away a later reveal.
+- [ ] S08_1-1546/1547 - 今、遠野の新聞を買うか買わないかで、もめてるんだが - the sentence is cut into stiff fragments and doesn't sound like Daigo talking - "Right now we're arguing over / whether to buy Tohno's paper--"
+- [ ] S08_1-1747 - 確か、そっちは都庁の方角だったっけかなァ？ - "City Hall" is vague for 都庁, the Metropolitan Government Building in Shinjuku. The gag still lands - "If I remember right, that way's toward the Metropolitan Government Building, isn't it?"
+- [ ] S08_2-0555 - ちょっと、服を脱いで・・・、いや・・・ - the cut-off "for a mo--" reads oddly - "Take your shirt off for a sec-- No... I mean..."
+- [ ] S08_2-0607 - 水岐とかいう男 - the dismissive とかいう is lost. Kisaragi has never met Mizuki - "toward that Mizuki fellow."
+- [ ] S08_1-1619 - 杏子 ふふッ - "Hee hee" is the laugh Misato and Amano use. Kyouko laughs "Heh heh" elsewhere in this chapter (1552, 1595, 1668) - "Heh heh. Now, now..."
+- [ ] **Callbacks hold:**
+- [ ] **Reveals:** "THEM" (S08_2-0643) and "Lord Kozunu" (S08_3-0003) both say exactly what the Japanese says, no more.
+- [ ] S10_1-0787 - オレは…お前が気にいったんだ - "I like you." can read as a love confession, which makes her flustered reply in 0791-0792 ("I'm only tagging along 'cause it sounds like fun") sound like denial. 気に入った means she has taken a liking to him. - "{pr11}... I like your style."
+- [ ] S10_1-0477, 0550, 0562, 0607, 0710, 0723, 0874 (Hinano ふふふ/うふふ) - her laugh is "Fufu" in 0352, 0381 and 0387, then "Hee hee" from 0477 on. "Hee hee" is also Misato's and Amano's laugh, so Hinano loses her own sound. - use "Fufu" for all of Hinano's ふふふ.
+- [ ] S10_1-0359, 0517 - 今後とも、よろしくお願い致します - "I look forward to knowing you." is stiff and doesn't quite work as English. - "I do hope we will get along."
+- [ ] S10_1-0588 - 時間の流れよりも大切なものを経て初めて価値が生まれる - "passes through what matters more than time" is hard to follow, and 0589 repeats the idea back. - "Value is born only through something that matters more than the passing of time."
+- [ ] S10_1-0393 - 薙刀の師範代の腕をもってる - "with an assistant instructor's skill" is clunky. - "She heads the Naginata Club, and she's good enough to teach it,"
+- [ ] S10_1-0079 - そんなに期待されると緊張するなァ - this is a reply to the hero alone, but the line says "you guys". - "Having you expect that much makes me kinda nervous."
+- [ ] the いちおう友達 / "SORT-OF friend" gag and its callback in 0454
+- [ ] the 噴水 / 風水 pun
+- [ ] the White Moth (Hakuga-ou) hint
+- [ ] Yukino calling their grandfather "Gramps" and Hinano calling him "Grandfather"
+- [ ] the 大将 = "Boss" ruling
+- [ ] Sakuma's threat and his breakdown into the Magatsu flashback
+- [ ] the win and lose replies after the match, both consistent
+- [ ] S10_2-0006 - おれ・・・は・・・、俺は・・・お前を・・・ (Daigo starts to admit what he did to Sakuma) - "I... I... I..." stutters three times and loses the "I... to you" shape, so the beat is weaker than the Japanese. - "I... I... I've... done this to you..."
+- [ ] TALK-09-09-09 - なに、礼にはおよばないさ (Kisaragi waves off thanks) - "Now, there's no need for thanks" reads stiff, and the opening "Now," is a wrong reading of なに. Kisaragi should sound calm and curt. - "Don't mention it. We're not strangers, and besides... no, never mind."
+- [ ] TALK-09-11-37 - オレでよければいつでも話きくから (Yukino offers to listen) - "If I'm good enough" is a literal rendering of でよければ and sounds odd for a blunt tomboy. - "...If it's me you want, I'll listen anytime, so... don't make that face, alright!"
+- [ ] S10_1-1470..1475 - Ryuuzan's item-giving lines sit straight after Sakuma's transformation. They look like a branch or a different scene placed there by the file order, not a break in the translation. Nothing to change.
+- [ ] **S11_1-0036** - 今の佐久間に凶津を重ねて見ている - "in the Sakuma of today" reads stiff for Daigo's quiet confession. - `Maybe I'm seeing Magatsu in Sakuma these days.`
+- [ ] **S11_1-0042** - 力の差を歴然と感じてんだろーぜ - "He must plainly feel the gap" is too formal for Kyouichi's slang. - `He's gotta feel how far behind you he is.`
+- [ ] **S11_1-0625** - 俺だって、そうおもいてェさ - It follows "we were never really his friends" (0622), so "I'd like to think that too" can read as agreeing with that. Kyouichi means he wants to believe the hero's reassurance. - `I wanna believe that too.`
+- [ ] **S11_1-0750/0751** - 間違いなく…とみていいだろう - "We can safely assume… without a doubt" says the same thing twice, and Kisaragi's voice is meant to be precise. - `There's no doubt Daigo-kun holds the <Destiny Star> of Byakko.`
+- [ ] **S11_1-0943** - 見つかるものも見つからない - "won't find what's right in front of them" shifts the idiom's meaning. - `they won't find him even if he's there to be found...`
+- [ ] **S11_1-0465** - 一発ブン殴って - "punch him once" sounds flat for Kyouichi. - `I won't rest till I find him and slug him one.`
+- [ ] **S11_1-1543 / 1604** - 野郎は九角様の元へ連れていく - "The guy goes to Lord Kozunu" is a weak villain order, and it drops that Enkaku takes him there himself. - `I'll take the boy to Lord Kozunu.`
+- [ ] S11_2-0055/0056/0058/0064/0065 - Gankaku speaks with a thick, slurred accent (lots of voiced consonants), but his grammar is normal - the English mixes two voices: caveman pidgin ("Me... fights...", "Me beats you") and country drawl ("Not for nothin'", "yer outta breath"). Pick one. Suggest the slow-brute pidgin throughout: 0056 "You... beat Suikaku an' Fuukaku... not for nothin'..." -> "Beat Suikaku... beat Fuukaku... you strong..."; 0058 "But... you outta breath."
+- [ ] S11_2-0020 - Komaki: "you came back like this, so (it's fine)" - comes after Ryuuzan's "get going!", so "after all" hangs. Suggest: "What matters is you came back to us."
+- [ ] S11_3-0061 - Kyouichi: "then fine--" as he punches Daigo - "Then fine------!" reads flat before the hit. Suggest: "Good. Then take THIS------!"
+- [ ] TALK-10-08-37 - Shigure: "I'll look forward to it" - the casual "Yeah" opener is off his stiff voice. Suggest: "Good. I'll look forward to it. This will surely do him good. You believe that too."
+- [ ] S12_1-0037, S12_1-0372 - 出来損ない (Jill to Marie) - Jill's insult is "defective" elsewhere (0917, Tony's chant 0919, S12_2-0361), and Marie repeats it at S12_2-0237. These two lines say "Worthless reject" and "you failure" instead. "Failure" also belongs to 失敗作 (0942, S12_2-0238/0304). The pairing still works but is blurred. - 0037 "Hmph. You defective thing..."; 0372 "Tch-- you defective."
+- [ ] S12_1-0003/0025/0058/0323/0361/0364, S12_2-0355 - ¦１７«サラ», ¦２０«マリィ», ¦２１«トニー» - The glossary rules these as "No. 21, Tony". The EN adds the number in some lines (0353, 0358, 0374, 0871, 0881, 0902) and drops it in others. Jill calling the children by number matters to the theme (Marie's "I'm not a weapon"), so it should be consistent in Jill's lines at least. - e.g. 0058 "I shall send No. 19, Ivan, and No. 21, Tony, at once."; 0361 "You will kill her, No. 20."
+- [ ] S12_1-0483 - みなさ～ん、お茶が入りましたよォ～ (Kyouichi's sing-song waitress voice) - The EN is flat, so Daigo's "Cut that out, it's creepy!" has nothing to react to. - "Oh, everyyyone~! Your tea is reaaady~!"
+- [ ] S12_2-0081/0082/0084/0085 - 減るもんでもなし (looking costs nothing) - "Wears off" is the wrong idiom (it means fade). The flat-chest punchline survives but stumbles. - 0081 "It's not like looking uses anything up."; 0082 "If Kyouichi looks, it DOES get used up!"; 0084 "Oh yeah? Used up what?"; 0085 "Not that you've got anything to use up!"
+- [ ] S12_1-0129 vs 0178/0389/0393, S12_3-0049 - Maria's フフフ - She laughs "Fufu" once and "Hee hee" everywhere else. Pick one. - "Hee hee" throughout.
+- [ ] S12_1-0048 - ２００人の《鍵》と出会った - "200 <Key>-bearers" is muddled next to the next line's "truly the <Key>". - "I have met 200 who might have been the <Key>,"
+- [ ] S12_1-0852/0853 - シロウはしくじったがワシは…手に入れる事ができる - "obtain... and make it mine" says the same thing twice. - "That Shirou failed, but I... / ...shall seize the great <Power>."
+- [ ] S12_1-0389 - 何をいってるの - "What are you saying?" sounds harsh for gentle reassurance. - "Hee hee... Don't be silly."
+- [ ] S14_1-1337 - 喧嘩 written with the reading パーティー ("no time for a party now") - the "'party' (brawl)" gloss in brackets is clunky and kills the joke - "Looks like the party's over before it started."
+- [ ] S14_1-0730 - Alan's English line, rubied 武器を捨てろ ("drop your weapon") - "Throw up your weapon!" reads as vomiting, which gets an unwanted laugh in his revenge scene - "Throw down your weapon!"
+- [ ] S14_1-0720/0721 - アイ・ネヴァー・フォーギヴ… / イン・ユア・マーダー (his broken-English vow; ruby: "I won't forgive you… for what you did") - "in your murder..." reads like a translation error, not like Alan - "I never forgive... never... your murder..."
+- [ ] S14_1-0455 - 院長センセー (Takamizawa's babyish word for Iwayama) - "the Director's" is flat for her - "Director-sensei's su~per strict treatment".
+- [ ] S14_1-0457 - いつも家まで迎えに来てくれる (Marie lives at Misato's) - "to the house" is vague - "always comes all the way to our house to pick her up."
+- [ ] The setup for the plan to leave Misato alone with the hero pays off: Kyouichi lets "our whole plan" slip, Urami warns of a "sweet trap", Daigo says "I was against it", then Misato realises "So this was the trap."
+- [ ] Flashback lines repeated in two branches are not breaks.
+- [ ] Misato saying "I feel bad for Kisaragi-kun" calls back his "you may have no more need for my shop".
+- [ ] Recurring gags keep their punchlines: "Unidentified Walking Object", "Come back alive", "some kind of oni?" (twice), Umon's "back 'em up -- I mean, mediate".
+- [ ] Every voice matches the style reference: Alan's broken English, Marie's simple talk, Takamizawa's "~", Hinano's politeness, Yukino's bluntness, Daigo calling Komaki "Sakurai".
+- [ ] The menace in Magatsu's and Mizuki's scenes and Misato's unfinished confession come through at full strength.
+- [ ] "Majin Academy" follows the glossary.
+- [ ] S16_3-0095 - 次は譲らねェけどな ("next time I won't give way") - the "it" in the EN has nothing clear to refer to - "Next time the spotlight's mine, though."
+- [ ] S16_3-0107 - 諸羽―――、もっと強くなれよ - stray comma after the dash - "Moroha-- get stronger."
+- [ ] S16_3-0051 - そりゃねェだろッ！？ - "!?" after a flat statement reads oddly - "C'mon, that's just harsh!!"
+- [ ] S16_1-1380 / S16_2-0018 - さやかァ - Tatewaki's drawn-out name is spelled two ways ("Sayakaaa" / "Sayakaa") - use "Sayakaaa" in both.
+- [ ] TALK-15-13-37 - マリィ、ガンバってるヨ - Marie calls herself Marie, but the EN switches to "She goes to the hospital", which reads like someone else - "Marie goes to the hospital like she's supposed to, and Marie's trying her best."
+- [ ] **Callbacks:** these all carry through.
+- [ ] **Voices:** Tatewaki goes from slang to archaic Orochi speech and back. Kyouichi starts calling Kirishima "MOROHA" (0097) and stays slangy. Kirishima stays earnest ("Kyouichi-senpai"), Sayaka sweet, Komaki punchy. The jokes land: "no room to butt in" / "never any room" (0093-0094), and "need it tomorrow" / "Don't get carried away" (S16_3-0067-0068).
+- [ ] S16_1-0981 / S16_1-0994 - 男女の桜井 / ボクのコト、男女だって。むかつくヤツッ！！ - 男女 is an insult (girl who acts like a man). "Tomboy" is too gentle, so Komaki's "What a jerk!!" sounds out of proportion. - 0981: "Sakurai the he-she, Misato the Student Council president. Keke, she's a pretty fine woman." / 0994: "He called me a he-she. What a jerk!!"
+- [ ] S16_1-0583 - 正義の味方のクセに心が狭いわねェ - Hongou is talking to Kyouichi alone, but the line is plural. - "Geez. For a hero of justice, you're so narrow-minded."
+- [ ] S16_1-1363 - 霧島っちゃんみてェによッ - "li'l" plus "-chan" says the same thing twice, and his other two uses of 霧島っちゃん (0954, 0961) are plain "Kirishima-chan". - "and like Kirishima-chan, y'know."
+- [ ] Callbacks hold: Inugami's eight-headed serpent (0207) leads into the Yamata no Orochi talk (1270); the "scuffle between punks" (0403), "number-one disciple" (0824 → 1326) and Kirishima's promise (0028 → 1310) all come back.
+- [ ] Jokes land: the Obon/New Year's punchline as Christmas/New Year's, "Majin Academy" for 魔人学園, Hongou's curry joke for Yellow, and the 大変→ヘンタイ pun as "A terrier?".
+- [ ] Voices match the style reference: Kyouichi, Komaki, Daigo, Misato, Maria, Inugami, Kyouko, Takamizawa, Iwayama, Tatewaki, and Kirishima calling him "Kyouichi-senpai".
+- [ ] The hints about the stranger (Kansai dialect, not Japanese) don't give his identity away.
+- [ ] The recap S16_A sits before S16_1 but sums up events that come later in the chapter. That is the file's order from the game, not a translation problem.
+- [ ] S17_1-0630 - 醍醐 "早いとこ、飯を食ってしまおう。" - this one stands alone after "Yeah, look at the time." but starts lowercase "let's" (the 0507 version follows "but", so lowercase works there). - "Let's hurry up and eat."
+- [ ] S17_1-0271, 0423, 0428, 0429, 1094, 1098, 1231, 1335 - `――――――` - written "------" here, but "--" elsewhere in the chapter (0166, 0229) and in the style reference. - use "--" throughout ("Especially you, on the school trip--").
+- [ ] S17_1-0799–0823 - Urami's `～` endings - from here on most lines drop the closing period after "~" ("Hee hee~ That's what worries me~"). Earlier lines keep it ("~."). - make them consistent, e.g. "Hee hee~. That's what worries me~."
+- [ ] S17_1-0752/0753 - ツイてる (lucky = "a spirit is attached") - the pun is lost: "Lady Luck is with me today" doesn't lead into "a spirit at your side". - "See, people say luck's 'stuck with them' today, right~?" / "That's from a spirit sticking to you, working in your favor~."
+- [ ] S17_1-1320 - 天野 "そう、人間なら―――ね。" - the trailing ". " after the dash is stray. - "That is... if you're human."
+- [ ] `S17_2-0702` - この俺が、稀代の憑依師―――火怒呂丑光様よッ (he names himself) - the EN drops "I am", so Hodoro's self-introduction loses its brag. - `I am the peerless possessor--the great Ushimitsu Hodoro!`
+- [ ] `S17_2-0398` - そんな昔のこと、もう気にせんでもええで (Ryuu waves off Kirishima's thanks) - "that long ago" sounds odd because the rescue happened only recently. The JP says the same, so this is optional. - `But don't you worry 'bout that old business no more.`
+- [ ] S18_2-0123/0124 - 京一を手に掛けた奴が目の前に / 背を向けることなど - Two problems. "Kyouichi's killer" says he is dead more firmly than the Japanese does, and it doesn't match the parallel branch (0094 "the one who struck down Kyouichi"). Also, 0124 starts lowercase ("there's") after 0123 ends with a full stop. - 0123 "Besides, the one who struck down Kyouichi is right here in front of us." / 0124 "There's no way we could turn our backs!!"
+- [ ] S18_1-1475 - 《５人一緒なら》・・・だけどね - Komaki is quoting Daigo's "with the four of us together" (1469), but "it'd be <if all five of us were together>" reads clumsily and the echo of his words gets lost. - "it'd be <if all five of us were together>, right?" or "...if it were <the five of us together>, though."
+- [ ] S18_2-0061ff (Musashiyama) - おで / でごわす sumo-dialect speech - He speaks completely neutral English, which flattens his comic-brute voice. He has no style-reference row. - add light rustic touches, e.g. "Same here. Me, I'm Taichi Musashiyama o' Kenbukan." / "Pathetic, Mibu, it is."
+- [ ] S18_3-0042 - 修羅が生きるに相応しい常世の煉獄 - "a purgatory of the eternal world, fit for asura" is stiff. - "this world will become an eternal purgatory fit for asura, he said..."
+- [ ] S18_3-0087 - そっか。まァ、当然だなッ。 - "I see. Well, of course." is flat for Kyouichi's smug reply to "I knew you'd be fine". - "Heh, figured. Course you did!"
+- [ ] S18_3-0141 - 会えて、僕も・・・楽しかったよ - "was... fun for me too" is slightly off for Mibu's reserved farewell. - "I'm... glad I got to meet him too."
+- [ ] S18_1-1580 vs 1586 - これらは branch replies - not a problem (noted only so they don't get flagged as a jump).
+- [ ] **Continuity:** Kenbukan's faction split and the hint about the client in the strange-coloured uniform are kept. The "idiot" callback (0237 / 0241 → Kyouichi's 0272) lands. Kyouichi's return is set up and pays off. El's bandage pays off at S18_3-0110. あの方 stays vague, so the Master's identity isn't given away early.
+- [ ] **Voices:** Mibu is cold and polite, Yatsurugi crude, Amano crisp, Fujisaki tough with "Kyouichi" kept, and Daigo firm.
+- [ ] **Terms and TALK chats:** Kikei, hakkei and Kyokuchuu Hatto match the glossary. The TALK chats keep each character's voice: Urami's and Maiko's "~", Alan's mangled English, Ryuu's dialect.
+- [ ] **S18_1-0374/0375** - JP: deep down she believed {pr06} would say that - "That you'd be sure to say that, {pr06}..." reads awkwardly, and the sentence is split oddly across the two boxes. - Suggested: "Somewhere in my heart, I think I believed" / "you'd say that, {pr06}."
+- [ ] **S18_1-0787** - JP: いいだろう (Yatsurugi) - "Very well." is too formal for his crude, slangy voice. - Suggested: "Fine by me." or "All right."
+- [ ] **S18_1-1067** - JP: 良い友をもったな - "I... have a good friend..." sounds flat for Daigo's moved line. - Suggested: "I'm... lucky to have a friend like you..."
+- [ ] **S18_1-1276** - JP: 輪郭«ガイドライン» - The quoted "guideline" sounds odd in English. - Suggested: "Still, I'm starting to see the rough outline of it."
+- [ ] **S18_1-1320** - JP: 《５人一緒なら》 - The angle brackets look like the <Power> term markup, but here they only mark a phrase being quoted back. - Suggested: `it'd be "if all five of us were together"... y'know.`
+- [ ] **S18_1-1383** - JP: 拳武館にね (someone commissioned Kenbukan) - "From Kenbukan, that is--" can read as if Kenbukan placed the order. - Suggested: "With Kenbukan, that is--" or "Kenbukan took the contract--".
+- [ ] **Continuity:** the two Kenbukan exposition scenes are alternative branches, so the repeated speech is not a break. 1286-1289 is Anko's version and 1388-1392 is Amano's.
+- [ ] **Misato's "Kyouko-chan" (1266):** the Japanese uses 杏子ちゃん here, and S03_1-0213 already renders it the same way, so it is consistent.
+- [ ] **Voices hold all chapter:** Mibu (cold, few words), Yatsurugi (crude), and the big man's ごわす. Kyouichi's "trust me" foreshadowing survives in every branch. Daigo's blood-moon line and his shaking-hands confession keep their weight. So do Komaki's and Misato's grief beats, Kyouichi's strangled-speech gag and Komaki's ramen punchline.
+- [ ] **Names and terms** follow the glossary: Kikei, Vice-Master, Ukon Yatsurugi.
+- [ ] S19_3-0284–0289 - Ryuuzan: "the time has come to tell you the truth... the tale of the battle 17 years ago in the Hakka village... and of your birth" - the English turns the battle into a standalone sentence ("there unfolded a battle"), so the following "And of how you..." has nothing to attach its "of" to. - 0285 "in a Hakka village in Fujian Province, China--" / 0286 "of the battle fought there, with the survival of the world of men at stake--" (keep 0287–0289 as they are).
+- [ ] TALK-18-16-23 - 本郷: 大宇宙学園 entrance exam - the glossary has 大宇宙学園 = Oozora Academy (Oozora High is 大宇宙高校) - "Oozora Academy's entrance exam is just an essay and interview! Only kids with big dreams get in."
+- [ ] TALK-18-05-00 - 高見沢: "is something worrying you? can I do anything?" - reads neutral, not like Maiko's bubbly, childish voice - "Is something bugging you? Is there anything Maiko can do~?"
