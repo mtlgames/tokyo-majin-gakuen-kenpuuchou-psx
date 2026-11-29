@@ -133,6 +133,10 @@ def _fit(en, width):
     return rows
 
 
+# Source speaker-tag bugs (story pass): Amano's line tagged 如月 before Kisaragi enters the scene
+SPEAKER_FIX = {'S08_2-0220': '天野'}
+
+
 def encode_en(m: Message, en: str, speakers: dict) -> list:
     """English for one message -> its script lines (pair-encoded, wrapped). Raises ValueError when it doesn't fit."""
     import glyphs
@@ -144,9 +148,10 @@ def encode_en(m: Message, en: str, speakers: dict) -> list:
             [m.code.encode() + body + b'le' + m.eol.encode()]
     tag, tag_cells = b'', 0
     if m.kind == 'dialog':
-        name = speakers.get(m.speaker)
-        tag = b'[ ' + (glyphs.encode(name) if name else m.speaker.encode('cp932')) + b' ]'
-        tag_cells = 2 + (glyphs.cells(name) if name else len(m.speaker))
+        spk = SPEAKER_FIX.get(m.id, m.speaker)
+        name = speakers.get(spk)
+        tag = b'[ ' + (glyphs.encode(name) if name else spk.encode('cp932')) + b' ]'
+        tag_cells = 2 + (glyphs.cells(name) if name else len(spk))
     try:
         # Tag rows: 22 chars, each ASCII byte of '[ name ]' counted. Indented rows hold 20 chars incl. the indent (the
         # Japanese never passes 20; the engine dropped the 21st-22nd: QA tour 2026-11-29). Both = 20 - tag cells.

@@ -10,6 +10,8 @@ import re
 from collections import defaultdict
 from pathlib import Path
 
+from scenario import SPEAKER_FIX
+
 ROOT = Path(__file__).resolve().parent.parent
 OUT = ROOT / 'work/qa/story/chapters'
 PART = 160_000
@@ -50,7 +52,7 @@ def main():
             en = load(stem, 'en')
             out.append(f'\n## {stem}' + (' (chapter recap)' if stem.endswith('A') else ''))
             for m in load(stem, 'ja'):
-                sp = m['speaker'] if m['kind'] == 'dialog' else f"({m['kind']})"
+                sp = SPEAKER_FIX.get(m['id'], m['speaker']) if m['kind'] == 'dialog' else f"({m['kind']})"
                 out.append(entry(m['id'], sp, m['text'], en.get(m['id'])))
         ch_ids = [i for i in choice_ja if re.match(rf'S{ch:02d}_', i)]
         if ch_ids:
