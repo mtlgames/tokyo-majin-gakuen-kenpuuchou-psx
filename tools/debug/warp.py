@@ -33,18 +33,20 @@ def disc(scene):
     return 2 if 14 <= int(scene[:2]) <= 23 else 1
 
 
-def run(scene, frames=12000, cue=None, state_out=False, every=600, party=(), out='work/qa/warp', recap=False):
+def run(scene, frames=12000, cue=None, state_out=False, every=600, party=(), out='work/qa/warp', recap=False, cover=False):
     out = ROOT / out / scene
     cue = cue.format(disc=disc(scene)) if cue else DISC[disc(scene)]
     cmd = [sys.executable, '-X', 'utf8', f'{SKILL}/scripts/emu.py', cue, '--out', str(out),
            '--route', 'tools/routes/boot.txt', '--script', 'tools/debug/warp.lua',
            '--var', f'CHAPTER={int(scene[:2]) - 1}', '--var', f'PART={SCENES.index(scene)}',
-           '--mash', '60', '--mash-key', 'r1', '--frames', str(frames), '--shot-every', str(every),
+           '--mash', '16' if cover else '60', '--mash-key', 'r1', '--frames', str(frames), '--shot-every', str(every),
            '--sheet', '--timeout', '1800']
     if party:
         cmd += ['--var', f'PARTY={sum(1 << k for k in party)}']
     if recap:
         cmd += ['--var', 'RECAP=1']
+    if cover:   # TEXT lines in log.txt for textcover.py (exec hook: interpreter, slower)
+        cmd += ['--script', 'tools/debug/textcover.lua', '--debugger']
     if state_out:
         (ROOT / 'work/states').mkdir(parents=True, exist_ok=True)
         cmd += ['--state-out', str(ROOT / 'work/states' / f'{scene}.sstate')]
@@ -66,6 +68,7 @@ if __name__ == '__main__':
                     help='character ids to add to the party, e.g. 0,1,2,3,4 (0 hero, 1 京一 ..; table in warp.lua)')
     ap.add_argument('--recap', action='store_true', help='Old School "story so far" (OL/Sxx_A, xx = chapter byte = '
                                                           'scene chapter - 1): 02_1 -> S01_A, full page ~f9000')
+    ap.add_argument('--cover', action='store_true', help='log scenario lines read (tools/debug/textcover.lua)')
     ap.add_argument('-j', type=int, default=4)
     ap.add_argument('--out', help='sheets dir instead of work/qa/warp; no savestates (e.g. the original-disc tour)')
     a = ap.parse_args()
@@ -75,7 +78,7 @@ if __name__ == '__main__':
     assert all(s in SCENES for s in todo), f'unknown scene {a.scene}'
     with ThreadPoolExecutor(a.j) as ex:
         res = list(ex.map(lambda s: run(s, a.frames, a.cue, not a.out and (a.state_out or a.scene == 'all'),
-                                        a.every, a.party, a.out or 'work/qa/warp', a.recap), todo))
+                                        a.every, a.party, a.out or 'work/qa/warp', a.recap, a.cover), todo))
     bad = [r for r in res if not r[1]]
     for s, ok, tail in res:
         print(s, 'ok' if ok else 'FAIL', *tail)

@@ -192,13 +192,24 @@ def speakers():
             if a.strip() != 'JP'}
 
 
-def rebuild(data: bytes, sid: str, encode) -> bytes:
-    lines = data.split(b'\r\n')
+def rebuild(data: bytes, sid: str, encode, keys=None) -> bytes:
+    """keys: a list to append (message id, cover_key of its first line in the result) to."""
+    lines, firsts = data.split(b'\r\n'), []
     for m in reversed(parse(data, sid)):
         new = encode(m)
         if new is not None:
             lines[m.first:m.last + 1] = new
-    return b'\r\n'.join(lines)
+        firsts.append((m, m.last + 1 - m.first if new is None else len(new)))
+    out = b'\r\n'.join(lines)
+    if keys is not None:
+        off, line, shift, name = 0, 0, 0, cover_key(out, 0)[:9]
+        for m, n in reversed(firsts):     # forward order; shift = lines added by earlier messages
+            for k in range(line, m.first + shift):
+                off += len(lines[k]) + 2
+            line = m.first + shift
+            keys.append((m.id, f'{name}{off:05X}'))
+            shift += n - (m.last + 1 - m.first)
+    return out
 
 
 # Choice menus live in the flow (second-last entry): '00 02 00 nn' then the text in a NUL-padded 36-byte slot
@@ -245,6 +256,13 @@ def scripts(trees=(ROOT / 'work/disc1/tree', ROOT / 'work/disc2/tree')):
 
 def text_of(entry):
     return entry.rstrip(b'\0')
+
+
+def cover_key(text, off):
+    """Coverage key of the line at OFF: script length, byte sum and offset, as tools/debug/textcover.lua logs it
+    (the Lua side only sees the heap copy, so it names the script by its length and sum)."""
+    assert len(text) < 0x100000 and off < 0x100000
+    return f'{len(text):05X}{sum(text) & 0xFFFF:04X}{off:05X}'
 
 
 def _cli():

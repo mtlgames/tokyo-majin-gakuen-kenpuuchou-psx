@@ -69,9 +69,16 @@ Updated at the end of every session. Keep it to what the next session needs; his
      Seen in battle 1: the "Left" counter reads "LeH" (8-px squeeze of the "ft" pair?), item 2 below.
   2. Graphics text still Japanese, seen this session: schedule activity icons 部勉休遊話 and the stat-change row label
      遊び (EXE-80010F0C, `work/play/boxchat/0006.png`), battle "残り" counter (graphic), "3マス".
-  3. `textcover.py`: needs a text-read hook (scenario parser 0x8006BCxx reads from a heap copy of the script, so log
-     scene id + offset) and runs that reach every message (the 12,000-frame warp shows a fraction; branches need
-     forced choices): multi-session job.
+  3. `textcover.py`: hook DONE 2026-11-29. build.py writes `build/strings.tsv` (47,108 scenario messages; key =
+     `scenario.cover_key`: script length 5 hex + byte sum 4 hex + first-line offset 5 hex, from `rebuild(keys=)`);
+     `tools/debug/textcover.lua` (exec hook 0x8006A0B0, script byte = [b+0x21790] + flow offset + [b+0x156C0])
+     logs the same keys; `warp.py SCENE --cover --cue "build/tmgk-en-disc{disc}.cue" --out work/qa/cover` (adds
+     --debugger, mash 16), then `textcover.py work/qa/cover build/strings.tsv`. Verified: 08_1 20,000 frames -> 55
+     messages (~260 frames each whatever the mash rate; ~117 fps under the interpreter) = far too slow for 47k.
+     01_1 stops at name entry after message 1. NEXT: make text instant (find the typewriter/wait counters, or the
+     config text-speed byte 自動遅速, and poke them in textcover.lua), skip `wNN`/effect waits, then force each
+     choice option (flow choice records) per run; battles/name entry block warps (use states). Not covered yet:
+     CHOICE lines, TALK chats, EXE/table strings (need their own keys in strings.tsv).
   4. Stress saves (emulator-qa.md §Stress saves), `inkbox.py` on every choice / centred menu box.
   2,653 of 2,720 letter pairs (pool nearly full). Schedule state with party: `work/states/sched_party.sstate`
   (warp 01_2 --party 0,1,2,3,4 --frames 30000, this build). Chat route from it: circle (help), circle (Plan), down,

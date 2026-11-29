@@ -51,6 +51,11 @@ try:
     assert False
 except ValueError:
     pass
+# coverage keys follow each message's first line through re-encodes that change its line count
+t = '/1\r\n[ 京一 ]あ\r\nwc\r\n[ 京一 ]い\r\nう'.encode('cp932')
+keys = []
+out = sc.rebuild(t, 'T', lambda m: [b'[ A ]x', b'[ A ]y'] if m.id == 'T-0001' else None, keys)
+assert [int(k[9:], 16) for _, k in keys] == [out.index(b'[ A ]x'), out.index('[ 京一 ]い'.encode('cp932')), out.index('う'.encode('cp932'))], keys
 if not (ROOT / 'work/disc1/tree').is_dir():
     print('skip: no work/disc1/tree'); sys.exit()
 r = subprocess.run([sys.executable, '-X', 'utf8', ROOT / 'tools/scenario.py', 'roundtrip'], capture_output=True, text=True)
