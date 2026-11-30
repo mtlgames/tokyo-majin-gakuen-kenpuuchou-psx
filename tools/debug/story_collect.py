@@ -15,7 +15,7 @@ ID = re.compile(r'(S\d\d_[0-9A-Z]+|TALK|ITEM|COMBO|EVENT|CHOICE|EXE)-|\b\d{4}\b'
 
 
 def section(text, name):
-    m = re.search(rf'#### {name}[^\n]*\n(.*?)(?=\n####|\n### |\Z)', text, re.S)
+    m = re.search(rf'#### {name}[^\n]*\n(.*?)(?=\n####|\n##+ |\Z)', text, re.S)
     return [l[2:].strip() for l in (m.group(1) if m else '').splitlines() if l.startswith('- ')]
 
 
@@ -25,7 +25,7 @@ def main(ids):
     (ST / 'verdicts').mkdir(exist_ok=True)
     for i in ids:
         t = (ST / f'reports/{i}.md').read_text('utf-8')
-        a = re.search(r'### Assessment\s*\n+\s*`?(ok|issue)`?\s*[-:]*\s*(.*)', t)
+        a = re.search(r'##+ Assessment\s*\n+\s*`?(ok|issue)`?\s*[-:]*\s*(.*)', t)
         assert a, f'{i}: no Assessment'
         word = a.group(1)
         print(f'== {i}: {word} - {a.group(2)[:150]}')
@@ -35,7 +35,9 @@ def main(ids):
                     print(f'  {sev[0]} {l}')
         for l in section(t, 'Minor'):
             # no line id = the reviewer's praise/summary bullet, not a task
-            if l.lower().startswith('none') or l in polish or not ID.search(l):
+            # re-reviews also list changed lines that read fine: a task has `ID - JP - problem - fix` or a "Suggest"
+            if (l.lower().startswith('none') or l in polish or not ID.search(l)
+                    or not re.search(r' [-—] |Suggest', l)):
                 continue
             add.append(f'- [ ] {l}')
         (ST / f'verdicts/{i}.tsv').write_text(f'{i}\t{word}\t{a.group(2).strip()[:200]}\n', 'utf-8')

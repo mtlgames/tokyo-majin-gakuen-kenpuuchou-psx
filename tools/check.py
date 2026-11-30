@@ -35,7 +35,8 @@ if '--full' not in sys.argv:
 if names:
     r = run(ROOT / 'tools/batches.py', 'check', *names, '--current')
     if r.returncode:
-        sys.exit(f'text lint failed:\n{r.stdout[-3000:]}{r.stderr[-2000:]}')
+        errs = '\n'.join(l for l in r.stdout.splitlines() if l.startswith('ERROR'))  # notes bury them
+        sys.exit(f'text lint failed:\n{errs or r.stdout[-3000:]}\n{r.stderr[-2000:]}')
 print(f'lint: {len(names)} batches')
 
 r = run(ROOT / 'tools/boxes_export.py')

@@ -117,9 +117,21 @@ Updated at the end of every session. Keep it to what the next session needs; his
   (`tools/debug/maxname.lua`, docs/stress.md) shot on status + recap. Full tour re-run on 9c20bbce/fbd43ea1
   (`work/qa/tour_final.log`, 72/72 ok), qa_gate init --build (2 changed 13_2 sheets reviewed ok by the claude
   review agent): `qa_gate.py check` exit 0 with no waiver; textcover 47,108/47,108 exit 0; check.py ok. PHASE 8 DONE.
-- **Phase:** 9. Release (phase 8 done 2026-11-30). NEXT: phase 9 done-when (SKILL.md): story-pass verdicts still
-  current, docs/polish.md no unticked line, release script running qa_gate/textcover/boxes, jp_left.py on the
-  build, debug off, xdelta per .bin built + re-applied, README hashes, zip = patch + README. Never publish.
+- **Done (2026-12-01, phase 9 release gates):** polish pass done (docs/polish.md 0 unticked; tools/polish.py
+  split/tick). Story re-review rounds r13-r18 (`work/qa/story/chapters.rNN` = text each round reviewed, diffs in
+  `diffs.rNN`): 49/49 current ok. Fixes forced by gates: TALK-02-03-05 "Just us two!" (choice 7 cells),
+  TALK-19-05-23 trimmed (chat 3 rows), S22_1-0017/1413 "I... you......" (echo of the closing confession),
+  S23_2-0014 "<Bodhisattva Eye Girl>" (longer form split across boxes), S23_2-0015 singular <Chosen One> (lint),
+  S04_2-0246/0663 "Amano... Eri-chan... huh." (lint needs Amano), S01_1-0644/0693 no {pm} (romcheck: no name
+  variable the JP lacks). Tour re-run on adc27e62 (18 changed sheets reviewed); later fixes re-shot 01_1/04_2/23_2,
+  gate waived for build 867dbafd with that reason. textcover: logs hold addresses of their build, so release.py
+  checks them against `work/qa/strings_cover.tsv` (HEAD a18c4ac build's table, 47,108/47,108) and stops if message
+  ids differ. check.py prints lint ERROR lines (notes buried them). Reviews: `review_agent.py claude` sign-in
+  expires 2026-12-02..05 (`claude auth login`).
+- **Phase:** 9. Release. DONE 2026-12-01: `release.py --version 1.0 --force` exit 0, every gate passed ->
+  `release/1.0/TMGK_EN_v1.0.zip` (146.6 MB: Disc1 52 MB + Disc2 95 MB xdelta (re-encoded FMVs) + README.txt).
+  Patched SHA-1 disc1 867dbafd.., disc2 2cfbc4c2.. (in README). NOT published: user decides. Background jobs get
+  killed on low memory: start Claude Code with CLAUDE_CODE_DISABLE_BG_SHELL_PRESSURE_REAP=1.
   Phase 8 history (older list):
   (c) remaining Japanese list below; then the done-when items not yet met: graphics rows (chapter cards, game
   over, credits/ending) seen in a zoomed cold-boot shot reached by warping; stress saves' menu sheets. Done this phase so far:

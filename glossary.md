@@ -417,7 +417,7 @@ Speaker tags as the Japanese tag names them.
 | 長刀部 | Naginata Club | 師範代 = assistant instructor |
 | 電脳研究会 | Computer Club | also 電脳研 |
 | 江戸川 | Edogawa |  |
-| ジル・ローゼス | Jill Roses | ジル様 = Jill-sama; her 学院 = the institute |
+| ジル・ローゼス | Jill Roses | ジル様 = Jill-sama; his 学院 = the institute |
 | メフィスト | Mephisto |  |
 | 《鍵》 | <Key> | plural <Keys> |
 | 宝珠 | orb | also bare 珠 |
@@ -430,7 +430,7 @@ Speaker tags as the Japanese tag names them.
 | 鉤十字 | swastika | Nazi sense: Hakenkreuz |
 | 五色の摩尼 | Five-Color Mani | 五色の宝珠 = Five-Color Orbs; 江戸五色不動 = the Five-Color Fudou of Edo |
 | 目白不動 | Mejiro Fudou | 目赤不動 Meaka, 目黄不動 Meki, 目青不動 Meao Fudou |
-| 豊島区 | Toshima Ward | 文京区 = Bunkyou Ward; 世田谷区 = Setagaya Ward |
+| 豊島区 | Toshima Ward | 文京区 = Bunkyou Ward; 世田谷区 = Setagaya Ward; 中央区 = Chuuou Ward |
 | 五色不動 | Five-Color Fudou | bare 不動 = Fudou temple |
 | 白蛾先生 | Hakuga-sensei | Amano's name for Ryuuzan |
 | 九角鬼修 | Kishuu Kozunu |  |

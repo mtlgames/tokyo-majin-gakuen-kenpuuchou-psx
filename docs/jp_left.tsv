@@ -1,0 +1,5 @@
+# Japanese left on purpose in the EXE (jp_left.py --sjis --orig, runs untouched since the original). path<TAB>runs<TAB>why
+# Only the EXEs are scanned: ARC/STR files hold the English as level-2 kanji pair codes plus image/video data, which a
+# raw SJIS scan can't tell from Japanese; their text is gated by build/strings.tsv (every message English) + textcover.
+disc1/SLPS_014.32	16	name-entry kana grids + 難しい漢字 tab (exe.KEEP_JP: typing reads the code under the cursor); history header 回数..平均レベル (KEEP_JP, untraced grid); memory-card title template 0x800F5D70 システムファイル/ファイル (BIOS card manager only, docs/re/text.md)
+disc2/SLPS_014.33	16	same EXE as disc 1

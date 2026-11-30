@@ -4,6 +4,7 @@
 """
 import subprocess
 import sys
+import time
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
@@ -16,6 +17,12 @@ Also read docs/synopsis.md, docs/style-reference.md and the rulings at the top o
 Read the WHOLE chapter file (in passes with offset/limit) before judging. Return the report in the brief's format as
 your final message, ending with the Assessment line.
 """
+# re-review after a polish pass: work/qa/story/diffs/<id>.diff (diff -U1 old new chapter file) narrows the Minors
+RE = """
+This is a RE-REVIEW after a polish pass. work/qa/story/diffs/{id}.diff lists the lines changed since your last
+review (- old, + new). Read the whole chapter as before, but report Minors ONLY for changed lines (a fix that reads
+worse, breaks continuity, voice, a setup or callback, or a term). Critical/Important: anywhere in the chapter.
+"""
 
 
 def review(i):
@@ -25,14 +32,18 @@ def review(i):
         while (REP / f'{i}.r{n}.md').exists():
             n += 1
         old.rename(REP / f'{i}.r{n}.md')
-    with open(REP / f'{i}.log', 'w', encoding='utf-8') as log:
-        r = subprocess.run([sys.executable, '-X', 'utf8', f'{SK}/scripts/review_agent.py', 'claude',
-                            '--out', str(REP / f'{i}.md')], input=PROMPT.format(id=i), text=True,
-                           encoding='utf-8', stdout=log, stderr=subprocess.STDOUT, cwd=ROOT)
+    for attempt in range(5):  # 0xC0000142 = process start failed (Windows, busy machine): wait and retry
+        with open(REP / f'{i}.log', 'w', encoding='utf-8') as log:
+            r = subprocess.run([sys.executable, '-X', 'utf8', f'{SK}/scripts/review_agent.py', 'claude',
+                                '--out', str(REP / f'{i}.md')], input=(PROMPT + (RE if (REP.parent / f'diffs/{i}.diff').exists() else '')).format(id=i), text=True,
+                               encoding='utf-8', stdout=log, stderr=subprocess.STDOUT, cwd=ROOT)
+        if r.returncode != 0xC0000142:
+            break
+        time.sleep(60)
     print(i, 'exit', r.returncode, flush=True)
 
 
 if __name__ == '__main__':
     REP.mkdir(parents=True, exist_ok=True)
-    with ThreadPoolExecutor(3) as ex:  # 4 at once hit 0xC0000142 (process start failed) on Windows
+    with ThreadPoolExecutor(2) as ex:  # 3-4 at once hit 0xC0000142 (process start failed) on Windows
         list(ex.map(review, sys.argv[1:]))
