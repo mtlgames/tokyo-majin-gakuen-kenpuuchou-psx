@@ -2506,6 +2506,7 @@
       87,
       57
      ],
+     "vwf": true,
      "lines": [
       "[No.]"
      ],
@@ -2526,6 +2527,7 @@
       250,
       57
      ],
+     "vwf": true,
      "lines": [
       "The skill's number (1 to 12)."
      ],
@@ -2546,6 +2548,7 @@
       87,
       67
      ],
+     "vwf": true,
      "lines": [
       "[ATK]"
      ],
@@ -2566,6 +2569,7 @@
       250,
       67
      ],
+     "vwf": true,
      "lines": [
       "Its power (healing skills: HP healed)."
      ],
@@ -2586,6 +2590,7 @@
       87,
       75
      ],
+     "vwf": true,
      "lines": [
       "[AP]"
      ],
@@ -2606,6 +2611,7 @@
       250,
       75
      ],
+     "vwf": true,
      "lines": [
       "AP needed to use the skill."
      ],
@@ -2626,6 +2632,7 @@
       87,
       83
      ],
+     "vwf": true,
      "lines": [
       "[Range]"
      ],
@@ -2646,6 +2653,7 @@
       250,
       83
      ],
+     "vwf": true,
      "lines": [
       "3-5 means 3 to 5 squares away."
      ],
@@ -2666,6 +2674,7 @@
       87,
       93
      ],
+     "vwf": true,
      "lines": [
       "[Attrib.]"
      ],
@@ -2686,6 +2695,7 @@
       250,
       93
      ],
+     "vwf": true,
      "lines": [
       "The skill's attribute."
      ],
@@ -2706,6 +2716,7 @@
       87,
       105
      ],
+     "vwf": true,
      "lines": [
       "[Type]"
      ],
@@ -2726,6 +2737,7 @@
       250,
       105
      ],
+     "vwf": true,
      "lines": [
       "The skill's type."
      ],
@@ -2746,6 +2758,7 @@
       87,
       117
      ],
+     "vwf": true,
      "lines": [
       "[Target]"
      ],
@@ -2766,6 +2779,7 @@
       250,
       127
      ],
+     "vwf": true,
      "lines": [
       "Which part of the foe's body",
       "the skill attacks."
@@ -2805,6 +2819,7 @@
       140,
       140
      ],
+     "vwf": true,
      "lines": [
       "[Attribute icons]"
      ],
@@ -2825,6 +2840,7 @@
       231,
       184
      ],
+     "vwf": true,
      "lines": [
       "[Type icons]"
      ],
@@ -2845,6 +2861,7 @@
       231,
       201
      ],
+     "vwf": true,
      "lines": [
       "(the number: how far it knocks)"
      ],
@@ -3723,6 +3740,7 @@
   {
    "tim": "SYSTEM.ARC@0x9ad000",
    "ja": "キャラクターの状態: 通常時 羅刹 金剛 孔雀 祝福 石化 呪詛 毒 麻痺 睡眠 混乱 魅了 暗闇",
+   "vwf": true,
    "boxes": [
     {
      "font": "LiberationSansNarrow-Bold.ttf",
@@ -3918,7 +3936,7 @@
      ],
      "lines": [
       "Changes form;",
-      "can't attack, can",
+      "can't attack but",
       "move, use items."
      ],
      "font": "LiberationSansNarrow-Regular.ttf",
@@ -4082,7 +4100,7 @@
       175
      ],
      "lines": [
-      "[Confuse] Moves at random."
+      "[Confuse] Random moves."
      ],
      "font": "LiberationSansNarrow-Regular.ttf",
      "lh": 10,
@@ -4102,7 +4120,7 @@
       187
      ],
      "lines": [
-      "[Charm] Goes to the caster."
+      "[Charm] Moves to caster."
      ],
      "font": "LiberationSansNarrow-Regular.ttf",
      "lh": 10,
@@ -4139,6 +4157,7 @@
   {
    "tim": "SYSTEM.ARC@0x9bb000",
    "ja": "戦闘時のコントローラ操作: L1 L2 R1 R2 □ △ ○ × START 方向キー",
+   "vwf": true,
    "boxes": [
     {
      "font": "LiberationSansNarrow-Bold.ttf",
@@ -4187,7 +4206,7 @@
      "box": [
       162,
       54,
-      250,
+      254,
       71
      ],
      "lines": [

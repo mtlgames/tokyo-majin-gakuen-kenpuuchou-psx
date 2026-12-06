@@ -9,8 +9,9 @@ Updated at the end of every session. Keep it to what the next session needs; his
   (A1/S04_2@0x13000) laid along the card edge at -36.2, TEL "03-3235-XXXX" (fonts lack △); challenge letter
   (OL/S18_A@0x25000) PatrickHand 11 re-broken into 8 lines below the photo (same words); noren (A1/S02_2@0x7f000)
   one "CHINESE FOOD" line, bigger, less blur; Ikebukuro "STN" (D36). Not done: the photo's shadow on the letter
-  still speckles where the wipe meets it (was so before); other help pages keep the old spacing (add `"vwf": true`
-  per screen if wanted, boxes may need rewording: wider).
+  still speckles where the wipe meets it (was so before). VWF also on help pages 0x9ad000 (3 lines reworded to fit)
+  and 0x9bb000 (whole screen), 0x99f000 (descriptions + headers only: the icon-grid words overflow by 1-4 px, keep
+  the old spacing); newspapers (N_SYS) keep it too (463 lines would overflow).
 
 - **Done (2026-11-29, perfect guide):** official strategy guide (99 scans, `work/ref/perfect-guide/`) translated:
   per page `work/ref/perfect-guide-en/*.md`, combined `work/ref/perfect-guide-en.md` (gitignored). Names from
