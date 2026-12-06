@@ -1874,29 +1874,6 @@
       40,
       40
      ]
-    },
-    {
-     "lines": [
-      "TOKYO",
-      "MAJIN",
-      "GAKUEN",
-      "KENPUUCHOU"
-     ],
-     "font": "Anton-Regular.ttf",
-     "ink": [
-      246,
-      238,
-      238
-     ],
-     "gap": 1,
-     "box": [
-      20,
-      156,
-      90,
-      223
-     ],
-     "size": 14,
-     "inpaint": "bright"
     }
    ]
   },
@@ -2103,6 +2080,7 @@
   {
    "tim": "SYSTEM.ARC@0x991000",
    "ja": "キャラクターウインドウ: レベル 生命力 攻撃力 防御力 精神力 行動力 経験値 弱点",
+   "vwf": true,
    "boxes": [
     {
      "font": "LiberationSansNarrow-Bold.ttf",
@@ -2154,7 +2132,7 @@
       61
      ],
      "lines": [
-      "The character's level."
+      "Character's level."
      ],
      "font": "LiberationSansNarrow-Regular.ttf",
      "lh": 10,
@@ -5625,16 +5603,16 @@
    "boxes": [
     {
      "box": [
-      90,
-      30,
-      235,
-      175
+      60,
+      10,
+      277,
+      209
      ],
      "text_box": [
-      104,
-      52,
-      214,
-      70
+      114,
+      60,
+      212,
+      75
      ],
      "lines": [
       "Freelance Reporter"
@@ -5644,23 +5622,23 @@
      "inpaint": "dark",
      "within": [
       [
-       122,
-       17
+       125,
+       15
       ],
       [
-       271,
-       120
+       272,
+       124
       ],
       [
-       200,
-       199
+       211,
+       204
       ],
       [
-       66,
+       64,
        99
       ]
      ],
-     "angle": -29.5,
+     "angle": -36.2,
      "ink": [
       60,
       45,
@@ -5669,41 +5647,41 @@
     },
     {
      "box": [
-      90,
-      30,
-      235,
-      175
+      60,
+      10,
+      277,
+      209
      ],
      "text_box": [
       112,
-      88,
-      232,
-      110
+      92,
+      234,
+      119
      ],
      "lines": [
       "Eri Amano"
      ],
-     "size": 22,
+     "size": 24,
      "inpaint": "dark",
      "within": [
       [
-       122,
-       17
+       125,
+       15
       ],
       [
-       271,
-       120
+       272,
+       124
       ],
       [
-       200,
-       199
+       211,
+       204
       ],
       [
-       66,
+       64,
        99
       ]
      ],
-     "angle": -29.5,
+     "angle": -36.2,
      "ink": [
       60,
       45,
@@ -5712,16 +5690,16 @@
     },
     {
      "box": [
-      90,
-      30,
-      235,
-      175
+      60,
+      10,
+      277,
+      209
      ],
      "text_box": [
-      94,
-      114,
-      224,
-      130
+      82,
+      111,
+      214,
+      125
      ],
      "lines": [
       "Office/Home: Shinjuku, Tokyo"
@@ -5731,23 +5709,23 @@
      "inpaint": "dark",
      "within": [
       [
-       122,
-       17
+       125,
+       15
       ],
       [
-       271,
-       120
+       272,
+       124
       ],
       [
-       200,
-       199
+       211,
+       204
       ],
       [
-       66,
+       64,
        99
       ]
      ],
-     "angle": -29.5,
+     "angle": -36.2,
      "ink": [
       60,
       45,
@@ -5756,42 +5734,42 @@
     },
     {
      "box": [
-      90,
-      30,
-      235,
-      175
+      60,
+      10,
+      277,
+      209
      ],
      "text_box": [
-      94,
-      131,
-      214,
-      147
+      76,
+      112,
+      168,
+      126
      ],
      "lines": [
-      "TEL/03-3235-○△×"
+      "TEL: 03-3235-XXXX"
      ],
      "size": 12,
      "font": "LiberationSansNarrow-Regular.ttf",
      "inpaint": "dark",
      "within": [
       [
-       122,
-       17
+       125,
+       15
       ],
       [
-       271,
-       120
+       272,
+       124
       ],
       [
-       200,
-       199
+       211,
+       204
       ],
       [
-       66,
+       64,
        99
       ]
      ],
-     "angle": -29.5,
+     "angle": -36.2,
      "ink": [
       60,
       45,
@@ -5812,10 +5790,10 @@
       216
      ],
      "text_box": [
-      66,
-      40,
-      186,
-      160
+      46,
+      96,
+      156,
+      192
      ],
      "inpaint": "dark",
      "within": [
@@ -5828,31 +5806,31 @@
        24
       ],
       [
-       148,
-       24
+       142,
+       25
       ],
       [
-       110,
-       76
+       104,
+       78
       ],
       [
-       178,
-       123
+       170,
+       112
       ],
       [
        157,
        150
       ],
       [
-       150,
-       205
+       152,
+       200
       ],
       [
-       138,
-       214
+       140,
+       212
       ],
       [
-       35,
+       42,
        170
       ],
       [
@@ -5866,23 +5844,22 @@
      ],
      "angle": -19.3,
      "font": "PatrickHand-Regular.ttf",
-     "size": 14,
-     "gap": -3,
+     "size": 11,
+     "gap": -4,
      "ink": [
-      40,
-      40,
-      50
+      30,
+      30,
+      40
      ],
      "lines": [
       "Tonight, 25:00--",
-      "At the feet of Taishakuten,",
+      "at the feet of Taishakuten,",
       "under the execution ground,",
-      "we await.",
-      "Yuuya Daigo, Tatsuma Hiyuu,",
-      "Aoi Misato, Komaki Sakurai:",
-      "these four, without fail.",
-      "Do so, and the girl",
-      "will be safe--"
+      "we await. Yuuya Daigo,",
+      "Tatsuma Hiyuu, Aoi Misato,",
+      "Komaki Sakurai: these four,",
+      "without fail. Do so, and",
+      "the girl will be safe--"
      ]
     }
    ]
@@ -5899,14 +5876,21 @@
       113
      ],
      "inpaint": "reddish",
-     "lines": [
-      "CHINESE"
+     "text_box": [
+      144,
+      86,
+      243,
+      111
      ],
-     "size": 14,
+     "lines": [
+      "CHINESE FOOD"
+     ],
+     "size": 18,
+     "blur": 0.3,
      "ink": [
-      170,
-      25,
-      25
+      165,
+      10,
+      10
      ]
     },
     {
@@ -5917,14 +5901,11 @@
       113
      ],
      "inpaint": "reddish",
-     "lines": [
-      "FOOD"
-     ],
-     "size": 16,
+     "lines": [],
      "ink": [
-      170,
-      25,
-      25
+      165,
+      10,
+      10
      ]
     }
    ]
@@ -6514,7 +6495,7 @@
       86
      ],
      "lines": [
-      "IKEBUKURO STA."
+      "IKEBUKURO STN"
      ],
      "size": 17,
      "ink": [
@@ -6544,7 +6525,7 @@
       86
      ],
      "lines": [
-      "IKEBUKURO STA."
+      "IKEBUKURO STN"
      ],
      "size": 17,
      "ink": [
@@ -6574,7 +6555,7 @@
       86
      ],
      "lines": [
-      "IKEBUKURO STA."
+      "IKEBUKURO STN"
      ],
      "size": 17,
      "ink": [

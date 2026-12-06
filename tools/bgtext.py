@@ -130,13 +130,14 @@ def render(lines, fonts, box, size, top=None, gap=0):
     return mask
 
 
-def paint(cols, px, mask, ink, allowed, edge_from=0):
-    """Mask alpha blends ink over black; each pixel takes the nearest allowed palette colour."""
+def paint(cols, px, mask, ink, allowed, edge_from=0, over=False):
+    """Mask alpha blends ink over black (over: over the pixel already there); each pixel takes the nearest allowed
+    palette colour."""
     cache = {}
     for i, a in enumerate(mask.tobytes()):
         if a <= edge_from:
             continue
-        rgb = tuple(c * a // 255 for c in ink)
+        rgb = tuple((c * a + (b * (255 - a) if over else 0)) // 255 for c, b in zip(ink, cols[px[i]]))
         if rgb not in cache:
             cache[rgb] = nearest(cols, rgb, allowed)
         px[i] = cache[rgb]
@@ -163,19 +164,54 @@ def text_pixels(cols, px, w, box, kind):
                   if x + dx <= x1 and y + dy <= y1 and sum(cols[px[(y + dy) * w + x + dx]]) <= 40}
 
 
-def small(lines, box, size, font, lh, align='l', px=11):
+_glyphs = {}
+
+
+def _glyph(f, ch):
+    """(1-bit glyph image cropped to its ink, its y offset) for ch at f, drawn unsmoothed."""
+    key = (f.path, f.size, ch)
+    if key not in _glyphs:
+        im = Image.new('L', (f.size * 3, f.size * 3), 0)
+        d = ImageDraw.Draw(im)
+        d.fontmode = '1'
+        d.text((f.size, 0), ch, font=f, fill=255)
+        bb = im.getbbox()
+        _glyphs[key] = (im.crop(bb), bb[1]) if bb else (None, 0)
+    return _glyphs[key]
+
+
+def vwf(f, text):
+    """[(x, char)] and total width: each letter's ink, then 1 px, a space 3 px. The font's own advances, hinted
+    to whole pixels at 11 px, glue some pairs together and leave gaps in others (T h, AT K)."""
+    x, out = 0, []
+    for ch in text:
+        g, _ = _glyph(f, ch)
+        if g is None:
+            x += 3
+            continue
+        out.append((x, ch))
+        x += g.width + 1
+    return out, max(0, x - 1)
+
+
+def small(lines, box, size, font, lh, align='l', px=11, even=False):
     """Small text (help pages) unsmoothed, a fixed line pitch, top line's caps from the box top: smoothing turns
-    11 px letters to mush once mapped to the palette."""
+    11 px letters to mush once mapped to the palette. even: letters set by vwf() (wider: room permitting)."""
     f = _font(font, px)
     x0, y0, x1, y1 = box
     mask = Image.new('L', size, 0)
     d = ImageDraw.Draw(mask)
     d.fontmode = '1'
+    cap = _glyph(f, 'H')[1]
     for k, text in enumerate(lines):
-        width = f.getlength(text)
+        placed, width = vwf(f, text) if even else (None, f.getlength(text))
         assert width <= x1 - x0 + 1, (text, width)
-        x = {'l': x0, 'c': x0 + (x1 - x0 + 1 - width) / 2, 'r': x1 + 1 - width}[align]
-        d.text((round(x), y0 + k * lh - f.getbbox('H')[1]), text, font=f, fill=255)
+        x = round({'l': x0, 'c': x0 + (x1 - x0 + 1 - width) / 2, 'r': x1 + 1 - width}[align])
+        if not even:
+            d.text((x, y0 + k * lh - f.getbbox('H')[1]), text, font=f, fill=255)
+        for dx, ch in placed or ():
+            g, top = _glyph(f, ch)
+            mask.paste(255, (x + dx, y0 + k * lh + top - cap), g)
     return mask
 
 
@@ -259,17 +295,22 @@ def redraw(item, spec):
             # text_box: where the text is laid out, when it runs on into the next TIM (default: box)
             if 'lh' in b:
                 mask = small(b['lines'], b.get('text_box', b['box']), (w, h), b['font'], b['lh'], b.get('align', 'l'),
-                             b.get('px', 11))
+                             b.get('px', 11), b.get('vwf', item.get('vwf', False)))
                 mask.paste(0, (0, 0, w, y0))        # clip to the box: the rest belongs to the TIM above / below
                 mask.paste(0, (0, y1 + 1, w, h))
             else:
                 tb = b.get('text_box', b['box'])
                 f, lh = layout(b['lines'], b.get('font', 'texgyrepagella-bold.otf'), b.get('size', 16), tb[2] - tb[0] + 1)
-                mask = render(b['lines'], [(f, lh)] * len(b['lines']), tb, (w, h), gap=b.get('gap', 0))
-            if 'angle' in b:    # degrees anticlockwise about the text box centre (print on a tilted card)
-                tb = b.get('text_box', b['box'])
-                mask = mask.rotate(b['angle'], Image.BICUBIC, center=((tb[0] + tb[2]) / 2, (tb[1] + tb[3]) / 2))
-                mask = mask.point(lambda a: 255 if a >= 128 else 0)     # turned edges blur: keep strokes thin
+                if 'angle' in b:    # degrees anticlockwise about the text box centre (print on a tilted card):
+                    S = 4           # drawn 4x, turned, then shrunk, so the slanted strokes stay smooth and whole
+                    f4 = _font(b.get('font', 'texgyrepagella-bold.otf'), f.size * S)
+                    mask = render(b['lines'], [(f4, lh * S)] * len(b['lines']), [v * S for v in tb], (w * S, h * S),
+                                  gap=b.get('gap', 0) * S)
+                    mask = mask.rotate(b['angle'], Image.BICUBIC,
+                                       center=((tb[0] + tb[2] + 1) * S / 2, (tb[1] + tb[3] + 1) * S / 2))
+                    mask = mask.resize((w, h), Image.BOX)
+                else:
+                    mask = render(b['lines'], [(f, lh)] * len(b['lines']), tb, (w, h), gap=b.get('gap', 0))
             if 'within' in b:   # text running under a photo lying on the paper stops at its edge
                 m = Image.new('L', (w, h))
                 ImageDraw.Draw(m).polygon([tuple(p) for p in b['within']], fill=255)
@@ -283,7 +324,8 @@ def redraw(item, spec):
                 for i, a in enumerate(edge.tobytes()):
                     if a:
                         px[i] = dark
-            paint(cols, px, mask, ink, [clear] + opaque, edge_from=39 if b.get('outline') or b.get('shadow') else 0)
+            paint(cols, px, mask, ink, [clear] + opaque, edge_from=39 if b.get('outline') or b.get('shadow') else 0,
+                  over='angle' in b)
     elif 'card' in item:
         c, style = spec['cards'][item['card']], spec['card_style']
         # 第壱話 over the title, no furigana: the romaji reading goes in the gap between them when it fits

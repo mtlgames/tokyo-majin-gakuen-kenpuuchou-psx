@@ -2,6 +2,16 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
+
+- **Done (2026-12-06, review notes, pictures):** SYSTEM.ARC@0x4c800 logo kept Japanese (D36); SYSTEM.ARC@0x991000
+  help page letters set by a real VWF (`vwf` key: ink width + 1 px; opt-in, the font's own hinted advances glued
+  "T h"/"AT K"); tilted print (`angle` boxes) now drawn 4x, turned, shrunk and blended over the card: business card
+  (A1/S04_2@0x13000) laid along the card edge at -36.2, TEL "03-3235-XXXX" (fonts lack △); challenge letter
+  (OL/S18_A@0x25000) PatrickHand 11 re-broken into 8 lines below the photo (same words); noren (A1/S02_2@0x7f000)
+  one "CHINESE FOOD" line, bigger, less blur; Ikebukuro "STN" (D36). Not done: the photo's shadow on the letter
+  still speckles where the wipe meets it (was so before); other help pages keep the old spacing (add `"vwf": true`
+  per screen if wanted, boxes may need rewording: wider).
+
 - **Done (2026-11-29, perfect guide):** official strategy guide (99 scans, `work/ref/perfect-guide/`) translated:
   per page `work/ref/perfect-guide-en/*.md`, combined `work/ref/perfect-guide-en.md` (gitignored). Names from
   glossary/game script; guide misprints marked [sic], unsure readings [?]. Guide 第N話 = Chapter N, 第N章 = Section N.
