@@ -2,6 +2,14 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
+- **Done (2026-12-06, smaller guide PDF):** `docs/perfect-guide-en-small.pdf` is 88.9 MB (decimal),
+  below the user's 100 MB limit (D39). All 99 pages use JPEG quality 84, 4:4:4 color and a 3000-pixel
+  long edge. Text content/positions, 99 bookmarks and page labels match the lossless master exactly;
+  searches pass on every page. Dense-table, character and walkthrough previews checked for readability.
+  Rebuild: `python -X utf8 tools/guide_pdf_small.py`; report/previews: `work/qa/guide-pdf-small`.
+  Master retained. Both PDFs are local deliverables, not committed or published; public distribution
+  has not been cleared with the book/art rights holders.
+
 - **Done (2026-12-06, searchable guide PDF):** `docs/perfect-guide-en.pdf` (99 pages, 514.6 MiB),
   with lossless original-resolution English images, aligned invisible text, 99 bookmarks and printed-page labels.
   Rebuild: `python -X utf8 tools/guide_pdf.py`; validate: append `--validate-only`. Uses PyMuPDF (local install
