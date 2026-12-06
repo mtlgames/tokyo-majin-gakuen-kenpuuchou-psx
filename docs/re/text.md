@@ -129,7 +129,8 @@ op 0/10/11/12 (4 B), op 9 (12 B), op 5 = `u16 0, u32 target` (8 B), target = off
   108x11 at s3 + 3 (the box shows s3-2..s3+19; two 12-px rows did not fit). 0x80041664 clears a2*7/4
   halfwords (a2 = its 3rd arg); the status caller never set a2, so it is forced to 16 (0x8002DBA8).
   Other 0x80041664 callers: 0x8002B934 (formation, y 24, size arg 12), 0x8004DAD4 (battle info panel, below).
-  long_draw12 sends size arg 16 (status, panel) to stat_draw; ids >= 26 (enemies) take its reorder path.
+  long_draw12 sends size arg 16 (status, panel) to stat_draw; ids >= 26 (enemies) take its reorder path, except
+  names split over both records (split_sep, table build.split_givens).
 - **Battle unit info panel - verified (trace + emulator, 2026-11-29, D31).** Window `0x8004D72C` (88x50, x 0xE0 when
   the cursor x < 0x60, else x 8 / y 0xB2; second panel (attack target) 0x36 lower / higher); contents callback
   `0x8004DA58`: 0x80041664 with size arg 8 (8-px cells) into VRAM (0x280, 48) / (0x280, 60) for the second panel,
@@ -141,6 +142,17 @@ op 0/10/11/12 (4 B), op 9 (12 B), op 5 = `u16 0, u32 target` (8 B), target = off
   HP*50/max (back 50); grid 0x8004EBD4 / 0x8004F450 at X+0x3E, Y+0x11; EXP 0x8004E83C (X+3, Y+0x2B: label, bar
   x+16 68 px; also called by the status screen at 0x8002EE9C). D31 spread: grid +48, 2nd column +24, HP bar 98,
   EXP bar 112 for the panel only (namepairs.asm exp_wide sets EXPW around the call; exp_scale / exp_back read it).
+- **Battle unit list - disasm + VRAM dump (2026-12-06, D41).** Setup 0x80036908 (units with record +0x5A > 1 and
+  id != 'a' into 0x801074A8, count 0x80107524; cursor 0x80107530, first row 0x8010752C); list 0x8003713C redraws
+  every frame: ClearImage (0x1C0, 0x10C, 64 hw, 0x78), then per row (s0 record, s3 = VRAM y 0x10C + 12 * row, s4
+  / s5 list x / y, fp unit index): page stats (0x169C: 0-3) as 8-px cells at x 0x1C6.., name (record +1, or +8 if
+  +0x2E bit 0x80) 0x80021D74 at (0x1C0, s3) (0x800376FC), sprite 0x80026AEC at x s4 + 2 + (26 - w) / 2, y s5 +
+  16 * row + 3 (0x80037754; sp+0x48 = 7 on the cursor row unless 0x16B0, else 0), plate 0x8001FF08 26x13 after
+  it, stats sprite 0xB8 wide at s4 + 0x21. Header row 0x80036F58 (labels 0x800F6558 by page). Texture page (0x1C0,
+  0x100): rows use halfwords 0x1C0-0x1F3 at most; 0x1F4-0x1FF free for y 0x100-0x1FF (dump, page 0). D41
+  (namepairs.asm ul_name / ul_sprite): every row draws stat_str's name in 12-px cells at x 0x1F4, 4 cells a row (other
+  rows at y s3, first 26 px shown; the header overwrites y 0x100-0x10B), the cursor row at y 0x188 with a scrolling
+  26 px window (one or two sprites).
 - **Display widths** (playtest 2026-10-26): formation list name ~3 cells, status header surname / given 3 cells
   each, enemy panel ~5.3 cells (surname + given), technique menu ~11 cells.
 - **Scene captions (`fi..foc`)** - verified (disasm + emulator, 2026-10-26). The parser (`fi` at 0x8006B5E4)

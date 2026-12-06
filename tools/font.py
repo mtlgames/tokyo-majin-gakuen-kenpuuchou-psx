@@ -12,9 +12,11 @@ LEVEL1, LEVEL2 = 0x800D392C, 0x800E37FC
 W, H, SIZE = 12, 11, 22
 # level-2 glyphs no text uses, kept out of the pair pool for tools/namepairs.asm: data (902 B), code (550 B),
 # portrait captions (902 B: code, buffer, table), wide unit cards (682 B: code, table), status header names
-# (748 B: code, buffer, table; D27)
-NAME_RUNS = range(3228, 3269), range(3276, 3301), range(3040, 3081), range(2854, 2885), range(2618, 2652)
-NAME_REGION, NAME_CODE, LONG_REGION, CARD_REGION, STAT_REGION = (LEVEL2 + r.start * SIZE for r in NAME_RUNS)
+# (748 B: code, buffer, table; D27), battle unit list scrolling name (858 B: code, variables; D41; even start: 4-aligned)
+NAME_RUNS = (range(3228, 3269), range(3276, 3301), range(3040, 3081), range(2854, 2885), range(2618, 2652),
+             range(2814, 2853))
+NAME_REGION, NAME_CODE, LONG_REGION, CARD_REGION, STAT_REGION, UL_REGION = (LEVEL2 + r.start * SIZE
+                                                                            for r in NAME_RUNS)
 ORIG = b''      # the clean original EXE (build.py sets it): put() logs against it, never the work buffer
 WRITES = []     # build/writes-exe.txt lines (romdiff.py --writes)
 

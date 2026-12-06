@@ -367,6 +367,20 @@ Updated at the end of every session. Keep it to what the next session needs; his
   added first so drawn last). Panel now goes one OT slot deeper (EXE_PATCH 0x8004D820/0x8004DA30, a2 = s1 + 4), so the
   menu draws over it. SEEN `work/play/menuz3/0001.png` (state predates the build: poked via `work/qa/poke_panelleft.lua`,
   which also forces the panel left; before: `menuz2/0001.png`). Not seen from a cold boot.
+- **Done (2026-12-06, D41):** battle unit list cursor row scrolls the full name (battle panel's "given surname",
+  12-px letters) in its 26 px field; other rows keep the short name (namepairs.asm ul_name / ul_sprite, new glyph
+  run 2818-2852; docs/re/text.md §Battle unit list). SEEN from a cold-boot state (`work/states/01_formation-d40.sstate`
+  + ul route -> `work/states/unitlist-d41.sstate`; shots `work/qa/d41`, `d41b`): "Tatsuma Hiyuu", "Kyouichi
+  Houraiji", "Izou Sakuma". Long one-field enemy names are condensed strips in the record, so they scroll as the
+  strip. Pages 2-4 not checked (same name path). User follow-up: same font on every row: other rows now show the
+  start of the same 12-px full name (first 26 px, VRAM at the row's own y), only the cursor row scrolls. SEEN
+  `work/qa/d42/crop.png` (state `work/states/unitlist-d42.sstate`, UL run poked via `work/qa/poke_ul.lua`).
+- **Done (2026-12-06, bug):** stat_str (D31 panel, status header, unit list) put every enemy given-first, so the 40
+  enemy names event.encode_en splits over both records ("Kuda|gitsune", "Black Dragon", "Water Genin"...) read
+  reversed. build.split_givens lists their given halves (caption run, LONG + 704; build asserts none equals a real
+  given name); namepairs.asm split_sep keeps those in record order. SEEN on the unit list with two Thug records
+  poked to "Yata|garasu" / "Black Dragon" (`work/qa/poke_split.lua`, shots `work/qa/d41s`, `d41t`), state
+  `work/states/unitlist-d41.sstate` (cold boot on this build). Battle panel not looked at (same stat_str).
 - **Done (2026-11-29):** battle HUD "第1 Turn" -> "Turn 1": 第 was a 3-byte inline copy (gp+0x2F0 = 0x80103D48, never
   extracted), blanked; 0x8004172C strcats "Turn" before the number (2 digits, space-padded, so "Turn10" from turn
   10). SEEN via RAM poke on `work/states/01_battle-fresh.sstate` (`work/qa/poke_turn.lua`), not from a cold boot.

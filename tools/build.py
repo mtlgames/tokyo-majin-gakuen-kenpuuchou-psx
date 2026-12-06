@@ -155,9 +155,10 @@ def blood(exe: bytearray, slots):
 STATUS_PX = 108                 # status header name sprite (9 cells from x+10; the date starts just after)
 
 
-def name_pairs(exe: bytearray, captions: bytes, cards: bytes, status: bytes) -> bytes:
+def name_pairs(exe: bytearray, captions: bytes, cards: bytes, status: bytes, split: bytes) -> bytes:
     """Typed names pack two letters per cell (tools/namepairs.asm): letter-half table, then armips patches the code;
-    portrait caption, unit card and status header tables (long_names, card_names, status_names)."""
+    portrait caption, unit card, status header and split enemy name tables (long_names, card_names, status_names,
+    split_givens)."""
     assert len(cards) == 25 * 12
     import font, glyphs
     letters = ' ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz'
@@ -170,6 +171,8 @@ def name_pairs(exe: bytearray, captions: bytes, cards: bytes, status: bytes) -> 
     exe[o:o + len(cards)] = cards
     o = font.STAT_REGION + STATTAB - font.EXE_BASE
     exe[o:o + STAT_TAB] = status.ljust(STAT_TAB, b'\0')
+    o = font.LONG_REGION + SPLITTAB - font.EXE_BASE
+    exe[o:o + 902 - SPLITTAB] = split.ljust(902 - SPLITTAB, b'\0')
     f = ROOT / 'work/namepairs.exe'
     f.write_bytes(exe)
     (ROOT / 'build').mkdir(exist_ok=True)
@@ -177,13 +180,15 @@ def name_pairs(exe: bytearray, captions: bytes, cards: bytes, status: bytes) -> 
     r = subprocess.run([ROOT / 'tools/armips/armips.exe', ROOT / 'tools/namepairs.asm', '-strequ', 'EXE', f.as_posix(),
                         '-equ', 'REGION', hex(font.NAME_REGION), '-equ', 'CODE', hex(font.NAME_CODE),
                         '-equ', 'LONG', hex(font.LONG_REGION), '-equ', 'CARDS', hex(font.CARD_REGION),
-                        '-equ', 'STAT', hex(font.STAT_REGION), '-temp', ROOT / 'build/namepairs.lst'],
+                        '-equ', 'STAT', hex(font.STAT_REGION), '-equ', 'UL', hex(font.UL_REGION),
+                        '-temp', ROOT / 'build/namepairs.lst'],
                        capture_output=True, text=True)
     assert r.returncode == 0 and 'warning' not in r.stdout + r.stderr, 'armips: ' + r.stdout + r.stderr
     return f.read_bytes()
 
 
-LONG_TAB = 902 - 256            # LONGTAB room in the caption glyph run (namepairs.asm)
+SPLITTAB = 704                  # split enemy name table in the caption glyph run (namepairs.asm split_sep), to 902
+LONG_TAB = SPLITTAB - 256       # LONGTAB room in the caption glyph run (namepairs.asm)
 STATTAB = 272                  # status name table offset in its glyph run (namepairs.asm)
 STAT_TAB = 748 - STATTAB
 CARDTAB = 192                   # card table offset in the card glyph run (namepairs.asm), 300 B
@@ -270,6 +275,27 @@ def status_names() -> bytes:
         strs += enc + b'\0'
     data = tab + strs
     assert len(data) <= STAT_TAB, f'status name table {len(data)} B, room {STAT_TAB}'
+    return data
+
+
+def split_givens() -> bytes:
+    """SPLITTAB for namepairs.asm split_sep: the given-record halves of enemy names split over both records
+    ("Kuda|gitsune", event.encode_en), 7 bytes each, then 0. stat_str keeps these in record order (it shows other
+    enemies given name first)."""
+    import event
+    f = ROOT / 'script/en/EVENT.json'
+    en = json.loads(f.read_text('utf-8')) if f.exists() else {}
+    givens, real = set(), set()
+    for m in json.loads((ROOT / 'script/ja/EVENT.json').read_text('utf-8')):
+        if m['field'] in ('surname', 'given') and en.get(m['id']):
+            b = event.encode_en(m, en[m['id']])
+            if isinstance(b, tuple):
+                givens.add(b[1])
+            elif m['field'] == 'given':
+                real.add(b)
+    assert not givens & real, 'a split name half equals a real given name: stat_str would not reorder that unit'
+    data = b''.join(g.ljust(7, b'\0') for g in sorted(givens)) + b'\0'
+    assert len(data) <= 902 - SPLITTAB, f'split name table {len(data)} B, room {902 - SPLITTAB}'
     return data
 
 
@@ -389,7 +415,8 @@ def _all():
     names = {k[:9]: i[:i.rindex('-')] for i, k in cover}
     assert len(names) == len({i[:i.rindex('-')] for i, _ in cover}), 'two scripts share a coverage key (cover_key)'
     (ROOT / 'build/strings.tsv').write_text(''.join(f'{i}\t{k}\n' for i, k in cover), 'utf-8', newline='\n')
-    captions, cards, status = long_names(), card_names(), status_names()    # take pair codes: before the spare
+    captions, cards, status, split = long_names(), card_names(), status_names(), split_givens()  # take pair codes:
+                                                                            # before the spare
                                                                             # glyphs go to strings
     emo = [glyphs.pair_code(r) for r in emotions.ROWS]
     import statlabels
@@ -437,7 +464,7 @@ def _all():
         font.put(exe, font.offset(int.from_bytes(ch.encode('cp932'), 'big')), font.pack(glyphs.pair_rows(pair)),
                  'pair glyphs')
     before = bytes(exe)
-    exe = bytearray(name_pairs(exe, captions, cards, status))
+    exe = bytearray(name_pairs(exe, captions, cards, status, split))
     diffed(before, 'namepairs.asm')
     (ROOT / 'build').mkdir(exist_ok=True)
     (ROOT / 'build/writes-exe.txt').write_text('\n'.join(font.WRITES) + '\n', 'utf-8')

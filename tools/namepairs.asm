@@ -553,12 +553,15 @@ exp_wide:                       ; args and stack as 0x8004E83C (reads 0x10(sp) a
 ; Status screen header (D27; build.py EXE_PATCH points its caption at VRAM y 64): one row "given surname", like the
 ; Japanese's two side-by-side names. STATTAB (build.status_names): 26 u16 LE offsets from STATTAB (0 = the typed
 ; name), then the NUL-terminated names. The hero's "surname　given" from 0x80041664 is reordered into STATBUF.
+; stat_str only picks the string (stat_draw, in the UL run, draws it; the unit list's scrolling name uses it too).
 STATBUF equ STAT + 256          ; given (6 B) + 　 + surname (6 B) + NUL
 STATTAB equ STAT + 272
+SPLITTAB equ LONG + 704         ; build.split_givens: given halves of split enemy names ("Kuda|gitsune", "Black
+                                ; Dragon"), kept in record order; 7 B each (NUL-padded), then a 0 byte
 
 .org STAT
-stat_draw:                      ; a0 "surname　given", a1 RECT*, s2 the character record
-    lbu     t0, 0x59(s2)
+stat_str:                       ; a0 "surname　given", t8 the character record -> a0 the name to draw. Uses t0-t6.
+    lbu     t0, 0x59(t8)
     la      t1, STATTAB
     sltiu   t3, t0, 26          ; enemies (battle panel, D31) have ids past the table: reorder their record
     beqz    t3, @@typed
@@ -572,27 +575,23 @@ stat_draw:                      ; a0 "surname　given", a1 RECT*, s2 the charact
     or      t2, t2, t3
     beqz    t2, @@typed
     move    t4, a0
-    j       0x80021E54
+    jr      ra
     addu    a0, t1, t2
 @@typed:                        ; t4 -> the 　 (2-byte codes)
     lbu     t0, 0(t4)
     lbu     t1, 1(t4)
-    beqz    t0, @@plain
+    beqz    t0, stat_plain
     xori    t0, t0, 0x81
     xori    t1, t1, 0x40
     or      t0, t0, t1
-    beqz    t0, @@sep
+    beqz    t0, split_sep       ; at the 　: no given name, or a split one: stat_plain; else stat_reorder
     nop
     b       @@typed
     addiu   t4, t4, 2
-@@plain:
-    j       0x80021E54
+stat_plain:
+    jr      ra
     nop
-@@sep:
-    lbu     t0, 2(t4)
-    nop
-    beqz    t0, @@plain         ; no given name ("Thug　"): as is
-    nop
+stat_reorder:
     la      t5, STATBUF
     addiu   t6, t4, 2
 @@given:
@@ -621,10 +620,256 @@ stat_draw:                      ; a0 "surname　given", a1 RECT*, s2 the charact
 @@end:
     sb      zero, 0(t5)
     la      a0, STATBUF
-    j       0x80021E54
+    jr      ra
     nop
 .if . > STATBUF
-    .error "stat_draw overruns its buffer"
+    .error "stat_str overruns its buffer"
+.endif
+
+; Battle unit list (D41; docs/re/text.md §Battle unit list). The list (0x8003713C) draws every row each frame: the
+; name with 0x80021D74 (8-px cells) into VRAM (0x1C0, 0x10C + 12 * row), then a sprite centred in a 26 px field
+; (0x80026AEC). ul_name draws every row's stat_str full name in 12-px cells into the free column (0x1F4-0x1FF) of
+; the same texture page, 4 cells (48 px) a VRAM row, and returns its cells; ul_sprite shows a 26 px window over it.
+; Other rows: at the row's own y (s3), only its first 4 cells shown (its 2nd/3rd rows land on the next rows' y, which
+; draw later; the header owns y 0x100-0x10B). Cursor row (caller 0x48(sp) = 7): all at y 0x188-0x1AB, and the
+; window pauses, scrolls 1 px every 2 frames to the end, pauses, and starts again.
+ULVAR equ UL + 844              ; +4 frame count, +8 the record shown (to 856 of the run's 858 B)
+UL_X equ 0x1F4                  ; VRAM halfwords; texture page x 0x1C0, so u = 4 * (0x1F4 - 0x1C0) = 208
+UL_Y equ 0x188
+UL_FIELD equ 26
+UL_PAUSE equ 60
+
+.org 0x800376FC
+    jal     ul_name             ; jal 0x80021D74
+.org 0x80037754
+    jal     ul_sprite           ; jal 0x80026AEC
+
+.org UL
+stat_draw:                      ; long_draw12's size-16 path (status header, battle info panel)
+    move    t7, ra
+    jal     stat_str
+    move    t8, s2
+    j       0x80021E54
+    move    ra, t7
+
+split_sep:                      ; stat_str at the 　 (t4): enemies are reordered given first, except none / split
+    lbu     t0, 2(t4)
+    la      t1, SPLITTAB
+    beqz    t0, stat_plain      ; no given name ("Thug　"): as is
+    nop
+@@entry:
+    lbu     t2, 0(t1)
+    addiu   t5, t4, 2
+    beqz    t2, stat_reorder    ; not a split name
+    move    t6, t1
+@@cmp:
+    lbu     t2, 0(t6)
+    lbu     t3, 0(t5)
+    addiu   t6, t6, 1
+    bne     t2, t3, @@next
+    addiu   t5, t5, 1
+    bnez    t2, @@cmp
+    nop
+    j       stat_plain          ; "Kuda　gitsune": record order
+    nop
+@@next:
+    b       @@entry
+    addiu   t1, t1, 7
+
+ul_name:                        ; a0 name, a1 RECT*; caller: s0 the unit record, s3 row y, 0x48(sp) 7 on the cursor row
+    lhu     t0, 0x48(sp)
+    la      t1, ULVAR
+    beqz    t0, @@same
+    lw      t0, 8(t1)
+    nop
+    beq     t0, s0, @@same
+    nop
+    sw      s0, 8(t1)
+    sw      zero, 4(t1)         ; another unit: scroll from the start
+@@same:                         ; frame: 0x10 RECT, 0x18 "surname　given" (6 + 2 + 6 + NUL), 0x2C the name in rows
+    addiu   sp, sp, -0x50       ; of 4 cells (9 cells + 2 CR + NUL)
+    sw      ra, 0x4C(sp)
+    addiu   t5, sp, 0x18
+    addiu   t6, s0, 1
+@@sur:
+    lbu     t0, 0(t6)
+    addiu   t6, t6, 1
+    beqz    t0, @@sur_end
+    nop
+    sb      t0, 0(t5)
+    b       @@sur
+    addiu   t5, t5, 1
+@@sur_end:
+    lbu     t0, 8(s0)
+    addiu   t6, s0, 8
+    beqz    t0, @@nul           ; no given name ("Thug"): no trailing
+    addiu   t0, zero, 0x81
+    sb      t0, 0(t5)
+    addiu   t0, zero, 0x40
+    sb      t0, 1(t5)
+    addiu   t5, t5, 2
+@@giv:
+    lbu     t0, 0(t6)
+    addiu   t6, t6, 1
+    sb      t0, 0(t5)
+    bnez    t0, @@giv
+    addiu   t5, t5, 1
+@@nul:
+    sb      zero, 0(t5)
+    addiu   a0, sp, 0x18
+    jal     stat_str
+    move    t8, s0
+    addiu   t5, sp, 0x2C
+    move    t2, zero            ; cells
+@@cell:
+    lbu     t0, 0(a0)
+    lbu     t1, 1(a0)
+    beqz    t0, @@rows
+    andi    t3, t2, 3
+    bnez    t3, @@put
+    nop
+    beqz    t2, @@put
+    addiu   t3, zero, 0x0D      ; CR before cells 4, 8
+    sb      t3, 0(t5)
+    addiu   t5, t5, 1
+@@put:
+    sb      t0, 0(t5)
+    sb      t1, 1(t5)
+    addiu   t5, t5, 2
+    addiu   a0, a0, 2
+    b       @@cell
+    addiu   t2, t2, 1
+@@rows:
+    sb      zero, 0(t5)
+    sw      t2, 0x48(sp)        ; cells, returned (the caller makes the RECT w cells * 8)
+    addiu   a0, sp, 0x10
+    lhu     t1, 0x98(sp)        ; the caller's 0x48: cursor row
+    move    t0, s3
+    beqz    t1, @@y
+    nop
+    addiu   t0, zero, UL_Y
+@@y:
+    sh      t0, 2(a0)
+    addiu   t0, zero, UL_X
+    sh      t0, 0(a0)
+    li      t0, (36 << 16) | 12 ; 3 rows x 48 px
+    sw      t0, 4(a0)
+    move    a1, zero
+    move    a2, zero
+    jal     0x800B5948          ; ClearImage
+    move    a3, zero
+    addiu   a0, sp, 0x2C
+    jal     0x80021E54
+    addiu   a1, sp, 0x10        ; x, y as cleared
+    lw      ra, 0x4C(sp)
+    lw      v0, 0x48(sp)
+    jr      ra
+    addiu   sp, sp, 0x50
+
+ul_sprite:                      ; 0x80026AEC's args (a0 x, a1 y, a2 RECT*, a3, 3 on the stack); caller s4 = row x
+    addiu   sp, sp, -0x40
+    sw      ra, 0x3C(sp)
+    lw      t0, 0x50(sp)        ; the caller's stack args (its 0x10-0x18)
+    lw      t1, 0x54(sp)
+    lw      t2, 0x58(sp)
+    sw      t0, 0x10(sp)
+    sw      t1, 0x14(sp)
+    sw      t2, 0x18(sp)
+    sw      a1, 0x28(sp)
+    sw      a3, 0x2C(sp)
+    lhu     t4, 4(a2)           ; ul_name's cells * 8
+    lhu     t1, 0x88(sp)        ; the caller's 0x48: cursor row
+    sw      s3, 0x1C(sp)        ; the name's VRAM y
+    beqz    t1, @@slot
+    addiu   t0, zero, UL_Y
+    sw      t0, 0x1C(sp)
+@@slot:
+    srl     t4, t4, 3
+    sll     t0, t4, 3
+    sll     t4, t4, 2
+    addu    t4, t0, t4          ; width px (shortcut: a last half-empty cell scrolls 6 blank px)
+    la      t3, ULVAR
+    lw      t5, 4(t3)           ; frames on this unit
+    addiu   t6, t4, -UL_FIELD   ; scroll distance
+    blez    t6, @@centre
+    move    t7, zero            ; offset
+    beqz    t1, @@field         ; other rows: the start of the name
+    addiu   t0, t5, 1
+    sw      t0, 4(t3)
+    addiu   t7, t5, -UL_PAUSE
+    bgez    t7, @@go
+    sra     t7, t7, 1
+    move    t7, zero
+@@go:
+    slt     t0, t6, t7
+    beqz    t0, @@lap
+    nop
+    move    t7, t6              ; hold at the end
+@@lap:
+    sll     t0, t6, 1
+    addiu   t0, t0, 2 * UL_PAUSE
+    slt     t0, t5, t0
+    bnez    t0, @@field
+    nop
+    sw      zero, 4(t3)
+@@field:
+    addiu   t4, zero, UL_FIELD
+@@centre:                       ; x = s4 + 2 + (26 - shown) / 2
+    addiu   t0, zero, UL_FIELD
+    subu    t0, t0, t4
+    sra     t0, t0, 1
+    addiu   t0, t0, 2
+    addu    t0, s4, t0
+    sw      t0, 0x30(sp)
+    sw      t4, 0x34(sp)        ; px left to show
+    sw      t7, 0x38(sp)
+@@piece:                        ; the window may span two 48 px rows: one sprite each
+    lw      t7, 0x38(sp)
+    lw      t4, 0x34(sp)
+    addiu   t1, zero, 48
+    divu    t7, t1
+    mflo    t2                  ; row
+    mfhi    t3                  ; u in the row
+    subu    t5, t1, t3
+    slt     t0, t4, t5
+    beqz    t0, @@w
+    nop
+    move    t5, t4
+@@w:
+    addiu   t0, t3, 4 * (UL_X - 0x1C0)
+    sh      t0, 0x20(sp)
+    sll     t0, t2, 3
+    sll     t2, t2, 2
+    addu    t0, t0, t2
+    lw      t2, 0x1C(sp)
+    nop
+    addu    t0, t0, t2
+    sh      t0, 0x22(sp)
+    sh      t5, 0x24(sp)
+    addiu   t0, zero, 11
+    sh      t0, 0x26(sp)
+    addu    t7, t7, t5
+    sw      t7, 0x38(sp)
+    subu    t4, t4, t5
+    sw      t4, 0x34(sp)
+    lw      a0, 0x30(sp)
+    nop
+    addu    t0, a0, t5
+    sw      t0, 0x30(sp)
+    lw      a1, 0x28(sp)
+    addiu   a2, sp, 0x20
+    jal     0x80026AEC
+    lw      a3, 0x2C(sp)
+    lw      t4, 0x34(sp)
+    nop
+    bgtz    t4, @@piece
+    nop
+    lw      ra, 0x3C(sp)
+    nop
+    jr      ra
+    addiu   sp, sp, 0x40
+.if . > ULVAR
+    .error "unit list code overruns its variables"
 .endif
 
 .close
