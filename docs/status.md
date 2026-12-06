@@ -363,6 +363,10 @@ Updated at the end of every session. Keep it to what the next session needs; his
   Stats spread over the wider panel (user ask): grid to the right edge, 2nd stat column +24 px, HP bar 98 px, EXP
   bar 112 px (status screen EXP bar unchanged). SEEN from a cold-boot state (`work/play/panel5`, `panel6`): hero,
   hero + Thug (two panels), Izou Sakuma on the left-side panel at y 140 with "Left" visible, status screen.
+- **Done (2026-12-06, user ask):** the raised left-side panel covered the command menu's corner (same OT slot, panel
+  added first so drawn last). Panel now goes one OT slot deeper (EXE_PATCH 0x8004D820/0x8004DA30, a2 = s1 + 4), so the
+  menu draws over it. SEEN `work/play/menuz3/0001.png` (state predates the build: poked via `work/qa/poke_panelleft.lua`,
+  which also forces the panel left; before: `menuz2/0001.png`). Not seen from a cold boot.
 - **Done (2026-11-29):** battle HUD "第1 Turn" -> "Turn 1": 第 was a 3-byte inline copy (gp+0x2F0 = 0x80103D48, never
   extracted), blanked; 0x8004172C strcats "Turn" before the number (2 digits, space-padded, so "Turn10" from turn
   10). SEEN via RAM poke on `work/states/01_battle-fresh.sstate` (`work/qa/poke_turn.lua`), not from a cold boot.

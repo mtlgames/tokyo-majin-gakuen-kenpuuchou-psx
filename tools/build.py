@@ -92,6 +92,10 @@ EXE_PATCH = [
     (0x8004D9D4, 0x28A200E1, 0x28A200B1),   # slti v0, a1, 0xe1   -> 0xb1            cursor x: panel left
     (0x8004D910, 0x240300B2, 0x2403008C),   # addiu v1, zero, 0xb2 -> 0x8c           left panel y 178 -> 140: the
     (0x8004D9F8, 0x240300B2, 0x2403008C),   # wider panel reached over the "Left" move counter (y 192-228)
+    # The raised panel overlaps the command menu, which shares its OT slot and was added later (drawn first). Panel
+    # goes one slot deeper (ClearOTagR: higher slot drawn earlier), so the menu draws over it.
+    (0x8004D820, 0x02203021, 0x26260004),   # move a2, s1         -> addiu a2, s1, 4   OT slot (FUN_8001f950)
+    (0x8004DA30, 0x02203021, 0x26260004),
     # Its stats spread over the 48 px: grid x+0x3E -> +0x6E, second stat column +24, HP bar 50 -> 98 px (EXP bar
     # 68 -> 112: namepairs.asm exp_wide)
     (0x8004DE9C, 0x000738C0, 0x00073900),   # sll a3, a3, 3       -> 4               HP bar = HP * 49 * 2 / max
