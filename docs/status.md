@@ -2,6 +2,14 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
+- **Done (2026-12-06, searchable guide PDF):** `docs/perfect-guide-en.pdf` (99 pages, 514.6 MiB),
+  with lossless original-resolution English images, aligned invisible text, 99 bookmarks and printed-page labels.
+  Rebuild: `python -X utf8 tools/guide_pdf.py`; validate: append `--validate-only`. Uses PyMuPDF (local install
+  in `work/guide-pdf-deps`). All 9,433 text lines extract correctly; searches tested on all 99 pages, including
+  hyphens and retained gameplay kanji. Embedded PNG image payloads verified byte-identical to all 99 inputs.
+  QA report/previews: `work/qa/guide-pdf`. Explicit ToUnicode maps prevent font aliases turning ordinary
+  hyphens into soft hyphens and breaking searches. PDF is a local deliverable; not committed or published.
+
 - **Done (2026-12-06, Perfect Guide images):** all 99 `work/ref/perfect-guide-hires` scans typeset from
   `work/ref/perfect-guide-en.md`; 99 original-resolution PNGs (~514 MiB) and audits in
   `work/ref/perfect-guide-hires-en`. D38 permits fit rephrasing and Python typesetting. Rebuild:
