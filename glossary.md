@@ -559,7 +559,9 @@ Speaker tags as the Japanese tag names them.
 - Historical people given name first: Ieyasu Tokugawa, Musashi Miyamoto, Kiyoyasu Matsudaira; 聖徳太子 = Prince Shoutoku.
 - Address forms: 美里ちゃん = Misato-chan, ミサちゃん = Misa-chan, アン子ちゃん = Anko-chan, 雨紋クン = Umon-kun,
   醍醐君 = Daigo-kun, 犬神センセー = Inugami-sensei; a student's bare センセ/せんせー to a teacher = "Sensei".
-- ネエちゃん / お姉ちゃん as a noun for women (not an address) = English ("babes", "older girls").
+- ネエちゃん / ネーちゃん / お姉ちゃん as a noun for women = "nee-chan(s)", same as the address (user ruling 2026-12-06,
+  replaces "babes"/"older girls"); オネェ様 = "onee-sama". A sibling's own 姉ちゃん works as her name: Akira says
+  "Nee-chan" even when talking about her; others say "your sister" (S24_2-0050).
 - Kyouko's drawn-out ～ is dropped (only Urami and Takamizawa keep "~"). Urami's うふふ～ = "Hee hee~"; Misato's うふふ = "Hee hee".
 - お前ら/お前たち = "you lot" for Inugami and Shigure only (D34); anyone else "you guys"/"you kids".
 - Recaps (Old School "story so far", 15 cells): inverted order is fine to fit ("To Magami Academy in Shinjuku /

@@ -12,7 +12,7 @@
   "ps1": "S01_1-0755"
  },
  "佐久間|病院の看護婦のネーちゃんにサービスしてもらうこった。": {
-  "en": "some nice service from the nurse babes at the hospital.",
+  "en": "some nice service from the nurse nee-chans at the hospital.",
   "ps1": "S01_1-0791"
  },
  "京一|占いなんて、女子供がやるもんさ。": {
@@ -52,11 +52,11 @@
   "ps1": "S01_A-0008"
  },
  "|注ぐ級友たち。学園の聖女": {
-  "en": "on the newcomer. Even the one",
+  "en": "on him. Even the so-called",
   "ps1": "S01_A-0009"
  },
  "|と呼ばれる美里葵も例外で": {
-  "en": "called its saint, Aoi Misato,",
+  "en": "school Madonna, Aoi Misato,",
   "ps1": "S01_A-0010"
  },
  "|なかった。しかし、それを": {
@@ -140,7 +140,7 @@
   "ps1": "S02_1-0014"
  },
  "男生徒|あーん？ナニが？": {
-  "en": "Huh? What is?",
+  "en": "Huh? What's there?",
   "ps1": "S02_1-0015"
  },
  "男生徒|どこに―――――あッ！！": {
@@ -648,7 +648,7 @@
   "ps1": "S02_1-0162"
  },
  "杏子|あーあッ、どっかにおもしろい記事転がってないかしら…。": {
-  "en": "Ahh, isn't there an interesting story lying around somewhere...",
+  "en": "Ahh, isn't there an interesting scoop lying around somewhere...",
   "ps1": "S02_1-0163"
  },
  "杏子|生徒会の副会長の汚職はこの間、取り上げたしなァ。": {
@@ -656,7 +656,7 @@
   "ps1": "S02_1-0164"
  },
  "杏子|学校に、怪盗からの予告状とか、テロリストとか来ないかしら。": {
-  "en": "I wish a phantom thief would send the school a warning note, or terrorists would show up.",
+  "en": "I wish a phantom thief would send the school a calling card, or terrorists would show up.",
   "ps1": "S02_1-0165"
  },
  "京一|あのなァ…。ここは、中近東じゃねェんだから。": {
@@ -884,7 +884,7 @@
   "ps1": "S02_1-0227"
  },
  "醍醐|すまんが、ちょっと、俺につきあってくれないか？": {
-  "en": "Sorry, but would you keep me company for a bit?",
+  "en": "Sorry, but would you go out with me for a bit?",
   "ps1": "S02_1-0228"
  },
  "醍醐|いッ、いや…。そういった意味じゃなくてだな…。": {
@@ -896,7 +896,7 @@
   "ps1": "S02_1-0230"
  },
  "醍醐|いつでもＯＫッて事に変わりはねェだろ。": {
-  "en": "Nothing changes the fact that it's OK anytime, right?",
+  "en": "Either way, the answer's always yes, right?",
   "ps1": "S02_1-0231"
  },
  "醍醐|おッ、俺はだな…。": {
@@ -1040,7 +1040,7 @@
   "ps1": "S02_1-0269"
  },
  "醍醐|あァ、強いヤツを眼にすると自然に顔が緩んでくる。": {
-  "en": "Yeah. When I see someone strong, my face just relaxes on its own.",
+  "en": "Yeah. When I see someone strong, my face just breaks into a grin on its own.",
   "ps1": "S02_1-0270"
  },
  "醍醐|{pr02}――――――。": {
@@ -1356,7 +1356,7 @@
   "ps1": "S02_2-0086"
  },
  "美里|うふふッ。": {
-  "en": "Ufufu.",
+  "en": "Hee hee.",
   "ps1": "S02_2-0087"
  },
  "美里|そんな事いわれても、{pr01}困るわよ、ねェ。": {
@@ -1380,7 +1380,7 @@
   "ps1": "S02_2-0093"
  },
  "美里|うふふッ。そうね。たまには、息抜きしないとね。": {
-  "en": "Ufufu. You're right. I should take a breather once in a while.",
+  "en": "Hee hee. You're right. I should take a breather once in a while.",
   "ps1": "S02_2-0094"
  },
  "美里|なんか、いやだわ。口うるさい女みたいで。": {
@@ -1436,7 +1436,7 @@
   "ps1": "S02_2-0110"
  },
  "美里|うふふ…ごめんね、小蒔。": {
-  "en": "Ufufu... Sorry, Komaki.",
+  "en": "Hee hee... Sorry, Komaki.",
   "ps1": "S02_2-0111"
  },
  "小蒔|ホント、葵は人がいいんだからッ。この京一の話につきあう事ないよ。": {
@@ -1600,7 +1600,7 @@
   "ps1": "S02_2-0156"
  },
  "京一|なんだ、男同士で。気持ち悪いヤツらだな。": {
-  "en": "What's this, two guys? You're creeping me out.",
+  "en": "What's with you two, making eyes at each other? Creepy.",
   "ps1": "S02_2-0158"
  },
  "醍醐|ふむ―――。京一、男の嫉妬はみっともないぞ。": {
@@ -1784,7 +1784,7 @@
   "ps1": "S02_2-0217"
  },
  "京一|俺は、先月の卒業式で暴れた一件から、目ェつけられてんだよッ。": {
-  "en": "He's watched me since I ran wild at last month's graduation!",
+  "en": "He's had it in for me ever since I ran wild at last month's graduation!",
   "ps1": "S02_2-0218"
  },
  "小蒔|（モゴモゴモゴモッ）": {
@@ -2224,7 +2224,7 @@
   "ps1": "S02_2-0335"
  },
  "醍醐|考える暇があるなら行動に移してからにしろッ。": {
-  "en": "If you've got time to think, put it into action first!",
+  "en": "If you've got time to think, act first and think later!",
   "ps1": "S02_2-0336"
  },
  "醍醐|男のくせにつべこべいうなッお前も一緒に来るんだッ！！": {
@@ -2236,7 +2236,7 @@
   "ps1": "S02_2-0338"
  },
  "杏子|さっすが、やっぱり頼りになるわッ。": {
-  "en": "Just like you guys! I knew I could count on you!",
+  "en": "That's my guys! I knew I could count on you!",
   "ps1": "S02_2-0339"
  },
  "京一|しゃーねェ。": {
@@ -2356,7 +2356,7 @@
   "ps1": "S02_2-0368"
  },
  "京一|だって、お前、付いてるじゃねェかッ。": {
-  "en": "But you've got it, don't ya?",
+  "en": "But you've got one, don't ya?",
   "ps1": "S02_2-0369"
  },
  "小蒔|何がだよッ！！": {
@@ -2696,7 +2696,7 @@
   "ps1": "S02_2-0460"
  },
  "美里|うふふふッ。そんな…あやまらないで。": {
-  "en": "Ufufu. Oh, don't... don't apologize.",
+  "en": "Hee hee. Oh, don't... don't apologize.",
   "ps1": "S02_2-0461"
  },
  "美里|ありがとう…。捜しに来てくれて。": {
@@ -2708,7 +2708,7 @@
   "ps1": "S02_2-0463"
  },
  "美里|ふふふッ。わたし…気を失ってたのね。": {
-  "en": "Fufu. I... must have fainted.",
+  "en": "Hee hee. I... must have fainted.",
   "ps1": "S02_2-0464"
  },
  "杏子|うッ、うん…。": {
@@ -2876,7 +2876,7 @@
   "ps1": "S02_2-0525"
  },
  "犬神|美しい花は、美しいだけじゃないって事を忘れるな。": {
-  "en": "Don't forget: a beautiful flower isn't only beautiful.",
+  "en": "Don't forget: a beautiful flower isn't all beauty.",
   "ps1": "S02_2-0526"
  },
  "犬神|…じゃあな。": {
@@ -3264,11 +3264,11 @@
   "ps1": "S02_3-0071"
  },
  "|新宿にある真神学園高校に": {
-  "en": "To Magami Academy in Shinjuku",
+  "en": "Shinjuku's Magami Academy gets",
   "ps1": "S02_A-0001"
  },
  "|来た転校生、{pm}{pn}。": {
-  "en": "transfers {pn} {pm}.",
+  "en": "a newcomer: {pn} {pm}.",
   "ps1": "S02_A-0002"
  },
  "|古武道の拳技で不良を一蹴": {
@@ -3276,47 +3276,47 @@
   "ps1": "S02_A-0003"
  },
  "|した{pm}は、レスリング部": {
-  "en": "{pm} earns Wrestling Club",
+  "en": "{pm} even earns the respect",
   "ps1": "S02_A-0004"
  },
  "|の部長である巨漢の醍醐に": {
-  "en": "captain, the giant Daigo's,",
+  "en": "of Daigo, the giant captain",
   "ps1": "S02_A-0005"
  },
  "|もその腕を認められる。": {
-  "en": "respect too. Into the sealed",
+  "en": "of the Wrestling Club.",
   "ps1": "S02_A-0006"
  },
  "|封鎖された旧校舎で行方不": {
-  "en": "Old School Building, where",
+  "en": "The group enters the sealed",
   "ps1": "S02_A-0007"
  },
  "|明になった葵を捜すため、": {
-  "en": "Aoi went missing, goes the",
+  "en": "Old School Building to find",
   "ps1": "S02_A-0008"
  },
  "|その中に向かう一行。そこ": {
-  "en": "group to find her. There they",
+  "en": "Aoi, who went missing. There",
   "ps1": "S02_A-0009"
  },
  "|で、巨大に成長した凶暴な": {
-  "en": "are attacked by vicious bats",
+  "en": "they are attacked by vicious",
   "ps1": "S02_A-0010"
  },
  "|コウモリに襲われるが、な": {
-  "en": "grown giant, but somehow they",
+  "en": "bats grown giant, but somehow",
   "ps1": "S02_A-0011"
  },
  "|んとかこれを切り抜け、葵": {
-  "en": "pull through and find Aoi,",
+  "en": "they pull through and manage",
   "ps1": "S02_A-0012"
  },
  "|を助け出す事に成功する。": {
-  "en": "succeeding in her rescue.",
+  "en": "to rescue her.",
   "ps1": "S02_A-0013"
  },
  "|しかし、その影に、新たな": {
-  "en": "But they could not know that",
+  "en": "But they cannot know that",
   "ps1": "S02_A-0014"
  },
  "|事件が待ち受けていようと": {
@@ -3324,7 +3324,7 @@
   "ps1": "S02_A-0015"
  },
  "|は知る由もなかった…": {
-  "en": "was lying in wait for them...",
+  "en": "is lying in wait for them...",
   "ps1": "S02_A-0016"
  },
  "|新宿区―――中央公園": {
@@ -3804,7 +3804,7 @@
   "ps1": "S03_1-0127"
  },
  "小蒔|きょ～いち～…。": {
-  "en": "Kyou-ichi...",
+  "en": "Kyouichiii...",
   "ps1": "S03_1-0128"
  },
  "京一|なんだ、色男。": {
@@ -4228,7 +4228,7 @@
   "ps1": "S03_1-0240"
  },
  "京一|そうそう、きれいな花にきれいなネエちゃん。": {
-  "en": "That's right, pretty flowers and pretty babes.",
+  "en": "That's right, pretty flowers and pretty nee-chans.",
   "ps1": "S03_1-0241"
  },
  "小蒔|結局、それか…。": {
@@ -4684,7 +4684,7 @@
   "ps1": "S03_1-0371"
  },
  "佐久間|いつも、俺の前ばかり歩きやがって…。": {
-  "en": "Always walking out in front of me...",
+  "en": "Always strutting ahead of me...",
   "ps1": "S03_1-0373"
  },
  "佐久間|けッ。": {
@@ -5000,7 +5000,7 @@
   "ps1": "S03_1-0455"
  },
  "|オカルト研究会部室": {
-  "en": "Occult Club Room",
+  "en": "Occult Research Club Room",
   "ps1": "S03_1-0456"
  },
  "杏子|ミーサーちゃーん。": {
@@ -5068,7 +5068,7 @@
   "ps1": "S03_1-0472"
  },
  "裏密|西の方角ね～。７に剣の象徴あり～。": {
-  "en": "To the west~ The symbol of the sword lies in 7, Zain~",
+  "en": "To the west~ Seven, Zayin, bears the sign of the sword~",
   "ps1": "S03_1-0473"
  },
  "裏密|う～ん。やめた方がいいかもね～。": {
@@ -5360,7 +5360,7 @@
   "ps1": "S03_1-0554"
  },
  "杏子|それ以来、その刀は徳川を祟る妖刀として、": {
-  "en": "from then on, those blades were seen as cursed swords that haunted the Tokugawa,",
+  "en": "from then on, swords of that make were seen as cursed blades that haunted the Tokugawa,",
   "ps1": "S03_1-0555"
  },
  "杏子|その大半が徳川によって処分されたらしいわ。": {
@@ -5644,7 +5644,7 @@
   "ps1": "S03_1-0629"
  },
  "男教師|なんだ、お前ら。": {
-  "en": "What are you lot doing?",
+  "en": "What are you kids doing?",
   "ps1": "S03_1-0630"
  },
  "小蒔|あッ、犬神センセー。": {
@@ -6288,7 +6288,7 @@
   "ps1": "S03_1-0951"
  },
  "杏子|つまり、人混みの中で女の子を捜してないで、": {
-  "en": "In other words, quit hunting the crowd for girls, those 'extras,'",
+  "en": "In other words, quit scouting the crowd for girls, those 'extras' of yours,",
   "ps1": "S03_1-0952"
  },
  "杏子|早く来い、ッて事よ。": {
@@ -6576,7 +6576,7 @@
   "ps1": "S03_1-1049"
  },
  "マリア|…私がどうかしましたか？": {
-  "en": "...Is something the matter with me?",
+  "en": "...Were you talking about me?",
   "ps1": "S03_1-1050"
  },
  "小蒔|セッ、センセー！！": {
@@ -6696,7 +6696,7 @@
   "ps1": "S03_1-1094"
  },
  "小蒔|なんか…葵に悪いかな。": {
-  "en": "Kinda... feels like I'm wronging Aoi.",
+  "en": "Kinda... feels unfair to Aoi.",
   "ps1": "S03_1-1095"
  },
  "小蒔|ヤダな、{pr03}ったら。": {
@@ -7128,7 +7128,7 @@
   "ps1": "S03_1-1217"
  },
  "マリア|アラ、私がどうかしましたか？": {
-  "en": "Oh my, is something the matter with me?",
+  "en": "Oh my, were you talking about me?",
   "ps1": "S03_1-1218"
  },
  "小蒔|マリアセンセッ！！": {
@@ -7204,7 +7204,7 @@
   "ps1": "S03_1-1237"
  },
  "京一|お前のそういうとこがシャレになんねーッての。": {
-  "en": "That's the thing about you, man. It's no joke.",
+  "en": "See, that's what gets me about you. With you, it's no joke.",
   "ps1": "S03_1-1238"
  },
  "京一|なんだ、お前そんなに桜が好きか。": {
@@ -7428,7 +7428,7 @@
   "ps1": "S03_1-1300"
  },
  "醍醐|春というのは―――、": {
-  "en": "Spring, as my teacher put it--",
+  "en": "Spring, he said--",
   "ps1": "S03_1-1301"
  },
  "醍醐|冬という、寒くて暗い寂寞とした死の次期を越え、": {
@@ -7588,7 +7588,7 @@
   "ps1": "S03_1-1348"
  },
  "マリア|私が、どうかしましたか？": {
-  "en": "Is something the matter with me?",
+  "en": "Were you talking about me?",
   "ps1": "S03_1-1349"
  },
  "杏子|わッ、先生！！": {
@@ -7728,7 +7728,7 @@
   "ps1": "S03_1-1384"
  },
  "杏子|あんたって奴は―――ッ！！": {
-  "en": "You are just--!!",
+  "en": "Why, you--!!",
   "ps1": "S03_1-1385"
  },
  "京一|あはははははッ。わりィわりィ。": {
@@ -7816,7 +7816,7 @@
   "ps1": "S03_1-1408"
  },
  "京一|へーいッ。": {
-  "en": "Yes, ma'am.",
+  "en": "Yeah, yeah.",
   "ps1": "S03_1-1409"
  },
  "マリア|そう…。": {
@@ -7916,7 +7916,7 @@
   "ps1": "S03_1-1442"
  },
  "杏子|美里ちゃんの髪にも…。風流だねェ。": {
-  "en": "There's some in your hair too, Misato-chan... How elegant.",
+  "en": "There's some in your hair too, Misato-chan... How poetic.",
   "ps1": "S03_1-1443"
  },
  "美里|本当に綺麗な桜。": {
@@ -8032,15 +8032,15 @@
   "ps1": "S03_1-1473"
  },
  "京一|妖刀とかけて、散るものと解く。": {
-  "en": "Say the cursed blade is like something that scatters.",
+  "en": "What's a cursed blade got in common with things that scatter?",
   "ps1": "S03_1-1474"
  },
  "小蒔|そのココロはなんなのさッ？": {
-  "en": "Okay, so what's the connection?",
+  "en": "Okay, so what's the answer?",
   "ps1": "S03_1-1475"
  },
  "京一|さァて、な。": {
-  "en": "Who knows.",
+  "en": "Beats me.",
   "ps1": "S03_1-1476"
  },
  "京一|まッ、マリアせんせーも、犬神のいうことなんか、": {
@@ -8112,7 +8112,7 @@
   "ps1": "S03_1-1496"
  },
  "京一|安易な奴だな、お前は。少しは警戒しろっての。": {
-  "en": "You're way too easygoing. Be a little more careful, will ya.",
+  "en": "You don't think things through, do you? Be a little more careful, will ya.",
   "ps1": "S03_1-1497"
  },
  "醍醐|わかりました…。": {
@@ -8128,7 +8128,7 @@
   "ps1": "S03_1-1507"
  },
  "醍醐|間違いないな。…血の匂いだ。": {
-  "en": "No mistake. ...That's the smell of blood.",
+  "en": "No doubt about it. ...That's the smell of blood.",
   "ps1": "S03_1-1508"
  },
  "小蒔|――――――！！": {
@@ -8524,7 +8524,7 @@
   "ps1": "S03_2-0025"
  },
  "マリア|いずれ…、何か判る時が来るでしょう。": {
-  "en": "Someday... the time will come when we learn something.",
+  "en": "Someday... the answer will come to us.",
   "ps1": "S03_2-0026"
  },
  "マリア|その時まで、このコトは誰にもいわないでおきます。": {
@@ -8764,7 +8764,7 @@
   "ps1": "S03_A-0005"
  },
  "|花見に出かける{pm}たち。": {
-  "en": "with {pm} & co. to view.",
+  "en": "with {pm} & co. for blooms.",
   "ps1": "S03_A-0006"
  },
  "|ひとときを和む一行だが、": {
@@ -8960,7 +8960,7 @@
   "ps1": "S04_1-0046"
  },
  "マリア|最近は、この新宿も物騒だから。": {
-  "en": "This town has gotten dangerous lately, too.",
+  "en": "Even this town has gotten dangerous lately.",
   "ps1": "S04_1-0047"
  },
  "京一|おッ、帰って来たぜ。どこ、行ってたんだ？": {
@@ -9276,7 +9276,7 @@
   "ps1": "S04_1-0138"
  },
  "醍醐|―――よォ。": {
-  "en": "--Hey.",
+  "en": "--Yo.",
   "ps1": "S04_1-0139"
  },
  "醍醐|お前ら、揃って何の相談だ？": {
@@ -10140,7 +10140,7 @@
   "ps1": "S04_1-0458"
  },
  "醍醐|{pr02}も{pr02}だぞ。まったく…。": {
-  "en": "You too, {pr02}. Honestly, {pr02}... you're no better.",
+  "en": "{pr02}, you're no better. Honestly, {pr02}...",
   "ps1": "S04_1-0459"
  },
  "醍醐|いいから、桜井。お前も来い。": {
@@ -10460,7 +10460,7 @@
   "ps1": "S04_1-0583"
  },
  "京一|苦しゅうないッ。良きに計らえ―――ッ。": {
-  "en": "At ease, at ease! Do as you see fit--!",
+  "en": "We are most pleased! Carry on as you see fit--!",
   "ps1": "S04_1-0584"
  },
  "小蒔|（この、お調子モノッ）": {
@@ -11356,7 +11356,7 @@
   "ps1": "S04_1-0841"
  },
  "京一|そのままじゃねェか…。": {
-  "en": "That's just taking it at face value...",
+  "en": "That's a little on the nose...",
   "ps1": "S04_1-0843"
  },
  "京一|いくら現場にカラスの羽が落ちてるからって、そりゃあねェだろ。": {
@@ -12196,7 +12196,7 @@
   "ps1": "S04_1-1071"
  },
  "京一|さては、どこぞに可愛いお姉ちゃんでもいたんだな！？": {
-  "en": "I bet there was some cute girl around, huh!?",
+  "en": "I bet there was some cute nee-chan around, huh!?",
   "ps1": "S04_1-1072"
  },
  "京一|どうして俺も呼んでくれなかったんだよォ。": {
@@ -12216,7 +12216,7 @@
   "ps1": "S04_1-1076"
  },
  "美里|別に、私は…。": {
-  "en": "Well, I'm not...",
+  "en": "It's not like I mind...",
   "ps1": "S04_1-1077"
  },
  "女の声|きゃあああぁぁぁぁッ！！": {
@@ -12236,7 +12236,7 @@
   "ps1": "S04_1-1082"
  },
  "京一|お姉ちゃんが助けを求める声がなあッ！！": {
-  "en": "A pretty girl crying for help!!",
+  "en": "A pretty nee-chan crying for help!!",
   "ps1": "S04_1-1083"
  },
  "小蒔|あッ、ちょっと京一ッ！！": {
@@ -12432,7 +12432,7 @@
   "ps1": "S04_2-0003"
  },
  "京一|ボクたちが、たまたま近くにいて良かった。": {
-  "en": "It's a good thing we happened to be close by, miss.",
+  "en": "How fortunate that yours truly happened to be nearby, miss.",
   "ps1": "S04_2-0004"
  },
  "スーツの女|あなたたち…ずいぶん強いのね。": {
@@ -13328,7 +13328,7 @@
   "ps1": "S04_2-0245"
  },
  "京一|天野絵莉ちゃん…か。": {
-  "en": "Eri Amano-chan... huh.",
+  "en": "Amano... Eri-chan... huh.",
   "ps1": "S04_2-0246"
  },
  "小蒔|京一ッ、京一ッ。": {
@@ -13396,7 +13396,7 @@
   "ps1": "S04_2-0263"
  },
  "小蒔|お姉ちゃんのことしかないんじゃないの！？": {
-  "en": "pretty older girls, is there!?",
+  "en": "pretty nee-chans, is there!?",
   "ps1": "S04_2-0264"
  },
  "京一|失礼なヤツだな。他のコトだって考えてるよッ。": {
@@ -13724,7 +13724,7 @@
   "ps1": "S04_2-0349"
  },
  "醍醐|僕や奴の他にもを持った…っといっていたが、": {
-  "en": "\"Besides me and him, there are others with <Power>...\"",
+  "en": "\"Others besides him and me have <Power>...\"",
   "ps1": "S04_2-0350"
  },
  "醍醐|もしや、お前も何か…、": {
@@ -13792,7 +13792,7 @@
   "ps1": "S04_2-0369"
  },
  "雨紋|そンなに喜ばれると、悪い気はしないけどな。": {
-  "en": "Can't say I mind you being that happy about it.",
+  "en": "Can't say I mind seeing you that happy about it.",
   "ps1": "S04_2-0370"
  },
  "雨紋|なるほどな。": {
@@ -14264,7 +14264,7 @@
   "ps1": "S04_2-0661"
  },
  "小蒔|お姉ちゃんのことしかないんじゃないの？！": {
-  "en": "pretty older girls, is there?!",
+  "en": "pretty nee-chans, is there?!",
   "ps1": "S04_2-0681"
  },
  "京一|おいッ、金髪ッ。お前も行くんだろ？": {
@@ -14588,7 +14588,7 @@
   "ps1": "S04_2-0811"
  },
  "京一|まあ、ナントカと煙は高いトコが好きっていうからな。": {
-  "en": "Well, they do say smoke and you-know-whos love high places.",
+  "en": "Well, you know what they say. Smoke and idiots love high places.",
   "ps1": "S04_2-0812"
  },
  "小蒔|こらッ。{pr03}に失礼だろッ。": {
@@ -15412,7 +15412,7 @@
   "ps1": "S04_3-0069"
  },
  "京一|アン子が、首長くして待ってるからな。": {
-  "en": "Anko's been craning her neck for us, after all.",
+  "en": "Anko's been dying to hear from us, after all.",
   "ps1": "S04_3-0070"
  },
  "美里|そうね…。いろいろ話す事もあるし。": {
@@ -15712,7 +15712,7 @@
   "ps1": "S05_1-0052"
  },
  "京一|ボーッとお空を眺めて…、オネーちゃんのこと考えてだな。": {
-  "en": "...gaze up at the sky... and think about the girls.",
+  "en": "...gaze up at the sky... and think about the nee-chans.",
   "ps1": "S05_1-0053"
  },
  "京一|の～んびりしたいもんなんだよ。": {
@@ -17700,7 +17700,7 @@
   "ps1": "S05_1-0603"
  },
  "京一|さッ、桜ヶ丘だとォ！！": {
-  "en": "S-Sakuragaoka, you say!!",
+  "en": "S-Sakuragaoka?!!",
   "ps1": "S05_1-0605"
  },
  "裏密|知っているなら～、そこの院長を尋ねてみて～。": {
@@ -17812,7 +17812,7 @@
   "ps1": "S05_1-0642"
  },
  "杏子|院長？": {
-  "en": "The director?",
+  "en": "The Director?",
   "ps1": "S05_1-0643"
  },
  "京一|信じてくれよ、みんなァ。なァ、{pr00}―――。": {
@@ -17920,7 +17920,7 @@
   "ps1": "S05_1-0673"
  },
  "京一|くそォッ！！お前らは、鬼だ―――ッ！！": {
-  "en": "Damn it!! You guys are oni--!!",
+  "en": "Damn it!! You guys are heartless demons--!!",
   "ps1": "S05_1-0674"
  },
  "|桜ヶ丘中央病院ロビ―": {
@@ -18080,7 +18080,7 @@
   "ps1": "S05_1-0717"
  },
  "院長|わしは、この病院の院長の岩山たか子だ。": {
-  "en": "I'm the director of this hospital, Takako Iwayama.",
+  "en": "I'm the Director of this hospital, Takako Iwayama.",
   "ps1": "S05_1-0718"
  },
  "看護婦|ちなみにわたしは看護婦見習いの高見沢舞子で～す。": {
@@ -18768,7 +18768,7 @@
   "ps1": "S05_1-0910"
  },
  "杏子|はァ～い。": {
-  "en": "Oka~y.",
+  "en": "Okaaay.",
   "ps1": "S05_1-0911"
  },
  "杏子|あれッ、口調がうつちゃった。": {
@@ -19028,7 +19028,7 @@
   "ps1": "S05_1-0980"
  },
  "小蒔|はァ～い。": {
-  "en": "Oka~y.",
+  "en": "Okaaay.",
   "ps1": "S05_1-0981"
  },
  "小蒔|あれッ…。ボクも口調がうつっちゃったよ。": {
@@ -19304,7 +19304,7 @@
   "ps1": "S05_1-1054"
  },
  "岩山|高見沢は、こーみえても、普通の人間にはないものをもっている。": {
-  "en": "Takamizawa may not look it, but she has what normal people lack.",
+  "en": "Takamizawa may not look it, but she has something normal people don't.",
   "ps1": "S05_1-1055"
  },
  "京一|はァ？": {
@@ -19356,7 +19356,7 @@
   "ps1": "S05_1-1067"
  },
  "岩山|…そうだ。特別に、これをやろう。": {
-  "en": "...That's right. I'll give you this, just this once.",
+  "en": "...Oh, that's right. I'll give you this, just this once.",
   "ps1": "S05_1-1068"
  },
  "岩山|そのかわり、{pr35}や。今度はひとりで遊びにおいで。": {
@@ -19896,7 +19896,7 @@
   "ps1": "S05_1-1204"
  },
  "小蒔|高見沢さんが、人とは違う》をもってる…って、": {
-  "en": "The Director said Takamizawa-san has a <Power> others don't...",
+  "en": "The Director said Takamizawa-san has something others don't, a <Power>...",
   "ps1": "S05_1-1205"
  },
  "小蒔|院長先生がいってたけど、このコトだったんだね。": {
@@ -19908,7 +19908,7 @@
   "ps1": "S05_1-1207"
  },
  "醍醐|ぼッ、僕たちは、先を急ごうじゃないか。": {
-  "en": "W-We should hurry on ahead, don't you think?",
+  "en": "W-We, ah, really ought to press on ahead, wouldn't you say?",
   "ps1": "S05_1-1208"
  },
  "小蒔|今度は、醍醐クンがヘンだよ…。": {
@@ -19968,7 +19968,7 @@
   "ps1": "S05_1-1224"
  },
  "醍醐|そうかッ！！": {
-  "en": "Really!!",
+  "en": "You will?!",
   "ps1": "S05_1-1225"
  },
  "醍醐|俺は本当にいい友をもったよ。": {
@@ -20168,7 +20168,7 @@
   "ps1": "S05_1-1275"
  },
  "京一|あんたんとこの院長になッ。": {
-  "en": "From that director of yours!",
+  "en": "From that Director of yours!",
   "ps1": "S05_1-1276"
  },
  "高見沢|だってェ～。": {
@@ -20272,7 +20272,7 @@
   "ps1": "S05_1-1304"
  },
  "高見沢|うふふッ。よろしくねェ～ッ！！": {
-  "en": "Hee hee! Nice to meet you~!!",
+  "en": "Hee hee! Take good care of me~!!",
   "ps1": "S05_1-1305"
  },
  "京一|ううッ…。先がおもいやられるぜ。": {
@@ -20360,7 +20360,7 @@
   "ps1": "S05_1-1328"
  },
  "藤咲|あんたたちは、そっちから、桜井小蒔。醍醐雄矢。": {
-  "en": "And you are, from that end, Komaki Sakurai. Yuuya Daigo.",
+  "en": "And you guys, left to right: Komaki Sakurai. Yuuya Daigo.",
   "ps1": "S05_1-1329"
  },
  "藤咲|蓬莱寺京一に―――、{pm}{pn}。": {
@@ -20936,7 +20936,7 @@
   "ps1": "S05_1-1479"
  },
  "京一|なにが、葵―――だッ！！ふざけんじゃねェッ！！": {
-  "en": "What do you mean, \"Aoi\"--!! Don't screw with me!!",
+  "en": "Don't you \"Aoi\" her--!! Quit screwing around!!",
   "ps1": "S05_1-1480"
  },
  "京一|美里はなァ、病院で死にかかってんだぞッ！！": {
@@ -21184,7 +21184,7 @@
   "ps1": "S05_1-1548"
  },
  "嵯峨野|い、嫌だな、なにを勘違いしているのさ。": {
-  "en": "Wh-What, what are you getting the wrong idea about?",
+  "en": "D-Don't be silly. You've got the wrong idea.",
   "ps1": "S05_1-1549"
  },
  "嵯峨野|ボクには君を殺すことなんて、簡単なんだよ？": {
@@ -21500,7 +21500,7 @@
   "ps1": "S05_2-0066"
  },
  "醍醐|嵯峨野にいったのか…。": {
-  "en": "You told Sagaya that...?",
+  "en": "So that's what you told Sagaya...",
   "ps1": "S05_2-0067"
  },
  "藤咲|あァ…。": {
@@ -21516,7 +21516,7 @@
   "ps1": "S05_2-0070"
  },
  "藤咲|だって、そうじゃないかッ！！": {
-  "en": "I mean, aren't I right!!",
+  "en": "Well, isn't it true?!",
   "ps1": "S05_2-0072"
  },
  "藤咲|自分を殺すくらいの勇気と強さがあるなら、": {
@@ -21528,7 +21528,7 @@
   "ps1": "S05_2-0074"
  },
  "藤咲|…そうじゃないかッ。": {
-  "en": "...Aren't I right?",
+  "en": "...Isn't it?",
   "ps1": "S05_2-0075"
  },
  "藤咲|…わかったようなこと、いわないでよ…。": {
@@ -21980,7 +21980,7 @@
   "ps1": "S05_2-0204"
  },
  "藤咲|ねッ、いいでしょ？{pr06}。": {
-  "en": "Come on, okay? {pr06}.",
+  "en": "Come on, okay, {pr06}?",
   "ps1": "S05_2-0205"
  },
  "藤咲|あたしたちって…、もしかして、お似合いかも。": {
@@ -22088,7 +22088,7 @@
   "ps1": "S05_2-0231"
  },
  "藤咲|そういうことだから、これから、よろしくねッ。": {
-  "en": "So that's how it is. Treat me well from now on!",
+  "en": "So that's how it is. You're stuck with me from now on!",
   "ps1": "S05_2-0232"
  },
  "京一|強引な女だな。": {
@@ -22216,7 +22216,7 @@
   "ps1": "S05_A-0016"
  },
  "京一|あーあーッ。こんなに暗くなっちまって…。": {
-  "en": "Aaagh. It's gotten so dark...",
+  "en": "Ahh, man. It's gotten so dark...",
   "ps1": "S06_1-0001"
  },
  "京一|やっぱ、部活なんてやるもんじゃねェなァ。": {
@@ -22252,7 +22252,7 @@
   "ps1": "S06_1-0010"
  },
  "醍醐|それよりも、今は空手部の奴らの方がはりきってるぞ。": {
-  "en": "Besides, right now it's the karate club that's all fired up.",
+  "en": "Besides, right now it's the Karate Club that's all fired up.",
   "ps1": "S06_1-0012"
  },
  "醍醐|もうすぐ、全国大会出場をかけた、地区大会があるからな。": {
@@ -22328,7 +22328,7 @@
   "ps1": "S06_1-0030"
  },
  "醍醐|こいつは、確か空手部の、２年生だ…。": {
-  "en": "This guy... I think he's a second-year in the karate club...",
+  "en": "This guy... I think he's a second-year in the Karate Club...",
   "ps1": "S06_1-0031"
  },
  "醍醐|おいッ、どうした！？しっかりしろッ！！": {
@@ -22732,7 +22732,7 @@
   "ps1": "S06_1-0151"
  },
  "京一|風でスカートのめくれた、おネエちゃんのパン―――、": {
-  "en": "The wind blew up this babe's skirt, and her pan--",
+  "en": "The wind blew up this nee-chan's skirt, and her pan--",
   "ps1": "S06_1-0152"
  },
  "京一|がはァッ！！": {
@@ -22744,7 +22744,7 @@
   "ps1": "S06_1-0155"
  },
  "杏子|誰がおねーちゃんの話をしてるかーッ！！": {
-  "en": "Who's talking about BABES!?",
+  "en": "Who's talking about NEE-CHANS!?",
   "ps1": "S06_1-0156"
  },
  "京一|ぐッ…、ぐるぢィ…。": {
@@ -22764,15 +22764,15 @@
   "ps1": "S06_1-0162"
  },
  "杏子|さては、空手部ね…。": {
-  "en": "I bet it was the karate club...",
+  "en": "I bet it was the Karate Club...",
   "ps1": "S06_1-0163"
  },
  "小蒔|空手部ゥ？": {
-  "en": "The karate club?",
+  "en": "The Karate Club?",
   "ps1": "S06_1-0164"
  },
  "小蒔|なんで、醍醐クンが空手部なんかに―――。": {
-  "en": "Why would Daigo-kun go to the karate club--",
+  "en": "Why would Daigo-kun go to the Karate Club--",
   "ps1": "S06_1-0165"
  },
  "杏子|黙ってるところを見ると図星のようね。": {
@@ -22952,7 +22952,7 @@
   "ps1": "S06_1-0219"
  },
  "杏子|真神の空手部員が、きのう一晩で４人も襲われたの。": {
-  "en": "4 members of our karate club were attacked in a single night.",
+  "en": "4 members of our Karate Club were attacked in a single night.",
   "ps1": "S06_1-0220"
  },
  "小蒔|襲われた、って…？": {
@@ -22964,7 +22964,7 @@
   "ps1": "S06_1-0222"
  },
  "杏子|空手部は、近々、大会を控えてたんだけど―――、": {
-  "en": "The karate club had a tournament coming up soon, but--",
+  "en": "The Karate Club had a tournament coming up soon, but--",
   "ps1": "S06_1-0223"
  },
  "杏子|今回の事件で、出場は危ぶまれているわ。": {
@@ -23188,7 +23188,7 @@
   "ps1": "S06_1-0282"
  },
  "杏子|ウチの空手部を潰したい奴らの仕業と考えるのが自然ね…。": {
-  "en": "it's natural to suspect someone out to crush our karate club...",
+  "en": "it's natural to suspect someone out to crush our Karate Club...",
   "ps1": "S06_1-0283"
  },
  "小蒔|そんな…、ひどいよッ。なんで、そんなコト…。": {
@@ -26004,7 +26004,7 @@
   "ps1": "S06_2-0121"
  },
  "紫暮|大会前の部員が襲われれば、当然、関係者が疑われる。": {
-  "en": "Hit a club before a tournament, insiders get suspected.",
+  "en": "Attack a club's members before a tournament, and its rivals get the blame.",
   "ps1": "S06_2-0123"
  },
  "紫暮|もしも、鎧扇寺の部員が襲われていれば、": {
@@ -26044,7 +26044,7 @@
   "ps1": "S06_2-0133"
  },
  "小蒔|敵は想定してたってコト？": {
-  "en": "into a karate club matter?",
+  "en": "into a Karate Club matter?",
   "ps1": "S06_2-0134"
  },
  "小蒔|ちょっと無理があるような気がしない？": {
@@ -26588,7 +26588,7 @@
   "ps1": "S06_2-0282"
  },
  "少年Ａ|信じていたのに…。": {
-  "en": "I believed in you...",
+  "en": "I trusted you...",
   "ps1": "S06_2-0283"
  },
  "醍醐|すまない…。": {
@@ -27180,7 +27180,7 @@
   "ps1": "S06_2-0470"
  },
  "醍醐|あの４人を救えるのは俺たちだけなんだ。": {
-  "en": "We're the only ones who can save those 4.",
+  "en": "We're the only ones who can save those four.",
   "ps1": "S06_2-0472"
  },
  "醍醐|そのことを忘れるな…。": {
@@ -28456,7 +28456,7 @@
   "ps1": "S06_2-0843"
  },
  "不良Ｂ|なァ、ネーちゃん。": {
-  "en": "Right, babe?",
+  "en": "Right, nee-chan?",
   "ps1": "S06_2-0844"
  },
  "比良坂|{pr24}―――ッ。": {
@@ -28648,7 +28648,7 @@
   "ps1": "S06_2-0892"
  },
  "京一|危ねェヤツだな、お前。": {
-  "en": "You're kinda dangerous, pal.",
+  "en": "Whoa, you're a weird one, pal.",
   "ps1": "S06_2-0893"
  },
  "京一|そうかッ。なら、決まりだな。": {
@@ -29000,7 +29000,7 @@
   "ps1": "S06_2-0998"
  },
  "京一|真神の空手部を襲ったのも、小蒔を攫ったのも…、": {
-  "en": "The ones who attacked our karate club, and took Komaki...",
+  "en": "The ones who attacked our Karate Club, and took Komaki...",
   "ps1": "S06_2-0999"
  },
  "京一|すべては、醍醐になんらかの恨みを持つ奴の仕業だ。": {
@@ -29804,7 +29804,7 @@
   "ps1": "S06_2-1308"
  },
  "醍醐|凶津と俺は、５年前の春―――、杉並にある同じ中学に入学した。": {
-  "en": "He and I started at the same junior high in Suginami, five years ago this spring--",
+  "en": "He and I started at the same junior high in Suginami, in the spring five years ago--",
   "ps1": "S06_2-1309"
  },
  "醍醐|その頃の俺は―――、": {
@@ -29940,7 +29940,7 @@
   "ps1": "S06_2-1343"
  },
  "醍醐|ふたりの城だった廃屋の隅で俺は、奴を見つけた―――。": {
-  "en": "In a corner of the abandoned house that had been our castle, I found him--",
+  "en": "In a corner of the derelict building that had been our castle, I found him--",
   "ps1": "S06_2-1344"
  },
  "凶津|醍醐…。": {
@@ -30316,7 +30316,7 @@
   "ps1": "S06_2-1457"
  },
  "京一|向こうの方に、ちょっとした廃屋が残ってるな…。": {
-  "en": "but there's a little abandoned house left over there...",
+  "en": "but there's what's left of a derelict building over there...",
   "ps1": "S06_2-1458"
  },
  "醍醐|すまん、みんな。": {
@@ -30756,7 +30756,7 @@
   "ps1": "S06_3-0020"
  },
  "京一|他のおネェちゃんたちも、みんな元に戻ってるぜ。": {
-  "en": "The other babes are all back to normal too.",
+  "en": "The other nee-chans are all back to normal too.",
   "ps1": "S06_3-0021"
  },
  "京一|なんとか、セーフだったみてェだな。": {
@@ -30848,7 +30848,7 @@
   "ps1": "S06_3-0050"
  },
  "凶津|２年前の、あの日とよ…。": {
-  "en": "That day, 2 years ago...",
+  "en": "That day, two years ago...",
   "ps1": "S06_3-0051"
  },
  "凶津|近寄るんじゃねェ！！": {
@@ -30952,7 +30952,7 @@
   "ps1": "S06_3-0087"
  },
  "凶津|俺は、塀の中からのんびり見物させてもらうぜ。": {
-  "en": "I'll sit back and enjoy the show from behind bars.",
+  "en": "I'll sit back and watch from behind bars--",
   "ps1": "S06_3-0089"
  },
  "凶津|この東京が地獄に変わり、その中で―――、": {
@@ -31184,7 +31184,7 @@
   "ps1": "S06_A-0002"
  },
  "|何者かに襲われた真神学園": {
-  "en": "Magami Academy's karate club",
+  "en": "Magami Academy's Karate Club",
   "ps1": "S06_A-0003"
  },
  "|空手部員たちの体の一部は": {
@@ -31600,7 +31600,7 @@
   "ps1": "S07_1-0129"
  },
  "小蒔|なんか、熱出そ…。": {
-  "en": "I think I'm getting a fever...",
+  "en": "Ugh, I think I'm gonna be sick...",
   "ps1": "S07_1-0130"
  },
  "京一|いやァ、それほどでも…、あるけどな。へへッ。": {
@@ -33676,11 +33676,11 @@
   "ps1": "S07_2-0245"
  },
  "少女|パパァ…。": {
-  "en": "Papa...",
+  "en": "Daddy...",
   "ps1": "S07_2-0246"
  },
  "少女|ママァ…。": {
-  "en": "Mama...",
+  "en": "Mommy...",
   "ps1": "S07_2-0247"
  },
  "少女|ひっく。": {
@@ -33688,11 +33688,11 @@
   "ps1": "S07_2-0248"
  },
  "少女|パパとママを救けて―――。": {
-  "en": "Save my papa and mama--",
+  "en": "Save my daddy and mommy--",
   "ps1": "S07_2-0249"
  },
  "少女|ねェ、パパとママを救けてよ―――。": {
-  "en": "Please, save my papa and mama--",
+  "en": "Please, save my daddy and mommy--",
   "ps1": "S07_2-0250"
  },
  "男の声|うるせェ、ガキッ！！": {
@@ -33728,7 +33728,7 @@
   "ps1": "S07_2-0259"
  },
  "少女|誰か、パパとママを救けて―――。": {
-  "en": "Somebody, save my papa and mama--",
+  "en": "Somebody, save my daddy and mommy--",
   "ps1": "S07_2-0260"
  },
  "少女|お願い…。": {
@@ -34700,7 +34700,7 @@
   "ps1": "S07_3-0068"
  },
  "比良坂|変な{pr24}…。": {
-  "en": "You're funny, {pr24}...",
+  "en": "You're silly, {pr24}...",
   "ps1": "S07_3-0069"
  },
  "比良坂|何だか…、ちょっと眠くなってきちゃった…。": {
@@ -34736,7 +34736,7 @@
   "ps1": "S07_3-0085"
  },
  "死蝋|えへッ、えへッ…。": {
-  "en": "Hehe... hehe...",
+  "en": "Ehe... ehehe...",
   "ps1": "S07_3-0086"
  },
  "男の声|ちッ、役に立たねえ奴らだぜ―――。": {
@@ -35580,7 +35580,7 @@
   "ps1": "S08_1-0186"
  },
  "京一|お、俺は男の胸板より、オネェちゃんの豊満な胸の方が、": {
-  "en": "I-I like a babe's ample chest way better than a guy's pecs,",
+  "en": "I-I like a nee-chan's ample chest way better than a guy's pecs,",
   "ps1": "S08_1-0187"
  },
  "京一|すッ、好きだからなッ！！": {
@@ -35604,7 +35604,7 @@
   "ps1": "S08_1-0192"
  },
  "京一|おうッ！！やっぱりな。": {
-  "en": "Yeah!! I knew it.",
+  "en": "Yeah!! Thought so.",
   "ps1": "S08_1-0193"
  },
  "京一|お前なら、そういうとおもってたぜ！！": {
@@ -35616,7 +35616,7 @@
   "ps1": "S08_1-0195"
  },
  "京一|ひがんで俺とオネェ様の邪魔だけはすんじゃねェぞ。": {
-  "en": "don't get jealous and get between me and the older babes.",
+  "en": "don't get jealous and get between me and the onee-samas.",
   "ps1": "S08_1-0196"
  },
  "小蒔|へえ～？誰が、モテるんだって？": {
@@ -35648,7 +35648,7 @@
   "ps1": "S08_1-0204"
  },
  "京一|{pr00}は、女子大生のオネェさまより、": {
-  "en": "{pr00}, so instead of some hot college babe,",
+  "en": "{pr00}, so instead of some college onee-sama,",
   "ps1": "S08_1-0206"
  },
  "京一|美里の方がいいッてことか。": {
@@ -35792,7 +35792,7 @@
   "ps1": "S08_1-0257"
  },
  "京一|美人でナイス・バディのオネェちゃんと遊ぶんだッ。": {
-  "en": "to hang out with gorgeous babes with nice bodies.",
+  "en": "to hang out with gorgeous nee-chans with nice bodies.",
   "ps1": "S08_1-0258"
  },
  "醍醐|京一…、": {
@@ -36680,7 +36680,7 @@
   "ps1": "S08_1-0507"
  },
  "京一|お―――ッ！！若いオネェちゃんがいっぱいッ。": {
-  "en": "Whoa--!! Tons of young babes!",
+  "en": "Whoa--!! Tons of young nee-chans!",
   "ps1": "S08_1-0508"
  },
  "京一|くーッ。来てよかったァ。": {
@@ -36992,7 +36992,7 @@
   "ps1": "S08_1-0597"
  },
  "京一|そうと決まれば、水着のオネェちゃんに大接近だッ。": {
-  "en": "Then it's decided-- time to get up close with the bikini babes!",
+  "en": "Then it's decided-- time to get up close with the bikini nee-chans!",
   "ps1": "S08_1-0598"
  },
  "京一|行くぜッ！！": {
@@ -37012,7 +37012,7 @@
   "ps1": "S08_1-0603"
  },
  "京一|だけど、さすがに市民プールじゃ、きわどい水着のオネェちゃんは": {
-  "en": "But at a public pool, babes in skimpy swimsuits",
+  "en": "But at a public pool, nee-chans in skimpy swimsuits",
   "ps1": "S08_1-0605"
  },
  "京一|あんま、いねェよなァ。": {
@@ -37344,7 +37344,7 @@
   "ps1": "S08_1-0708"
  },
  "京一|オネェちゃんの水着にでも見とれてんのか？": {
-  "en": "Ogling the babes in swimsuits?",
+  "en": "Ogling the nee-chans in swimsuits?",
   "ps1": "S08_1-0709"
  },
  "京一|うんうん。お前も男だってことだ。": {
@@ -37540,7 +37540,7 @@
   "ps1": "S08_1-0805"
  },
  "京一|女子大生のオネェちゃんもいいけど、": {
-  "en": "College babes are great and all,",
+  "en": "College nee-chans are great and all,",
   "ps1": "S08_1-0806"
  },
  "京一|未来の白衣の天使ちゃんもいいんだもん…。": {
@@ -37684,7 +37684,7 @@
   "ps1": "S08_1-0843"
  },
  "京一|平成の歌姫とも呼ばれる、売り出し中の超美少女だぜェッ！！": {
-  "en": "They call her the songstress of the Heisei era, a super-cute rising star!!",
+  "en": "They call her the Heisei Diva, a super-cute rising star!!",
   "ps1": "S08_1-0844"
  },
  "女の声|きゃーッ、さやかちゃーん！！": {
@@ -37732,7 +37732,7 @@
   "ps1": "S08_1-0855"
  },
  "京一|剣掌、旋ィ―――ッ！！": {
-  "en": "Kenshou: Seeen--!!",
+  "en": "Sword Palm: Whiiirl--!!",
   "ps1": "S08_1-0856"
  },
  "見物人|うわぁぁぁぁッ！！": {
@@ -37788,7 +37788,7 @@
   "ps1": "S08_1-0870"
  },
  "京一|そうすりゃ今頃、プールサイドでオネェちゃんに囲まれて…、": {
-  "en": "Then right about now, we'd be poolside, surrounded by babes...",
+  "en": "Then right about now, we'd be poolside, surrounded by nee-chans...",
   "ps1": "S08_1-0871"
  },
  "京一|酒池肉林ッて感じだったのによォ…。": {
@@ -37816,7 +37816,7 @@
   "ps1": "S08_1-0877"
  },
  "藤咲|ふふッ。元気にしてた？": {
-  "en": "Heh. Have you been well?",
+  "en": "Heh. Been good?",
   "ps1": "S08_1-0878"
  },
  "醍醐|ふッ、藤咲―――。": {
@@ -38008,7 +38008,7 @@
   "ps1": "S08_1-0927"
  },
  "京一|きっとどっかのおネエちゃんが、": {
-  "en": "I bet some babe out there",
+  "en": "I bet some nee-chan out there",
   "ps1": "S08_1-0928"
  },
  "京一|俺に熱～い視線を注いでいるに違いねェッ！！": {
@@ -38404,7 +38404,7 @@
   "ps1": "S08_1-1052"
  },
  "醍醐|ただ、ちょっと気になってな。": {
-  "en": "It's just been bugging me a little.",
+  "en": "It's just been on my mind a little.",
   "ps1": "S08_1-1054"
  },
  "小蒔|ミサちゃんのいうコトなら何かあるかもね。": {
@@ -38704,7 +38704,7 @@
   "ps1": "S08_1-1145"
  },
  "京一|鮮明に見るために決まってんだろッ。": {
-  "en": "at the babes' legs underwater!",
+  "en": "at the nee-chans' legs underwater!",
   "ps1": "S08_1-1146"
  },
  "醍醐|そんな理由で貸せるかッ！！": {
@@ -38932,7 +38932,7 @@
   "ps1": "S08_1-1213"
  },
  "マリア|残念ながら、女友達とよ。": {
-  "en": "Unfortunately, I'm with a girlfriend.",
+  "en": "Unfortunately, I'm just here with a female friend.",
   "ps1": "S08_1-1214"
  },
  "マリア|彼女に誘われて来たんだけれど、まさかあなたたちと会うとはね。": {
@@ -39024,7 +39024,7 @@
   "ps1": "S08_1-1244"
  },
  "京一|オバさんなんていったら、バチが当たるぜッ。": {
-  "en": "Calling herself an old lady? She's asking to get struck down!",
+  "en": "Anybody who calls her an old lady is asking to get struck down!",
   "ps1": "S08_1-1245"
  },
  "小蒔|うんうん。マリアセンセーッて、やっぱり胸おッきいよねェ。": {
@@ -39312,7 +39312,7 @@
   "ps1": "S08_1-1326"
  },
  "京一|ぐずぐずしてッと、オネェちゃんが化け物に攫われちまうぜッ。": {
-  "en": "If we dawdle, the babes'll get carried off by the monster!",
+  "en": "If we dawdle, the nee-chans'll get carried off by the monster!",
   "ps1": "S08_1-1327"
  },
  "小蒔|たとえ、相手がなんであれ、ほっとくわけにはいかないよッ。": {
@@ -39528,7 +39528,7 @@
   "ps1": "S08_1-1396"
  },
  "如月|君たちは、一刻も早くここを離れて、": {
-  "en": "YOU should leave here as soon as possible,",
+  "en": "You, at least, should leave here as soon as possible,",
   "ps1": "S08_1-1397"
  },
  "如月|今起こったことは、全て忘れてしまうことだ。": {
@@ -39676,7 +39676,7 @@
   "ps1": "S08_1-1440"
  },
  "如月|この東京を護るのが、僕たち一族の――――――。": {
-  "en": "Protecting this Tokyo is my clan's------",
+  "en": "Protecting Tokyo is my clan's------",
   "ps1": "S08_1-1441"
  },
  "小蒔|あッ、パトカーが来るよッ。": {
@@ -39824,7 +39824,7 @@
   "ps1": "S08_1-1480"
  },
  "杏子|ま・あ・ね。": {
-  "en": "Let's. Just. Say. Yes.",
+  "en": "Maaaybe.",
   "ps1": "S08_1-1481"
  },
  "杏子|あたしの辞書に、後退って文字はないわッ。": {
@@ -39988,7 +39988,7 @@
   "ps1": "S08_1-1531"
  },
  "杏子|これ以上は、ビタ一文、まけないわよッ！！": {
-  "en": "Not one penny lower!!",
+  "en": "Not one yen lower!!",
   "ps1": "S08_1-1532"
  },
  "杏子|やったァ！！": {
@@ -40036,11 +40036,11 @@
   "ps1": "S08_1-1545"
  },
  "醍醐|今、遠野の新聞を、買うか買わないかで、": {
-  "en": "Right now, over Tohno's paper--whether to buy it or not--",
+  "en": "Right now, we're arguing over Tohno's paper--",
   "ps1": "S08_1-1546"
  },
  "醍醐|もめてるんだが―――。": {
-  "en": "we're having a bit of a dispute.",
+  "en": "whether to buy it or not.",
   "ps1": "S08_1-1547"
  },
  "美里|あら、アン子ちゃんの新聞なら私、さっき買ったわよ。": {
@@ -40236,7 +40236,7 @@
   "ps1": "S08_1-1618"
  },
  "杏子|ふふッ。まァまァ…。": {
-  "en": "Hee hee. Now, now...",
+  "en": "Heh heh. Now, now...",
   "ps1": "S08_1-1619"
  },
  "杏子|今、順を追って説明するわ。": {
@@ -40808,7 +40808,7 @@
   "ps1": "S08_1-1794"
  },
  "佐久間|なァ、美里。俺と一緒に来いよ、ほら―――。": {
-  "en": "C'mon, Misato. Come with me, c'mon--",
+  "en": "Hey, Misato. Come with me. Come on--",
   "ps1": "S08_1-1795"
  },
  "美里|いや…。": {
@@ -41672,7 +41672,7 @@
   "ps1": "S08_2-0154"
  },
  "京一|やっぱ、オネェちゃんをさらうような野郎は、": {
-  "en": "After all, a guy who kidnaps babes",
+  "en": "After all, a guy who kidnaps nee-chans",
   "ps1": "S08_2-0155"
  },
  "京一|放っておけねェしなッ！！": {
@@ -41712,7 +41712,7 @@
   "ps1": "S08_2-0165"
  },
  "京一|なんの罪もない、綺麗なオネェちゃんたちが、": {
-  "en": "Innocent, beautiful babes",
+  "en": "Innocent, beautiful nee-chans",
   "ps1": "S08_2-0166"
  },
  "京一|化け物に攫われるのを、お前は黙って見てるのかッ！？": {
@@ -41932,7 +41932,7 @@
   "ps1": "S08_2-0229"
  },
  "天野|主である徳川家の亡き後も、その眠りとこの地を護るために、": {
-  "en": "even after their Tokugawa lords were gone, guarded their rest and this land,",
+  "en": "even after their Tokugawa lords were gone, guarded those lords' rest and this land,",
   "ps1": "S08_2-0230"
  },
  "天野|数々の水害を未然に食い止めたって伝えられているわ。": {
@@ -41984,7 +41984,7 @@
   "ps1": "S08_2-0244"
  },
  "京一|馬鹿野郎ッ。アン子とエリちゃんじゃ、月とスッポンだぜ。": {
-  "en": "Idiot! Anko and Eri-chan? A turtle and the moon.",
+  "en": "Idiot! Anko and Eri-chan? They're night and day.",
   "ps1": "S08_2-0245"
  },
  "小蒔|それより、早く水岐クンを捜さないと…。": {
@@ -42916,7 +42916,7 @@
   "ps1": "S08_2-0554"
  },
  "如月|ちょっと、服を脱いで…、いや…、その…。": {
-  "en": "Take off your clothes for a mo-- No... I mean...",
+  "en": "Take off your clothes for a sec-- No... I mean...",
   "ps1": "S08_2-0555"
  },
  "如月|どうやら、余計な世話だったようだな。": {
@@ -43072,7 +43072,7 @@
   "ps1": "S08_2-0605"
  },
  "如月|あの化け物たちの気が、水岐とかいう男の近くに吸い込まれていく。": {
-  "en": "The monsters' ki is being drawn toward that man, Mizuki.",
+  "en": "The monsters' ki is being drawn toward that Mizuki fellow.",
   "ps1": "S08_2-0607"
  },
  "如月|どうやら、あそこが、異界への入り口らしい。": {
@@ -43728,7 +43728,7 @@
   "ps1": "S08_3-0145"
  },
  "如月|将軍家の眠りを護るのが今の僕の役目だとおもっている。": {
-  "en": "I believe my duty now is to guard the shoguns' slumber.",
+  "en": "I believe my duty now is to guard the Tokugawa's rest.",
   "ps1": "S08_3-0146"
  },
  "如月|その目的も、ひとまずは果たせたことだし―――、": {
@@ -43956,7 +43956,7 @@
   "ps1": "S09_1-0034"
  },
  "若い男|長い黄泉路の旅だ。水角の供をしていくがいい。": {
-  "en": "It's a long road to the underworld. Go keep Suikaku company.",
+  "en": "It's a long road to Yomi. Go keep Suikaku company.",
   "ps1": "S09_1-0035"
  },
  "下忍|ぎゃァァァァッ！！": {
@@ -43968,7 +43968,7 @@
   "ps1": "S09_1-0038"
  },
  "若い男|炎角、雷角ッ、岩角ッ。": {
-  "en": "Enkaku, Raikaku, Gankaku.",
+  "en": "Enkaku! Raikaku! Gankaku!",
   "ps1": "S09_1-0039"
  },
  "雷角|ここに…。": {
@@ -44108,7 +44108,7 @@
   "ps1": "S09_1-0083"
  },
  "京一|水着のねーチャン。ナンパして、泳いでよー。": {
-  "en": "babes in swimsuits. Pick 'em up, go for a swim.",
+  "en": "nee-chans in swimsuits. Pick 'em up, go for a swim.",
   "ps1": "S09_1-0084"
  },
  "京一|ビーチ・バレーして、バーベキューの後、花火して、": {
@@ -44232,7 +44232,7 @@
   "ps1": "S09_1-0118"
  },
  "醍醐|お前のいうことは、的を得んなあ。": {
-  "en": "I'm not quite following you.",
+  "en": "you're missing the point.",
   "ps1": "S09_1-0119"
  },
  "京一|わかってねェな、醍醐。": {
@@ -44340,7 +44340,7 @@
   "ps1": "S09_1-0147"
  },
  "京一|水着のねーチャンが浜辺で俺を待ってるんだよ～。": {
-  "en": "The babes in swimsuits are waiting for me on the beach!",
+  "en": "The nee-chans in swimsuits are waiting for me on the beach!",
   "ps1": "S09_1-0148"
  },
  "醍醐|何を訳のわからん事を…。": {
@@ -45140,7 +45140,7 @@
   "ps1": "S09_1-0383"
  },
  "醍醐|京一じゃあないが、これから俺たち３人で、": {
-  "en": "I'm not Kyouichi, but how about the three of us",
+  "en": "Not to sound like Kyouichi, but how about the three of us",
   "ps1": "S09_1-0384"
  },
  "醍醐|海にでも行ってみるか？": {
@@ -45784,7 +45784,7 @@
   "ps1": "S09_1-0569"
  },
  "天野|でも、そこに何か人為的なが働いているとしたら？": {
-  "en": "But what if some man-made <Power> were at work there?",
+  "en": "But what if someone's <Power> were at work there?",
   "ps1": "S09_1-0570"
  },
  "天野|それを調査するために、あなたたちの手が借りたかったの。": {
@@ -46956,7 +46956,7 @@
   "ps1": "S09_1-0933"
  },
  "京一|浜辺でビキニのおネェちゃんが、俺を待ってるっていうのによォ。": {
-  "en": "And here I've got bikini babes waiting for me on the beach.",
+  "en": "And here I've got bikini nee-chans waiting for me on the beach.",
   "ps1": "S09_1-0934"
  },
  "醍醐|やれやれ。": {
@@ -49664,7 +49664,7 @@
   "ps1": "S09_2-0339"
  },
  "アラン|貴様のやった所業を…。": {
-  "en": "in your murder...",
+  "en": "for your murder...",
   "ps1": "S09_2-0340"
  },
  "頭に響く声|贄ヲクレ…。贄ヲ――――――。": {
@@ -49672,7 +49672,7 @@
   "ps1": "S09_2-0341"
  },
  "アラン|貴様は―――、俺が殺す。": {
-  "en": "Go ahead... make my day.",
+  "en": "Go ahead... make my day. I'll kill you myself.",
   "ps1": "S09_2-0342"
  },
  "京一|左もさっき通ったし…、": {
@@ -49768,7 +49768,7 @@
   "ps1": "S09_3-0015"
  },
  "アラン|Ｔｈｒｏｗｕｐ．": {
-  "en": "Throw up your weapon!",
+  "en": "Throw down your weapon!",
   "ps1": "S09_3-0016"
  },
  "アラン|Ｎｏｗｙｏｕｄｉｅ．": {
@@ -50568,7 +50568,7 @@
   "ps1": "S10_1-0069"
  },
  "京一|確か、都内でもオネーちゃんレベルが、高いって噂のッ。": {
-  "en": "Rumor has it the babes there are some of the best in Tokyo!",
+  "en": "Rumor has it the nee-chans there are some of the best in Tokyo!",
   "ps1": "S10_1-0071"
  },
  "小蒔|ふーん。そーなんだ。": {
@@ -50600,7 +50600,7 @@
   "ps1": "S10_1-0078"
  },
  "小蒔|そんなに期待されると緊張するなァ。": {
-  "en": "Having you guys expect that much makes me kinda nervous.",
+  "en": "Having you expect that much makes me kinda nervous.",
   "ps1": "S10_1-0079"
  },
  "小蒔|でも、{pr03}が楽しみにしてくれるなら、": {
@@ -51036,7 +51036,7 @@
   "ps1": "S10_1-0203"
  },
  "雛乃|うふふ…、だって、小蒔様は小蒔様ですわ。": {
-  "en": "Hee hee... But Komaki-sama is Komaki-sama.",
+  "en": "Fufu... But Komaki-sama is Komaki-sama.",
   "ps1": "S10_1-0204"
  },
  "小蒔|でッ、どしたの？雛乃。": {
@@ -51572,7 +51572,7 @@
   "ps1": "S10_1-0358"
  },
  "雛乃|今後とも、よろしくお願い致します。": {
-  "en": "I look forward to knowing you.",
+  "en": "I do hope we will get along.",
   "ps1": "S10_1-0359"
  },
  "雛乃|まあ…そんな…。": {
@@ -51684,7 +51684,7 @@
   "ps1": "S10_1-0392"
  },
  "小蒔|長刀部の部長で、薙刀の師範代の腕をもってるから、": {
-  "en": "She heads the Naginata Club, with an assistant instructor's skill,",
+  "en": "She heads the Naginata Club, and she's good enough to be an instructor,",
   "ps1": "S10_1-0393"
  },
  "小蒔|京一なんて、簡単にノされちゃうかもね。": {
@@ -51980,7 +51980,7 @@
   "ps1": "S10_1-0476"
  },
  "雛乃|ふふふ。こんなに大勢お客様が来るなんて久しぶりですわ。": {
-  "en": "Hee hee. It's been a long time since we've had so many guests.",
+  "en": "Fufu. It's been a long time since we've had so many guests.",
   "ps1": "S10_1-0477"
  },
  "雪乃|―――ん？誰だありゃ？": {
@@ -52252,7 +52252,7 @@
   "ps1": "S10_1-0549"
  },
  "雛乃|ふふふッ。わかればいいです。": {
-  "en": "Hee hee. As long as you understand.",
+  "en": "Fufu. As long as you understand.",
   "ps1": "S10_1-0550"
  },
  "雪乃|ちェッ。": {
@@ -52392,7 +52392,7 @@
   "ps1": "S10_1-0587"
  },
  "雛乃|時間の流れよりも大切なものを経て初めて価値が生まれるのです。": {
-  "en": "Value is born only once something passes through what matters more than time.",
+  "en": "Value is born only through something that matters more than the passing of time.",
   "ps1": "S10_1-0588"
  },
  "小蒔|時間の流れより大切なモノって…？": {
@@ -52624,7 +52624,7 @@
   "ps1": "S10_1-0651"
  },
  "雛乃|ふふふ…。": {
-  "en": "Hee hee...",
+  "en": "Fufu...",
   "ps1": "S10_1-0652"
  },
  "雛乃|では、》というのをご存じですか？": {
@@ -52716,7 +52716,7 @@
   "ps1": "S10_1-0676"
  },
  "雛乃|ふふふ…。蓬莱寺様、{pr12}。": {
-  "en": "Hee hee... Houraiji-sama, {pr12}.",
+  "en": "Fufu... Houraiji-sama, {pr12}.",
   "ps1": "S10_1-0677"
  },
  "雛乃|風水は、ただの占術とは違うのですよ。": {
@@ -52832,7 +52832,7 @@
   "ps1": "S10_1-0709"
  },
  "雛乃|うふふ。": {
-  "en": "Hee hee.",
+  "en": "Fufu.",
   "ps1": "S10_1-0710"
  },
  "雛乃|醍醐様…。": {
@@ -53072,7 +53072,7 @@
   "ps1": "S10_1-0785"
  },
  "雪乃|オレは…{pr11}、お前が気にいったんだ。": {
-  "en": "{pr11}... I like you.",
+  "en": "{pr11}... I like your style.",
   "ps1": "S10_1-0787"
  },
  "雪乃|オレも連れてきな。": {
@@ -53772,7 +53772,7 @@
   "ps1": "S10_1-0988"
  },
  "龍山|わしが、新井龍山だ。白蛾翁と呼ぶ奴もおるがの。": {
-  "en": "I am Ryuuzan Arai. Some call me Hakuga-ou.",
+  "en": "I am Ryuuzan Arai. Some call me Hakuga-ou, the White Moth.",
   "ps1": "S10_1-0989"
  },
  "美里|はじめまして…、美里葵といいます。": {
@@ -55280,7 +55280,7 @@
   "ps1": "S10_2-0005"
  },
  "醍醐|おれ…は…、俺は…お前を…。": {
-  "en": "I... I... I... you...",
+  "en": "I... I... I did this... to you...",
   "ps1": "S10_2-0006"
  },
  "小蒔|醍醐クン…？": {
@@ -55296,7 +55296,7 @@
   "ps1": "S10_2-0010"
  },
  "醍醐|俺は…、佐久間を―――、": {
-  "en": "I... Sakuma, I--",
+  "en": "I... what I did to Sakuma--",
   "ps1": "S10_2-0011"
  },
  "醍醐|俺は…。": {
@@ -55496,7 +55496,7 @@
   "ps1": "S11_1-0035"
  },
  "醍醐|今の佐久間に、凶津を重ねて見ているのかも知れない。": {
-  "en": "Maybe I see Magatsu in the Sakuma of today.",
+  "en": "Maybe I'm seeing Magatsu in Sakuma as he is now.",
   "ps1": "S11_1-0036"
  },
  "京一|醍醐…。": {
@@ -55512,7 +55512,7 @@
   "ps1": "S11_1-0041"
  },
  "京一|お前と佐久間の力の差ってモンを歴然と感じてんだろーぜッ。": {
-  "en": "He must plainly feel the gap in power between you two.",
+  "en": "He's gotta feel how far behind you he is.",
   "ps1": "S11_1-0042"
  },
  "京一|お前が、あいつのコトを心配してやってんのは、わかるがよ―――、": {
@@ -56624,7 +56624,7 @@
   "ps1": "S11_1-0462"
  },
  "京一|見つけだして、一発、ブン殴ってやらなきゃ気がすまねェぜ。": {
-  "en": "I won't feel right till I find him and punch him once.",
+  "en": "I won't rest till I find him and slug him one.",
   "ps1": "S11_1-0465"
  },
  "小蒔|でも…どうやって？": {
@@ -56984,7 +56984,7 @@
   "ps1": "S11_1-0602"
  },
  "京一|アン子、わりィな呼び出して。": {
-  "en": "Anko, sorry for calling you out.",
+  "en": "Anko, sorry for draggin' you out here.",
   "ps1": "S11_1-0603"
  },
  "杏子|気持ち悪いわね…。あんたがそんな事いうなんて。": {
@@ -57028,7 +57028,7 @@
   "ps1": "S11_1-0622"
  },
  "京一|俺だって、そうおもいてェさ。": {
-  "en": "I'd like to think that too.",
+  "en": "I wanna believe that too.",
   "ps1": "S11_1-0625"
  },
  "京一|だけどよ…。": {
@@ -57364,11 +57364,11 @@
   "ps1": "S11_1-0749"
  },
  "如月|醍醐君は、間違いなく、白虎のを": {
-  "en": "We can safely assume that Daigo-kun",
+  "en": "There's no doubt that Daigo-kun",
   "ps1": "S11_1-0750"
  },
  "如月|もっているとみていいだろう。": {
-  "en": "holds the <Destiny Star> of Byakko without a doubt.",
+  "en": "holds the <Destiny Star> of Byakko.",
   "ps1": "S11_1-0751"
  },
  "京一|なんで、そんなコトいえんだよッ。": {
@@ -57848,7 +57848,7 @@
   "ps1": "S11_1-0942"
  },
  "杏子|見つかるものも見つからないわよ…。": {
-  "en": "they won't find what's right in front of them...",
+  "en": "they won't find him even if he's right there...",
   "ps1": "S11_1-0943"
  },
  "美里|ふたりとも…。": {
@@ -58524,7 +58524,7 @@
   "ps1": "S11_1-1193"
  },
  "美里|竹と蛾…。そのふたつから連想するものは、ひとつよ。": {
-  "en": "Bamboo and moths... There's only one thing those two bring to mind.",
+  "en": "Bamboo and moths... Hakuga, the White Moth. Who else could it be?",
   "ps1": "S11_1-1194"
  },
  "京一|あッ。": {
@@ -58708,11 +58708,11 @@
   "ps1": "S11_1-1312"
  },
  "美里|どんどん、仲間が斃れていって私たちだけになって…、": {
-  "en": "Our friends keep falling, one after another, until it's only us...",
+  "en": "What if our friends keep falling, one after another, until it's only us...",
   "ps1": "S11_1-1313"
  },
  "美里|それでも、闘わなければならないとしたら…。": {
-  "en": "and if we still have to fight even then...",
+  "en": "and we still have to fight even then...",
   "ps1": "S11_1-1314"
  },
  "美里|私たちは、護る事ができるの？": {
@@ -58840,7 +58840,7 @@
   "ps1": "S11_1-1367"
  },
  "岩角|だがら、変生えてやっだ…。": {
-  "en": "So... I changed 'im...",
+  "en": "So... he changed 'im...",
   "ps1": "S11_1-1369"
  },
  "岩角|ぐへぐへぐへ…。": {
@@ -59052,7 +59052,7 @@
   "ps1": "S11_1-1438"
  },
  "老人の声|……ナウマクサラバタタギャテイビャク、": {
-  "en": "......Naumaku sarabatatagyateibyaku,",
+  "en": "......Naumaku sarabatata-\ngyateibyaku,",
   "ps1": "S11_1-1439"
  },
  "呼び声|――――――ッ！！": {
@@ -59304,7 +59304,7 @@
   "ps1": "S11_1-1520"
  },
  "炎角|良かろう、俺様が相手をしてやるぜ。": {
-  "en": "Very well, I'll be your opponent.",
+  "en": "Fine. I'll take you on myself.",
   "ps1": "S11_1-1521"
  },
  "炎角|くくくッ。": {
@@ -59380,7 +59380,7 @@
   "ps1": "S11_1-1542"
  },
  "炎角|おめェたちで、爺いを始末しろ。野郎は、九角様の元へ連れていく。": {
-  "en": "You men, dispose of the old man. The guy goes to Lord Kozunu.",
+  "en": "You men, dispose of the old man. This one comes with me to Lord Kozunu.",
   "ps1": "S11_1-1543"
  },
  "小蒔|なッ―――！！": {
@@ -59548,7 +59548,7 @@
   "ps1": "S11_2-0019"
  },
  "小蒔|こうして、戻ってきてくれたんだもん。": {
-  "en": "You came back to us like this, after all.",
+  "en": "What matters is you came back to us.",
   "ps1": "S11_2-0020"
  },
  "小蒔|そうだッ―――、": {
@@ -59652,7 +59652,7 @@
   "ps1": "S11_2-0055"
  },
  "岩角|水角と風角を斃じただげの事はある…。": {
-  "en": "Not for nothin'... you beat Suikaku and Fuukaku...",
+  "en": "Beat Suikaku... beat Fuukaku... you strong...",
   "ps1": "S11_2-0056"
  },
  "京一|へッ。": {
@@ -59660,7 +59660,7 @@
   "ps1": "S11_2-0057"
  },
  "岩角|だども、息が上がっでる。": {
-  "en": "But... yer outta breath.",
+  "en": "But... you outta breath.",
   "ps1": "S11_2-0058"
  },
  "京一|けッ、うるせェ。": {
@@ -59680,11 +59680,11 @@
   "ps1": "S11_2-0063"
  },
  "岩角|おで、闘う…。": {
-  "en": "Me... fights...",
+  "en": "Me... fight...",
   "ps1": "S11_2-0064"
  },
  "岩角|お前だぢを、斃じで、九角様に褒めでもらう。": {
-  "en": "Me beats you, and Lord Kozunu praises me.",
+  "en": "Me beat you, and Lord Kozunu praise me.",
   "ps1": "S11_2-0065"
  },
  "京一|クソッ。": {
@@ -59760,7 +59760,7 @@
   "ps1": "S11_3-0015"
  },
  "京一|今さら、どの面下げて、戻って来たんだよ…。": {
-  "en": "How can you show your face back here now...",
+  "en": "Where do you get the nerve to show your face here now...?",
   "ps1": "S11_3-0016"
  },
  "京一|いきなり姿くらましたかとおもえば今度は、いきなり現れやがって。": {
@@ -59832,7 +59832,7 @@
   "ps1": "S11_3-0059"
  },
  "京一|ならいい――――――ッ。": {
-  "en": "Then fine------!",
+  "en": "Fine, then------!",
   "ps1": "S11_3-0061"
  },
  "醍醐|うッ―――！！": {
@@ -59892,7 +59892,7 @@
   "ps1": "S11_3-0085"
  },
  "京一|あッたりめェだッ。": {
-  "en": "Damn right it is!",
+  "en": "Damn right you do!",
   "ps1": "S11_3-0086"
  },
  "京一|こうみえても、俺は苦労人だからなッ。": {
@@ -60024,7 +60024,7 @@
   "ps1": "S12_1-0002"
  },
  "老人の声|１７よ…、何が視える。": {
-  "en": "Sarah... what do you see?",
+  "en": "No. 17, Sarah... what do you see?",
   "ps1": "S12_1-0003"
  },
  "サラ|……。": {
@@ -60108,7 +60108,7 @@
   "ps1": "S12_1-0024"
  },
  "老人の声|２０か―――。何の用だッ。": {
-  "en": "Marie, is it--? What do you want?",
+  "en": "No. 20, Marie, is it--? What do you want?",
   "ps1": "S12_1-0025"
  },
  "マリィ|……。": {
@@ -60152,7 +60152,7 @@
   "ps1": "S12_1-0036"
  },
  "老人の声|フンッ。出来損ないがッ…。": {
-  "en": "Hmph. Worthless reject...",
+  "en": "Hmph.\nYou defective thing...",
   "ps1": "S12_1-0037"
  },
  "老人の声|フンッ。": {
@@ -60192,7 +60192,7 @@
   "ps1": "S12_1-0047"
  },
  "ジル|今まで、２００人のと出会ったが、": {
-  "en": "I have met 200 <Key>-bearers so far,",
+  "en": "I have met 200 who might have been the <Key>,",
   "ps1": "S12_1-0048"
  },
  "ジル|真のたる者に出会った事はなかった。": {
@@ -60220,7 +60220,7 @@
   "ps1": "S12_1-0056"
  },
  "ジル|さっそく、１９と２１を向かわせよう。": {
-  "en": "I shall send Ivan and Tony at once.",
+  "en": "I shall send No. 19, Ivan, and No. 21, Tony, at once.",
   "ps1": "S12_1-0058"
  },
  "サラ|お待ち下さい…。": {
@@ -60444,7 +60444,7 @@
   "ps1": "S12_1-0127"
  },
  "マリア|フフフ…。桜井サンらしいわね。": {
-  "en": "Fufu... That's just like Sakurai-san.",
+  "en": "Hee hee... That's just like Sakurai-san.",
   "ps1": "S12_1-0129"
  },
  "マリア|美里サン、なんだか元気がないけれど、": {
@@ -61072,7 +61072,7 @@
   "ps1": "S12_1-0322"
  },
  "イワン|その女のカメラは２１ので破壊しておきました。": {
-  "en": "Tony destroyed her camera with his <Power>.",
+  "en": "No. 21, Tony, destroyed her camera with his <Power>.",
   "ps1": "S12_1-0323"
  },
  "マリア|ここは…？": {
@@ -61168,7 +61168,7 @@
   "ps1": "S12_1-0354"
  },
  "ジル|いや、やはり別の者にやってもらおう…。": {
-  "en": "No, on second thought, I'll have someone else do it...",
+  "en": "No, on second thought, let someone else do it...",
   "ps1": "S12_1-0357"
  },
  "ジル|２０―――。": {
@@ -61184,7 +61184,7 @@
   "ps1": "S12_1-0360"
  },
  "ジル|お前が殺るのだ、２０。": {
-  "en": "You will kill her, Marie.",
+  "en": "You will kill her, No. 20, Marie.",
   "ps1": "S12_1-0361"
  },
  "ジル|お前の》の能力を見せてやれ―――。": {
@@ -61192,7 +61192,7 @@
   "ps1": "S12_1-0362"
  },
  "ジル|２０ッ！！": {
-  "en": "Marie!!",
+  "en": "No. 20, Marie!!",
   "ps1": "S12_1-0364"
  },
  "トニー|ケケケッ、このオチコボレ。": {
@@ -61216,7 +61216,7 @@
   "ps1": "S12_1-0371"
  },
  "ジル|くッ―――、出来損ないめッ。": {
-  "en": "Tch-- you failure.",
+  "en": "Tch-- defective thing!",
   "ps1": "S12_1-0372"
  },
  "ジル|どうした、１７。": {
@@ -61264,7 +61264,7 @@
   "ps1": "S12_1-0388"
  },
  "マリア|フフフ…、何をいってるの。": {
-  "en": "Hee hee... What are you saying?",
+  "en": "Hee hee... Don't be silly.",
   "ps1": "S12_1-0389"
  },
  "マリア|ワタシがいながら、みすみす犯行を許してしまうなんて。": {
@@ -61420,11 +61420,11 @@
   "ps1": "S12_1-0444"
  },
  "マリィ|アノ時計ト同ジ…。": {
-  "en": "Same as that clock...",
+  "en": "Same as that watch...",
   "ps1": "S12_1-0445"
  },
  "美里|あの時計って…、まさか…、": {
-  "en": "That clock... Could it be...",
+  "en": "That watch... Could it be...",
   "ps1": "S12_1-0446"
  },
  "美里|あッ、待って―――。": {
@@ -61540,7 +61540,7 @@
   "ps1": "S12_1-0481"
  },
  "京一|みなさ～ん、お茶が入りましたよォ～。": {
-  "en": "Everyone, your tea is served!",
+  "en": "Oh, everyyyone! Your tea is reaaady!",
   "ps1": "S12_1-0483"
  },
  "京一|さあさあ、休憩しましょッ。": {
@@ -62684,11 +62684,11 @@
   "ps1": "S12_1-0850"
  },
  "ジル|シロウとやらは、しくじったがワシは、大いなるを、": {
-  "en": "That Shirou failed, but I shall obtain the great <Power>...",
+  "en": "That Shirou failed, but the great <Power>...",
   "ps1": "S12_1-0852"
  },
  "ジル|手に入れる事ができる。": {
-  "en": "...and make it mine.",
+  "en": "...shall be mine.",
   "ps1": "S12_1-0853"
  },
  "助手|学院長様ッ、ご覧下さいッ！！": {
@@ -62968,7 +62968,7 @@
   "ps1": "S12_1-0938"
  },
  "マリィ|ワタシハ、人間ダモンッ。": {
-  "en": "I'm a human!",
+  "en": "I'm human!",
   "ps1": "S12_1-0939"
  },
  "トニー|ケケケ…。ニンゲンダッテヨッ。": {
@@ -63212,11 +63212,11 @@
   "ps1": "S12_2-0080"
  },
  "京一|ちェ。いいじゃねェか、減るもんでもなし。": {
-  "en": "Tch. What's the harm? It's not like it wears off.",
+  "en": "Tch. What's the harm? It's not like looking uses anything up.",
   "ps1": "S12_2-0081"
  },
  "小蒔|京一に見られたら、減るんだよッ。": {
-  "en": "If Kyouichi looks, it DOES wear off!",
+  "en": "If Kyouichi looks, it DOES get used up!",
   "ps1": "S12_2-0082"
  },
  "京一|ほォ、面白ェ。": {
@@ -63224,11 +63224,11 @@
   "ps1": "S12_2-0083"
  },
  "京一|なにが減るのかいってもらおーじゃねェかッ。": {
-  "en": "Then tell me, what exactly wears off?",
+  "en": "Then tell me, what exactly gets used up?",
   "ps1": "S12_2-0084"
  },
  "京一|まッ、お前なんか、減ろうにも、減る場所もねェがなッ。": {
-  "en": "Well, on you, there's nothing there to wear off anyway!",
+  "en": "Well, on you, there's nothing there to use up anyway!",
   "ps1": "S12_2-0085"
  },
  "京一|わーはははははッ。": {
@@ -64156,7 +64156,7 @@
   "ps1": "S12_3-0033"
  },
  "京一|こらチビッ！！お前もボンヤリしてんじゃねェッ！！": {
-  "en": "Hey, shorty!! Quit spacing out!!",
+  "en": "Hey, shrimp!! Quit spacing out!!",
   "ps1": "S12_3-0034"
  },
  "マリィ|サヨナラ…、ワタシノ故郷…。": {
@@ -64748,7 +64748,7 @@
   "ps1": "S13_1-0163"
  },
  "京一|適当に、おねェちゃんでも引っ掛けて時間を潰すかな。": {
-  "en": "Maybe I'll kill some time picking up babes.",
+  "en": "Maybe I'll kill some time picking up nee-chans.",
   "ps1": "S13_1-0164"
  },
  "醍醐|補導されないようにしろよ。": {
@@ -64760,7 +64760,7 @@
   "ps1": "S13_1-0167"
  },
  "醍醐|そうか。お前も物好きだな。": {
-  "en": "I see. You've got strange tastes too.",
+  "en": "I see. You're an odd one too.",
   "ps1": "S13_1-0168"
  },
  "京一|まァ、ひとりよりふたりの方が成功率高いしなッ。": {
@@ -64812,7 +64812,7 @@
   "ps1": "S13_1-0180"
  },
  "京一|街ゆくおねェちゃんたちも、薄着じゃなくなっちまったなァ。": {
-  "en": "The babes walking around aren't wearing light clothes anymore.",
+  "en": "The nee-chans walking around aren't wearing light clothes anymore.",
   "ps1": "S13_1-0182"
  },
  "京一|また、来年の夏を楽しみに待つか。": {
@@ -64824,7 +64824,7 @@
   "ps1": "S13_1-0185"
  },
  "京一|必ず、鬼道衆を斃して、来年もおねェちゃんの肢体を拝もうぜッ。": {
-  "en": "Let's beat those bastards and ogle babes' bodies next year!",
+  "en": "Let's beat those bastards and ogle nee-chans' bodies next year!",
   "ps1": "S13_1-0187"
  },
  "京一|やっぱ、お前と俺は、なんか固い絆で結ばれてるのかもしれねェなッ。": {
@@ -65432,7 +65432,7 @@
   "ps1": "S13_2-0107"
  },
  "美里|ふたりとも無事で、本当によかったわ。": {
-  "en": "I'm really glad you're both safe.",
+  "en": "I'm really glad we're both safe.",
   "ps1": "S13_2-0110"
  },
  "美里|本当に、ありがとう。": {
@@ -65508,7 +65508,7 @@
   "ps1": "S13_2-0136"
  },
  "京一|まったく、ノン気なヤツだぜ…。": {
-  "en": "Geez, you're way too laid-back...",
+  "en": "Geez, you're way too carefree...",
   "ps1": "S13_2-0138"
  },
  "小蒔|あッ、京一ッ。": {
@@ -65704,7 +65704,7 @@
   "ps1": "S13_2-0206"
  },
  "犬神|己を殺し、感情を押し込める事によって": {
-  "en": "people tend to kill the self and bottle up their feelings,",
+  "en": "people tend to suppress themselves and bottle up their feelings,",
   "ps1": "S13_2-0207"
  },
  "犬神|それを、維持していこうとする傾向がある。": {
@@ -65716,7 +65716,7 @@
   "ps1": "S13_2-0209"
  },
  "犬神|本心を偽り、己を殺す事が他人のためになるとおもっている。": {
-  "en": "They think denying their heart and killing the self helps others.",
+  "en": "They think denying their heart and suppressing themselves helps others.",
   "ps1": "S13_2-0210"
  },
  "犬神|特に美里は―――、": {
@@ -67920,7 +67920,7 @@
   "ps1": "S13_2-0939"
  },
  "京一|ここに入った時から、尋常じゃねェ殺気がとんでくる…。": {
-  "en": "Insane killing intent's been coming at us since we walked in...",
+  "en": "Some seriously crazy killing intent's been coming at us since we walked in...",
   "ps1": "S13_2-0940"
  },
  "京一|普通のヤツだったら、失神してるぜ。": {
@@ -67948,7 +67948,7 @@
   "ps1": "S13_2-0948"
  },
  "京一|すげェ妖気だぜ。": {
-  "en": "What an evil aura.",
+  "en": "Man, that's one nasty aura.",
   "ps1": "S13_2-0950"
  },
  "醍醐|――――――ッ！？": {
@@ -68672,7 +68672,7 @@
   "ps1": "S13_3-0091"
  },
  "九角|お前の愛する者を、俺の前にひざまづかせてからでも、": {
-  "en": "Once I've made the ones you love kneel before me,",
+  "en": "Once I've made the one you love kneel before me,",
   "ps1": "S13_3-0092"
  },
  "九角|遅くはない…。": {
@@ -68896,11 +68896,11 @@
   "ps1": "S13_3-0167"
  },
  "小蒔|こんなに傷ついて―――、": {
-  "en": "She's been hurt this badly--",
+  "en": "Aoi's been hurt this badly--",
   "ps1": "S13_3-0168"
  },
  "小蒔|それでもまだ、自分よりも他人のコトばかり考えてる葵に、": {
-  "en": "and Aoi still thinks of others before herself. And to her,",
+  "en": "and she still thinks of others before herself. And to her,",
   "ps1": "S13_3-0169"
  },
  "小蒔|そんな言葉しかかけられないなんて…。": {
@@ -68928,7 +68928,7 @@
   "ps1": "S13_3-0188"
  },
  "美里|私…、ずるいわよね……。": {
-  "en": "I'm... not being fair, am I......",
+  "en": "I'm... being selfish, aren't I......",
   "ps1": "S13_3-0189"
  },
  "美里|…本当に、ありがとう。": {
@@ -69080,7 +69080,7 @@
   "ps1": "S13_4-0018"
  },
  "京一|…さあって、": {
-  "en": "...Well now,",
+  "en": "...Welp,",
   "ps1": "S13_4-0020"
  },
  "京一|それじゃ、そろそろ帰ろうぜッ。": {
@@ -69188,19 +69188,19 @@
   "ps1": "S13_4-0087"
  },
  "天野|家人の失踪に伴い、それに関係する世田谷区等々力の": {
-  "en": "Following the disappearance of the household, police searched a related",
+  "en": "After a family member went missing, police searched a related",
   "ps1": "S13_4-0088"
  },
  "天野|柳生新陰流の道場を警察が家宅捜索した結果、": {
-  "en": "Yagyuu Shinkage-ryuu dojo in Todoroki, Setagaya Ward, and",
+  "en": "Yagyuu Shinkage-ryuu dojo in Todoroki, Setagaya Ward, and found",
   "ps1": "S13_4-0089"
  },
  "天野|多数の白骨化した人骨が庭先から、家長の変死体が道場から、": {
-  "en": "many skeletonized human remains in the garden and the family head's body, dead under unnatural circumstances, in the dojo",
+  "en": "many skeletonized human remains in the garden, and in the dojo, the body of the family head, dead under unnatural circumstances.",
   "ps1": "S13_4-0090"
  },
  "天野|それぞれ発見された。": {
-  "en": "were found.",
+  "en": "All of it, found on the same grounds.",
   "ps1": "S13_4-0091"
  },
  "天野|家長の孫の高校生の少年は、依然、行方不明のままである。": {
@@ -69648,7 +69648,7 @@
   "ps1": "S14_1-0086"
  },
  "小蒔|{pr03}がボクたちのことそんなにキライだなんて、": {
-  "en": "That {pr03} hates us this much...",
+  "en": "So you hate us that much, {pr03}...",
   "ps1": "S14_1-0087"
  },
  "小蒔|知らなかったよッ。": {
@@ -70832,7 +70832,7 @@
   "ps1": "S14_1-0425"
  },
  "小蒔|班長としては、頭の痛いとこだよね～。": {
-  "en": "so as group leader, that's a real headache.",
+  "en": "so for you as group leader, Aoi, he's a real headache.",
   "ps1": "S14_1-0426"
  },
  "美里|うふふ…。そんなこと、おもってないわよ。": {
@@ -70936,7 +70936,7 @@
   "ps1": "S14_1-0454"
  },
  "高見沢|院長センセーのキビシ～イ治療を一生懸命受けてるんだから～ッ。": {
-  "en": "so she's taking the Director's su~per strict treatment with all her might~!",
+  "en": "so she's taking Director-sensei's su~per strict treatment with all her might~!",
   "ps1": "S14_1-0455"
  },
  "美里|高見沢さんは…、マリィが治療に通うのに、": {
@@ -70944,7 +70944,7 @@
   "ps1": "S14_1-0456"
  },
  "美里|いつも家まで、迎えに来てくれるのよ。": {
-  "en": "always comes all the way to the house to pick her up.",
+  "en": "always comes all the way to our house to pick her up.",
   "ps1": "S14_1-0457"
  },
  "高見沢|えへッ。看護学校の帰り道に、寄ってるだけだも～ん。": {
@@ -72580,7 +72580,7 @@
   "ps1": "S14_1-1336"
  },
  "雨紋|どうやら、喧嘩どころじゃなくなっちまったようだ。": {
-  "en": "Looks like there's no time for a 'party' (brawl) anymore.",
+  "en": "Looks like the party's off.",
   "ps1": "S14_1-1337"
  },
  "美里|そんな、雨紋くん…。大丈夫なの？": {
@@ -73336,7 +73336,7 @@
   "ps1": "S14_2-0071"
  },
  "美里|{pr01}は{pr01}なりに楽しんでね…。": {
-  "en": "so {pr01}, enjoy it in your own way... the {pr01} way.",
+  "en": "so, {pr01}, enjoy it the way only {pr01} can...",
   "ps1": "S14_2-0072"
  },
  "小蒔|でもさ、": {
@@ -73504,7 +73504,7 @@
   "ps1": "S14_2-0115"
  },
  "杏子|いい人というか、ヤバイ人というか…。": {
-  "en": "You're either a really nice guy or a really scary one...",
+  "en": "You're either a really nice guy or a total weirdo...",
   "ps1": "S14_2-0116"
  },
  "小蒔|もうッ、冗談はやめなよアン子！！": {
@@ -73532,7 +73532,7 @@
   "ps1": "S14_2-0122"
  },
  "杏子|やだあ、冗談よッ、ジョ・ウ・ダ・ンッ！！": {
-  "en": "Oh, come on, I'm kidding! K-I-D-D-I-N-G!!",
+  "en": "Oh, come on, I'm kidding! Kid-ding!!",
   "ps1": "S14_2-0123"
  },
  "杏子|だから、そんな顔しないでよ、{pr26}！！": {
@@ -73992,7 +73992,7 @@
   "ps1": "S14_2-0246"
  },
  "京一|ゴエンがたくさんにありますように、か。": {
-  "en": "Lots of five-yen \"go-en\" for lots of \"go-en\"--good connections, huh.",
+  "en": "Fifty yen--ten times the five-yen \"go-en,\" for lots of good connections, huh.",
   "ps1": "S14_2-0247"
  },
  "京一|欲張りだけど、案外、いい案だなッ。": {
@@ -74776,7 +74776,7 @@
   "ps1": "S14_2-0460"
  },
  "京一|あッそ。": {
-  "en": "Oh, is that so.",
+  "en": "Oh yeah? Fine.",
   "ps1": "S14_2-0461"
  },
  "京一|じゃ、俺ひとりで行くわ。足手まといはいらねェぜッ。": {
@@ -75228,7 +75228,7 @@
   "ps1": "S14_2-0592"
  },
  "マリア|お互い、自分の立場を忘れてしまいそうね。": {
-  "en": "We might both forget our positions.",
+  "en": "We might both forget we're teacher and student.",
   "ps1": "S14_2-0593"
  },
  "マリア|ええ…。": {
@@ -75320,7 +75320,7 @@
   "ps1": "S14_2-0619"
  },
  "醍醐|すまん、{pr02}。待たせた――――――、": {
-  "en": "Sorry, {pr02}. Didn't mean to keep you waiting------",
+  "en": "Sorry, {pr02}. Didn't mean to keep you waiting--",
   "ps1": "S14_2-0620"
  },
  "醍醐|マリア先生。": {
@@ -75460,7 +75460,7 @@
   "ps1": "S14_2-0660"
  },
  "裏密|この辺りの山々の主であった、大魔王僧正に託したって話よ～。": {
-  "en": "he entrusted it to Sanat Kumara, lord of these mountains, they say~",
+  "en": "he entrusted it to Sanat Kumara, the Demon King Archbishop, lord of these mountains, they say~",
   "ps1": "S14_2-0661"
  },
  "裏密|うふふ～。これさえ手には入れば～、": {
@@ -76800,7 +76800,7 @@
   "ps1": "S14_2-1026"
  },
  "美里|それじゃあ、行きましょう――――――。": {
-  "en": "Well then, let's go------.",
+  "en": "Well then, let's go--",
   "ps1": "S14_2-1028"
  },
  "美里|ええ、その方がいいわ。": {
@@ -76824,7 +76824,7 @@
   "ps1": "S14_2-1033"
  },
  "マリア|{pr27}――――――。": {
-  "en": "{pr27}------.",
+  "en": "{pr27}--",
   "ps1": "S14_2-1034"
  },
  "マリア|ごめんなさいね。こんな時に呼び出したりして。": {
@@ -77252,7 +77252,7 @@
   "ps1": "S14_2-1185"
  },
  "京一|いンたあナしょなる―――！": {
-  "en": "Inn-terrr-NA-tional--!",
+  "en": "In-ter-NA-tional--!",
   "ps1": "S14_2-1186"
  },
  "京一|くはァ～。": {
@@ -77684,7 +77684,7 @@
   "ps1": "S14_3-0108"
  },
  "京一|京都のオネーチャン達を―――、": {
-  "en": "and hitting on Kyoto babes--",
+  "en": "and hitting on Kyoto nee-chans--",
   "ps1": "S14_3-0109"
  },
  "京一|ナンパしまくる俺の大計画がァ―――ッ！": {
@@ -78116,7 +78116,7 @@
   "ps1": "S15_1-0102"
  },
  "京一|バカだな、醍醐。そんなの決まってんだろッ。": {
-  "en": "You idiot, Daigo. Isn't it obvious?",
+  "en": "Don't be dumb, Daigo. Isn't it obvious?",
   "ps1": "S15_1-0103"
  },
  "京一|小蒔の頭の中にゃ、食い物のコトしかねェんだって。": {
@@ -78508,11 +78508,11 @@
   "ps1": "S15_1-0224"
  },
  "京一|バカだな、醍醐。あいつらが来てからじゃ…、": {
-  "en": "You idiot, Daigo. Once they're here...",
+  "en": "C'mon, Daigo, get real. Once they're here...",
   "ps1": "S15_1-0225"
  },
  "京一|おちおち、浴衣のネェちゃんも見物してらんねェだろ。": {
-  "en": "we can't check out the babes in yukata in peace.",
+  "en": "we can't check out the nee-chans in yukata in peace.",
   "ps1": "S15_1-0226"
  },
  "醍醐|やれやれ…、やっぱり、それが目的か。": {
@@ -78680,7 +78680,7 @@
   "ps1": "S15_1-0270"
  },
  "京一|浴衣のネェちゃんを鑑賞しとこうとおもったのによ。": {
-  "en": "planning to admire the babes in yukata.",
+  "en": "planning to admire the nee-chans in yukata.",
   "ps1": "S15_1-0271"
  },
  "醍醐|やっぱり、それか。": {
@@ -78748,7 +78748,7 @@
   "ps1": "S15_1-0287"
  },
  "天野|ふふふッ。それならわたしと一緒に来る？": {
-  "en": "Fufu. Then why not come with me?",
+  "en": "Hee hee. Then why not come with me?",
   "ps1": "S15_1-0288"
  },
  "天野|わたしも友達も全然構わないけど。どう―――？": {
@@ -78976,7 +78976,7 @@
   "ps1": "S15_1-0358"
  },
  "小蒔|もうッ、もうちょっと嬉しそうな顔しなよッ。": {
-  "en": "Jeez, at least look a little happier!",
+  "en": "Geez, at least look a little happier!",
   "ps1": "S15_1-0359"
  },
  "小蒔|せっかく、驚かそうとおもったのにさッ。": {
@@ -79000,7 +79000,7 @@
   "ps1": "S15_1-0364"
  },
  "小蒔|もうッ！！ヒドいよ、{pr03}！！": {
-  "en": "Jeez!! That's mean, {pr03}!!",
+  "en": "Geez!! That's mean, {pr03}!!",
   "ps1": "S15_1-0366"
  },
  "小蒔|せっかく、{pr03}を喜ばせようとおもったのにさ。": {
@@ -79068,7 +79068,7 @@
   "ps1": "S15_1-0383"
  },
  "小蒔|あッ、見て見てッ！！くじ引きだって。懐かしいなァ。": {
-  "en": "Oh, look, look!! A lottery. That takes me back.",
+  "en": "Oh, look, look!! A prize draw. That takes me back.",
   "ps1": "S15_1-0384"
  },
  "小蒔|ねェ、{pr03}ッ。": {
@@ -79176,7 +79176,7 @@
   "ps1": "S15_1-0411"
  },
  "小蒔|もう…、はっきりしないなァ。": {
-  "en": "Jeez... make up your mind.",
+  "en": "Geez... make up your mind.",
   "ps1": "S15_1-0412"
  },
  "小蒔|いいよッ。ボク、ひとりで食べるからッ。": {
@@ -79268,7 +79268,7 @@
   "ps1": "S15_1-0437"
  },
  "京一|まったく、{pr00}も物好きなヤツだぜッ。": {
-  "en": "Jeez, {pr00}, you sure are an oddball too.",
+  "en": "Geez, {pr00}, you sure are an oddball too.",
   "ps1": "S15_1-0438"
  },
  "小蒔|ふーんだッ。京一みたいな甲斐性無しに、": {
@@ -79544,7 +79544,7 @@
   "ps1": "S15_1-0512"
  },
  "小蒔|京一の頭に、オネェちゃんのことしかないのと同じだよ。": {
-  "en": "Same as how all you've got in your head is babes, Kyouichi.",
+  "en": "Same as how all you've got in your head is nee-chans, Kyouichi.",
   "ps1": "S15_1-0513"
  },
  "醍醐|ははは、それはいえるかもな。": {
@@ -79576,7 +79576,7 @@
   "ps1": "S15_1-0521"
  },
  "京一|ッたく、何やってんだ、あいつは…。": {
-  "en": "Jeez, what is she doing...",
+  "en": "Geez, what is she doing...",
   "ps1": "S15_1-0523"
  },
  "京一|まァ、どーせくだらないゴシップでも追っかけてんだろうけどよ。": {
@@ -79612,11 +79612,11 @@
   "ps1": "S15_1-0533"
  },
  "醍醐|くじ引きって、あの、紐を引く奴か？": {
-  "en": "A lottery... the kind where you pull a string?",
+  "en": "A prize draw... the kind where you pull a string?",
   "ps1": "S15_1-0534"
  },
  "京一|そうそう、そのくじ引きだよなッ。": {
-  "en": "Yeah, yeah, that kind of lottery.",
+  "en": "Yeah, yeah, that kind of prize draw.",
   "ps1": "S15_1-0535"
  },
  "京一|確かに紐の先に、高価なモンがつながってるように見えるんだが、": {
@@ -79704,7 +79704,7 @@
   "ps1": "S15_1-0556"
  },
  "京一|やっぱこれが縁日のくじ引きなんだよな。": {
-  "en": "This is what festival lotteries are all about.",
+  "en": "This is what festival prize draws are all about.",
   "ps1": "S15_1-0557"
  },
  "京一|よし来い、大物ッ――――――、": {
@@ -79736,7 +79736,7 @@
   "ps1": "S15_1-0564"
  },
  "小蒔|へェ～、くじ引きにしちゃすごいんじゃない！？": {
-  "en": "Wow, isn't that pretty amazing for a festival lottery!?",
+  "en": "Wow, isn't that pretty amazing for a festival prize draw!?",
   "ps1": "S15_1-0565"
  },
  "小蒔|えへへ…、やったね、{pr03}！！": {
@@ -79756,7 +79756,7 @@
   "ps1": "S15_1-0569"
  },
  "醍醐|ははは、くじ引きも案外捨てたもんじゃないな。": {
-  "en": "Ha ha ha, the lottery's not so bad after all.",
+  "en": "Ha ha ha, the prize draw's not so bad after all.",
   "ps1": "S15_1-0570"
  },
  "京一|おうッ、見てるだけでも結構おもしろかったなッ。": {
@@ -81072,7 +81072,7 @@
   "ps1": "S15_1-0936"
  },
  "レッド|俺ッちは、練馬、大宇宙高校３年紅井猛ッ！！": {
-  "en": "I'm a third-year at Oozora High in Nerima, Takeshi Akai!!",
+  "en": "I'm Takeshi Akai, third-year at Oozora High in Nerima!!",
   "ps1": "S15_1-0937"
  },
  "紅井|そして俺ッちが、勇気と正義の使者―――コスモレッドだッ！！": {
@@ -81080,7 +81080,7 @@
   "ps1": "S15_1-0938"
  },
  "ブラック|同じく、大宇宙高校３年、黒崎隼人だ。": {
-  "en": "Likewise a third-year at Oozora High, Hayato Kurosaki.",
+  "en": "Hayato Kurosaki, likewise a third-year at Oozora High.",
   "ps1": "S15_1-0939"
  },
  "黒崎|そしてこのオレが、友情と正義の使者―――コスモブラック！！": {
@@ -81088,7 +81088,7 @@
   "ps1": "S15_1-0940"
  },
  "ピンク|ふたりに同じく、大宇宙高校３年本郷桃香よッ。": {
-  "en": "Same as those two, a third-year at Oozora High, Momoka Hongou!",
+  "en": "Momoka Hongou, a third-year at Oozora High, same as those two!",
   "ps1": "S15_1-0941"
  },
  "本郷|そしてわたしが、愛と正義の使者―――コスモピンク！！": {
@@ -81236,7 +81236,7 @@
   "ps1": "S15_1-0979"
  },
  "黒崎|真神…、魔人学園か。": {
-  "en": "Magami... Majin Academy, huh.",
+  "en": "Magami... Majin Academy, the demon school, huh.",
   "ps1": "S15_1-0980"
  },
  "醍醐|ほう…。知っているのか？": {
@@ -81444,7 +81444,7 @@
   "ps1": "S15_1-1032"
  },
  "紅井|リーダーのこの俺ッちを差し置いてなんて言い草だッ！！": {
-  "en": "How dare you say that and push aside me, the leader!!",
+  "en": "How dare you upstage me, the leader!!",
   "ps1": "S15_1-1033"
  },
  "黒崎|オレはお前がリーダーだなんて認めてねーんだよッ！！": {
@@ -81944,7 +81944,7 @@
   "ps1": "S15_1-1165"
  },
  "醍醐|なんだ、随分と意味ありげだな、京一。": {
-  "en": "Hm, that sounded awfully meaningful, Kyouichi.",
+  "en": "Hm, that sounded awfully loaded, Kyouichi.",
   "ps1": "S15_1-1166"
  },
  "醍醐|なんだか…、あっという間だな…。": {
@@ -82336,7 +82336,7 @@
   "ps1": "S15_1-1272"
  },
  "小蒔|もうッ、なんか、調子いいなァ。": {
-  "en": "Jeez, you're just saying what I wanna hear.",
+  "en": "Geez, you're just saying what I wanna hear.",
   "ps1": "S15_1-1273"
  },
  "小蒔|えへへ、でも、まァいっか。": {
@@ -82504,7 +82504,7 @@
   "ps1": "S15_1-1328"
  },
  "京一|ッたく、冗談じゃねェよなァ。": {
-  "en": "Jeez, gimme a break.",
+  "en": "Geez, gimme a break.",
   "ps1": "S15_1-1329"
  },
  "醍醐|うむ…。はたして、どうしたものかな。": {
@@ -82752,7 +82752,7 @@
   "ps1": "S15_1-1399"
  },
  "杏子|事件…、ってわけじゃないけどね。": {
-  "en": "Not that it's an incident or anything, though.",
+  "en": "Not that it's a big scoop or anything, though.",
   "ps1": "S15_1-1400"
  },
  "杏子|じゃーねーッ。": {
@@ -82852,7 +82852,7 @@
   "ps1": "S15_1-1433"
  },
  "男教師|よォ、{pr29}―――。": {
-  "en": "Yo, {pr29}--",
+  "en": "Hey, {pr29}--",
   "ps1": "S15_1-1435"
  },
  "犬神|お前が、ひとりとは、珍しいな。": {
@@ -83544,7 +83544,7 @@
   "ps1": "S15_2-0141"
  },
  "醍醐|龍…・・！？": {
-  "en": "The dragon.....!?",
+  "en": "The dragon... Ryuu.....!?",
   "ps1": "S15_2-0142"
  },
  "美里|まさか―――、": {
@@ -83600,7 +83600,7 @@
   "ps1": "S15_2-0156"
  },
  "龍山|しばらく見んうちに、どの顔も逞しくなりおったな。": {
-  "en": "It's been a while, and each face has grown stronger.",
+  "en": "It has been some time, and every one of your faces has grown tougher.",
   "ps1": "S15_2-0157"
  },
  "美里|龍山さん…。お怪我はありませんか？": {
@@ -83700,7 +83700,7 @@
   "ps1": "S15_2-0184"
  },
  "九角|みさとあおい…。": {
-  "en": "Aoi Misato...",
+  "en": "Aoi... Misato...",
   "ps1": "S15_2-0185"
  },
  "九角|ク…ククククク…。": {
@@ -83724,7 +83724,7 @@
   "ps1": "S15_2-0191"
  },
  "京一|くッ…、なんてェ氣だッ。": {
-  "en": "Ngh... what KI...",
+  "en": "Ngh... what KI he's giving off!",
   "ps1": "S15_2-0192"
  },
  "醍醐|以前闘ったときより、格段に強くなっている…。": {
@@ -83768,7 +83768,7 @@
   "ps1": "S15_2-0203"
  },
  "九角|月――――――。": {
-  "en": "The moon------.",
+  "en": "The moon------",
   "ps1": "S15_3-0001"
  },
  "九角|綺麗な、満月じゃねェか…。": {
@@ -83868,7 +83868,7 @@
   "ps1": "S15_3-0027"
  },
  "九角|この先もう、てめェらに安息の時はねェ。": {
-  "en": "From here on, there'll be no more peace for you guys.",
+  "en": "From here on, there'll be no more peace for you.",
   "ps1": "S15_3-0028"
  },
  "九角|まァ、せいぜい―――、": {
@@ -83876,7 +83876,7 @@
   "ps1": "S15_3-0029"
  },
  "九角|てめェらのいう、大切なもんとやらを、": {
-  "en": "take those \"precious things\" you guys keep talking about,",
+  "en": "take those \"precious things\" you keep talking about,",
   "ps1": "S15_3-0030"
  },
  "九角|護ってみせるがいい…。": {
@@ -83912,7 +83912,7 @@
   "ps1": "S15_3-0039"
  },
  "九角|{pm}―――。": {
-  "en": "{pm}--.",
+  "en": "{pm}--",
   "ps1": "S15_3-0041"
  },
  "九角|この女を、護ってやれ。": {
@@ -83976,7 +83976,7 @@
   "ps1": "S15_3-0058"
  },
  "九角|あばよ――――――。": {
-  "en": "So long------.",
+  "en": "So long------",
   "ps1": "S15_3-0059"
  },
  "醍醐|九角…。": {
@@ -84180,11 +84180,11 @@
   "ps1": "S15_A-0009"
  },
  "|の口から龍山の危機を知り": {
-  "en": "Told by them Ryuuzan was in",
+  "en": "Hearing from them that Ryuuzan",
   "ps1": "S15_A-0010"
  },
  "|駆け付けると、そこには再": {
-  "en": "danger, they rushed over to",
+  "en": "was in danger, they rushed to",
   "ps1": "S15_A-0011"
  },
  "|び鬼と化した、鬼道衆頭目": {
@@ -85200,7 +85200,7 @@
   "ps1": "S16_1-0316"
  },
  "京一|いッ、いや、今の風で、あそこのオネェちゃんのスカートが―――。": {
-  "en": "N-No, that wind just flipped up that babe's skirt over there--",
+  "en": "N-No, that wind just flipped up that nee-chan's skirt over there--",
   "ps1": "S16_1-0317"
  },
  "醍醐|やれやれ…、こっちは、こっちで…か。": {
@@ -85212,7 +85212,7 @@
   "ps1": "S16_1-0320"
  },
  "京一|こうして、ボーッとオネェちゃんのパンチラをのぞけるってのは、": {
-  "en": "Being able to space out like this and sneak a peek at some babe's panties,",
+  "en": "Being able to space out like this and sneak a peek at some nee-chan's panties,",
   "ps1": "S16_1-0321"
  },
  "京一|世の中、平和な証拠だぜ。": {
@@ -86148,7 +86148,7 @@
   "ps1": "S16_1-0582"
  },
  "本郷|何よォ。正義の味方のクセに心が狭いわねェ。": {
-  "en": "Geez. For heroes of justice, you're so narrow-minded.",
+  "en": "Geez. For a hero of justice, you're so narrow-minded.",
   "ps1": "S16_1-0583"
  },
  "本郷|そんなことじゃ、立派なヒーローにはなれないわよ。": {
@@ -89008,7 +89008,7 @@
   "ps1": "S16_1-1362"
  },
  "帯脇|霧島っちゃんみてェによッ。": {
-  "en": "and like li'l Kirishima-chan, y'know.",
+  "en": "and like Kirishima-chan, y'know.",
   "ps1": "S16_1-1363"
  },
  "舞園|霧島…くん？": {
@@ -89132,7 +89132,7 @@
   "ps1": "S16_1-1396"
  },
  "帯脇|ケッ、まァいいや。とりあえず、てめェらは消えろ。": {
-  "en": "Tch, whatever. For now, you guys just disappear.",
+  "en": "Tch, whatever. For now, you lot can get lost.",
   "ps1": "S16_1-1397"
  },
  "帯脇|俺様とさやかの邪魔をする奴は全員、死ねやッ！！": {
@@ -89224,7 +89224,7 @@
   "ps1": "S16_1-1421"
  },
  "京一|それじゃあ、――――――行くぜッ！！": {
-  "en": "Okay then, ------let's go!!",
+  "en": "Okay then--let's go!!",
   "ps1": "S16_1-1422"
  },
  "小蒔|えッ―――？": {
@@ -89832,7 +89832,7 @@
   "ps1": "S16_2-0016"
  },
  "帯脇|ケケケッ…、さやかァ。": {
-  "en": "Kekeke... Sayakaa.",
+  "en": "Kekeke... Sayakaaa.",
   "ps1": "S16_2-0018"
  },
  "帯脇|お前は俺様のモンだって、何度いやァ、わかんだよォ。": {
@@ -90144,7 +90144,7 @@
   "ps1": "S16_3-0011"
  },
  "小蒔|さやかちゃん、――――――下がって！！": {
-  "en": "Sayaka-chan------get back!!",
+  "en": "Sayaka-chan--get back!!",
   "ps1": "S16_3-0012"
  },
  "京一|帯脇ッ！！往生際がわりィぞッ！！": {
@@ -90156,11 +90156,11 @@
   "ps1": "S16_3-0014"
  },
  "帯脇|獣になりたがってるのは―――、": {
-  "en": "The one who wants to become a beast--",
+  "en": "Guys who wanna be beasts--",
   "ps1": "S16_3-0015"
  },
  "帯脇|俺様だけじゃねェ…、": {
-  "en": "ain't just me...",
+  "en": "I ain't the only one...",
   "ps1": "S16_3-0016"
  },
  "小蒔|まさか…、飛び降りる気じゃ…！！": {
@@ -90176,7 +90176,7 @@
   "ps1": "S16_3-0019"
  },
  "舞園|帯脇くん――――――！！": {
-  "en": "Tatewaki-kun------!!",
+  "en": "Tatewaki-kun--!!",
   "ps1": "S16_3-0021"
  },
  "帯脇|ケケケッ…。ハーッハッハッハッ…！！": {
@@ -90272,7 +90272,7 @@
   "ps1": "S16_3-0050"
  },
  "京一|{pr00}！！お前、そりゃねェだろッ！？": {
-  "en": "{pr00}!! C'mon, that's harsh!?",
+  "en": "{pr00}!! C'mon, that's just harsh!!",
   "ps1": "S16_3-0051"
  },
  "小蒔|あ、でもさやかチャン。お礼なんていいからさ、": {
@@ -90348,7 +90348,7 @@
   "ps1": "S16_3-0074"
  },
  "美里|霧島くんも――――――、": {
-  "en": "Kirishima-kun, you too------",
+  "en": "Kirishima-kun, you too--",
   "ps1": "S16_3-0075"
  },
  "霧島|あッ、はい……、": {
@@ -90416,7 +90416,7 @@
   "ps1": "S16_3-0094"
  },
  "京一|まッ、次は譲らねェけどなッ。": {
-  "en": "Well, I won't let you have it next time, though.",
+  "en": "Well, next time the spotlight's mine, though.",
   "ps1": "S16_3-0095"
  },
  "京一|マジでカッコよかったぜ、諸羽。": {
@@ -90456,7 +90456,7 @@
   "ps1": "S16_3-0104"
  },
  "京一|諸羽―――、もっと強くなれよ。": {
-  "en": "Moroha--, get stronger.",
+  "en": "Moroha-- get stronger.",
   "ps1": "S16_3-0107"
  },
  "京一|さやかちゃんを護れるのは、お前だけだからな。": {
@@ -90472,7 +90472,7 @@
   "ps1": "S16_3-0110"
  },
  "京一|さッ、帰ろうぜ。{pr00}――――――。": {
-  "en": "C'mon, let's go home, {pr00}------",
+  "en": "C'mon, let's go home, {pr00}--",
   "ps1": "S16_3-0111"
  },
  "帯脇|クククッ…。ハーッハッハッハッ…！！": {
@@ -92532,7 +92532,7 @@
   "ps1": "S17_1-0588"
  },
  "京一|やれやれ、とんだヤブヘビだったぜッ。": {
-  "en": "Jeez, poking that snake sure backfired.",
+  "en": "Jeez, talk about asking for trouble.",
   "ps1": "S17_1-0590"
  },
  "京一|けど、ひとりで行かなくてよかったろ？{pr00}。": {
@@ -93036,11 +93036,11 @@
   "ps1": "S17_1-0751"
  },
  "裏密|ほら、今日はツイてるって、表現があるでしょ～？": {
-  "en": "See, people say \"Lady Luck is with me today,\" right~?",
+  "en": "See, people say luck is \"with\" them today, right~?",
   "ps1": "S17_1-0752"
  },
  "裏密|あれは憑き物がいい方に作用してるって意味からきてるの～。": {
-  "en": "That's a spirit at your side, working in your favor~.",
+  "en": "That comes from a spirit being with you, working in your favor~.",
   "ps1": "S17_1-0753"
  },
  "裏密|でも、それは稀なケースで～、": {
@@ -93276,7 +93276,7 @@
   "ps1": "S17_1-0817"
  },
  "裏密|うふふ～。ヒ・ミ・ツ～。": {
-  "en": "Hee hee~. It's a se-cr-et~.",
+  "en": "Hee hee~ It's a se-cr-et~",
   "ps1": "S17_1-0818"
  },
  "京一|そッ…、それじゃ、そろそろ俺たちは、池袋へ向かおうぜッ。": {
@@ -93484,7 +93484,7 @@
   "ps1": "S17_1-0880"
  },
  "霧島|そうですかッ！！…よかった。": {
-  "en": "Is that so!! ...Thank goodness.",
+  "en": "Really!? ...Thank goodness.",
   "ps1": "S17_1-0881"
  },
  "霧島|{pr17}がお元気そうで、僕も嬉しいですッ。": {
@@ -94824,7 +94824,7 @@
   "ps1": "S17_1-1266"
  },
  "天野|ここはの憩いの場なのよッ！！": {
-  "en": "This is where <they> come to relax!!",
+  "en": "This is where <they> rest!!",
   "ps1": "S17_1-1268"
  },
  "天野|私が安全な場所まで案内するから、早くッ！！": {
@@ -95012,7 +95012,7 @@
   "ps1": "S17_1-1319"
  },
  "天野|そう、人間なら―――ね。": {
-  "en": "That is, if you're human--.",
+  "en": "That is... if you're human.",
   "ps1": "S17_1-1320"
  },
  "天野|ふふふ、どうしたの？": {
@@ -95036,7 +95036,7 @@
   "ps1": "S17_1-1326"
  },
  "京一|なァ、エリちゃん。さっきの公園にいた奴ら…。": {
-  "en": "Hey, Eri-chan. Those people back in the park...",
+  "en": "Hey, Eri-chan. Those people back at the cemetery...",
   "ps1": "S17_1-1328"
  },
  "京一|あれはみんな、霊に憑依されたヤツらなのか？": {
@@ -96168,7 +96168,7 @@
   "ps1": "S17_2-0265"
  },
  "中国人青年|我求助、九天応元雷声普化天尊、": {
-  "en": "I beg thine aid, O Thunder Emperor who governs the lives of men!",
+  "en": "I beg your aid, O Thunder Emperor who governs the lives of men!",
   "ps1": "S17_2-0266"
  },
  "中国人青年|我需、無上雷公、威名雷母、雷威震動便滅邪―――！！": {
@@ -96624,7 +96624,7 @@
   "ps1": "S17_2-0397"
  },
  "劉|けど、そんな昔のこと、もう気にせんでもええでッ。": {
-  "en": "But don't you worry 'bout somethin' from that long ago.",
+  "en": "But don't you worry 'bout that old business no more.",
   "ps1": "S17_2-0398"
  },
  "劉|さてッと―――、": {
@@ -96900,7 +96900,7 @@
   "ps1": "S17_2-0473"
  },
  "小蒔|さすがは、本場仕込みのツッコミ…。": {
-  "en": "That's a born-and-bred Kansai comeback for you...",
+  "en": "Now that's a genuine Kansai-trained comeback...",
   "ps1": "S17_2-0474"
  },
  "醍醐|確かに、正体はわかったが、居場所が断定できんな…。": {
@@ -96976,7 +96976,7 @@
   "ps1": "S17_2-0498"
  },
  "天野|でも、{pr34}だって本当はわかってるんじゃないの？": {
-  "en": "But, {pr34}, don't you really know already?",
+  "en": "But, {pr34}, deep down, don't you already know",
   "ps1": "S17_2-0499"
  },
  "天野|あら、もしかして、": {
@@ -97564,7 +97564,7 @@
   "ps1": "S17_2-0673"
  },
  "|豊島区―――東池袋中央公園": {
-  "en": "East Ikebukuro Central Park",
+  "en": "Toshima -- East Ikebukuro Central Park",
   "ps1": "S17_2-0674"
  },
  "劉|ここかいな…。": {
@@ -97652,7 +97652,7 @@
   "ps1": "S17_2-0697"
  },
  "男の声|少々、てめェらのとやらをみくびっていたかもな。": {
-  "en": "Maybe I underestimated this <Power> of yours a bit.",
+  "en": "maybe I underestimated this <Power> of yours a bit.",
   "ps1": "S17_2-0698"
  },
  "京一|誰だ―――ッ！！": {
@@ -97668,7 +97668,7 @@
   "ps1": "S17_2-0701"
  },
  "制服の男|この俺が、稀代の憑依師、―――火怒呂丑光様よッ。": {
-  "en": "The peerless possessor--the great Ushimitsu Hodoro!",
+  "en": "I am the peerless possessor--the great Ushimitsu Hodoro!",
   "ps1": "S17_2-0702"
  },
  "小蒔|なにが稀代の憑依師だッ！！": {
@@ -98156,7 +98156,7 @@
   "ps1": "S17_3-0082"
  },
  "劉|ううッ、小蒔はん、そらヒドイわァ～。": {
-  "en": "Ugh, Komaki-han, that's just cruel...",
+  "en": "Waaah, Komaki-han, that's just cruel...",
   "ps1": "S17_3-0083"
  },
  "劉|わいかて、好きでこないな細目に生まれてきたわけやないで？": {
@@ -98168,7 +98168,7 @@
   "ps1": "S17_3-0085"
  },
  "劉|こんなお茶目なわいを、恐いやなんてェ～ッ。": {
-  "en": "Calling a sweet, playful guy like me scary...",
+  "en": "Calling a sweet, playful guy like me scary... Sniff...",
   "ps1": "S17_3-0086"
  },
  "小蒔|えッ！？ゴメン、ボク…、": {
@@ -99604,11 +99604,11 @@
   "ps1": "S18_1-0373"
  },
  "藤咲|{pr06}なら、きっとそういってくれるって、": {
-  "en": "That you'd be sure to say that, {pr06}...",
+  "en": "You'd say that for sure, {pr06}--",
   "ps1": "S18_1-0374"
  },
  "藤咲|あたし、心のどっかで信じてたんだとおもう。": {
-  "en": "I think part of me believed it all along.",
+  "en": "somewhere in my heart, I think I believed that.",
   "ps1": "S18_1-0375"
  },
  "藤咲|ふふふ、ありがと、{pr06}。": {
@@ -99936,7 +99936,7 @@
   "ps1": "S18_1-0480"
  },
  "京一|俺の心配は大きなお世話、か。": {
-  "en": "So my worrying's none of your business, huh.",
+  "en": "So my worrying's just meddling, huh.",
   "ps1": "S18_1-0481"
  },
  "京一|ちッ、勝手にしなッ！！": {
@@ -100928,7 +100928,7 @@
   "ps1": "S18_1-0786"
  },
  "八剣|いいだろう。": {
-  "en": "Very well.",
+  "en": "All right.",
   "ps1": "S18_1-0787"
  },
  "八剣|それじゃあ、楽しませてもらおうか―――。": {
@@ -101700,7 +101700,7 @@
   "ps1": "S18_1-1066"
  },
  "醍醐|俺は…、良い友をもったな…。": {
-  "en": "I... have a good friend...",
+  "en": "I'm... lucky to have a friend like you...",
   "ps1": "S18_1-1067"
  },
  "醍醐|{pr02}…、わかってくれるんだな。": {
@@ -102360,7 +102360,7 @@
   "ps1": "S18_1-1275"
  },
  "杏子|けどまァ、大体の輪郭は見えてきたかな。": {
-  "en": "Still, I'm starting to see the rough \"guideline,\" I guess.",
+  "en": "Still, I'm starting to see the rough outline, I guess.",
   "ps1": "S18_1-1276"
  },
  "美里|アン子ちゃん…、": {
@@ -102516,7 +102516,7 @@
   "ps1": "S18_1-1319"
  },
  "小蒔|…だけどね。": {
-  "en": "it'd be <if all five of us were together>... y'know.",
+  "en": "it'd be \"all five of us together\"... y'know.",
   "ps1": "S18_1-1320"
  },
  "小蒔|な～んて、弱気になってちゃダメだよねッ。": {
@@ -102752,7 +102752,7 @@
   "ps1": "S18_1-1382"
  },
  "天野|拳武館にね―――。": {
-  "en": "From Kenbukan, that is--",
+  "en": "With Kenbukan, that is--",
   "ps1": "S18_1-1383"
  },
  "小蒔|それが…、暗殺集団の正体なの…？": {
@@ -103088,7 +103088,7 @@
   "ps1": "S18_1-1494"
  },
  "舎弟Ｃ|へッ、威勢のいいネェちゃんだぜ。": {
-  "en": "Heh, this babe's got spirit.",
+  "en": "Heh, this nee-chan's got spirit.",
   "ps1": "S18_1-1495"
  },
  "舎弟Ａ|それよりも、ウチの大将は、まだ、動かねェのか？": {
@@ -103176,7 +103176,7 @@
   "ps1": "S18_1-1516"
  },
  "壬生|雑魚は、大人しく眠ってな。": {
-  "en": "Small fry should go quietly to sleep.",
+  "en": "Small fry like you should just go to sleep.",
   "ps1": "S18_1-1517"
  },
  "舎弟たち|――――――！？": {
@@ -103208,7 +103208,7 @@
   "ps1": "S18_1-1524"
  },
  "藤咲|あんたは？どうしてあたしを…？": {
-  "en": "Who are you? Why did you... save me?",
+  "en": "Who are you? Why are you... doing this?",
   "ps1": "S18_1-1525"
  },
  "壬生|名は、壬生紅葉。君の立場から見れば―――、": {
@@ -103516,7 +103516,7 @@
   "ps1": "S18_1-1612"
  },
  "壬生|―――という名のね。": {
-  "en": "I mean the name of <Death>--",
+  "en": "Praise in the form of <Death>--",
   "ps1": "S18_1-1613"
  },
  "醍醐|…こっちは約束を守ったんだ。": {
@@ -103824,7 +103824,7 @@
   "ps1": "S18_2-0007"
  },
  "壬生|あァ……。": {
-  "en": "Yeah......",
+  "en": "Yes......",
   "ps1": "S18_2-0008"
  },
  "壬生|君たちは…、おかしな人たちだな。": {
@@ -104020,11 +104020,11 @@
   "ps1": "S18_2-0059"
  },
  "大男|同じくおでは拳武館の武蔵山太一でごわす。": {
-  "en": "Same here. I'm Taichi Musashiyama of Kenbukan.",
+  "en": "Same here. I'm Taichi Musashiyama of Kenbukan, I am.",
   "ps1": "S18_2-0061"
  },
  "武蔵山|ぐへへ…、情けないでごわすよ、壬生。": {
-  "en": "Gweh heh heh... Pathetic, Mibu.",
+  "en": "Gweh heh heh... Pathetic, that is, Mibu.",
   "ps1": "S18_2-0062"
  },
  "武蔵山|たかが普通の高校生如きに拳武館が敗れるなど…、": {
@@ -104032,7 +104032,7 @@
   "ps1": "S18_2-0063"
  },
  "武蔵山|恥さらしもいいトコでごわす。": {
-  "en": "That's a downright disgrace.",
+  "en": "That's a downright disgrace, it is.",
   "ps1": "S18_2-0064"
  },
  "八剣|それに…、てめェ、一体どういうつもりよ？": {
@@ -104084,7 +104084,7 @@
   "ps1": "S18_2-0076"
  },
  "武蔵山|その上、仕事を放棄し標的を逃がそうとしたでごわす。": {
-  "en": "On top of that, you dropped the job and tried to let the targets go.",
+  "en": "And you dropped the job and tried to let the targets go, you did.",
   "ps1": "S18_2-0077"
  },
  "八剣|拳武館の鉄の掟、局中法度を犯した者には、": {
@@ -104232,7 +104232,7 @@
   "ps1": "S18_2-0121"
  },
  "醍醐|それに、京一を手に掛けた奴がこうして目の前にいるんだ。": {
-  "en": "Besides, Kyouichi's killer is right here in front of us.",
+  "en": "Besides, the one who struck down Kyouichi is right here in front of us.",
   "ps1": "S18_2-0123"
  },
  "八剣|クククッ、勇ましいこったなァ。": {
@@ -104252,7 +104252,7 @@
   "ps1": "S18_2-0128"
  },
  "武蔵山|副館長のおでらに対する株も上がるでごわす。": {
-  "en": "the Vice-Master'll think a lot more of us.",
+  "en": "the Vice-Master'll think a lot more of us, he will.",
   "ps1": "S18_2-0129"
  },
  "壬生|貴様ら…、": {
@@ -104280,11 +104280,11 @@
   "ps1": "S18_2-0135"
  },
  "八剣|人間、誰だって、くだらねェもんに縛られてくより、": {
-  "en": "Anybody, instead of being tied down by worthless crap,",
+  "en": "Nobody wants to be tied down by worthless crap,",
   "ps1": "S18_2-0136"
  },
  "八剣|楽しい方がいいに決まってる。なァ、そうだろ？": {
-  "en": "would rather have fun, no question. Ain't that right?",
+  "en": "everybody'd rather have fun, no question. Ain't that right?",
   "ps1": "S18_2-0137"
  },
  "八剣|クククッ、てめェ、{pm}{pn}っていったか？": {
@@ -104300,7 +104300,7 @@
   "ps1": "S18_2-0140"
  },
  "武蔵山|おでらと気の合いそうな奴でごわすね。": {
-  "en": "Seems like a fella who'd get along with us.",
+  "en": "Seems like a fella who'd get on with us, he does.",
   "ps1": "S18_2-0141"
  },
  "醍醐|質の悪い冗談は、そのくらいにしておけ。": {
@@ -104320,7 +104320,7 @@
   "ps1": "S18_2-0146"
  },
  "武蔵山|それが人間の在るべき姿でごわす。": {
-  "en": "That's how humans are meant to be.",
+  "en": "That's how humans ought to be, it is.",
   "ps1": "S18_2-0147"
  },
  "美里|それは、違うわ―――。": {
@@ -104432,11 +104432,11 @@
   "ps1": "S18_2-0175"
  },
  "八剣|いつか、ブッ殺してやろうとおもってた俺様には、": {
-  "en": "For me, since I'd been meaning to kill him one of these days,",
+  "en": "And since I'd been itching to kill him someday,",
   "ps1": "S18_2-0176"
  },
  "八剣|またとない、絶好のチャンスだったがな。": {
-  "en": "it was a once-in-a-lifetime chance.",
+  "en": "it was the chance of a lifetime.",
   "ps1": "S18_2-0177"
  },
  "小蒔|それじゃあ、もしかしてボクたちのことも、": {
@@ -104460,11 +104460,11 @@
   "ps1": "S18_2-0183"
  },
  "武蔵山|依頼の最優先事項は、{pm}{pn}の抹殺でごわす。": {
-  "en": "The job's top priority is killing {pn} {pm}.",
+  "en": "The job's top priority is killing {pn} {pm}, it is.",
   "ps1": "S18_2-0184"
  },
  "武蔵山|おでも驚いたでごわすよ。": {
-  "en": "Even I was surprised.",
+  "en": "Even I was surprised, I was.",
   "ps1": "S18_2-0185"
  },
  "武蔵山|妙な色の学生服を着た男が――――――、": {
@@ -104484,7 +104484,7 @@
   "ps1": "S18_2-0189"
  },
  "武蔵山|そ…そうでごわす。": {
-  "en": "Th... that's right.",
+  "en": "Th... that's right, it is.",
   "ps1": "S18_2-0190"
  },
  "壬生|フッ。": {
@@ -104652,7 +104652,7 @@
   "ps1": "S18_2-0233"
  },
  "壬生|それが僕の…、あの方への忠義だ！！": {
-  "en": "That is my... loyalty to that person!!",
+  "en": "That is my... loyalty to my master!!",
   "ps1": "S18_2-0234"
  },
  "醍醐|壬生…。": {
@@ -104740,11 +104740,11 @@
   "ps1": "S18_2-0257"
  },
  "武蔵山|誰でごわすかッ！？": {
-  "en": "Who's there!?",
+  "en": "Who's there, eh!?",
   "ps1": "S18_2-0258"
  },
  "武蔵山|姿を見せるでごわす！！": {
-  "en": "Show yourself!!",
+  "en": "Come on out and show yourself, you!!",
   "ps1": "S18_2-0259"
  },
  "声|うるせェんだよ、デブ！！黙って聞いてろッ！！": {
@@ -104756,7 +104756,7 @@
   "ps1": "S18_2-0261"
  },
  "声|順停止法から円転合速法へと繋ぎ、一度に数発以上…それも、": {
-  "en": "links it from the Junteishi Method into the Enten Gousoku Method, and fires several blows at once... and on top of that,",
+  "en": "links it from the Sequential Halt into the Circular Acceleration, and fires several blows at once... and on top of that,",
   "ps1": "S18_2-0262"
  },
  "声|回転によるカーブをかけて相手の死角へと放つ技だ。": {
@@ -104920,11 +104920,11 @@
   "ps1": "S18_2-0327"
  },
  "武蔵山|おでらの邪魔をする奴は、許さんでごわすよォッ。": {
-  "en": "Anyone who gets in our way, I won't forgive!!",
+  "en": "Anyone who gets in our way, I won't forgive, I won't!!",
   "ps1": "S18_2-0328"
  },
  "武蔵山|ぐひひひひ。貴様ら全員、死ぬでごわすッ！！": {
-  "en": "Guhihihihi. You're all gonna die!!",
+  "en": "Guhihihihi. You're all gonna die, you are!!",
   "ps1": "S18_2-0329"
  },
  "京一|けッ…、上等だぜ、てめェらッ！！": {
@@ -104952,11 +104952,11 @@
   "ps1": "S18_3-0006"
  },
  "武蔵山|や…八剣さんッ！！どうするつもりでごわすかッ！！": {
-  "en": "Y-Yatsurugi-san!! What are you going to do!!",
+  "en": "Y-Yatsurugi-san!! What do you mean to do, eh!!",
   "ps1": "S18_3-0007"
  },
  "武蔵山|このままじゃ、殺されるでごわすよ！！": {
-  "en": "At this rate, they'll kill us!!",
+  "en": "At this rate, they'll kill us, they will!!",
   "ps1": "S18_3-0008"
  },
  "八剣|……。": {
@@ -104968,7 +104968,7 @@
   "ps1": "S18_3-0010"
  },
  "武蔵山|そッ、そうだッ！！おでは騙されてただけでごわす。": {
-  "en": "Th-That's right!! I was just tricked, that's all.",
+  "en": "Th-That's right!! I was just tricked, I was.",
   "ps1": "S18_3-0011"
  },
  "武蔵山|悪いのは全部、副館長と八剣さんで…、": {
@@ -105084,7 +105084,7 @@
   "ps1": "S18_3-0041"
  },
  "八剣|この世は、修羅が生きるに相応しい常世の煉獄に変わる、とな…。": {
-  "en": "this world will become a purgatory of the eternal world, fit for asura to live in, he said...",
+  "en": "this world will become an eternal purgatory, fit for asura to live in, he said...",
   "ps1": "S18_3-0042"
  },
  "八剣|ククク…。いいじゃァねェか…。": {
@@ -105232,7 +105232,7 @@
   "ps1": "S18_3-0086"
  },
  "京一|そっか。まァ、当然だなッ。": {
-  "en": "I see. Well, of course.",
+  "en": "Figured. Well, obviously!",
   "ps1": "S18_3-0087"
  },
  "京一|{pr00}～、お前もおもってたな！？": {
@@ -105308,7 +105308,7 @@
   "ps1": "S18_3-0109"
  },
  "藤咲|こいつが手当してくれたんだよ。ねッ、壬生――――――、": {
-  "en": "This guy treated her for me. Right, Mibu--",
+  "en": "This guy treated him for me. Right, Mibu--",
   "ps1": "S18_3-0110"
  },
  "藤咲|壬生！？": {
@@ -105416,7 +105416,7 @@
   "ps1": "S18_3-0140"
  },
  "壬生|僕も…楽しかったよ。": {
-  "en": "was... fun for me too.",
+  "en": "was... a pleasure for me too.",
   "ps1": "S18_3-0141"
  },
  "壬生|今まで、僕は、他人の為に戦ってきたけど、": {
@@ -105440,7 +105440,7 @@
   "ps1": "S18_3-0147"
  },
  "壬生|あァ。気が向いたらいつでも呼んでくれ。": {
-  "en": "Yeah. Call on me anytime you feel like it.",
+  "en": "Yes. Call on me anytime you feel like it.",
   "ps1": "S18_3-0148"
  },
  "壬生|では、また…。": {
@@ -106708,7 +106708,7 @@
   "ps1": "S19_1-0257"
  },
  "杏子|中央区の超有名校、私立清蓮学院３年、秋月マサキ！！": {
-  "en": "From a super-elite school in Chuo Ward: Masaki Akizuki, third-year at private Seiren Academy!!",
+  "en": "From a super-elite school in Chuuou Ward: Masaki Akizuki, third-year at private Seiren Academy!!",
   "ps1": "S19_1-0258"
  },
  "杏子|今評判の、車椅子の高校生天才画家よッ！！": {
@@ -108448,7 +108448,7 @@
   "ps1": "S19_1-0731"
  },
  "雨紋|すげェよなッ、やっぱ子供の頃から草飛び越えたりしてたンだろッ！？": {
-  "en": "So cool! Bet you leapt over grass as a kid, right!?",
+  "en": "So cool! Bet you trained by jumping over plants as a kid, right!?",
   "ps1": "S19_1-0732"
  },
  "如月|してないよ…。": {
@@ -109228,7 +109228,7 @@
   "ps1": "S19_1-0942"
  },
  "白服の男|へッ、この千代田皇神の、村雨祇孔―――、": {
-  "en": "Heh, I'm Shikou Murasame of Chiyoda Sumegami--",
+  "en": "Heh, I'm Shikou Murasame of Chiyoda Sumegami High--",
   "ps1": "S19_1-0943"
  },
  "村雨|生まれてこの方、勝負で手加減とイカサマだけはしたことねェぜッ。": {
@@ -109316,7 +109316,7 @@
   "ps1": "S19_1-0965"
  },
  "村雨|まァ、こっちは写真顔負けの似顔絵をみてきてるんだ。": {
-  "en": "Well, I came here after seeing a sketch better than any photo.",
+  "en": "Well, I came here after seeing a portrait better than any photo.",
   "ps1": "S19_1-0966"
  },
  "村雨|誤魔化すだけ、無駄だがな。": {
@@ -109332,7 +109332,7 @@
   "ps1": "S19_1-0969"
  },
  "村雨|こちとら、写真顔負けの似顔絵を見てきたばかりだからな。": {
-  "en": "I just saw a sketch of you better than any photo.",
+  "en": "I just saw a portrait of you better than any photo.",
   "ps1": "S19_1-0970"
  },
  "醍醐|貴様、やはり―――、": {
@@ -110768,7 +110768,7 @@
   "ps1": "S19_2-0348"
  },
  "秋月|僕は中央区、清蓮学院３年の秋月マサキといいます。": {
-  "en": "I'm Masaki Akizuki, a third-year at Seiren Academy in Chuo Ward.",
+  "en": "I'm Masaki Akizuki, a third-year at Seiren Academy in Chuuou Ward.",
   "ps1": "S19_2-0349"
  },
  "秋月|すべては僕がいい出したこと…。": {
@@ -110788,7 +110788,7 @@
   "ps1": "S19_2-0353"
  },
  "村雨|おいおい、{pr21}。マサキはこう見えても男だぜ？": {
-  "en": "Hey now, {pr21}. Masaki may not look it, but he's a guy.",
+  "en": "Whoa there, {pr21}. Masaki may not look it, but he's a guy.",
   "ps1": "S19_2-0354"
  },
  "村雨|くだらねェ冗談はたいがいにしときな。": {
@@ -111128,11 +111128,11 @@
   "ps1": "S19_2-0441"
  },
  "秋月|僕を、いえ、僕たちを―――、": {
-  "en": "Is it that I... no, that we--",
+  "en": "Me... no, all of us--",
   "ps1": "S19_2-0442"
  },
  "秋月|信用してはもらえないのでしょうか…？": {
-  "en": "are not to be trusted...?",
+  "en": "won't you trust us...?",
   "ps1": "S19_2-0443"
  },
  "美里|秋月さん…、まさか、あなたも―――！？": {
@@ -111160,7 +111160,7 @@
   "ps1": "S19_2-0450"
  },
  "御門|ほう―――。": {
-  "en": "Oh ho--",
+  "en": "Oh-ho--",
   "ps1": "S19_2-0451"
  },
  "御門|少しは万物の理というものをご存じのようですね。": {
@@ -112020,7 +112020,7 @@
   "ps1": "S19_2-0691"
  },
  "空から響く声|オーホホホホホホッ！！その通りよねェ。": {
-  "en": "Ohohohohohoho!! That's exactly right.",
+  "en": "Oh-ho-ho-ho-ho-ho!! That's exactly right.",
   "ps1": "S19_2-0692"
  },
  "空から響く声|マサキちゃんは、秋月のおちこぼれですものォ。": {
@@ -112028,7 +112028,7 @@
   "ps1": "S19_2-0693"
  },
  "空から響く声|星神の呪いを受けたその脚は、もう二度と動かない。": {
-  "en": "Those legs, cursed by the star gods, will never move again.",
+  "en": "Those legs, cursed by the star god, will never move again.",
   "ps1": "S19_2-0694"
  },
  "空から響く声|でもその、陰陽司る者には魅力的よ～。": {
@@ -112160,7 +112160,7 @@
   "ps1": "S19_2-0726"
  },
  "伊周の影|オーホホホ！！覚悟してね、マサキちゃん！！": {
-  "en": "Ohohoho!! Brace yourself, Masaki-chan!!",
+  "en": "Oh-ho-ho-ho!! Brace yourself, Masaki-chan!!",
   "ps1": "S19_2-0727"
  },
  "御門|―――！！": {
@@ -112376,11 +112376,11 @@
   "ps1": "S19_2-0781"
  },
  "伊周の影|うふッ、その物憂げな表情、ジュンときちゃうッ。": {
-  "en": "Mmm, that languid look of yours... it gives me shivers.",
+  "en": "Mmm, that languid look of yours... it gets me all hot and bothered.",
   "ps1": "S19_2-0782"
  },
  "小蒔|何が…？": {
-  "en": "Gives you what...?",
+  "en": "Bothered how...?",
   "ps1": "S19_2-0783"
  },
  "京一|聞くな、小蒔。耳が腐るぞッ。": {
@@ -112876,7 +112876,7 @@
   "ps1": "S19_2-0937"
  },
  "秋月|この闘いにはどこか、魔星の作用を感じるのです。": {
-  "en": "I sense the workings of a Demon Star somewhere in this fight.",
+  "en": "I sense the Demon Star's influence somewhere in this fight.",
   "ps1": "S19_2-0938"
  },
  "村雨|だが、{pm}{pn}は…あいつらは、": {
@@ -112936,7 +112936,7 @@
   "ps1": "S19_2-0952"
  },
  "村雨|俺は―――。": {
-  "en": "then I--.",
+  "en": "then I--",
   "ps1": "S19_2-0953"
  },
  "秋月|お行きなさい。": {
@@ -112952,7 +112952,7 @@
   "ps1": "S19_2-0957"
  },
  "秋月|御門―――。": {
-  "en": "Mikado--.",
+  "en": "Mikado--",
   "ps1": "S19_2-0958"
  },
  "秋月|あなたも彼らと共に、行って構わないのですよ。": {
@@ -112976,7 +112976,7 @@
   "ps1": "S19_2-0964"
  },
  "御門|いいえ―――。": {
-  "en": "No--.",
+  "en": "No--",
   "ps1": "S19_2-0966"
  },
  "御門|貴方は…、いえ、貴女は―――、": {
@@ -113004,7 +113004,7 @@
   "ps1": "S19_2-0973"
  },
  "御門|御意―――。": {
-  "en": "As you wish--.",
+  "en": "As you wish--",
   "ps1": "S19_2-0974"
  },
  "御門|彼らのことを、案じておられるのですか？": {
@@ -113048,11 +113048,11 @@
   "ps1": "S19_2-0989"
  },
  "御門|江戸の初めまで、阿師谷家十二代当主の建築した、": {
-  "en": "is where the Ashiya main house stood until early Edo,",
+  "en": "is where the Ashiya main house, built by the family's 12th head,",
   "ps1": "S19_2-0990"
  },
  "御門|阿師谷の本家があった場所なのですよ。": {
-  "en": "built by the 12th head of the Ashiya family.",
+  "en": "stood until early Edo.",
   "ps1": "S19_2-0991"
  },
  "御門|幕府転覆に荷担して、取り潰しを受けるまでは、ですがね。": {
@@ -113196,7 +113196,7 @@
   "ps1": "S19_2-1029"
  },
  "伊周|それじゃあ、７名様ごあんな～い―――。": {
-  "en": "Well then, party of seven, right this waaay--.",
+  "en": "Well then, party of seven, right this waaay--",
   "ps1": "S19_2-1030"
  },
  "村雨|悪いな。一名追加だぜ、伊周ちゃん。": {
@@ -113328,7 +113328,7 @@
   "ps1": "S19_2-1062"
  },
  "導摩|いかにも―――。": {
-  "en": "Indeed--.",
+  "en": "Indeed--",
   "ps1": "S19_2-1063"
  },
  "導摩|始祖、道満様の無念より、滾々と連なる我が一族の怨恨、": {
@@ -113340,7 +113340,7 @@
   "ps1": "S19_2-1065"
  },
  "導摩|これもすべて、蚩尤旗の出現と、あの御方の助力のお陰…。": {
-  "en": "All thanks to the Shiyuuki's rise and that great one's aid...",
+  "en": "All thanks to Shiyuuki's rise and that great one's aid...",
   "ps1": "S19_2-1066"
  },
  "御門|なるほど。を手にし、この地の覇権を握ることは、": {
@@ -113480,7 +113480,7 @@
   "ps1": "S19_2-1112"
  },
  "伊周|それじゃあ、６名様ごあんな～い―――。": {
-  "en": "Well then, a party of six, right this way--",
+  "en": "Well then, a party of six, right this waaay--",
   "ps1": "S19_2-1129"
  },
  "男の声|あなたの目は節穴ですか？伊周。": {
@@ -113508,7 +113508,7 @@
   "ps1": "S19_2-1135"
  },
  "御門|あの方の元には、芙蓉を除く十一の神将をおいてきました。": {
-  "en": "I left the eleven Heavenly Generals other than Fuyou with that person.",
+  "en": "I left the eleven Heavenly Generals other than Fuyou guarding Akizuki-sama.",
   "ps1": "S19_2-1136"
  },
  "御門|わたしがいなくとも、しばらくは十分に護りの要となるでしょう。": {
@@ -113620,11 +113620,11 @@
   "ps1": "S19_2-1173"
  },
  "導摩|始祖、道満様の無念より、滾々と重なる我が一族の怨恨、": {
-  "en": "Since the bitter regret of our founder, Lord Douman, the grudge of my clan has welled up, layer upon layer,",
+  "en": "The grudge of my clan, welling up layer upon layer since the bitter regret of our founder, Lord Douman--",
   "ps1": "S19_2-1176"
  },
  "導摩|これもすべて、蚩尤旗の出現と、あの方の助力のお陰…。": {
-  "en": "All of this is thanks to the appearance of the Shiyuuki and the aid of that person...",
+  "en": "All of this is thanks to the appearance of Shiyuuki and the aid of that great one...",
   "ps1": "S19_2-1178"
  },
  "村雨|なるほどな。どうやらすでに当初の目的とズレてるみてェだが、": {
@@ -113644,7 +113644,7 @@
   "ps1": "S19_2-1190"
  },
  "伊周|うふん。そういうわけだし、とりあえずあんたちには、": {
-  "en": "Mmm. So that's how it is, and for now, you guys",
+  "en": "Mmm. So that's how it is, and for now, I think I'll have you guys",
   "ps1": "S19_2-1191"
  },
  "導摩|ふん。もとよりそのつもりじゃ。": {
@@ -113684,15 +113684,15 @@
   "ps1": "S19_2-1207"
  },
  "伊周の影|ホホホッ、御門も悔しけりゃあたしの所へいらっしゃい。": {
-  "en": "Ho ho ho! Mikado, if it stings, come and find me.",
+  "en": "Ho-ho-ho! Mikado, if it stings, come and find me.",
   "ps1": "S19_2-1208"
  },
  "伊周の影|オーホホホホホッ！！待ってるわよ～ん。": {
-  "en": "Oh ho ho ho ho!! I'll be waiting!",
+  "en": "Oh-ho-ho-ho-ho!! I'll be waiting!",
   "ps1": "S19_2-1209"
  },
  "伊周の影|祇孔ちゃんも来て頂戴ね。オーホホホホホホホホッ！！": {
-  "en": "You come too, Shii-chan. Oh ho ho ho ho ho ho ho!!",
+  "en": "You come too, Shii-chan. Oh-ho-ho-ho-ho-ho!!",
   "ps1": "S19_2-1210"
  },
  "秋月|みなさん…、お怪我はありませんか？": {
@@ -113720,7 +113720,7 @@
   "ps1": "S19_2-1217"
  },
  "村雨|そして、それを護るのが東の棟梁たる、御門の役目ってわけだ。": {
-  "en": "And guarding it is the JOB of the master of the East: this guy here.",
+  "en": "And guarding it is the JOB of the Head of the East: this guy here.",
   "ps1": "S19_2-1218"
  },
  "京一|それじゃあよォ、さっき、あのオカマがいってた、": {
@@ -113784,11 +113784,11 @@
   "ps1": "S19_2-1241"
  },
  "秋月|数年前、僕の…大切な人が、志半ばで死に至るという、": {
-  "en": "A few years ago, a message that someone... dear to me would die with their dreams unfulfilled--",
+  "en": "A few years ago, a revelation that someone... dear to me would die with their dreams unfulfilled--",
   "ps1": "S19_2-1242"
  },
  "秋月|啓司が天に現れたのです。": {
-  "en": "such a revelation appeared in the heavens.",
+  "en": "appeared in the heavens.",
   "ps1": "S19_2-1243"
  },
  "秋月|その運命を、によって無理矢理ねじ曲げたために、": {
@@ -114204,7 +114204,7 @@
   "ps1": "S19_3-0095"
  },
  "御門|たとえこの東京がどうなろうと、あの方さえ無事なら、": {
-  "en": "Whatever becomes of Tokyo, so long as that person is safe,",
+  "en": "Whatever becomes of Tokyo, so long as that one is safe,",
   "ps1": "S19_3-0096"
  },
  "御門|私はそれでいいのですよ。": {
@@ -114260,7 +114260,7 @@
   "ps1": "S19_3-0110"
  },
  "芙蓉|蚩尤旗の位置を変えることすらできるかもしれませぬ。": {
-  "en": "might even be able to change the position of the Shiyuuki.",
+  "en": "might even be able to change the position of Shiyuuki.",
   "ps1": "S19_3-0111"
  },
  "芙蓉|ひいては、秋月様の御足の呪いも…。": {
@@ -114300,7 +114300,7 @@
   "ps1": "S19_3-0120"
  },
  "御門|あの方は、あなた方を信じて全てを託したのです。": {
-  "en": "He believed in you, and entrusted everything to you.",
+  "en": "That one believed in you, and entrusted everything to you.",
   "ps1": "S19_3-0122"
  },
  "御門|ならばわたしも…信じてみるべきなのかもしれませんね。": {
@@ -114556,15 +114556,15 @@
   "ps1": "S19_3-0283"
  },
  "龍山|１７年前―――、": {
-  "en": "17 years ago--",
+  "en": "Of a battle 17 years ago--",
   "ps1": "S19_3-0284"
  },
  "龍山|中国は福建省、客家の村で繰り広げられた、": {
-  "en": "in a Hakka village in Fujian Province, China, there unfolded",
+  "en": "waged in a Hakka village in Fujian Province, China,",
   "ps1": "S19_3-0285"
  },
  "龍山|人の世の存続を賭けた闘いの事を―――。": {
-  "en": "a battle on which the survival of the world of men was staked--",
+  "en": "with the survival of the world of men at stake--",
   "ps1": "S19_3-0286"
  },
  "龍山|そして、お主の―――、": {
@@ -114768,11 +114768,11 @@
   "ps1": "S19_A-0002"
  },
  "|て、一行は同じく∧力∨を": {
-  "en": "led the group to another with",
+  "en": "led the group to Akizuki,",
   "ps1": "S19_A-0003"
  },
  "|持つ秋月と、それに従う陰": {
-  "en": "<Power>, Akizuki, and to his",
+  "en": "another with <Power>, and his",
   "ps1": "S19_A-0004"
  },
  "|陽師、御門の元へと案内さ": {
@@ -114900,7 +114900,7 @@
   "ps1": "S20_1-0021"
  },
  "龍山|あの子にも、もう何も残されてはいない…。": {
-  "en": "That child, too, has nothing left now...",
+  "en": "THAT child, too, has nothing left now...",
   "ps1": "S20_1-0022"
  },
  "龍山|父親の背中も、母親のぬくもりも…。": {
@@ -115968,11 +115968,11 @@
   "ps1": "S20_1-0334"
  },
  "美里|私のこのは、この東京と、そして――――――、": {
-  "en": "This <Power> of mine is here to protect this city of Tokyo, and--",
+  "en": "This <Power> of mine exists to protect this city of Tokyo, and--",
   "ps1": "S20_1-0335"
  },
  "美里|あなたを、護るためにあるんだって…。": {
-  "en": "to protect you...",
+  "en": "you...",
   "ps1": "S20_1-0336"
  },
  "美里|かつて、{pr01}のお母さんがそうしたように、": {
@@ -117920,7 +117920,7 @@
   "ps1": "S20_1-0925"
  },
  "醍醐|いや、それをいうなら、足が見えないっていう方が、": {
-  "en": "No, if you're going there, saying you can't see his feet",
+  "en": "No, if you're going there, saying he's got no feet, like a ghost,",
   "ps1": "S20_1-0926"
  },
  "醍醐|気がきいているかもな。": {
@@ -118124,7 +118124,7 @@
   "ps1": "S20_1-0981"
  },
  "劉|えェから、えェから、ここはわいに任しときッ！！": {
-  "en": "Never mind, never mind, just leave this to me!!",
+  "en": "Never mind, never mind! Hey now, just leave this one to me!!",
   "ps1": "S20_1-0982"
  },
  "劉|ほな…行ッくでーッ！！": {
@@ -118336,7 +118336,7 @@
   "ps1": "S20_2-0051"
  },
  "道心|野郎共が、蓬莱寺京一に龍山とこの醍醐雄矢―――。": {
-  "en": "The boys are Kyouichi Houraiji, and Yuuya Daigo from Ryuuzan's place--",
+  "en": "The boys are Kyouichi Houraiji, and Ryuuzan's pupil, Yuuya Daigo--",
   "ps1": "S20_2-0052"
  },
  "道心|それから、{pm}{pn}――――――。": {
@@ -118460,11 +118460,11 @@
   "ps1": "S20_2-0085"
  },
  "道心|おれが、愉快だといったのは、おれに困るといったのが、": {
-  "en": "I called it a riot 'cause, of folks saying that to me,",
+  "en": "I called it a riot 'cause",
   "ps1": "S20_2-0086"
  },
  "道心|こいつで、二人目だからよ。": {
-  "en": "he's only the second one ever.",
+  "en": "he's only the second one ever to tell me that'd be a problem.",
   "ps1": "S20_2-0087"
  },
  "美里|醍醐くんが、二人目…？": {
@@ -119656,7 +119656,7 @@
   "ps1": "S20_2-0389"
  },
  "道心|おめェみてェなお人好しは、どうにも不安で仕方ねェからな。": {
-  "en": "A soft touch like you makes me too damn uneasy.",
+  "en": "A soft touch like you makes me worry like hell.",
   "ps1": "S20_2-0390"
  },
  "道心|だが、決して…、無理はするんじゃねェぞ。": {
@@ -119988,7 +119988,7 @@
   "ps1": "S20_2-0478"
  },
  "道心|例えば、天照大神は天を照らす大いなる神の意、": {
-  "en": "For instance, Amaterasu Oomikami means \"the great god who shines on the heavens,\"",
+  "en": "For instance, Amaterasu Oomikami means \"the great deity who lights the heavens,\"",
   "ps1": "S20_2-0479"
  },
  "道心|思兼命は、神々の思い―――考えをひとりで兼ね備える知恵の神、": {
@@ -120316,7 +120316,7 @@
   "ps1": "S20_3-0001"
  },
  "京一|今更、鬼なんて…、タチが悪すぎるぜッ！！": {
-  "en": "Oni, now of all times... That's way too nasty!!",
+  "en": "Oni, now of all times... That's a sick joke!!",
   "ps1": "S20_3-0002"
  },
  "小蒔|もしかして…、": {
@@ -120328,7 +120328,7 @@
   "ps1": "S20_3-0004"
  },
  "劉|せやけど…今のわいは私怨で闘うてるだけや。": {
-  "en": "But... right now, I'm only fighting for myself -- out of a personal grudge.",
+  "en": "But... right now, I'm only fighting for myself--out of a personal grudge.",
   "ps1": "S20_3-0005"
  },
  "劉|せやけど…。": {
@@ -120936,7 +120936,7 @@
   "ps1": "S20_3-0170"
  },
  "学生服の男|何もかも―――な。": {
-  "en": "For everything, that is--",
+  "en": "Too late for everything--",
   "ps1": "S20_3-0171"
  },
  "学生服の男|お前の役目は終わったのだ。": {
@@ -120992,7 +120992,7 @@
   "ps1": "S20_3-0185"
  },
  "劉|魂の部分―――つまり、人間の人間らしい部分を追いだし、": {
-  "en": "drive out the kon part -- the part that makes a human human, in other words --",
+  "en": "drive out the kon part--the part that makes a human human, in other words--",
   "ps1": "S20_3-0186"
  },
  "劉|代わりに怨念の固まりの如き悪霊をこの部分に植え付ける呪法や。": {
@@ -124904,7 +124904,7 @@
   "ps1": "S21_1-1065"
  },
  "本郷|当然…だよね。": {
-  "en": "Of course... you are.",
+  "en": "Of course... who wouldn't be.",
   "ps1": "S21_1-1066"
  },
  "本郷|ホントに…？": {
@@ -125956,7 +125956,7 @@
   "ps1": "S21_2-0140"
  },
  "小蒔|ちゃんといえる自信がなくて、さっき、花屋さんでみつけたから。": {
-  "en": "I wasn't sure I could say it right, and I found this at the flower shop earlier.",
+  "en": "I wasn't sure I could say it right... so I got this at the flower shop earlier.",
   "ps1": "S21_2-0141"
  },
  "小蒔|メリークリスマス…。": {
@@ -126612,7 +126612,7 @@
   "ps1": "S21_2-0327"
  },
  "藤咲|ふふッ。さっ、行きましょッ。": {
-  "en": "Hehe. C'mon, let's go.",
+  "en": "Fufu. C'mon, let's go.",
   "ps1": "S21_2-0328"
  },
  "藤咲|確か…、": {
@@ -126756,15 +126756,15 @@
   "ps1": "S21_2-0367"
  },
  "藤咲|あなただけが…、": {
-  "en": "You're the only one...",
+  "en": "You alone...",
   "ps1": "S21_2-0368"
  },
  "藤咲|あたしの道標だから…。": {
-  "en": "who is my guiding light...",
+  "en": "are my guiding light...",
   "ps1": "S21_2-0369"
  },
  "藤咲|{pr06}――――――。": {
-  "en": "{pr06}------",
+  "en": "{pr06}--",
   "ps1": "S21_2-0370"
  },
  "藤咲|雪……。": {
@@ -127012,7 +127012,7 @@
   "ps1": "S21_2-0442"
  },
  "雛乃|{pr12}――――――。": {
-  "en": "{pr12}------",
+  "en": "{pr12}--",
   "ps1": "S21_2-0443"
  },
  "雛乃|あッ…、": {
@@ -127468,7 +127468,7 @@
   "ps1": "S21_2-0575"
  },
  "雪乃|{pr11}――――――。": {
-  "en": "{pr11}------",
+  "en": "{pr11}--",
   "ps1": "S21_2-0576"
  },
  "雪乃|あッ―――！！": {
@@ -127756,7 +127756,7 @@
   "ps1": "S21_2-0655"
  },
  "マリィ|{pr13}――――――。": {
-  "en": "{pr13}------.",
+  "en": "{pr13}--",
   "ps1": "S21_2-0656"
  },
  "マリィ|でも、マリィは…、": {
@@ -128064,7 +128064,7 @@
   "ps1": "S21_2-0738"
  },
  "本郷|{pr16}――――――。": {
-  "en": "{pr16}------.",
+  "en": "{pr16}--",
   "ps1": "S21_2-0739"
  },
  "本郷|あッ―――！！": {
@@ -128336,7 +128336,7 @@
   "ps1": "S21_2-0815"
  },
  "舞園|{pr18}――――――。": {
-  "en": "{pr18}------.",
+  "en": "{pr18}--",
   "ps1": "S21_2-0816"
  },
  "舞園|私……。": {
@@ -128712,7 +128712,7 @@
   "ps1": "S21_2-0922"
  },
  "天野|今日は{pr34}のお陰で、久しぶりに楽しい夕食だったわ。": {
-  "en": "Thanks to {pr34}, it's my first fun dinner in ages.",
+  "en": "Thanks to {pr34}, that was my first fun dinner in ages.",
   "ps1": "S21_2-0923"
  },
  "天野|誘ってくれて、ありがとう。": {
@@ -129688,7 +129688,7 @@
   "ps1": "S21_2-1201"
  },
  "京一|これからも…、よろしくなッ、{pr00}。": {
-  "en": "Let's keep it up from here on... {pr00}.",
+  "en": "Here's to plenty more... {pr00}.",
   "ps1": "S21_2-1202"
  },
  "京一|へへッ、行こうぜ――――――。": {
@@ -130328,7 +130328,7 @@
   "ps1": "S21_2-1387"
  },
  "小蒔|えへへ…。そんなコトいってるけど、": {
-  "en": "Heh heh... You say that, but",
+  "en": "Ehehe... You say that, but",
   "ps1": "S21_2-1388"
  },
  "小蒔|ホントは京一、犬神センセーに、": {
@@ -131332,7 +131332,7 @@
   "ps1": "S21_3-0010"
  },
  "六道|あたし…、あなたを……。": {
-  "en": "I... I'm going to... you......",
+  "en": "I... you......",
   "ps1": "S21_3-0011"
  },
  "六道|あァァ…ッ！！": {
@@ -131380,7 +131380,7 @@
   "ps1": "S21_3-0023"
  },
  "六道|あなたを…、あなたを――――――、": {
-  "en": "You... you------",
+  "en": "you... you------",
   "ps1": "S21_3-0024"
  },
  "六道|いやあああああァァァッ！！": {
@@ -131524,7 +131524,7 @@
   "ps1": "S21_3-0084"
  },
  "マリア|その時のショックで、記憶の方もまだ少し混乱したままなので、": {
-  "en": "The shock left his memory still a little confused, so...",
+  "en": "The shock left his memory still a little hazy,",
   "ps1": "S21_3-0085"
  },
  "生徒たち|…は～いッ。": {
@@ -131532,7 +131532,7 @@
   "ps1": "S21_3-0088"
  },
  "マリア|ウフフッ。": {
-  "en": "Hee hee.",
+  "en": "Fufu.",
   "ps1": "S21_3-0089"
  },
  "マリア|そうね。確か…、美里サンの隣が空いていたわね": {
@@ -131736,15 +131736,15 @@
   "ps1": "S21_3-0301"
  },
  "美里|小蒔ったら…なにいってるの。": {
-  "en": "Komaki... what are you saying?",
+  "en": "Komaki... how can you say that",
   "ps1": "S21_3-0302"
  },
  "美里|{pm}くんがこんなに怪我してるのに。": {
-  "en": "{pm}-kun is hurt this badly.",
+  "en": "when {pm}-kun is hurt this badly?",
   "ps1": "S21_3-0303"
  },
  "小蒔|あらら…、大丈夫？": {
-  "en": "Oh dear... are you okay?",
+  "en": "Yikes... you okay?",
   "ps1": "S21_3-0304"
  },
  "小蒔|まったく、佐久間クンも手加減知らないんだから…。": {
@@ -131880,7 +131880,7 @@
   "ps1": "S21_3-0345"
  },
  "雨紋|行こうぜ、亮一。": {
-  "en": "Let's go, Ryouichi.",
+  "en": "Let's go, RYOUICHI.",
   "ps1": "S21_3-0346"
  },
  "唐栖|ククク…。": {
@@ -132608,7 +132608,7 @@
   "ps1": "S21_3-0656"
  },
  "死蝋|ふッ、腐童が…。": {
-  "en": "Hmph, the Rot Child...",
+  "en": "R-Rot Child... no...",
   "ps1": "S21_3-0657"
  },
  "腐童|うおぉぉぉ―――ッ。": {
@@ -132868,7 +132868,7 @@
   "ps1": "S21_3-0736"
  },
  "|東京に眠る龍脈の力を狙う": {
-  "en": "After the Dragon Vein's power",
+  "en": "Seeking Dragon Vein power",
   "ps1": "S21_A-0001"
  },
  "|柳生宗祟―――。": {
@@ -133360,7 +133360,7 @@
   "ps1": "S22_1-0136"
  },
  "龍山|お主と、お主の元に集う仲間たちの力を、わしは信じておるよ。": {
-  "en": "In you, and in the friends who gather around you. I believe in your strength.",
+  "en": "In you, and in the friends who gather around you. I believe in the strength of you all.",
   "ps1": "S22_1-0137"
  },
  "龍山|{pr36}よ、頼んだぞ。": {
@@ -134072,7 +134072,7 @@
   "ps1": "S22_1-0335"
  },
  "声Ａ|ボクと一緒に、ハツモーデ、ヒメハジーメ、行きましょーうネ。": {
-  "en": "Let us go together for Hatsumoude and Himehajime, the year's first lovemaking!",
+  "en": "Let's go to Hatsumoude and Himehajime together, the year's first lovemaking, okay!",
   "ps1": "S22_1-0336"
  },
  "声Ｂ|ンなッ、何いってンだよッ！！あッ…また逃げられた。": {
@@ -136020,7 +136020,7 @@
   "ps1": "S22_1-0856"
  },
  "小蒔|つまり、明日の午前零時に龍脈の力が放出される、ってこと？": {
-  "en": "So the Dragon Vein's power gets released at 12 AM tomorrow?",
+  "en": "So the Dragon Vein's power gets released at midnight tonight?",
   "ps1": "S22_1-0857"
  },
  "裏密|多分ね～。そして～、それより早い時刻に～、": {
@@ -136696,11 +136696,11 @@
   "ps1": "S22_1-1041"
  },
  "霧島|僕も、{pr17}や京一先輩や、醍醐さんや…、": {
-  "en": "Me too... like {pr17}, Kyouichi-senpai, Daigo-san...",
+  "en": "I'll get strong too... like {pr17}, Kyouichi-senpai, Daigo-san...",
   "ps1": "S22_1-1043"
  },
  "霧島|皆さんのように強くなれるようにこれからも頑張りますッ！！": {
-  "en": "like all of you, I'll keep working hard to become strong!!",
+  "en": "like all of you. I'll keep working hard!!",
   "ps1": "S22_1-1044"
  },
  "霧島|ご迷惑…ですか？": {
@@ -137664,7 +137664,7 @@
   "ps1": "S22_1-1302"
  },
  "比良坂|はい…、岩山先生と約束がありますから。": {
-  "en": "Yes... I promised Iwayama-sensei.",
+  "en": "Yes... I have an appointment with Iwayama-sensei.",
   "ps1": "S22_1-1303"
  },
  "比良坂|御用の時は、いつでも呼んで下さいね。": {
@@ -138056,7 +138056,7 @@
   "ps1": "S22_1-1430"
  },
  "マリア|それとも、蚩尤旗の出現が東京の龍脈の活性化を促したこと？": {
-  "en": "Or when the Shiyuuki appeared and spurred Tokyo's Dragon Vein to awaken?",
+  "en": "Or when Shiyuuki appeared and spurred Tokyo's Dragon Vein to awaken?",
   "ps1": "S22_1-1431"
  },
  "マリア|それとも、柳生が》の存在を知り得た時のこと？": {
@@ -138464,7 +138464,7 @@
   "ps1": "S22_2-0011"
  },
  "マリア|ワタシは…、あの男のようにはなれない…。": {
-  "en": "I... can't become like that man...",
+  "en": "I... could never live the way that person does...",
   "ps1": "S22_2-0013"
  },
  "マリア|ワタシの中を流れる、誇り高い血が、": {
@@ -138588,7 +138588,7 @@
   "ps1": "S22_2-0050"
  },
  "マリア|先生のいうことは、ちゃんときいてちょうだい。": {
-  "en": "listen properly to what I tell you.",
+  "en": "listen properly to what your teacher tells you.",
   "ps1": "S22_2-0051"
  },
  "マリア|フフフ。本当の教師になったような気がして、": {
@@ -138616,7 +138616,7 @@
   "ps1": "S22_2-0057"
  },
  "マリア|最後に…ひとつだけ聞かせて―――。": {
-  "en": "One last thing... let me hear just one thing--",
+  "en": "Lastly... just tell me one thing--",
   "ps1": "S22_2-0059"
  },
  "マリア|ワタシ…、良い先生だったかしら？": {
@@ -138732,7 +138732,7 @@
   "ps1": "S22_2-0097"
  },
  "犬神|人のが、まさかこれほどまでとはな。": {
-  "en": "Who'd have thought the <Power of Feeling> could be this strong.",
+  "en": "Who'd have thought the human <Power of Feeling> could be this strong.",
   "ps1": "S22_2-0099"
  },
  "犬神|正直…、俺も驚いてるよ。": {
@@ -138816,7 +138816,7 @@
   "ps1": "S22_2-0120"
  },
  "犬神|無にするつもりか…？": {
-  "en": "are you going to make it count for nothing...?",
+  "en": "are you going to let it all be for nothing...?",
   "ps1": "S22_2-0121"
  },
  "犬神|彼女の強い望みを打ち破ったのはそれを上回る、お前の強い想いだ。": {
@@ -138832,7 +138832,7 @@
   "ps1": "S22_2-0124"
  },
  "犬神|マリア先生と同様に、お前たちを可愛い教え子だとおもってきたよ。": {
-  "en": "like Maria-sensei, have thought of you kids as my dear students.",
+  "en": "like Maria-SENSEI, have thought of you kids as my dear students.",
   "ps1": "S22_2-0125"
  },
  "犬神|分からず屋で、出来が悪くて、授業をサボることばかり考えてる。": {
@@ -139292,7 +139292,7 @@
   "ps1": "S22_2-0290"
  },
  "醍醐|ここまで色々あったが、本当に…これが最後だな。": {
-  "en": "A lot has happened to get here, but this really is... the last one.",
+  "en": "A lot has happened to get here, but this really is... the end of the road.",
   "ps1": "S22_2-0292"
  },
  "美里|えェ…。本当に、色々あったわね。": {
@@ -139596,15 +139596,15 @@
   "ps1": "S23_1-0055"
  },
  "美里|これは、憎悪―――、": {
-  "en": "This is hatred--,",
+  "en": "This is hatred--",
   "ps1": "S23_1-0056"
  },
  "美里|哀しみ―――、": {
-  "en": "sorrow--,",
+  "en": "sorrow--",
   "ps1": "S23_1-0057"
  },
  "美里|怒り―――。": {
-  "en": "anger--.",
+  "en": "anger--",
   "ps1": "S23_1-0058"
  },
  "美里|お願い、そんな事―――。": {
@@ -139660,7 +139660,7 @@
   "ps1": "S23_1-0074"
  },
  "柳生|龍脈のを活性化させるために…な。": {
-  "en": "By awakening the <Power> of the Dragon Vein... that is.",
+  "en": "By awakening the Dragon Vein's <Power>, that is...",
   "ps1": "S23_1-0075"
  },
  "柳生|見ろ、この氣の奔流を―――。": {
@@ -139708,7 +139708,7 @@
   "ps1": "S23_1-0089"
  },
  "柳生|俺は、幕末の動乱の時代に生を受け―――、": {
-  "en": "I was born in the turmoil at the end of the shogunate--,",
+  "en": "I was born in the turmoil at the end of the shogunate--",
   "ps1": "S23_1-0090"
  },
  "柳生|以来、１３０余年の長き刻を生き続けて来た。": {
@@ -139736,7 +139736,7 @@
   "ps1": "S23_1-0097"
  },
  "柳生|に、この地下に集まる龍脈の力が流れ込めば、": {
-  "en": "When the power of the Dragon Vein gathered beneath this ground flows into <the one who is the Vessel>,",
+  "en": "When the power of the Dragon Vein gathered beneath this ground flows into the <Vessel>,",
   "ps1": "S23_1-0098"
  },
  "柳生|偉大なる黄龍の力を手中に収める事ができる―――。": {
@@ -139788,11 +139788,11 @@
   "ps1": "S23_1-0112"
  },
  "柳生|ヒトの無力さとヒトの愚かさを―――、": {
-  "en": "The powerlessness of humans, and the foolishness of humans--,",
+  "en": "The powerlessness of humans, and the foolishness of humans--",
   "ps1": "S23_1-0113"
  },
  "柳生|そして、天命という、もって産まれた宿星の力を―――。": {
-  "en": "and the power of the Destiny Star one is born with, called Heaven's will--.",
+  "en": "and the power of the Destiny Stars one is born with... what they call Heaven's will--",
   "ps1": "S23_1-0114"
  },
  "柳生|因果の流れは、全ての者に平等ではない…。": {
@@ -139840,7 +139840,7 @@
   "ps1": "S23_1-0128"
  },
  "柳生|貴様らのがいかに無力か―――、": {
-  "en": "Just how powerless your <Power> is--,",
+  "en": "Just how powerless your <Power> is--",
   "ps1": "S23_1-0129"
  },
  "柳生|その考えが、いかに愚かか、教えなければわからぬか…。": {
@@ -139896,11 +139896,11 @@
   "ps1": "S23_2-0012"
  },
  "柳生|、―――、": {
-  "en": "The <Vessel of Kouryuu>, the <Girl of the Bodhisattva Eye>--,",
+  "en": "The <Vessel of Kouryuu>,\nthe <Bodhisattva Eye Girl>--",
   "ps1": "S23_2-0014"
  },
  "柳生|そして、その護り手たる共―――。": {
-  "en": "and you <Chosen One> rabble, their guardians--",
+  "en": "and you <Chosen One> rabble who guard them--",
   "ps1": "S23_2-0015"
  },
  "柳生|因果の輪は、今も途絶えず巡り続けているか…。": {
@@ -139952,7 +139952,7 @@
   "ps1": "S23_2-0036"
  },
  "京一|かおすゥ？": {
-  "en": "Kaosu?",
+  "en": "Kaosu? ...Like 'chaos'?",
   "ps1": "S23_2-0037"
  },
  "渦王須|我は、全てを統べし者―――。": {
@@ -140024,7 +140024,7 @@
   "ps1": "S23_4-0002"
  },
  "醍醐|見ろッ、黄龍が消えていく―――ッ。": {
-  "en": "Look! Kouryuu is fading away--.",
+  "en": "Look! Kouryuu is fading away--",
   "ps1": "S23_4-0003"
  },
  "渦王須|――――――ッ！！": {
@@ -140036,7 +140036,7 @@
   "ps1": "S23_4-0005"
  },
  "醍醐|いつの間にか、朝になってたんだな。": {
-  "en": "Before we knew it, morning came.",
+  "en": "Before we knew it, morning had come.",
   "ps1": "S23_4-0006"
  },
  "醍醐|もう、黄龍のを感じない。": {
@@ -140056,15 +140056,15 @@
   "ps1": "S23_4-0016"
  },
  "醍醐|心の奥底に陰がある限り―――、": {
-  "en": "As long as there's shadow deep in the heart--",
+  "en": "as long as there's shadow deep in the heart--",
   "ps1": "S23_4-0017"
  },
  "醍醐|これからも、柳生の様な者たちは現れるだろう。": {
-  "en": "more people like Yagyuu and his kind will keep appearing.",
+  "en": "more people like Yagyuu will keep appearing.",
   "ps1": "S23_4-0018"
  },
  "醍醐|だが、俺たちがそうであったように人の心には、陽がある。": {
-  "en": "But just as it was for us, there's light in people's hearts.",
+  "en": "But just like us, people have light in their hearts.",
   "ps1": "S23_4-0020"
  },
  "小蒔|うん…、そうだよ。": {
@@ -140072,15 +140072,15 @@
   "ps1": "S23_4-0021"
  },
  "小蒔|人には、誰かを護りたいと思う心がある―――。": {
-  "en": "People have hearts that want to protect someone--",
+  "en": "People have a heart that wants to protect someone--",
   "ps1": "S23_4-0022"
  },
  "京一|希望のために闘う心がある―――。": {
-  "en": "A heart that fights for hope--.",
+  "en": "A heart that fights for hope--",
   "ps1": "S23_4-0024"
  },
  "美里|それに、人を愛する心がある―――。": {
-  "en": "And a heart that loves others--.",
+  "en": "And a heart that loves others--",
   "ps1": "S23_4-0025"
  },
  "醍醐|ああ。そうだ―――。": {
@@ -140108,7 +140108,7 @@
   "ps1": "S23_4-0032"
  },
  "美里|きっと――――――。": {
-  "en": "I know it--.",
+  "en": "I know it--",
   "ps1": "S23_4-0033"
  },
  "小蒔|あッ、そうだッ。": {
@@ -140124,7 +140124,7 @@
   "ps1": "S23_4-0036"
  },
  "小蒔|それじゃ、帰ろう―――。": {
-  "en": "Well then, let's go home--.",
+  "en": "Well then, let's go home--",
   "ps1": "S23_4-0038"
  },
  "|で、{pm}は友と呼べる仲間と": {
@@ -140204,7 +140204,7 @@
   "ps1": "S24_1-0042"
  },
  "屋台の男|いちいち、気にして落ち込んでたら、キリないよ。": {
-  "en": "Let every little thing get you down and it never ends.",
+  "en": "Fret over every little thing and it never ends.",
   "ps1": "S24_1-0043"
  },
  "屋台の男|ほらッ、なんていったかな。": {
@@ -140268,7 +140268,7 @@
   "ps1": "S24_1-0061"
  },
  "屋台の男|それは―――、外道に堕ちる道さ。": {
-  "en": "that's-- the road where you fall into wickedness.",
+  "en": "that's-- the road down to becoming a fiend.",
   "ps1": "S24_1-0063"
  },
  "屋台の男|はははッ、ちょっと、お喋りが過ぎちまったな…。": {
@@ -140568,7 +140568,7 @@
   "ps1": "S24_1-0144"
  },
  "チンピラＢ|おっと、逃がさねェぜ。": {
-  "en": "Whoa, you ain't gettin' away.",
+  "en": "Whoa, you're not getting away.",
   "ps1": "S24_1-0145"
  },
  "少年|はァ、はァ、はァ…。": {
@@ -140764,7 +140764,7 @@
   "ps1": "S24_1-0200"
  },
  "柄の悪い男|あッ、兄貴ッ！！": {
-  "en": "B-Big Bro!!",
+  "en": "B-Boss!!",
   "ps1": "S24_1-0201"
  },
  "目付きの悪い男|遅ェから見に来てみりゃこのザマか…。": {
@@ -140940,11 +140940,11 @@
   "ps1": "S24_1-0252"
  },
  "柄の悪い男|あッ、兄貴ッ！！こいつ――――――ッ！！": {
-  "en": "B-Big Bro!! This guy----!!",
+  "en": "B-Boss!! This guy----!!",
   "ps1": "S24_1-0253"
  },
  "若い男|せいぜい、病院で看護婦のねェちゃんに甘えるんだな。": {
-  "en": "Go let the nurse babes at the hospital pamper you.",
+  "en": "Go let the nurse nee-chans at the hospital pamper you.",
   "ps1": "S24_1-0254"
  },
  "目つきの悪い男|やッ、殺っちまえッ！！": {
@@ -140956,7 +140956,7 @@
   "ps1": "S24_1-0256"
  },
  "若い男|行くぜッ！！円空旋―――ッ！！": {
-  "en": "Here I come!! Enkuusen--!!",
+  "en": "Here I come!! Void Whirl--!!",
   "ps1": "S24_1-0257"
  },
  "京一|ここは…。": {
@@ -141500,7 +141500,7 @@
   "ps1": "S24_1-0421"
  },
  "明|とりあえず、男の客に対する虫除けには、なるか。": {
-  "en": "At least you'll keep the male customers away, like bug spray.",
+  "en": "At least you'll work as bug spray, keeping male customers off her.",
   "ps1": "S24_1-0423"
  },
  "明|いてッ！！なッ、なにすんだよッ！！": {
@@ -141988,11 +141988,11 @@
   "ps1": "S24_1-0572"
  },
  "若い男|人が目に見えないというのは、それをとらえて形として": {
-  "en": "\"Unseen\" only means you can't grasp it and give it form",
+  "en": "\"Unseen\" only means people can't grasp it and give it form",
   "ps1": "S24_1-0573"
  },
  "若い男|目の前に出す事ができないという事さ。": {
-  "en": "right here in front of them.",
+  "en": "right here in front of their eyes.",
   "ps1": "S24_1-0574"
  },
  "若い男|そのものの存在は理解してもそれを具現化できなければ": {
@@ -142292,7 +142292,7 @@
   "ps1": "S24_2-0002"
  },
  "京一|この先、このふたりに手を出すならこんなもんじゃ済まねェぜ。": {
-  "en": "Lay a hand on these two again, and you won't get off this easy.",
+  "en": "Touch these two again and you won't get off this easy.",
   "ps1": "S24_2-0003"
  },
  "チンピラたち|くッ…、くそッ…。": {
@@ -142356,7 +142356,7 @@
   "ps1": "S24_2-0025"
  },
  "京一|摩紀ちゃんに、よろしくな。料理旨かったぜ―――って。": {
-  "en": "Tell Maki-chan I said hi. And that her cooking was great--",
+  "en": "Give Maki-chan my best. Tell her the food was great--",
   "ps1": "S24_2-0026"
  },
  "明|じッ、自分でいえばいいじゃねェかッ。": {
@@ -142456,11 +142456,11 @@
   "ps1": "S24_2-0058"
  },
  "明|京一…京一兄ちゃんッ！！": {
-  "en": "Kyouichi... Kyouichi nii-chan!!",
+  "en": "Kyouichi... Kyouichi-niichan!!",
   "ps1": "S24_2-0059"
  },
  "明|俺、強くなるよッ！！京一兄ちゃんみたいに―――。": {
-  "en": "I'm gonna get strong!! Just like you, Kyouichi nii-chan--",
+  "en": "I'm gonna get strong!! Just like you, Kyouichi-niichan--",
   "ps1": "S24_2-0060"
  },
  "明|あッ…。": {
@@ -143280,7 +143280,7 @@
   "ps1": "S25_1-0233"
  },
  "|いずれにせよ、かっこ付きのという訳か…。": {
-  "en": "Either way, he's a <Transfer Student>, BRACKETS and all...",
+  "en": "Either way, he's a <Transfer Student>, capital letters and all...",
   "ps1": "S25_1-0234"
  },
  "|面白い…。しばらく様子を見てみる事にするか。": {
@@ -143324,7 +143324,7 @@
   "ps1": "S25_1-0253"
  },
  "マリア|フフフッ…、": {
-  "en": "Hee hee...",
+  "en": "Fufufu...",
   "ps1": "S25_1-0254"
  },
  "マリア|できれば、ふたりっきりでお話ししたいんです。": {
@@ -143392,7 +143392,7 @@
   "ps1": "S25_1-0273"
  },
  "マリア|フフフッ。犬神センセイがご執心の、あの建物です。": {
-  "en": "Hee hee. The building you're so OBSESSED with, Inugami-sensei.",
+  "en": "Fufufu. The building you're so OBSESSED with, Inugami-sensei.",
   "ps1": "S25_1-0275"
  },
  "マリア|そういえば、取り壊されるかもしれないんですってね…。": {
@@ -143424,7 +143424,7 @@
   "ps1": "S25_1-0284"
  },
  "マリア|フフフッ…。そんなに怖い顔しないで。": {
-  "en": "Hee hee... Don't make such a scary face.",
+  "en": "Fufufu... Don't make such a scary face.",
   "ps1": "S25_1-0285"
  },
  "マリア|ワタシはが欲しいだけ。": {
@@ -143444,7 +143444,7 @@
   "ps1": "S25_1-0289"
  },
  "マリア|フフフッ…。さァて、どうしようかしら。": {
-  "en": "Hee hee... Now, what shall I do?",
+  "en": "Fufufu... Now, what shall I do?",
   "ps1": "S25_1-0290"
  },
  "マリア|とりあえず、人間を根絶やしにするのも悪くないわね。": {
@@ -144248,7 +144248,7 @@
   "ps1": "S25_1-0623"
  },
  "マリア|――――――を聞くようだけど、": {
-  "en": "I know it's ------ to ask, but",
+  "en": "...I know it's an odd thing to ask, but",
   "ps1": "S25_1-0624"
  },
  "|やれやれ、何の話をしているかと思えば。だが、年頃の少年にする質問じゃない。": {
@@ -144316,7 +144316,7 @@
   "ps1": "S25_1-0666"
  },
  "|今おもえば、{pm}{pn}というこの少年が、": {
-  "en": "Now I wonder why this boy, {pn} {pm},",
+  "en": "Looking back, I might have realized why {pn} {pm}",
   "ps1": "S25_1-0668"
  },
  "|なぜ、これほどまでに俺の心を揺さぶるのか。": {
@@ -144324,7 +144324,7 @@
   "ps1": "S25_1-0669"
  },
  "|出会った時に、気付いても良かったかもしれない。": {
-  "en": "I might have realized it when we first met.",
+  "en": "when we first met.",
   "ps1": "S25_1-0670"
  },
  "犬神|それじゃ、今日の授業はここまでにする。": {
@@ -144612,7 +144612,7 @@
   "ps1": "S25_1-0753"
  },
  "天野|犬神さ…ん…？": {
-  "en": "Inugami... -san...?",
+  "en": "Inugami-sa... n...?",
   "ps1": "S25_1-0754"
  },
  "犬神|子供じゃないんだ、よく周りを見てから、行動するんだな。": {
@@ -144880,7 +144880,7 @@
   "ps1": "S25_1-0852"
  },
  "|不死身を誇る俺の身体も、この時期になら殺すことだってできるのだ。": {
-  "en": "Even this body of mine, proud of its immortality, can be killed at this time.",
+  "en": "Even my body, which nothing can kill any other time, can be killed now.",
   "ps1": "S25_1-0853"
  },
  "|最後の言葉は、{pm}と美しき女教師に向けた言葉だった。": {
@@ -145204,7 +145204,7 @@
   "ps1": "S25_1-0952"
  },
  "帯脇|ＳＨＵＵＵＵ―――．": {
-  "en": "SHUUUU--.",
+  "en": "SHUUUU--",
   "ps1": "S25_1-0953"
  },
  "天野|きッ、気をつけてッ！！こいつは―――。": {
@@ -145224,7 +145224,7 @@
   "ps1": "S25_1-0959"
  },
  "帯脇|ＳＹＨＡＡＡＡＡＡ．": {
-  "en": "SYHAAAAAA.",
+  "en": "SYHAAAAAA",
   "ps1": "S25_1-0960"
  },
  "犬神|憑依霊に、精神まで侵されているな。": {
@@ -145240,7 +145240,7 @@
   "ps1": "S25_1-0963"
  },
  "帯脇|ＫＳＹＡＡＡＡＡＡＡＨ．": {
-  "en": "KSYAAAAAAAH.",
+  "en": "KSYAAAAAAAH",
   "ps1": "S25_1-0964"
  },
  "犬神|退がっていろ。": {
@@ -145268,15 +145268,15 @@
   "ps1": "S25_2-0002"
  },
  "犬神|帰るがいい。お前が棲む世界へ―――。": {
-  "en": "Go back, then. To the world where you dwell--.",
+  "en": "Go back, then. To the world where you dwell--",
   "ps1": "S25_2-0003"
  },
  "帯脇|ＲＹＥＥＥＥＥＥ．": {
-  "en": "RYEEEEEE.",
+  "en": "RYEEEEEE",
   "ps1": "S25_2-0004"
  },
  "帯脇|ＧＹＡＡＡＡＡＡＡＨ．": {
-  "en": "GYAAAAAAAH.",
+  "en": "GYAAAAAAAH",
   "ps1": "S25_2-0005"
  },
  "天野|犬神さん…。": {
@@ -145284,7 +145284,7 @@
   "ps1": "S25_2-0007"
  },
  "天野|あなた、やっぱり―――。": {
-  "en": "So you really are--.",
+  "en": "So you really are--",
   "ps1": "S25_2-0010"
  },
  "|俺は、何もいわず、コートに着いた泥を２・３回払った。": {
@@ -145292,7 +145292,7 @@
   "ps1": "S25_2-0011"
  },
  "犬神|俺は、あの真神学園を護るために、この新宿にいる。": {
-  "en": "I'm in this town to protect that school, Magami Academy.",
+  "en": "I'm in this city to protect that school, Magami Academy.",
   "ps1": "S25_2-0013"
  },
  "犬神|それ以外の目的はない。": {
@@ -145360,7 +145360,7 @@
   "ps1": "S25_2-0034"
  },
  "|所詮、人間か―――。欲望には、勝てなかったか。": {
-  "en": "Only human, after all--. She couldn't beat her desire.",
+  "en": "Only human, after all-- she couldn't beat her desire.",
   "ps1": "S25_2-0036"
  },
  "犬神|書きたいなら書けばいいさ。誰も信じやしない。": {
@@ -145380,11 +145380,11 @@
   "ps1": "S25_2-0042"
  },
  "|君も――――――、": {
-  "en": "You too--,",
+  "en": "You too--",
   "ps1": "S25_2-0043"
  },
  "|俺も――――――。": {
-  "en": "and me too--.",
+  "en": "and me too--",
   "ps1": "S25_2-0044"
  },
  "天野|待ってッ！！": {
@@ -145420,7 +145420,7 @@
   "ps1": "S25_2-0055"
  },
  "天野|あなたのそので助けてあげて―――。": {
-  "en": "Use that <Power> of yours to help them--.",
+  "en": "Use that <Power> of yours to help them--",
   "ps1": "S25_2-0056"
  },
  "天野|あなたの生徒たちを。": {
@@ -145492,7 +145492,7 @@
   "ps1": "S25_2-0077"
  },
  "|あの女の瞳が―――。": {
-  "en": "That woman's eyes--.",
+  "en": "That woman's eyes--",
   "ps1": "S25_2-0078"
  },
  "犬神|はははッ…。": {
@@ -145524,11 +145524,11 @@
   "ps1": "S25_2-0087"
  },
  "|獣たちより、その心は脆く、壊れ易い―――。": {
-  "en": "Their hearts are frailer than a beast's, easily broken--.",
+  "en": "Their hearts are frailer than a beast's, easily broken--",
   "ps1": "S25_2-0088"
  },
  "|だが――――――、": {
-  "en": "And yet--,",
+  "en": "And yet--",
   "ps1": "S25_2-0089"
  },
  "|他のどの動物よりも、やさしく、勇敢な面を、もっている。": {
@@ -145544,7 +145544,7 @@
   "ps1": "S25_2-0092"
  },
  "犬神|そういえば、この間の約束、まだだったな…。": {
-  "en": "That reminds me, that promise the other day still stands...",
+  "en": "That reminds me, we never did keep that promise from the other day...",
   "ps1": "S25_2-0093"
  },
  "天野|え…。": {
@@ -145604,7 +145604,7 @@
   "ps1": "S25_2-0108"
  },
  "|まるで、この東京を見護るかの様に―――。": {
-  "en": "As if watching over this Tokyo--.",
+  "en": "As if watching over this Tokyo--",
   "ps1": "S25_2-0109"
  },
  "|３―Ｃ教室―――卒業式当日": {
@@ -145628,7 +145628,7 @@
   "ps1": "S26_1-0006"
  },
  "京一|じゃ、美里と一緒か。": {
-  "en": "Then you'll be with Misato.",
+  "en": "Same as Misato, then.",
   "ps1": "S26_1-0008"
  },
  "京一|あいつも大学進学だっていってたからな。": {
@@ -145808,11 +145808,11 @@
   "ps1": "S26_1-0068"
  },
  "美里|私たち―――、": {
-  "en": "We--",
+  "en": "To our--",
   "ps1": "S26_1-0069"
  },
  "美里|真神学園の卒業式に――――――。": {
-  "en": "to the Magami Academy graduation ceremony----",
+  "en": "graduation ceremony at Magami Academy----",
   "ps1": "S26_1-0070"
  },
  "京一|お前なァ…、真面目に答えろよ。": {
@@ -145880,7 +145880,7 @@
   "ps1": "S26_1-0088"
  },
  "杏子|真神学園最後の良心、シッポマデ・アン子と―――、": {
-  "en": "the last conscience of Magami Academy, Anko Filled-to-the-Tail, and--",
+  "en": "the last conscience of Magami Academy, Anko, Bean-Paste-to-the-Tail, and--",
   "ps1": "S26_1-0089"
  },
  "裏密|魔界の愛の伝導師～、ミサちゃんがお送りします～。": {
@@ -146176,7 +146176,7 @@
   "ps1": "S26_2-0018"
  },
  "美里|それだけでいいんだって思えなくなって…。": {
-  "en": "that I couldn't believe that alone was enough anymore...",
+  "en": "that it stopped feeling like enough...",
   "ps1": "S26_2-0019"
  },
  "美里|私…あなたが好き。": {
@@ -146192,7 +146192,7 @@
   "ps1": "S26_2-0025"
  },
  "美里|はじめて…知りました。": {
-  "en": "I learned it... for the first time.",
+  "en": "I never knew... until now.",
   "ps1": "S26_2-0026"
  },
  "美里|私、いっしょうけんめい…歩きます。": {
@@ -146328,11 +146328,11 @@
   "ps1": "S26_2-0080"
  },
  "小蒔|卒業したら、みんなバラバラになっちゃうんだ。": {
-  "en": "Once we graduate, everyone's gonna go their separate ways.",
+  "en": "Once we graduate, everyone's going to go their separate ways.",
   "ps1": "S26_2-0081"
  },
  "小蒔|なんか、寂しいよね…。": {
-  "en": "It's kinda lonely, huh...",
+  "en": "It's a little lonely, huh...",
   "ps1": "S26_2-0082"
  },
  "小蒔|…あッ、あのさ、": {

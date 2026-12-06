@@ -2,6 +2,11 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
+- **Done (2026-12-06, Codex review):** "babes"/"older girls" -> nee-chan(s) everywhere (D35, 41 lines). Codex
+  reviewed S01-S03, S13, S18, S24-S26 (logs `work/qa/codex_review*.tsv`): 20 edits, 10 kept (S13_2-0110,
+  S18_1-0481/1613, El = him S18_3-0110 + TALK-17-06-37, Alan "prison" malapropism TALK-17-10-37, S25_1-0668/0670,
+  S26_1-0069/0070), 10 reverted. S26 quiz + S18_2 method names settled (D37); tm_ps1.json re-exported (was stale
+  since 11-15). Open: S18_1-0240 (Codex unsure, unreviewed). check.py ok; not built since.
 
 - **Done (2026-12-06, review notes, pictures):** SYSTEM.ARC@0x4c800 logo kept Japanese (D36); SYSTEM.ARC@0x991000
   help page letters set by a real VWF (`vwf` key: ink width + 1 px; opt-in, the font's own hinted advances glued
