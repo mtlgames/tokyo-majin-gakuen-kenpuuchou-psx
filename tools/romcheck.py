@@ -196,6 +196,7 @@ def writer_regions():
         'statlabels': [f(sl.ADDR_RANGE, 5), f(sl.ADDR_RESIST, 5), f(sl.MARKS_LUI, 8), f(sl.LABEL_U, 4)],
         'blood': [f(build.BLOOD_TABLE, 4 * len(build.BLOOD_OLD)), f(0x8002DE10, 8)],
         'map menu widths': [f(exe.MAP_MENU_WIDTHS, len(exe.MAP_MENU))],
+        'chapter label': [f(0x80103C88, 3)],
         'EXE_PATCH': [f(a, 4) for a, _, _ in build.EXE_PATCH],
         'pair glyphs': [],
         'namepairs.asm': np,

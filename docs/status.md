@@ -2,6 +2,14 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
+- **Done (2026-12-06, bug):** status screen Select (map record, 0x80034F00): its scratch text (VRAM x 0x280,
+  y 48-107) overwrote the D27 header name at y 64 -> name moved to y 128 (build.py EXE_PATCH, VRAM dumps
+  `work/qa/vd0000`/`vd0001`). "Retry" -> "Retries" (blit is 4 cells; 3 left a stale cell "Sa"). 第N話 -> "Ch 1"
+  (第 = "Ch" pair, build.py "chapter label"; 話 ""; lint allows "" on EXE ids). Map menu (Unit List..Retry): all
+  rows share the widest label's width -> left-aligned, centred block. SEEN: `work/play/sel2` 0007 (cold-boot
+  fresh_formation), menu via RAM poke on 01_battle-fresh (`work/play/bm60`). "?" over "1" left of names: original
+  UI (D42, kept).
+
 - **Done (2026-12-06, guide archive):** `docs/extras.zip` (83.1 MB decimal) contains only
   `perfect-guide.pdf` (88.9 MB). ZIP integrity and SHA-256 equality with the validated smaller PDF checked.
   Both standalone guide PDFs removed at the user's request (D40). Searchable text and all 99 pages

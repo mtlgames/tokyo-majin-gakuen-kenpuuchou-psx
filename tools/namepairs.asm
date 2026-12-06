@@ -550,7 +550,7 @@ exp_wide:                       ; args and stack as 0x8004E83C (reads 0x10(sp) a
     .error "long_draw12 overruns its buffer"
 .endif
 
-; Status screen header (D27; build.py EXE_PATCH points its caption at VRAM y 64): one row "given surname", like the
+; Status screen header (D27; build.py EXE_PATCH points its caption at VRAM y 128): one row "given surname", like the
 ; Japanese's two side-by-side names. STATTAB (build.status_names): 26 u16 LE offsets from STATTAB (0 = the typed
 ; name), then the NUL-terminated names. The hero's "surname　given" from 0x80041664 is reordered into STATBUF.
 ; stat_str only picks the string (stat_draw, in the UL run, draws it; the unit list's scrolling name uses it too).

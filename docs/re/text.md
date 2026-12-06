@@ -97,7 +97,8 @@ op 0/10/11/12 (4 B), op 9 (12 B), op 5 = `u16 0, u32 target` (8 B), target = off
   writes surname (+1), or given (+8) when record +0x2E bit 0x80, 8-px font into VRAM slots of 6 halfwords (24 px,
   3 cells) at x 0x280 + 6*(col + 2*(i%2)), y 0x30 + 11*(i/2); width*8 kept at plate +0x40. Plate callback
   `0x80031E78` (plate 104 x 13 px): name sprite centred in x+9..x+33 row 1, HP icon at x+32, numbers x+40, icons
-  x+84 / numbers x+92; row 2: level x+1, fist icon x+32 (the name, 11 px tall, spans both rows, so its slot
+  x+84 / numbers x+92; row 1 x+1 (0x80031FE0): record +0x198 (schedule + 1) != 0 -> 7x7 activity icon (0x80021100,
+  u (n-1)*8, v 0xF0), 0 -> " ?" (0x80103C08, 6-px font; not the hero); row 2: level x+1 ("%2d", 0x80103C0C), fist icon x+32 (the name, 11 px tall, spans both rows, so its slot
   can't grow past x+32). Card flag: record +0x2E bit 0x80 = given name (ids 1, 4, 12, 13, 24; static, read from
   RAM). D23 wide cards (`namepairs.asm`, replaces the D22 24 px strips): plates 104 -> 136 px (card setup
   `0x8002B4FC`: plate w at 0x8002B5C0/E4, column step 0xC8 -> 0xA8 at 0x8002B6A8, stone texture u % 64), stats

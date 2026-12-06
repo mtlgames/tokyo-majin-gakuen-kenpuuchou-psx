@@ -62,10 +62,11 @@ EXE_PATCH = [
     (0x8002B968, 0xA7A00022, 0xA7B30022),   # sh zero, 0x22(sp)   -> sh s3, 0x22(sp)     sprite v
     (0x8002BA10, 0xA7B30026, 0x00000000),   # sh s3, 0x26(sp)     -> nop             club h stays 11 (glyph draw sets it)
     # Status screen header (D27): the name is the caption above, drawn at VRAM (0x280, 0) and blitted 84x11 (its
-    # first row, the surname only; row 2 at y 12 is the equipment name's slot). Now drawn at (0x280, 64) (free on
-    # this screen: VRAM dump), where namepairs.asm stat_draw writes one row "given surname" (status_names), blitted
+    # first row, the surname only; row 2 at y 12 is the equipment name's slot). Now drawn at (0x280, 128) (free on
+    # this screen and its Select map-record overlay, which renders at y 48-107: VRAM dumps work/qa/vd0000, vd0001),
+    # where namepairs.asm stat_draw writes one row "given surname" (status_names), blitted
     # STATUS_PX wide in the middle of the box. The half-width-kana readings over it are dropped.
-    (0x8002DBA0, 0xA7A00022, 0x24020040),   # sh zero, 0x22(sp)   -> addiu v0, zero, 64  caption VRAM y
+    (0x8002DBA0, 0xA7A00022, 0x24020080),   # sh zero, 0x22(sp)   -> addiu v0, zero, 128 caption VRAM y
     (0x8002DBA4, 0xA7A00024, 0xA7A20022),   # sh zero, 0x24(sp)   -> sh v0, 0x22(sp)     (w, h: set by 0x80041664)
     (0x8002DBA8, 0xA7A00026, 0x24060010),   # sh zero, 0x26(sp)   -> addiu a2, zero, 16  ClearImage w = a2*7/4 = 28
                                             # halfwords (112 px; a2 was inherited: 84 px, a longer name's tail stayed)
@@ -74,7 +75,7 @@ EXE_PATCH = [
     (0x8002DD20, 0x24020054, 0x3C02000B),   # addiu v0, zero, 0x54 -> lui v0, 11     sprite RECT {u 0, v 64, w 108, h 11}
     (0x8002DD24, 0xA7A20024, 0x3442006C),   # sh v0, 0x24(sp)     -> ori v0, v0, 108 (STATUS_PX)
     (0x8002DD28, 0x2402000B, 0xAFA20024),   # addiu v0, zero, 11  -> sw v0, 0x24(sp)     w, h
-    (0x8002DD2C, 0xA7A00020, 0x3C020040),   # sh zero, 0x20(sp)   -> lui v0, 0x40
+    (0x8002DD2C, 0xA7A00020, 0x3C020080),   # sh zero, 0x20(sp)   -> lui v0, 0x80
     (0x8002DD30, 0xA7A00022, 0xAFA20020),   # sh zero, 0x22(sp)   -> sw v0, 0x20(sp)     u, v
     (0x8002DD38, 0xA7A20026, 0x00000000),   # sh v0, 0x26(sp)     -> nop (delay slot of jal GetTPage)
     (0x8002DD40, 0x26650007, 0x26650003),   # addiu a1, s3, 7     -> s3 + 3          name y (box shows s3-2..s3+19)
@@ -419,6 +420,10 @@ def _all():
                                                                             # before the spare
                                                                             # glyphs go to strings
     emo = [glyphs.pair_code(r) for r in emotions.ROWS]
+    # Status Select map record (0x80034F00): 第 + 2-digit number + 話 -> "Ch" + " 1" (話, EXE-80103C8C, is "").
+    # 第 is a 3-byte inline copy (not an extracted string), so it gets its pair code here.
+    chap = glyphs.encode('Ch')
+    assert len(chap) == 2
     import statlabels
     marks = [glyphs.pair_code(g) for g in statlabels.GLYPHS]
     # pair-pool glyphs no pair took this build hold relocated strings (the EXE string pools are full)
@@ -451,13 +456,16 @@ def _all():
     diffed(font.ORIG, 'exe strings')
     assert len(glyphs.PAIRS) == pairs, 'a pair code was taken after its glyph slot went to EXE strings'
     emotions.patch(exe, emo)
-    # map menu (0x8003E88C): each row blits this many px of its label, centred in 72; 集合し showed only 集合
+    # map menu (0x8003E88C): each row blits this many px of its label, centred in 72; 集合し showed only 集合.
+    # One width for every row (the widest label's) left-aligns the labels as a centred block: per-row centring
+    # went ragged, as pair cells end in a half-empty cell or a space.
+    menu_w = min(72, max((len(new[mid]) // 2 * 12 for mid in exe_str.MAP_MENU if mid in new), default=0))
     for i, mid in enumerate(exe_str.MAP_MENU):
         if mid in new:
-            font.put(exe, exe_str.MAP_MENU_WIDTHS - font.EXE_BASE + i, bytes([min(72, len(new[mid]) // 2 * 12)]),
-                     'map menu widths')
+            font.put(exe, exe_str.MAP_MENU_WIDTHS - font.EXE_BASE + i, bytes([menu_w]), 'map menu widths')
     for addr, old, new in EXE_PATCH:
         font.put(exe, addr - font.EXE_BASE, new.to_bytes(4, 'little'), 'EXE_PATCH', expect=old.to_bytes(4, 'little'))
+    font.put(exe, 0x80103C88 - font.EXE_BASE, chap + b'\0', 'chapter label', expect='第\0'.encode('cp932'))
     blood(exe, blood_slots)
     statlabels.patch(exe, marks, mark_slots)
     for pair, ch in glyphs.PAIRS.items():

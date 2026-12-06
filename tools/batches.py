@@ -259,6 +259,8 @@ def check(name, current=False):
         if i not in out or i not in byid:     # not in byid: no longer translated (exe.SPEAKERS, filled by the build)
             continue
         m, en = byid[i], out[i].replace('\\n', '\n')
+        if en == '' and i.startswith('EXE-'):   # build.py: "" blanks an EXE label (話 after "Ch 1")
+            continue
         if not en.strip():
             errs.append(f'{i}: empty')
             continue
