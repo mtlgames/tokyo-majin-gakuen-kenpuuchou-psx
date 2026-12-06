@@ -2,6 +2,18 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
+- **Done (2026-12-06, Perfect Guide images):** all 99 `work/ref/perfect-guide-hires` scans typeset from
+  `work/ref/perfect-guide-en.md`; 99 original-resolution PNGs (~514 MiB) and audits in
+  `work/ref/perfect-guide-hires-en`. D38 permits fit rephrasing and Python typesetting. Rebuild:
+  `python -X utf8 tools/guide_typeset.py` (73 JSON layouts) and `python -X utf8 tools/guide_characters.py`
+  (26 profiles). Layouts in `work/ref/guide-layout/pages`; reviewed previews/verdicts in `work/ref/guide-layout`.
+  All 99 source/translation/renderer hashes and dimensions checked; zero text overflow or changed pixels
+  outside declared rectangles. All pages visually reviewed. Equipment/item table coverage: 3,414 cells;
+  character numeric/area cells: 1,872. Original character diagrams independently verified pixel-identical.
+  Gameplay kanji on p6–7 retained with English keys; unprovided decorative/illegible scenery text remains.
+  AI cover trial retained separately under `guide-layout`, not among final PNGs. `tools/check.py` passes;
+  ROM check skips the already-stale game build (this work changes no game data).
+
 - **Done (2026-12-06, Codex review):** "babes"/"older girls" -> nee-chan(s) everywhere (D35, 41 lines). Codex
   reviewed S01-S03, S13, S18, S24-S26 (logs `work/qa/codex_review*.tsv`): 20 edits, 10 kept (S13_2-0110,
   S18_1-0481/1613, El = him S18_3-0110 + TALK-17-06-37, Alan "prison" malapropism TALK-17-10-37, S25_1-0668/0670,
