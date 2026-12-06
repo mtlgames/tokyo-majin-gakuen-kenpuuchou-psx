@@ -2,21 +2,27 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Done (2026-12-06, smaller guide PDF):** `docs/perfect-guide-en-small.pdf` is 88.9 MB (decimal),
+- **Done (2026-12-06, guide archive):** `docs/extras.zip` (83.1 MB decimal) contains only
+  `perfect-guide.pdf` (88.9 MB). ZIP integrity and SHA-256 equality with the validated smaller PDF checked.
+  Both standalone guide PDFs removed at the user's request (D40). Searchable text and all 99 pages
+  are preserved unchanged inside the archive. Archive committed at the user's request; not published.
+
+- **Done (2026-12-06, smaller guide PDF):** the compressed guide is 88.9 MB (decimal),
   below the user's 100 MB limit (D39). All 99 pages use JPEG quality 84, 4:4:4 color and a 3000-pixel
   long edge. Text content/positions, 99 bookmarks and page labels match the lossless master exactly;
   searches pass on every page. Dense-table, character and walkthrough previews checked for readability.
-  Rebuild: `python -X utf8 tools/guide_pdf_small.py`; report/previews: `work/qa/guide-pdf-small`.
-  Master retained. Both PDFs are local deliverables, not committed or published; public distribution
-  has not been cleared with the book/art rights holders.
+  Rebuild the master first with `python -X utf8 tools/guide_pdf.py`, then run
+  `python -X utf8 tools/guide_pdf_small.py`; report/previews: `work/qa/guide-pdf-small`.
+  Public distribution has not been cleared with the book/art rights holders.
 
-- **Done (2026-12-06, searchable guide PDF):** `docs/perfect-guide-en.pdf` (99 pages, 514.6 MiB),
+- **Done (2026-12-06, searchable guide PDF):** generated lossless master (99 pages, 514.6 MiB),
   with lossless original-resolution English images, aligned invisible text, 99 bookmarks and printed-page labels.
   Rebuild: `python -X utf8 tools/guide_pdf.py`; validate: append `--validate-only`. Uses PyMuPDF (local install
   in `work/guide-pdf-deps`). All 9,433 text lines extract correctly; searches tested on all 99 pages, including
   hyphens and retained gameplay kanji. Embedded PNG image payloads verified byte-identical to all 99 inputs.
   QA report/previews: `work/qa/guide-pdf`. Explicit ToUnicode maps prevent font aliases turning ordinary
-  hyphens into soft hyphens and breaking searches. PDF is a local deliverable; not committed or published.
+  hyphens into soft hyphens and breaking searches. Standalone master later removed per D40; rebuildable
+  from the retained original-resolution English images and layouts.
 
 - **Done (2026-12-06, Perfect Guide images):** all 99 `work/ref/perfect-guide-hires` scans typeset from
   `work/ref/perfect-guide-en.md`; 99 original-resolution PNGs (~514 MiB) and audits in
