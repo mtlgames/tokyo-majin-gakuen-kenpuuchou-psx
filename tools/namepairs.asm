@@ -90,6 +90,24 @@ decode:
     jr      ra
     mfhi    v1
 
+page_mark:                      ; D45 cards: "1/2" / "2/2" right of the last card (6-px font 0x80026BF0), s1 = OT
+    lh      t0, 0x15E8(gp)      ; cursor column = page - 1
+    la      a2, @@pages
+    sll     t0, t0, 2
+    addu    a2, a2, t0
+    addiu   a0, zero, 148
+    addiu   a1, zero, 212
+    move    a3, zero
+    addiu   t0, zero, 7
+    sw      t0, 0x10(sp)
+    jal     0x80026BF0          ; (x, y, str, 0, 7, OT) as the stat strip calls it
+    sw      s1, 0x14(sp)
+    j       0x80032450          ; 0x8003230C epilogue
+    nop
+@@pages:
+    .asciiz "1/2"
+    .asciiz "2/2"
+
 .if . > REGION + 902
     .error "namepairs glyph code overruns the data run"
 .endif
@@ -296,11 +314,66 @@ LONGTAB equ LONG + 256
     sra     v0, v0, 6
     sll     v0, v0, 6
 .org 0x8002B6A8
-    addiu   s6, s6, 0xA8        ; column step 0xC8
-; OT (ClearOTagR, s6 = entry 1): the portrait went in entry 51, under the cards (entry 1, added after it, so
-; drawn under it); now entry 1 too. The caption and club name (entry 1, inside the portrait) move to entry 0.
-.org 0x8002B8CC
-    addiu   v0, s6, 0           ; addiu v0, s6, 0xC8
+    addiu   s6, s6, 0           ; column step 0xC8 (D45: one column, the cursor's; Left / Right flip it)
+; D45: draw only the cursor column's 13 plates (0x8003230C draw branch; plates 0x48 B, column 1 from plate 13).
+; Hidden plates skip their slide-in step too and play it on the first flip.
+.org 0x80032410
+    lw      s2, 0x15F0(gp)      ; plates
+    lh      v0, 0x15E8(gp)      ; cursor column
+    addiu   s0, zero, 13
+    beqz    v0, @@plate
+    nop
+    addiu   s2, s2, 13 * 0x48
+@@plate:
+    move    a0, s2
+    lui     a1, 0x8003
+    addiu   a1, a1, 0x1E78
+    jal     0x8001F950
+    move    a2, s1
+    addiu   s0, s0, -1
+    bnez    s0, @@plate
+    addiu   s2, s2, 0x48
+    j       page_mark           ; then 0x80032450 (epilogue)
+    nop
+; D45: Plan / Stat / Back menu (state 1) and the activity panel (state 3) sat in the old column gap (x 0x73,
+; 90 px); now centred over the portrait in the free right half (x 144-320): +72 px.
+.org 0x8002C0C8
+    addiu   s5, zero, 0x77 + 72 ; menu labels
+.org 0x8002C15C
+    addiu   a0, a0, 0x76 + 72   ; menu highlight
+.org 0x8002C160
+    addiu   a0, zero, 0x73 + 72 ; menu box
+.org 0x8002C39C
+    addiu   a1, zero, 0x76 + 72 ; L1 icon
+.org 0x8002C3AC
+    addiu   a1, zero, 0xBB + 72 ; R1 icon
+.org 0x8002C4D0
+    addiu   s5, zero, 0x7B + 72 ; activity labels
+    addiu   s4, zero, 0x73 + 72 ; activity icons
+.org 0x8002C598
+    addiu   a0, a0, 0x74 + 72   ; activity highlight
+    addiu   a0, zero, 0x73 + 72 ; activity box
+; the stat-change strip under it (y 0x2F..): every x is an "addiu a0, zero, x"
+.macro shift_a0, addr, x
+.org addr
+    addiu   a0, zero, x + 72
+.endmacro
+shift_a0 0x8002C62C, 0x75       ; activity name
+shift_a0 0x8002C66C, 0x87       ; stat icons
+shift_a0 0x8002C690, 0xB7
+shift_a0 0x8002C6B4, 0x87
+shift_a0 0x8002C6DC, 0x9F
+shift_a0 0x8002C710, 0xB7
+shift_a0 0x8002C734, 0x90       ; +n / -n values
+shift_a0 0x8002C780, 0xC0
+shift_a0 0x8002C7CC, 0x90
+shift_a0 0x8002C818, 0xA8
+shift_a0 0x8002C864, 0xC0
+shift_a0 0x8002C8B0, 0x73       ; strip box
+; OT (ClearOTagR, s6 = entry 1): the portrait stays in its entry 51 (0x8002B8CC addiu v0, s6, 0xC8). D23 had
+; moved it to entry 1 over the cards, which also put it over the chat text; with D45 it no longer meets the cards.
+; The caption and club name (entry 1, inside the portrait) move to entry 0.
+.org 0x8002B8D0
     jal     portrait_at         ; jal 0x800328F4 (portrait at x 0x70)
 .org 0x8002B93C
     jal     caption_mid         ; move s2, v0
@@ -456,27 +529,17 @@ name12:                         ; t0 = the character record
     jr      ra
     addiu   sp, sp, 8
 
-portrait_at:                    ; a0 = portrait x: right of the left column (cursor there) or left of the right one
-    lh      t0, 0x15E8(gp)      ; cursor column
-    addiu   a0, zero, 152
-    beqz    t0, @@go
-    nop
-    addiu   a0, zero, 72
-@@go:
+PORTRAIT_X equ 184             ; D45: centred in the free right half (x 144-320), the cards' column is always left
+
+portrait_at:                    ; a0 = portrait x
     j       0x800328F4
-    nop
+    addiu   a0, zero, PORTRAIT_X
 
 caption_mid:                    ; s4 = 2 * the portrait's centre x (caption and club name centre on it)
     addiu   t0, s6, -4          ; OT entry 0 for both sprite copies (7-arg calls only read sp+0x18)
     sw      t0, 0x18(sp)
-    lh      t0, 0x15E8(gp)
-    addiu   s4, zero, 2 * (152 + 48)
-    beqz    t0, @@ret
-    nop
-    addiu   s4, zero, 2 * (72 + 48)
-@@ret:
     jr      ra
-    nop
+    addiu   s4, zero, 2 * (PORTRAIT_X + 48)
 .if . > CARDTAB
     .error "card code overruns its table"
 .endif

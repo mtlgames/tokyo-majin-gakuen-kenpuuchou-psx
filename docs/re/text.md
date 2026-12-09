@@ -75,6 +75,8 @@ op 0/10/11/12 (4 B), op 9 (12 B), op 5 = `u16 0, u32 target` (8 B), target = off
 - **Character table** - verified (warp with party, schedule screen lists them; chat opens): `[0x80105454]`
   (0x80145B5C), 26 entries of 0x19C, id at +0x59 (0 hero, 1 京一 ... 25 比良坂), name SJIS at +1, byte +0 bit 0x80 =
   in party (played state: 0x90; 0x10 unknown), +0x198 = chosen schedule + 1. Schedule code 0x8002C93C (EXE).
+  Stats (2026-12-09, status screen vs dump + EXE clamps): +0x36 max HP u16 (999), +0x18E HP, +0x39 / +0x3A (255),
+  +0x38 (5-99), +0x3B AP (99), +0x58 level, +0x5B EXP (level-up at 100). Join = 0x8004A7A0 (levels to party avg).
 - **Schedule screen** (route): circle (予定), circle, down to the member, L1/R1 pick the activity (L1 once from 部 =
   話), circle; the chat opens ~300 frames later. Chat choices: circle picks.
 - **EVENT.ARC**: 86 entries, one bare block each: technique table (entry 0: name + half-width-kana reading, ids
@@ -107,6 +109,15 @@ op 0/10/11/12 (4 B), op 9 (12 B), op 5 = `u16 0, u32 target` (8 B), target = off
   slot, 0x8002B588 / 0x8003237C). Formation help box (state 0, jump table 0x800111C4 -> 0x8002BA50): forced units
   (record flags & 0x90) get tags at 0x8002BE04 (8-px names, VRAM 0x1C0 + u/4, y 0x124; 28 px plates, 6 a row); D24
   draws them with card_name (tag_name) in 58 px plates, 4 a row, box 256 px at x 32. On the cards, a name over 54 px shows the other name; the hero keeps the typed record.
+  D45 (one column, 2026-12-09): column step 0 (0x8002B6A8), the draw branch 0x80032410 draws only plates
+  13*col..+12 (col = 0x80105040) then `page_mark` ("1/2", 0x80026BF0 at 148,212); unseen plates skip their slide-in
+  until first shown. Fixed-x boxes +72: state 1 menu (0x8002C0C8/15C/160), state 3 panel (L1/R1 0x8002C39C/3AC,
+  0x8002C4D0/4D4/598/59C) and its stat strip (y 0x2F, the `shift_a0` list 0x8002C62C..8B0). Portrait x 184 always,
+  back in its original OT entry 51: D23's entry 1 drew it over the chat text (chat runs inside 0x80032AEC, state 6).
+  Chat hang (not a bug of ours): TALK.ARC entry = interval (chapter - 1), block = character id - 1; entry 0 has
+  Kyouichi only, so Talk with a member who joined early (warp --party, test cards) runs a missing block forever.
+  Plate object (0x48 B, 0x8001F7D0): +0 target rect, +8 current rect (drawn; culled at x > 320), +0x18 duration,
+  +0x1C elapsed, +0x38 record, +0x3C VRAM name slot; 0x8001FC18 steps it. Old text below (before D45):
   Portrait (`0x800328F4`, 96 px) and caption/club centre (s4 at 0x8002B93C) follow the cursor column
   (`0x80105040` = gp+0x15E8): x 152 when the cursor is in the left column, 72 in the right. OT (ClearOTagR,
   s6 = entry 1 = cards): portrait 51 -> 1 (0x8002B8CC; added before the cards, so drawn over them), caption and

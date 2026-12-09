@@ -2,6 +2,24 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
+- **Done (2026-12-09, D45 one-column unit list):** schedule + formation unit list show only the cursor's column
+  (13 cards, x 8), Left / Right flip pages, "1/2" / "2/2" marker; Plan/Stat/Back menu, activity panel + stat strip,
+  portrait and caption moved to the free right half (namepairs.asm, docs/re/text.md). SEEN: cold boot of the build
+  with `work/cards/maxstats.mcd` -> Schedule, both pages, panel, portraits (`work/qa/mcdval3`); formation from
+  01_formation-fresh (`work/qa/form1`). Chat text was hidden under the portrait since D23 (portrait OT entry 1):
+  portrait back to entry 51, SEEN full text (`work/qa/t21_fix`). User's "Talk freezes": test-card artifact (the
+  ch 1 interval has Kyouichi's chat only, docs/re/text.md); new card `work/cards/maxstats21.mcd` (disc 2, ch 21
+  interval, all 25 chats) SEEN: cold boot, Talk on page 2 (`work/qa/ms21val`). New `tools/debug/exe_refresh.py`: pokes the current build's EXE into an old
+  savestate (run with emu.py --debugger: the JIT keeps old code blocks otherwise). Remake the cards? Not needed (no
+  name change). Not checked: real formation before a battle with a full roster (only RAM-poked party), small
+  party where page 2 is empty (shows empty plates, as the original's right column did).
+
+- **Done (2026-12-09, playtest cards):** `tools/debug/cards.py` -> `work/cards/schedule.mcd` (ch 1->2 interval,
+  party of 5) and `work/cards/maxstats.mcd` (same + all 26 in party, Lv 99, HP 999, stats 255/255/99/99 via
+  `maxstats.lua`), written by the game's own Save on build of 2026-12-09. SEEN: cold boot auto-loads, Start skips
+  OP + narration -> interval menu -> Schedule (`work/cards` run dirs). Remake after builds (names in pair codes).
+  Not checked: 3-digit stats on the unit plates look tight (999/999, 255) on maxstats.
+
 - **Done (2026-12-06, bug):** status screen Select (map record, 0x80034F00): its scratch text (VRAM x 0x280,
   y 48-107) overwrote the D27 header name at y 64 -> name moved to y 128 (build.py EXE_PATCH, VRAM dumps
   `work/qa/vd0000`/`vd0001`). "Retry" -> "Retries" (blit is 4 cells; 3 left a stale cell "Sa"). 第N話 -> "Ch 1"
