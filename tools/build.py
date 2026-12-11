@@ -133,6 +133,14 @@ EXE_PATCH = [
     (0x8002DD94, 0x26840070, 0x26840076),   # addiu a0, s4, 0x70  -> 0x76            date x (both paths)
     (0x8002DDA8, 0x26840070, 0x26840076),
     (0x8002DDE4, 0x26840082, 0x2684006A),   # addiu a0, s4, 0x82  -> 0x6a            blood x
+    # Skill learned (0x8004F5B0): 「 + name + 」を覚えた！！ -> EXE-80016CB8 ("Learned ") + name. An odd-length name ends
+    # on a half-empty pair, so any text after it showed a gap ('Hakkei " learned!!', playtest 2026-12-11). strcpy
+    # keeps a2 (the name's offset).
+    (0x8004F610, 0x87820D38, 0x27A40030),   # lh v0, 0xd38(gp)    -> addiu a0, sp, 0x30
+    (0x8004F614, 0x83830D3A, 0x3C058001),   # lb v1, 0xd3a(gp)    -> lui a1, 0x8001
+    (0x8004F618, 0xA7A20030, 0x0C02CAAA),   # sh v0, 0x30(sp)     -> jal strcpy
+    (0x8004F61C, 0xA3A30032, 0x24A56CB8),   # sb v1, 0x32(sp)     -> addiu a1, a1, 0x6cb8
+    (0x8004F654, 0x0C02CA62, 0x00000000),   # jal strcat (suffix) -> nop
 ]
 # blood strings (table 0x800F6504 by type, 4 = unknown via lui/addiu at 0x8002DE10): " B型" -> " Type B"
 BLOOD = (' Type A', ' Type B', ' Type O', 'Type AB', ' Type ?')
@@ -182,7 +190,7 @@ def name_pairs(exe: bytearray, captions: bytes, cards: bytes, status: bytes, spl
                         '-equ', 'REGION', hex(font.NAME_REGION), '-equ', 'CODE', hex(font.NAME_CODE),
                         '-equ', 'LONG', hex(font.LONG_REGION), '-equ', 'CARDS', hex(font.CARD_REGION),
                         '-equ', 'STAT', hex(font.STAT_REGION), '-equ', 'UL', hex(font.UL_REGION),
-                        '-temp', ROOT / 'build/namepairs.lst'],
+                        '-equ', 'DIGITS', hex(font.DIGIT_REGION), '-temp', ROOT / 'build/namepairs.lst'],
                        capture_output=True, text=True)
     assert r.returncode == 0 and 'warning' not in r.stdout + r.stderr, 'armips: ' + r.stdout + r.stderr
     return f.read_bytes()
@@ -241,9 +249,9 @@ def card_names() -> bytes:
 
 def long_names() -> bytes:
     """LONGTAB for namepairs.asm long_draw12: per character id (EVENT entry 0 order), the portrait caption as
-    surname CR given in full letter pairs, the shorter row padded with spaces to centre it (6 px steps)."""
+    given CR surname (D13) in full letter pairs, the shorter row padded with spaces to centre it (6 px steps)."""
     import glyphs
-    caps = [rows if all(rows) else None for rows in party_names()]
+    caps = [rows[::-1] if all(rows) else None for rows in party_names()]
     caps[0] = None                                  # the hero: typed name, from the record
     tab, strs = b'', b''
     for rows in caps:

@@ -1312,6 +1312,7 @@
       319,
       34
      ],
+     "text_box": [178, 10, 306, 34],
      "lines": [
       "Song of Victory"
      ],
@@ -1324,6 +1325,7 @@
       319,
       55
      ],
+     "text_box": [178, 35, 306, 55],
      "lines": [
       "Kachidoki no Iwaiuta"
      ],
@@ -1336,6 +1338,7 @@
       319,
       200
      ],
+     "text_box": [178, 56, 306, 200],
      "lines": [
       "A song in praise of",
       "the flowers that bloom",
@@ -1396,6 +1399,7 @@
       319,
       50
      ],
+     "text_box": [178, 8, 306, 50],
      "lines": [
       "Song of the",
       "Road to Yomi"
@@ -1409,6 +1413,7 @@
       319,
       71
      ],
+     "text_box": [178, 51, 306, 71],
      "lines": [
       "Yomotsukuni Yuki no Uta"
      ],
@@ -1421,6 +1426,7 @@
       319,
       212
      ],
+     "text_box": [178, 72, 306, 212],
      "lines": [
       "On a night of carnage",
       "that spirals on,",
@@ -4772,8 +4778,7 @@
    "banner": {
     "left": [
      "Magami",
-     "High",
-     "School",
+     "Academy",
      "",
      "Behind",
      "the Gym"
@@ -4793,8 +4798,7 @@
    "banner": {
     "left": [
      "Magami",
-     "High",
-     "School",
+     "Academy",
      "",
      "Wrestling",
      "Club"
@@ -4814,8 +4818,7 @@
    "banner": {
     "left": [
      "Magami",
-     "High",
-     "School",
+     "Academy",
      "",
      "Old",
      "School",
@@ -4986,8 +4989,7 @@
    "banner": {
     "left": [
      "Magami",
-     "High",
-     "School",
+     "Academy",
      "",
      "Behind",
      "the Gym"
@@ -5296,8 +5298,7 @@
    "banner": {
     "left": [
      "Magami",
-     "High",
-     "School",
+     "Academy",
      "Rooftop"
     ],
     "right": [

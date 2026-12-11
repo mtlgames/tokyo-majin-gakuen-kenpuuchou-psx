@@ -10,7 +10,7 @@ GLYPH equ REGION + 584        ; 22-byte composed glyph (every caller expands it 
 
 ; SJIS -> glyph pointer (a0 = the 2 bytes; 4 callers, all draw at once)
 .org 0x8002281C
-    j       pair_glyph
+    j       digit_glyph
     nop
 
 ; Two insert functions, each with two paths: grid pages read the char into sp+0x18, table pages (page type 0:
@@ -563,29 +563,7 @@ long_draw12:                    ; a0 string, a1 RECT*, s2 the character record; 
     j       0x80021E54
     addu    a0, t1, t2
 @@typed:
-    la      t5, LONGBUF
-@@next:
-    lbu     t0, 0(a0)
-    lbu     t1, 1(a0)
-    beqz    t0, @@done
-    addiu   a0, a0, 2
-    addiu   t2, zero, 0x81
-    bne     t0, t2, @@put
-    addiu   t2, zero, 0x40
-    bne     t1, t2, @@put
-    addiu   t3, zero, 0x0D
-    sb      t3, 0(t5)
-    b       @@next
-    addiu   t5, t5, 1
-@@put:
-    sb      t0, 0(t5)
-    sb      t1, 1(t5)
-    b       @@next
-    addiu   t5, t5, 2
-@@done:
-    sb      zero, 0(t5)
-    la      a0, LONGBUF
-    j       0x80021E54
+    j       hero_caption
     nop
 
 ; Battle info panel EXP bar (D31): 0x8004E83C draws it 68 px wide for the panel and the status screen; the panel's
@@ -933,6 +911,113 @@ ul_sprite:                      ; 0x80026AEC's args (a0 x, a1 y, a2 RECT*, a3, 3
     addiu   sp, sp, 0x40
 .if . > ULVAR
     .error "unit list code overruns its variables"
+.endif
+
+; Full-width digits (FUN_80022590 numbers: "Turn １０", AP warning, Config) sit at x 2-7 of their 12-px cell, so two
+; read "1 0" (playtest 2026-12-11). In the 12-px string drawer (0x80022478, returns to 0x800224A8) a digit followed
+; by a digit moves 3 px right, one after a digit 2 px left: a pair touches, a middle digit stays put.
+.org DIGITS
+digit_glyph:
+    lbu     v0, 0(a0)
+    lbu     t1, 1(a0)
+    li      t0, 0x800224A8
+    bne     ra, t0, pair_glyph
+    li      t0, 0x82
+    bne     v0, t0, pair_glyph
+    addiu   t2, t1, -0x4F
+    sltiu   t2, t2, 10
+    beqz    t2, pair_glyph
+    lbu     t3, 2(a0)           ; next char
+    lbu     t4, 3(a0)
+    xori    t3, t3, 0x82
+    sltiu   t3, t3, 1
+    addiu   t4, t4, -0x4F
+    sltiu   t4, t4, 10
+    and     t5, t3, t4          ; t5 = next is a digit
+    lbu     t3, -2(a0)          ; previous char (a CR in between leaves a trail of 0x0D: not a digit)
+    lbu     t4, -1(a0)
+    xori    t3, t3, 0x82
+    sltiu   t3, t3, 1
+    addiu   t4, t4, -0x4F
+    sltiu   t4, t4, 10
+    and     t6, t3, t4          ; t6 = previous is a digit
+    beq     t5, t6, pair_glyph  ; alone or in the middle: as drawn
+    nop
+    addiu   sp, sp, -0x30       ; our 0x18 frame + the original lookup's (its prologue, replaced by the j, inline)
+    sw      ra, 0x2C(sp)
+    sw      t5, 0x28(sp)
+    jal     0x80022824
+    sw      ra, 0x14(sp)        ; delay slot: its saved ra = our return point; it pops its 0x18 on return
+    lw      t5, 0x10(sp)
+    lw      ra, 0x14(sp)
+    addiu   sp, sp, 0x18
+    la      t6, GLYPH
+    addiu   t8, v0, 22
+@@row:
+    lbu     t0, 0(v0)
+    lbu     t1, 1(v0)
+    sll     t0, t0, 8
+    or      t0, t0, t1
+    beqz    t5, @@put
+    sll     t1, t0, 2           ; after a digit: 2 px left
+    srl     t1, t0, 3           ; before a digit: 3 px right
+@@put:
+    srl     t0, t1, 8
+    sb      t0, 0(t6)
+    sb      t1, 1(t6)
+    addiu   v0, v0, 2
+    bne     v0, t8, @@row
+    addiu   t6, t6, 2
+    la      v0, GLYPH
+    jr      ra
+    nop
+
+; Hero portrait caption (long_draw12, typed name): the record holds surname 　 given; draw given CR surname (D13,
+; as build.long_names does for the cast). No full-width space: drawn as recorded.
+hero_caption:
+    move    t6, a0
+@@find:
+    lbu     t0, 0(t6)
+    lbu     t1, 1(t6)
+    beqz    t0, @@plain
+    addiu   t6, t6, 2
+    xori    t0, t0, 0x81
+    xori    t1, t1, 0x40
+    or      t0, t0, t1
+    bnez    t0, @@find
+    move    t9, ra
+    la      t5, LONGBUF
+    jal     @@copy              ; given: after the space
+    move    t7, t6
+    addiu   t0, zero, 0x0D
+    sb      t0, 0(t5)
+    addiu   t5, t5, 1
+    jal     @@copy              ; surname: up to the space
+    move    t7, a0
+    sb      zero, 0(t5)
+    move    ra, t9
+    la      a0, LONGBUF
+@@plain:
+    j       0x80021E54
+    nop
+@@copy:                         ; t7 -> t5 up to a NUL or a full-width space
+    lbu     t0, 0(t7)
+    lbu     t1, 1(t7)
+    beqz    t0, @@ret
+    xori    t2, t0, 0x81
+    xori    t3, t1, 0x40
+    or      t2, t2, t3
+    beqz    t2, @@ret
+    sb      t0, 0(t5)           ; on the space too: the CR / NUL written after each copy goes over it
+    sb      t1, 1(t5)
+    addiu   t7, t7, 2
+    b       @@copy
+    addiu   t5, t5, 2
+@@ret:
+    jr      ra
+    nop
+.if . > DIGITS + 374
+    .error "digit kerning code overruns its glyph run"
 .endif
 
 .close

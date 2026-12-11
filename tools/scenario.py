@@ -125,8 +125,10 @@ def _fit(en, width):
                 break
         except ValueError:
             pass
-    # greedy fill still leaves one word last ("high / schoolers?"): move the row above's last word down if it fits
-    if len(rows) > 1 and ' ' not in rows[-1] and ' ' in rows[-2]:
+    # greedy fill still leaves one word last ("high / schoolers?"): move the row above's last word down if it fits;
+    # never across a written line break ("That'll / do, Sakuma......", playtest 2026-12-11)
+    last = ' '.join(glyphs.normalize(en).split('\n')[-1].split())
+    if len(rows) > 1 and ' ' not in rows[-1] and ' ' in rows[-2] and ' '.join(rows[-2:]) in last:
         head, word = rows[-2].rsplit(' ', 1)
         if glyphs.cells(word + ' ' + rows[-1]) <= width:
             rows[-2:] = [head, word + ' ' + rows[-1]]

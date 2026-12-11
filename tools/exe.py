@@ -43,7 +43,15 @@ FIELDS = {(0x80103B48, 0x80103BD0): 20, (0x80010C6C, 0x80010C70): 20, (0x80104AF
 # drawn as many cells as the Japanese (all padded with 　): shorter English is space-padded, or the bytes after its
 # NUL show as stray glyphs (hometown list "Akita り", seen 2026-10-27): prefectures, hometown/birthday tabs
 # + newspaper issue picker 拾伍..拾壱 (2 cells; "12" left "12oo", seen 2026-11-30)
-PADDED = ((0x80017AEC, 0x80017D20), (0x80017D2C, 0x80017D68), (0x80104838, 0x80104860))
+# + status names 魅了状態..戦闘不能: 0x80041664 copies 8 bytes of one over ？？？？ in EXE-80011654 (a NUL among
+# them cut the warning short)
+# + battle command menu 待機..移動 (3 cells blitted: "Item" showed "Iteml", "Wait" "Waitus", playtest 2026-12-11)
+# + level-up panel labels 精神力..生命力 (0x8004F49C: label 　 number rows blitted as wide as the widest, so "Life"
+# left stale cells after its number, "Life 35 ee"): 3 cells as the Japanese; 4 pushed the units digit past the
+# 7-cell row ("Life 3", 2026-12-11)
+# + status screen tab 装備変更 (4 cells blitted: "Equip" left a stale "k", playtest 2026-12-11)
+PADDED = ((0x80017AEC, 0x80017D20), (0x80017D2C, 0x80017D68), (0x80104838, 0x80104860), (0x800118EC, 0x80011934),
+          (0x80103CE8, 0x80103D18), (0x8010476C, 0x8010478C), (0x80010FE8, 0x80010FF4))
 # strips whose draw drops each cell's last pixel column like dialogue. The destination plaque 新聞部 does too ("News
 # Clut", 2026-11-30): only "Press" fits its 3 cells that way, as pairs, so it needs no entry here.
 DROP_COL = set()

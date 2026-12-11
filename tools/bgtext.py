@@ -337,8 +337,8 @@ def redraw(item, spec):
                                              (c.get('reading', ''), reading, style['reading_font'],
                                               style['reading_size']),
                                              (c['title'], title, style['title_font'], style['title_size'])):
-            if text:
-                f, lh = layout([text], font_name, round(size * SCALE), w - 16)
+            if text:    # 20 px each side: TV overscan ("The Transfer Student" ran to 7 px, playtest 2026-12-11)
+                f, lh = layout([text], font_name, round(size * SCALE), w - 40)
                 mask.paste(255, mask=render([text], [(f, lh)], (0, band[0], w - 1, band[1]), (w, h)))
         # dark outline, as on the Japanese cards, so the red reads over the art behind
         edge = mask.point(lambda a: 255 if a >= 40 else 0).filter(ImageFilter.MaxFilter(3))

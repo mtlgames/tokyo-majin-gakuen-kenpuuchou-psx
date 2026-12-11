@@ -82,4 +82,15 @@ for bad in ('Details|Close', 'Details of the unit|Close|Select unit'):
         assert False, bad
     except ValueError:
         pass
+
+# the battle AP warning: 0x8003xxxx writes the 2 full-width AP digits over string bytes 0x1D..0x20 (playtest
+# 2026-12-11: they covered "AP!"); the English must hold spaces there
+import glyphs
+b = exe.encode_en(ms['EXE-80011878'], en['EXE-80011878'])
+assert b[0x1D:0x21] == glyphs.encode('    '), b
+# 0x80041664 copies 8 bytes of a status name over the ？？？？ of EXE-80011654: no NUL among them
+for a in range(0x800118EC, 0x80011934, 12):
+    mid = f'EXE-{a:08X}'
+    assert len(exe.encode_en(ms[mid], en[mid])) == 8, mid
+assert exe.encode_en(ms['EXE-80011654'], en['EXE-80011654'])[:8] == glyphs.encode('????????')
 print('ok')

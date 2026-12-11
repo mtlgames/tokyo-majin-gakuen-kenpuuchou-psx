@@ -2,6 +2,20 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
+- **Done (2026-12-11, playtest Ch1-2 fixes, `work/play/run1/report.md` ticked with notes):** AP warning
+  "Not enough AP! / Skill requires 10 AP." (EXE-80011878); full-width digit kerning in the 12-px drawer
+  (namepairs.asm `digit_glyph`, run 3302-3318: "10" not "1 0"); "Learned <skill>" (EXE_PATCH 0x8004F5B0);
+  PADDED: status names (8 B, no NUL in the ？？？？ copy), command menu 待機..移動, level-up labels (3 cells as JP:
+  4 cut the units digit, "Life 3"), status tab 装備変更; banners "Magami Academy"; hero caption given CR surname
+  (D13, `hero_caption`); chapter card 20 px side margin, victory / game-over `text_box` 14 px margin; S01_2-0031
+  rewrite, `_fit` keeps words across hard breaks; item box "Effect" in JP order (icon in the 2 blank cells).
+  SEEN on cold-boot states (`work/play/fix1`, `fix2`, `fix6`; scratch lvl.lua = EXP 99 + enemy HP 1 per step):
+  command menus, banner, Config digits, AP warning, skill-learned, level-up panel, item box, Equip tab (`fix3`).
+  EXE string space is FULL (0-8 B spare): 4 technique descriptions trimmed back into their slots
+  (EXE-80011B40/BB8/E7C/F7C); " Frames" did not fit. Any longer EXE string needs a trim elsewhere first
+  (find candidates: relocated strings whose length is 1-2 pairs over their slot). exe_refresh.lua pokes only
+  below 0x80100000: labels at 0x8010xxxx stay stale on an old state (level-up showed item names).
+
 - **Done (2026-12-09, D45 one-column unit list):** schedule + formation unit list show only the cursor's column
   (13 cards, x 8), Left / Right flip pages, "1/2" / "2/2" marker; Plan/Stat/Back menu, activity panel + stat strip,
   portrait and caption moved to the free right half (namepairs.asm, docs/re/text.md). SEEN: cold boot of the build
@@ -523,7 +537,9 @@ Updated at the end of every session. Keep it to what the next session needs; his
   typed names before "-kun". Name entry Del clears a whole cell (two letters). Grid presses closer than ~40 frames
   apart drop in emu.py routes (use `8 right;45 -`). Pair pool may run
   short for the full script (~2,892 codes): fallback = free level-1 kanji codes.
-- **Open bugs:** none.
+- **Open bugs:** minor, `work/play/run1/report.md` `[ ]`: name-entry "Family" label touches its box, long 2nd
+  dialogue rows touch the R1 icon. Not re-seen yet: turn counter at 10+, status warning "Can't be controlled!",
+  schedule caption order. Saves: `work/play/run1c/card.mcd` (slot 1 = Ch2 start, slot 2 = Ch3 start).
 - **Waiting on the user:** (not blocking) OP credit ムービー監修 name (video frame 1660, blurry: 鞘?木 哲?) shown
   as "Movie Supervisor / S. Tetsu", a guess: correct reading welcome. jPSXdec ran fine this session. Earlier: D18
   newspaper full pages, D19 logo redrawn in English.
