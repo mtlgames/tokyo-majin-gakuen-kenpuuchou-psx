@@ -169,7 +169,8 @@ def encode_en(m: Message, en: str, speakers: dict) -> list:
     try:
         # Tag rows: 22 chars, each ASCII byte of '[ name ]' counted. Indented rows hold 20 chars incl. the indent (the
         # Japanese never passes 20; the engine dropped the 21st-22nd: QA tour 2026-11-29). Both = 20 - tag cells.
-        width = ROW_CELLS - tag_cells - (2 if tag else 0)
+        # Narration (no tag) too: its Japanese rows stop at 20, and 22 lost "and st|ake" (kps1, Side Story 2).
+        width = ROW_CELLS - tag_cells - 2
         rows = _fit(en, width)
         # D32: a line over one box ends box 1 at a sentence end when that costs no extra box (a 1-row sentence pads
         # box 1 with an empty row)

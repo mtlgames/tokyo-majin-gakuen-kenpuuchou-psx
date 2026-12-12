@@ -147,7 +147,8 @@ def exe_writes():
            (line.split(' ', 3) for line in (ROOT / 'build/writes-exe.txt').read_text('utf-8').splitlines())]
     for o, k, by in log:
         if by == 'exe strings':
-            if any(p <= o and o + k <= q for p, q in exe.POOLS) or in_slot(o, k):
+            g, n = font.GREEK_SPARE
+            if any(p <= o and o + k <= q for p, q in exe.POOLS + ((g, g + n),)) or in_slot(o, k):
                 continue
             w = int.from_bytes(data[o & ~3:(o & ~3) + 4], 'little')
             # a repointed reference: lui/addiu/ori immediate, or a pointer word in a table
@@ -198,6 +199,8 @@ def writer_regions():
         'blood': [f(build.BLOOD_TABLE, 4 * len(build.BLOOD_OLD)), f(0x8002DE10, 8)],
         'map menu widths': [f(exe.MAP_MENU_WIDTHS, len(exe.MAP_MENU))],
         'chapter label': [f(0x80103C88, 3)],
+        'formation count': [f(0x8002B454, 4), f(0x8002B464, 4)],
+        'small digits': [f(font.SMALL_DIGITS, 10 * font.SIZE)],
         'EXE_PATCH': [f(a, 4) for a, _, _ in build.EXE_PATCH],
         'pair glyphs': [],
         'namepairs.asm': np,

@@ -23,6 +23,10 @@ NAME_REGION, NAME_CODE, LONG_REGION, CARD_REGION, STAT_REGION, UL_REGION, DIGIT_
 # uses them (script/ja has none).
 NONKANJI = 0x800D0C24
 HALF_REGION, HALF_SIZE = NONKANJI + 362 * SIZE, 66 * SIZE
+# Greek capitals Α-Κ (SJIS 0x839F-0x83A8, glyphs 314-323): digits shaped for 8-px cells (item card value, kps1)
+SMALL_DIGITS = NONKANJI + 314 * SIZE
+# the other Greek letters (glyphs 324-361, 836 B) hold relocated EXE strings, after the spare pair-pool slots
+GREEK_SPARE = (NONKANJI + 324 * SIZE - EXE_BASE, 38 * SIZE)
 ORIG = b''      # the clean original EXE (build.py sets it): put() logs against it, never the work buffer
 WRITES = []     # build/writes-exe.txt lines (romdiff.py --writes)
 

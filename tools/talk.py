@@ -20,7 +20,7 @@ PATH = 'DATA/TALK.ARC'
 FW = '　'
 TAG = re.compile(r'【(.*?)】')
 OPEN, CHOICES, REPLIES = 0, (3, 4, 5), (9, 23, 37)
-ROW_CELLS = 22          # widest Japanese row (incl. tag or indent); shortcut: box width not yet measured in game
+ROW_CELLS = 21          # the text buffer is 256 px: 22 cells clipped "put up wit|h" (kps1, ch17x 0026)
 CHOICE_CELLS = 7        # widest Japanese choice
 
 
@@ -71,14 +71,13 @@ def rows_en(m, en, speakers):
         tag = '【'.encode('cp932') + (glyphs.encode(name) if name else m['speaker'].encode('cp932')) + \
             '】'.encode('cp932')
         tag_cells = 2 + (glyphs.cells(name) if name else len(m['speaker']))
-    # row 1 follows the tag; rows 2-3 are indented to line up under it, as in the Japanese
-    rows = glyphs.wrap(en, ROW_CELLS - tag_cells)
+    # row 1 follows the tag; rows 2-3 start flush left (the Japanese indents them under its 4-cell tag: English tags
+    # run to 10 cells, and indented, 259 replies needed a 4th row)
+    rows = glyphs.wrap(en, lambda k: ROW_CELLS - tag_cells if k == 0 else ROW_CELLS)
     if len(rows) > 3:
         raise ValueError(f'{m["id"]}: needs {len(rows)} rows, a chat holds 3')
     rows += [''] * (3 - len(rows))
-    pad = (FW * tag_cells).encode('cp932')
-    return {r0: tag + glyphs.encode(rows[0]),
-            **{r0 + i: (pad + glyphs.encode(rows[i])) if rows[i] else b'' for i in (1, 2)}}
+    return {r0: tag + glyphs.encode(rows[0]), **{r0 + i: glyphs.encode(rows[i]) for i in (1, 2)}}
 
 
 def rebuild(ents, new):

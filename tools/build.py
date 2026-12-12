@@ -444,6 +444,7 @@ def _all():
             runs[-1][1] += n
         else:
             runs.append([o, n])
+    runs.append(list(font.GREEK_SPARE))
     pairs = len(glyphs.PAIRS)
     font.ORIG, font.WRITES = bytes(exe), []
 
@@ -472,11 +473,24 @@ def _all():
     for i, mid in enumerate(exe_str.MAP_MENU):
         if mid in new:
             font.put(exe, exe_str.MAP_MENU_WIDTHS - font.EXE_BASE + i, bytes([menu_w]), 'map menu widths')
+    # formation help (0x8002B440): the count digit (full width) goes over bytes +0x23/+0x24, the ？ of the
+    # Japanese; English "? more" left "? mo5" (kps1). Point both stores at the English "? " cell.
+    count = new.get('EXE-80010D18')
+    if count:
+        k = count.index(b'\r') + 1
+        assert count[k:k + 2] == glyphs.pair_code('? ').encode('cp932'), 'formation help row 2 must open with "? "'
+        for addr, old, off in ((0x8002B454, 0xA0620023, k), (0x8002B464, 0xA0500024, k + 1)):   # sb v0 / sb s0
+            font.put(exe, addr - font.EXE_BASE, (old & ~0xFFFF | off).to_bytes(4, 'little'), 'formation count',
+                     expect=old.to_bytes(4, 'little'))
     for addr, old, new in EXE_PATCH:
         font.put(exe, addr - font.EXE_BASE, new.to_bytes(4, 'little'), 'EXE_PATCH', expect=old.to_bytes(4, 'little'))
     font.put(exe, 0x80103C88 - font.EXE_BASE, chap + b'\0', 'chapter label', expect='第\0'.encode('cp932'))
     blood(exe, blood_slots)
     statlabels.patch(exe, marks, mark_slots)
+    # item card value (namepairs.asm item_digits swaps ０-９ for Α-Κ): the 8-px draw squeezed ０ to "[]", 999 to "g g g"
+    for d in range(10):
+        font.put(exe, font.SMALL_DIGITS - font.EXE_BASE + d * font.SIZE,
+                 font.pack(glyphs.small(['.' + r + '.' for r in glyphs.LATIN[str(d)]])), 'small digits')
     for pair, ch in glyphs.PAIRS.items():
         font.put(exe, font.offset(int.from_bytes(ch.encode('cp932'), 'big')), font.pack(glyphs.pair_rows(pair)),
                  'pair glyphs')

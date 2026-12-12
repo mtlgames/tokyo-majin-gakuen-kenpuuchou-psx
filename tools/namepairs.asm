@@ -18,6 +18,9 @@ GLYPH equ REGION + 584        ; 22-byte composed glyph (every caller expands it 
     j       half_draw
     nop
 
+.org 0x8005C80C                 ; item card: jal strcat (label + value), see item_digits
+    jal     item_digits
+
 ; Two insert functions, each with two paths: grid pages read the char into sp+0x18, table pages (page type 0:
 ; kana, letters) point a register at it. Name screen (0x8007BC00..): cursor obj+0x578 0-6, surname cells
 ; obj+0x4F2 + 2c, given cells obj+0x4F9 + 2(c-3), s0 = cursor-3. Six-cell screen (0x8007C2DC): obj+0x52A + 2c.
@@ -1221,6 +1224,30 @@ half_draw:
     lw      s4, 0x18(sp)
     jr      ra
     addiu   sp, sp, 0x30
+
+; Item card (0x8005C7F4): value = 0x80022590 full-width digits, strcat'd after "<Foe>  Effect" and drawn in 8-px
+; cells, which squeezed ０ to "[]" (kps1). Swap ０-９ for Α-Κ, whose glyphs build.py draws for 8-px cells.
+item_digits:                    ; strcat's args: a0 the label buffer, a1 the number
+    move    t0, a1
+@@loop:
+    lbu     t1, 0(t0)
+    lbu     t2, 1(t0)
+    beqz    t1, @@done
+    xori    t3, t1, 0x82
+    bnez    t3, @@next
+    addiu   t3, t2, -0x4F
+    sltiu   t4, t3, 10
+    beqz    t4, @@next
+    addiu   t3, t3, 0x9F
+    addiu   t4, zero, 0x83
+    sb      t4, 0(t0)
+    sb      t3, 1(t0)
+@@next:
+    b       @@loop
+    addiu   t0, t0, 2
+@@done:
+    j       0x800B2988          ; strcat
+    nop
 .if . > HALF + 1452
     .error "half cell code overruns the Cyrillic glyphs"
 .endif
