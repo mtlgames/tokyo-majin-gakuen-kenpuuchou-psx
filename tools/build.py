@@ -66,6 +66,9 @@ EXE_PATCH = [
     # this screen and its Select map-record overlay, which renders at y 48-107: VRAM dumps work/qa/vd0000, vd0001),
     # where namepairs.asm stat_draw writes one row "given surname" (status_names), blitted
     # STATUS_PX wide in the middle of the box. The half-width-kana readings over it are dropped.
+    # kps1: the Equip details item picture (64x64 4bpp, VRAM x 0x280-0x28F, y ~96-160) showed the name drawn at
+    # (0x280, 128) over its art ("Tatsuma Hiy"): x 0x290 (u 64 in the same texture page) clears its column.
+    (0x8002DB98, 0x24020280, 0x24020290),   # addiu v0, zero, 0x280 -> 0x290         caption VRAM x
     (0x8002DBA0, 0xA7A00022, 0x24020080),   # sh zero, 0x22(sp)   -> addiu v0, zero, 128 caption VRAM y
     (0x8002DBA4, 0xA7A00024, 0xA7A20022),   # sh zero, 0x24(sp)   -> sh v0, 0x22(sp)     (w, h: set by 0x80041664)
     (0x8002DBA8, 0xA7A00026, 0x24060010),   # sh zero, 0x26(sp)   -> addiu a2, zero, 16  ClearImage w = a2*7/4 = 28
@@ -75,9 +78,9 @@ EXE_PATCH = [
     (0x8002DD20, 0x24020054, 0x3C02000B),   # addiu v0, zero, 0x54 -> lui v0, 11     sprite RECT {u 0, v 64, w 108, h 11}
     (0x8002DD24, 0xA7A20024, 0x3442006C),   # sh v0, 0x24(sp)     -> ori v0, v0, 108 (STATUS_PX)
     (0x8002DD28, 0x2402000B, 0xAFA20024),   # addiu v0, zero, 11  -> sw v0, 0x24(sp)     w, h
-    (0x8002DD2C, 0xA7A00020, 0x3C020080),   # sh zero, 0x20(sp)   -> lui v0, 0x80
-    (0x8002DD30, 0xA7A00022, 0xAFA20020),   # sh zero, 0x22(sp)   -> sw v0, 0x20(sp)     u, v
-    (0x8002DD38, 0xA7A20026, 0x00000000),   # sh v0, 0x26(sp)     -> nop (delay slot of jal GetTPage)
+    (0x8002DD2C, 0xA7A00020, 0x3C020080),   # sh zero, 0x20(sp)   -> lui v0, 0x80        v 128
+    (0x8002DD30, 0xA7A00022, 0x34420040),   # sh zero, 0x22(sp)   -> ori v0, v0, 0x40    u 64 (VRAM x 0x290)
+    (0x8002DD38, 0xA7A20026, 0xAFA20020),   # sh v0, 0x26(sp)     -> sw v0, 0x20(sp)     u, v (GetTPage delay slot)
     (0x8002DD40, 0x26650007, 0x26650003),   # addiu a1, s3, 7     -> s3 + 3          name y (box shows s3-2..s3+19)
     # Battle unit info panel (D31, window 0x8004D72C, contents 0x8004DA58): name was 8-px cells, surname first, in a
     # 64 px field. Now stat_draw's "given surname" in 12-px (size arg 16), window 88 -> 136 px, field 64 -> 112.
@@ -130,6 +133,10 @@ EXE_PATCH = [
     (0x80010FE0, 0x7C643225, 0x00006425),   # "%2d|"  -> "%d"
     (0x80103C10, 0x207B3F20, 0x202F3F20),   # " ?{ ?|" (no birthday) -> " ?/ ?"
     (0x80103C14, 0x00007C3F, 0x0000003F),
+    # Skill range "%1d_ﾏｽ" (squares; drawn by 0x80026BF0 at 0x80030828 / 0x800403E0) -> "%1d_": that font has no
+    # lowercase (s q drew kana), so the range is the number after the type icon
+    (0x80103C70, 0x0000BDCF, 0x00000000),
+    (0x80103D40, 0x0000BDCF, 0x00000000),
     (0x8002DD94, 0x26840070, 0x26840076),   # addiu a0, s4, 0x70  -> 0x76            date x (both paths)
     (0x8002DDA8, 0x26840070, 0x26840076),
     (0x8002DDE4, 0x26840082, 0x2684006A),   # addiu a0, s4, 0x82  -> 0x6a            blood x
@@ -205,6 +212,7 @@ CARDTAB = 192                   # card table offset in the card glyph run (namep
 CAPTION_CELLS = 10              # caption VRAM slot 0x280..0x29E; the club name moved to 0x2A0 (EXE_PATCH)
 
 
+GIVEN_FIRST = {'Marie', 'Alan'}  # kps1: their surname record holds the given name (マリィ・クレア, アラン蔵人)
 FULL_NAMES = {'Takamiz.': 'Takamizawa'}   # D9 short form of the 6-byte EVENT record; these tables have room
 
 
@@ -252,7 +260,7 @@ def long_names() -> bytes:
     """LONGTAB for namepairs.asm long_draw12: per character id (EVENT entry 0 order), the portrait caption as
     given CR surname (D13) in full letter pairs, the shorter row padded with spaces to centre it (6 px steps)."""
     import glyphs
-    caps = [rows[::-1] if all(rows) else None for rows in party_names()]
+    caps = [(rows if rows[0] in GIVEN_FIRST else rows[::-1]) if all(rows) else None for rows in party_names()]
     caps[0] = None                                  # the hero: typed name, from the record
     tab, strs = b'', b''
     for rows in caps:
@@ -278,7 +286,7 @@ def status_names() -> bytes:
         if k == 0 or not (sur and giv):
             tab += b'\0\0'
             continue
-        name = f'{giv} {sur}'
+        name = f'{sur} {giv}' if sur in GIVEN_FIRST else f'{giv} {sur}'
         enc = glyphs.encode(name)
         assert len(enc) // 2 * 12 <= STATUS_PX, f'status name {name!r}: over {STATUS_PX} px'
         tab += (52 + len(strs)).to_bytes(2, 'little')

@@ -2,6 +2,26 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
+- **Done (2026-12-12, playtest kps1 `work/playtest/kps1/report.md`):** High 1 half cells (no gap around the hero's
+  name, namepairs.asm `half_draw`, Cyrillic glyphs as HALF_REGION); High 2 formation count digit on the English
+  "? " cell; High 3 narration wraps at 20 cells; High 4 Talk replies 21 cells/row (talk.py); High 6 item card
+  digits on Greek glyphs (`item_digits`); High 7 status header name VRAM (0x280,128) -> (0x290,128), clear of the
+  Equip details item art (x 0x280-0x28F) - SEEN in a VRAM dump (`work/qa/eq7`, sched21 + RAM poke, --debugger);
+  High 8 shop "N owned." (EXE-80018324): the panel blits cell 0 after the count and cells 1-7 on row 2, so the
+  string is padded to 8 cells ("  owned.        ") - SEEN in VRAM (`work/qa/vshop.png`), not on the Sell panel
+  (no sellable item in the test card). 130 wording lines (kps1-a/b/c batches, verdicts in work/tl/*.verdicts.md);
+  Juroujin item names, "[Study]", "Weapon can't be removed.", Marie Claire / Alan Kuroudo order in status and
+  caption tables (build.GIVEN_FIRST); skill range "%1d_ﾏｽ" -> "%1d_" (EXE_PATCH; the 0x80026BF0 font has no
+  lowercase: "sq" drew kana, SEEN `work/qa/sk`; the suffix-less build not re-checked in game).
+  Open from kps1: High 5 (timed lines wiped, likely skip-press artifact, unconfirmed); shop "250x o" price field;
+  shop small font "Honey"/"Hone" (VRAM holds "Money"/"None" intact, `work/qa/vshop.png`: the sprite likely starts a
+  row or two low and clips the tops of M/N); terrain "Hat"; detour banners in kanji;
+  Battle Unit List name column; battle status panel clip; Song of Victory poem under thumbnail; speaker-tag wraps;
+  birthday grid / blood type labels; Ch26 cast reel kanji; Ch3 synopsis junk row; ~100 wording items the
+  translators kept (verdict files) or that were not batched (report "Text / wording by chapter").
+  Note: memory-card saves keep typed names and some records as pair codes, which move between builds: an old card
+  shows garbled names ("Hi'ou", shop party panel) - test with fresh saves.
+
 - **Done (2026-12-11, playtest Ch1-2 fixes, `work/play/run1/report.md` ticked with notes):** AP warning
   "Not enough AP! / Skill requires 10 AP." (EXE-80011878); full-width digit kerning in the 12-px drawer
   (namepairs.asm `digit_glyph`, run 3302-3318: "10" not "1 0"); "Learned <skill>" (EXE_PATCH 0x8004F5B0);
