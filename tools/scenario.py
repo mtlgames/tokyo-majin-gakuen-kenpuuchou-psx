@@ -120,19 +120,23 @@ def encode_ja(m: Message) -> list:
 
 ROW_CELLS = 22          # widest Japanese row incl. the speaker tag (measured over all scripts); the box has 23
 MAX_ROWS = 2
-MAX_BOXES = 4           # shortcut: a style cap, not an engine limit (S01_1 grown 1.9x plays); raise if lines need it
+LONG_TAG = 7            # tag cells from which rows under the tag start at the box's left edge (kps1)
+MAX_BOXES = 4          # shortcut: a style cap, not an engine limit (S01_1 grown 1.9x plays); raise if lines need it
 # caption: 21 shadow quads hold 19 chars + 2 fade ends (build.py EXE_PATCH draws them across); recap: widest JP line
 LIMIT = {'caption': 19, 'recap': 15}
 
 
 def _fit(en, width):
-    """Rows of at most width cells, balanced, no one-word last row where the row above can give a word."""
+    """Rows of at most width cells (an int, or a function of the row index), balanced, no one-word last row where
+    the row above can give a word."""
     import glyphs
-    rows = glyphs.wrap(en, lambda k: width)
-    # balance: the narrowest width that needs no more rows, so no row is left with one word
-    for w in range(max(1, width - 12), width):
+    wf = width if callable(width) else lambda k: width
+    rows = glyphs.wrap(en, wf)
+    # balance: the narrowest widths that need no more rows, so no row is left with one word
+    for d in range(12, 0, -1):
         try:
-            if len(alt := glyphs.wrap(en, lambda k: w)) == len(rows):
+            if min(wf(k) - d for k in range(len(rows))) >= 1 and \
+                    len(alt := glyphs.wrap(en, lambda k: wf(k) - d)) == len(rows):
                 rows = alt
                 break
         except ValueError:
@@ -142,7 +146,7 @@ def _fit(en, width):
     last = ' '.join(glyphs.normalize(en).split('\n')[-1].split())
     if len(rows) > 1 and ' ' not in rows[-1] and ' ' in rows[-2] and ' '.join(rows[-2:]) in last:
         head, word = rows[-2].rsplit(' ', 1)
-        if glyphs.cells(word + ' ' + rows[-1]) <= width:
+        if glyphs.cells(word + ' ' + rows[-1]) <= wf(len(rows) - 1):
             rows[-2:] = [head, word + ' ' + rows[-1]]
     return rows
 
@@ -171,6 +175,8 @@ def encode_en(m: Message, en: str, speakers: dict) -> list:
         # Japanese never passes 20; the engine dropped the 21st-22nd: QA tour 2026-11-29). Both = 20 - tag cells.
         # Narration (no tag) too: its Japanese rows stop at 20, and 22 lost "and st|ake" (kps1, Side Story 2).
         width = ROW_CELLS - tag_cells - 2
+        if tag_cells >= LONG_TAG:   # kps1: a long tag left ~10 cells a row; its 2nd rows start at the left instead
+            width = lambda k, w=width: w if k % MAX_ROWS == 0 else ROW_CELLS - 2
         rows = _fit(en, width)
         # D32: a line over one box ends box 1 at a sentence end when that costs no extra box (a 1-row sentence pads
         # box 1 with an empty row)
@@ -192,7 +198,7 @@ def encode_en(m: Message, en: str, speakers: dict) -> list:
     more = (m.end if re.fullmatch(r'w\d+c', m.end) else 'wc').encode()
     out = []
     for k, row in enumerate(rows):
-        head = tag if k % MAX_ROWS == 0 else (FW_SPACE * tag_cells).encode('cp932')
+        head = tag if k % MAX_ROWS == 0 else b'' if tag_cells >= LONG_TAG else (FW_SPACE * tag_cells).encode('cp932')
         tail = (m.end + m.eol).encode() if k == len(rows) - 1 else b'r' if k % MAX_ROWS < MAX_ROWS - 1 else more
         out.append(head + glyphs.encode(row) + tail)
     return out

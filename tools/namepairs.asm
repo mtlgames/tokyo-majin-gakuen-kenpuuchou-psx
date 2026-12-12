@@ -651,12 +651,18 @@ stat_reorder:
     sb      t0, 0(t5)
     b       @@given
     addiu   t5, t5, 1
-@@space:
+@@space:                        ; a given ending in a half code already ends in 6 px of blank: no 　 after it
+    move    t3, ra              ; ("Tatsuma  Hiyuu" had 18 px between, kps1)
+    jal     is_half
+    nop
+    move    ra, t3
+    beqz    t0, @@nosep
     addiu   t0, zero, 0x81
     sb      t0, 0(t5)
     addiu   t0, zero, 0x40
     sb      t0, 1(t5)
     addiu   t5, t5, 2
+@@nosep:
     move    t6, a0
 @@surname:
     beq     t6, t4, @@end
@@ -685,7 +691,7 @@ stat_reorder:
 ULVAR equ UL + 844              ; +4 frame count, +8 the record shown (to 856 of the run's 858 B)
 UL_X equ 0x1F4                  ; VRAM halfwords; texture page x 0x1C0, so u = 4 * (0x1F4 - 0x1C0) = 208
 UL_Y equ 0x188
-UL_FIELD equ 26
+UL_FIELD equ 24                 ; of the 26 px plate: 4 whole 6-px letters (26 cut a 5th: "Kyou:", kps1)
 UL_PAUSE equ 60
 
 .org 0x800376FC
@@ -949,8 +955,9 @@ digit_glyph:
     addiu   t4, t4, -0x4F
     sltiu   t4, t4, 10
     and     t6, t3, t4          ; t6 = previous is a digit
-    beq     t5, t6, pair_glyph  ; alone or in the middle: as drawn
+    j       long_run            ; HALF run (no room here): alone, in the middle or in a long run: as drawn
     nop
+digit_kern:
     addiu   sp, sp, -0x30       ; our 0x18 frame + the original lookup's (its prologue, replaced by the j, inline)
     sw      ra, 0x2C(sp)
     sw      t5, 0x28(sp)
@@ -1247,6 +1254,84 @@ item_digits:                    ; strcat's args: a0 the label buffer, a1 the num
     addiu   t0, t0, 2
 @@done:
     j       0x800B2988          ; strcat
+    nop
+
+is_half:                        ; stat_reorder: t5 -> just past a name; t0 = 0 if its last code is a half code
+    lbu     t0, -2(t5)          ; (name code k = (lead - 0xEB) * 188 + trail index, k % 53 == 0: glyphs.half_code).
+    lbu     t1, -1(t5)          ; Uses t0-t2 only.
+    sltiu   t2, t0, 0xEB
+    bnez    t2, @@no
+    addiu   t0, t0, -0xEB
+    addiu   t2, zero, 188
+    multu   t0, t2
+    addiu   t1, t1, -0x40
+    sltiu   t2, t1, 0x40        ; trails past 0x7F skip it
+    xori    t2, t2, 1
+    subu    t1, t1, t2
+    mflo    t0
+    addu    t0, t0, t1
+    addiu   t2, zero, 53
+    divu    t0, t2
+    mfhi    t0
+    jr      ra
+    nop
+@@no:
+    jr      ra
+    addiu   t0, zero, 1
+
+; digit_glyph: t5 / t6 = next / previous is a digit. A run of 5+ digits is a column grid of 2-digit items
+; (birthday "９１０１１１２"): kerning only its ends read "91011 12" (kps1 ch01 0060), so pair its digits from the
+; run's end ("9 10 11 12"). Shorter runs: ends only, as before. t5 out: 1 = 3 px right, 0 = 2 px left.
+long_run:
+    move    t7, zero            ; t7 = digits after a0
+    move    t8, a0
+@@after:
+    lbu     t3, 2(t8)
+    lbu     t4, 3(t8)
+    xori    t3, t3, 0x82
+    sltiu   t3, t3, 1
+    addiu   t4, t4, -0x4F
+    sltiu   t4, t4, 10
+    and     t3, t3, t4
+    beqz    t3, @@back
+    addiu   t8, t8, 2
+    b       @@after
+    addiu   t7, t7, 1
+@@back:
+    move    t9, zero            ; t9 = digits before a0
+    move    t8, a0
+@@before:
+    lbu     t3, -2(t8)
+    lbu     t4, -1(t8)
+    xori    t3, t3, 0x82
+    sltiu   t3, t3, 1
+    addiu   t4, t4, -0x4F
+    sltiu   t4, t4, 10
+    and     t3, t3, t4
+    beqz    t3, @@got
+    addiu   t8, t8, -2
+    b       @@before
+    addiu   t9, t9, 1
+@@got:
+    addu    t3, t7, t9
+    sltiu   t3, t3, 4
+    beqz    t3, @@grid
+    nop
+    beq     t5, t6, @@plain     ; alone or in the middle
+    nop
+    j       digit_kern
+    nop
+@@grid:
+    andi    t5, t7, 1           ; odd count after: an item's first digit
+    bnez    t5, @@kern
+    nop
+    beqz    t9, @@plain         ; an odd run's first digit: a 1-digit item
+    nop
+@@kern:
+    j       digit_kern
+    nop
+@@plain:
+    j       pair_glyph
     nop
 .if . > HALF + 1452
     .error "half cell code overruns the Cyrillic glyphs"

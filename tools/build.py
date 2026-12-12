@@ -133,6 +133,8 @@ EXE_PATCH = [
     (0x80010FE0, 0x7C643225, 0x00006425),   # "%2d|"  -> "%d"
     (0x80103C10, 0x207B3F20, 0x202F3F20),   # " ?{ ?|" (no birthday) -> " ?/ ?"
     (0x80103C14, 0x00007C3F, 0x0000003F),
+    # Shop Buy footer: the square label blits 4 cells from VRAM (0x30, 0xE0) but "Sell" is 2: "SellBuy" (kps1)
+    (0x800994B4, 0x2402002F, 0x24020017),   # addiu v0, zero, 0x2f -> 0x17           square label w
     # Skill range "%1d_ﾏｽ" (squares; drawn by 0x80026BF0 at 0x80030828 / 0x800403E0) -> "%1d_": that font has no
     # lowercase (s q drew kana), so the range is the number after the type icon
     (0x80103C70, 0x0000BDCF, 0x00000000),

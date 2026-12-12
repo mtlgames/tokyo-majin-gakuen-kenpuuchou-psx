@@ -13,12 +13,21 @@ Updated at the end of every session. Keep it to what the next session needs; his
   Juroujin item names, "[Study]", "Weapon can't be removed.", Marie Claire / Alan Kuroudo order in status and
   caption tables (build.GIVEN_FIRST); skill range "%1d_ﾏｽ" -> "%1d_" (EXE_PATCH; the 0x80026BF0 font has no
   lowercase: "sq" drew kana, SEEN `work/qa/sk`; the suffix-less build not re-checked in game).
+  Then (same day): 8-px labels (0x80022344 packs 12 px to 8: M/N read H, m reads w; W and lowercase else fine):
+  Money/None/Sum/KOs -> Cash/----/Total/KO, "Limited stock." -> "Few in stock.", "Can hold more." -> "Fits [N]
+  extra." (count after cell 2), terrain Mat/Marble -> Padded/Stone ("-3AP Hat"); shop footer Buy square label 47 ->
+  23 px (EXE_PATCH 0x800994B4, "SellBuy" - SEEN); battle unit list UL_FIELD 24 + info panel name; Song of Victory
+  verse boxes x 192 (clear of the thumbnail); detour plaques in English (bgtext "brush" inpaint) and the title strip
+  split at the panel seam ("Tokyo Majin Gakuen" | "Kenpuuchou", the seam has a 2 px frame: "Gak uen"); "Continue";
+  "Retry" padded to 4 cells (stale cell = the red "icon"); blood types in English pairs (" A   B   O   AB ", out of
+  KEEP_JP: ＯＡＢ read "OAB"); digit runs of 5+ (birthday grid) kerned in pairs from the run's end
+  (namepairs.asm long_run); Misa Urami cast-reel erase box widened (fmv_kou.json, 裏 was left); long speaker tags
+  (>= 7 cells, scenario.LONG_TAG): rows 2+ start at the box's left.
+  Not bugs: formation "?" (D42), map banner text "into flames" = the burn-out animation, Ch3 synopsis dot row = the
+  line reveal, school gate dark plate (picture untouched), item card description indent (as the Japanese).
   Open from kps1: High 5 (timed lines wiped, likely skip-press artifact, unconfirmed); shop "250x o" price field;
-  shop small font "Honey"/"Hone" (VRAM holds "Money"/"None" intact, `work/qa/vshop.png`: the sprite likely starts a
-  row or two low and clips the tops of M/N); terrain "Hat"; detour banners in kanji;
-  Battle Unit List name column; battle status panel clip; Song of Victory poem under thumbnail; speaker-tag wraps;
-  birthday grid / blood type labels; Ch26 cast reel kanji; Ch3 synopsis junk row; ~100 wording items the
-  translators kept (verdict files) or that were not batched (report "Text / wording by chapter").
+  item names drawn 8-px in the shop party panel keep M/N -> H (12-px pairs, no room for condensed strips: 7 pair
+  codes left); wording items the translators kept (work/qa/kept.txt reasons).
   Note: memory-card saves keep typed names and some records as pair codes, which move between builds: an old card
   shows garbled names ("Hi'ou", shop party panel) - test with fresh saves.
 

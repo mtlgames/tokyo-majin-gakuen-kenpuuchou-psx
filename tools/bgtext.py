@@ -150,6 +150,7 @@ def paint(cols, px, mask, ink, allowed, edge_from=0, over=False):
 # 'chalk': any chalk colour on the dark blackboard.
 TEXT = {'red': lambda r, g, b: r >= 150 and g <= 70 and b <= 70, 'bright': lambda r, g, b: g >= 45 <= b,
         'light': lambda r, g, b: g >= 100 <= b, 'reddish': lambda r, g, b: r - max(g, b) >= 30,
+        'brush': lambda r, g, b: r - max(g, b) >= 50,
         'white': lambda *c: min(c) >= 170, 'dark': lambda *c: max(c) <= 150, 'chalk': lambda *c: sum(c) >= 180}
 
 
@@ -158,6 +159,9 @@ def text_pixels(cols, px, w, box, kind):
     x0, y0, x1, y1 = box
     test = TEXT[kind]
     ink = {(x, y) for y in range(y0, y1 + 1) for x in range(x0, x1 + 1) if test(*cols[px[y * w + x]])}
+    if kind == 'brush':     # outlined brush kanji (detour plaques): the red, its blended edge and the dark outline
+        return {(x + dx, y + dy) for x, y in ink for dx in (-2, -1, 0, 1, 2) for dy in (-2, -1, 0, 1, 2)
+                if x0 <= x + dx <= x1 and y0 <= y + dy <= y1}
     if kind != 'red':
         return ink
     return ink | {(x + dx, y + dy) for x, y in ink for dx in (0, 1, 2) for dy in (0, 1, 2)
@@ -403,6 +407,11 @@ def photo(item, spec):
             img.paste(tuple(b['fill']), mask=m)
             filled.paste(255, mask=m)
         else:
+            if b.get('inpaint') == 'brush':     # wide strokes: the blur alone keeps their red at the centre
+                from PIL import ImageStat
+                keep = ImageChops.subtract(Image.new('L', (w, h), 0).point(lambda _: 255), m).crop((x0, y0, x1 + 1, y1 + 1))
+                img.paste(tuple(round(v) for v in ImageStat.Stat(img.crop((x0, y0, x1 + 1, y1 + 1)), keep).mean),
+                          mask=m)
             hole.paste(255, mask=m)
     for _ in range(300):
         img.paste(img.filter(ImageFilter.BoxBlur(1)), mask=hole)

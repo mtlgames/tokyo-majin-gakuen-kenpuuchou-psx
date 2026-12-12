@@ -1312,7 +1312,7 @@
       319,
       34
      ],
-     "text_box": [178, 10, 306, 34],
+     "text_box": [192, 10, 306, 34],
      "lines": [
       "Song of Victory"
      ],
@@ -1325,7 +1325,7 @@
       319,
       55
      ],
-     "text_box": [178, 35, 306, 55],
+     "text_box": [192, 35, 306, 55],
      "lines": [
       "Kachidoki no Iwaiuta"
      ],
@@ -1338,13 +1338,14 @@
       319,
       200
      ],
-     "text_box": [178, 56, 306, 200],
+     "text_box": [192, 56, 306, 200],
      "lines": [
       "A song in praise of",
-      "the flowers that bloom",
-      "in the dark of ages;",
-      "in it there rings",
-      "the echo of the moon",
+      "the flowers that",
+      "bloom in the dark",
+      "of ages; in it",
+      "there rings the",
+      "echo of the moon",
       "in the empty sky."
      ],
      "size": 12,
@@ -1399,7 +1400,7 @@
       319,
       50
      ],
-     "text_box": [178, 8, 306, 50],
+     "text_box": [192, 8, 306, 50],
      "lines": [
       "Song of the",
       "Road to Yomi"
@@ -1413,7 +1414,7 @@
       319,
       71
      ],
-     "text_box": [178, 51, 306, 71],
+     "text_box": [192, 51, 306, 71],
      "lines": [
       "Yomotsukuni Yuki no Uta"
      ],
@@ -1426,11 +1427,12 @@
       319,
       212
      ],
-     "text_box": [178, 72, 306, 212],
+     "text_box": [192, 72, 306, 212],
      "lines": [
-      "On a night of carnage",
-      "that spirals on,",
-      "the journey you take",
+      "On a night of",
+      "carnage that",
+      "spirals on, the",
+      "journey you take",
       "is the road to Yomi;",
       "souls laid in a row",
       "become your grave."
@@ -1438,6 +1440,30 @@
      "size": 12,
      "gap": 4
     }
+   ]
+  },
+  {
+   "tim": "SYSTEM.ARC@0x11e000",
+   "ja": "真神學園新聞部 (detour plaque)",
+   "photo": [
+    {"box": [2, 2, 93, 197], "inpaint": "brush", "text_box": [4, 10, 91, 190],
+     "lines": ["MAGAMI", "ACADEMY", "", "NEWSPAPER", "CLUB"], "size": 17, "gap": 6, "ink": [200, 24, 16]}
+   ]
+  },
+  {
+   "tim": "SYSTEM.ARC@0x128000",
+   "ja": "如月骨董品店 (detour plaque)",
+   "photo": [
+    {"box": [2, 2, 93, 197], "inpaint": "brush", "text_box": [4, 10, 91, 190],
+     "lines": ["KISARAGI", "", "ANTIQUES"], "size": 20, "gap": 4, "ink": [200, 24, 16]}
+   ]
+  },
+  {
+   "tim": "SYSTEM.ARC@0x132000",
+   "ja": "真神學園旧校舎 (detour plaque)",
+   "photo": [
+    {"box": [2, 2, 93, 197], "inpaint": "brush", "text_box": [4, 10, 91, 190],
+     "lines": ["MAGAMI", "ACADEMY", "", "OLD", "SCHOOL", "BUILDING"], "size": 18, "gap": 2, "ink": [200, 24, 16]}
    ]
   },
   {
@@ -2033,15 +2059,16 @@
       193
      ],
      "text_box": [
-      2,
+      12,
       177,
-      189,
+      93,
       193
      ],
      "lines": [
-      "Tokyo Majin Gakuen Kenpuuchou"
+      "Tokyo Majin Gakuen"
      ],
-     "size": 12,
+     "font": "LiberationSansNarrow-Bold.ttf",
+     "size": 10,
      "ink": [
       255,
       0,
@@ -2064,15 +2091,16 @@
       193
      ],
      "text_box": [
-      -94,
+      2,
       177,
-      93,
+      53,
       193
      ],
      "lines": [
-      "Tokyo Majin Gakuen Kenpuuchou"
+      "Kenpuuchou"
      ],
-     "size": 12,
+     "font": "LiberationSansNarrow-Bold.ttf",
+     "size": 10,
      "ink": [
       255,
       0,
@@ -5109,8 +5137,7 @@
      "",
      "Defeat",
      "the",
-     "Under-",
-     "boss"
+     "Underboss"
     ]
    }
   },

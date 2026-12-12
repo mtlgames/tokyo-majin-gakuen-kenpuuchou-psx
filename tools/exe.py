@@ -62,7 +62,7 @@ MAP_MENU_WIDTHS = 0x80103D18
 # stay Japanese whatever script/en holds: name-entry kana/A-Z grids (typing reads the code under the cursor), the
 # digit table, column grids laid out with full-width spaces (birthday, history headers) until each is traced
 KEEP_JP = ((0x8001778C, 0x80017AD8), (0x80018338, 0x8001833C), (0x80016FF0, 0x80016FF4),
-           (0x80017D68, 0x80017E14))
+           (0x80017D68, 0x80017E10))     # blood types (EXE-80017E10) in English: ＯＡＢ read "OAB" (kps1)
 # label sets drawn whole into VRAM, then blitted in 12 px slices: {id: cells of each label}. English is the labels
 # joined by '|', each padded to its cells. Untraced ones (None) stay Japanese.
 PACKED = {'EXE-800112D4': (7, 4, 2),       # 敵味方切り替え 並び替え 終了 (unit list footer, 0x800379B0)
