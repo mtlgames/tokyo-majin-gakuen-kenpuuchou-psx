@@ -18,6 +18,11 @@ NAME_RUNS = (range(3228, 3269), range(3276, 3301), range(3040, 3081), range(2854
              range(2814, 2853), range(3302, 3319))
 NAME_REGION, NAME_CODE, LONG_REGION, CARD_REGION, STAT_REGION, UL_REGION, DIGIT_REGION = (LEVEL2 + r.start * SIZE
                                                                                           for r in NAME_RUNS)
+# The pair pool is full, so half cells (namepairs.asm half_draw: state, buffers, code) use the Cyrillic capitals
+# and small letters А..я (non-kanji glyphs 362-427 of the 0x8140-0x84BE table at 0x800D0C24, 1452 B): no game text
+# uses them (script/ja has none).
+NONKANJI = 0x800D0C24
+HALF_REGION, HALF_SIZE = NONKANJI + 362 * SIZE, 66 * SIZE
 ORIG = b''      # the clean original EXE (build.py sets it): put() logs against it, never the work buffer
 WRITES = []     # build/writes-exe.txt lines (romdiff.py --writes)
 

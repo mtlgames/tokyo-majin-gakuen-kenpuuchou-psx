@@ -9,6 +9,7 @@ Inline codes: l<base>(<reading>) ruby; pm / pn / pa / prNN name variables.
     python -X utf8 tools/scenario.py extract      # -> script/ja/Sxx_n.json + CHOICE.json (never touches script/en)
     python -X utf8 tools/scenario.py roundtrip    # every script: re-encoding the Japanese gives the original bytes
 """
+import codecs
 import json
 import re
 import sys
@@ -48,12 +49,23 @@ def _raw(s):
     return re.sub(r'\{(pr\d+|pm|pn|pa)\}', r'\1', re.sub(r'¦([^«]*)«([^»]*)»', r'l\1(\2)', s))
 
 
+def _name_code(e):
+    """A name pair code (lead 0xEB-0xF9, namepairs.asm; glyphs.half_code puts them in English lines) is not cp932:
+    read it as one placeholder char."""
+    if isinstance(e, UnicodeDecodeError) and 0xEB <= e.object[e.start] <= 0xF9 and e.start + 1 < len(e.object):
+        return '〓', e.start + 2
+    raise e
+
+
+codecs.register_error('namecode', _name_code)
+
+
 def _lines(data):
     out = []
     for b in data.split(b'\r\n'):
         eol = '\r' if b.endswith(b'\r') else ''
         try:
-            out.append((b[:len(b) - len(eol)].decode('cp932'), eol))
+            out.append((b[:len(b) - len(eol)].decode('cp932', 'namecode'), eol))
         except UnicodeDecodeError:
             out.append((None, eol))
     return out

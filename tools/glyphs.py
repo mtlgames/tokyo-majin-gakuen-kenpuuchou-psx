@@ -161,15 +161,39 @@ def _segments(text):
             yield None, part
 
 
+NAME_LETTERS = ' ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz'    # namepairs.asm letter table order
+
+
+def half_code(c: str):
+    """c alone in a half cell: name code k = L * 53 (empty right half; k = 0 a half space). namepairs.asm half_draw
+    draws the glyphs after it 6 px left, so a padded literal leaves no gap before a name. None: not a letter/space."""
+    if c not in NAME_LETTERS:
+        return None
+    k = NAME_LETTERS.index(c) * 53
+    trail = 0x40 + k % 188
+    return bytes([0xEB + k // 188, trail + (trail >= 0x7F)])
+
+
+def encode_name(text: str) -> bytes:
+    """A unit record name: an odd last letter in a half cell, as a typed name ends (dialogue {pn} draws no gap)."""
+    half = len(text) % 2 and half_code(text[-1])
+    return encode(text[:-1]) + half if half else encode(text)
+
+
 def encode(text: str) -> bytes:
     out = bytearray()
-    for tok, lit in _segments(text):
+    segs = list(_segments(text))
+    for n, (tok, lit) in enumerate(segs):
         if tok:
             out += tok.encode('ascii')
             continue
+        half = len(lit) % 2 and n + 1 < len(segs) and half_code(lit[-1])
+        if half:
+            lit = lit[:-1]
         lit += ' ' * (len(lit) % 2)
         for i in range(0, len(lit), 2):
             out += pair_code(lit[i:i + 2]).encode('cp932')
+        out += half or b''
     return bytes(out)
 
 

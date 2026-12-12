@@ -214,6 +214,12 @@ Second glyph indexer `0x800228D4` (status screen, name entry; table-driven per h
   composes lead >= 0xEB from 6-px letter halves into one 22-byte buffer, so any pair draws with no pool code and
   survives save/load. Code + table sit in level-2 glyph runs no text uses (`font.NAME_RUNS`, out of the pool).
   Del clears a whole cell (both letters). Seen: name screen, nickname screen, dialogue ("KLMNO -kun").
+- **Half cells - verified (emulator, 2026-12-12; namepairs.asm half_draw).** 0x80022478 (a0 SJIS ptr, a1 RECT*)
+  LoadImages one 12x11 glyph at RECT.x (VRAM halfwords, 4 px each: no 6-px step), RECT.x += 3, ring of 100 slots
+  reset each frame. Dialogue calls it from 0x8006C16C, RECT [0x801054C0]+0x139B8, one char per 2 frames; the box
+  shows as many cells as chars drawn. A name code with an empty right half (k % 53 == 0; k = 0 = half space) shifts
+  the following glyphs 6 px left in 1 bpp (carry), so odd names and padded literals before {pn} leave no gap;
+  glyphs.encode / encode_name emit them. Code lives in the Cyrillic glyphs (font.HALF_REGION): the pair pool is full.
 - **Copy sites - verified (disasm, 2026-10-26; `tools/debug/copysites.py`).** $gp = 0x80103A58 (set at 0x800B1F3C).
   strcpy 0x800B2AA8, strcat 0x800B2988, sprintf 0x800B3538: 186 calls. Literal and table sources: only the lucky-bag
   gods grew (handled). The 58 with runtime sources are all safe: number strings from 0x80022590 (value, digits, buf

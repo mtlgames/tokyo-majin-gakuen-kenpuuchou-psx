@@ -10,7 +10,12 @@ GLYPH equ REGION + 584        ; 22-byte composed glyph (every caller expands it 
 
 ; SJIS -> glyph pointer (a0 = the 2 bytes; 4 callers, all draw at once)
 .org 0x8002281C
-    j       digit_glyph
+    j       glyph_hook
+    nop
+
+; 12-px string drawer (a0 SJIS ptr, a1 RECT*): half cells, see half_draw
+.org 0x80022478
+    j       half_draw
     nop
 
 ; Two insert functions, each with two paths: grid pages read the char into sp+0x18, table pages (page type 0:
@@ -1018,6 +1023,206 @@ hero_caption:
     nop
 .if . > DIGITS + 374
     .error "digit kerning code overruns its glyph run"
+.endif
+
+; Half cells (playtest kps1, High 1): a typed name with an odd letter count ends in a one-letter cell, and the
+; literal before a name variable is padded to whole cells, so "Hey, {pn}!" drew "Hey,  Hiyuu !". A half cell is a
+; name code with an empty right half (k % 53 == 0: a name's odd last letter, or glyphs.encode's half space / letter
+; before a variable, k = 0 / L * 53). From a half cell on, each glyph is drawn 6 px left: its left half fills the
+; open half of the current cell, its right half opens the next cell (carry). Another half cell closes the gap.
+; The phase lives while the same RECT is where the last call left it (a new row or message moves it: phase 0).
+; State: +0 RECT*, +4 x, +6 y (h), +8 phase, +12 glyph override (glyph_hook returns it once), +16 carry, +38 A,
+; +60 behind (cells the text runs short of the chars drawn), +64 blank glyph. Calls in step with nothing behind
+; take the game's path and leave the state alone (another RECT's text between two dialogue chars keeps it).
+.org HALF
+    .fill 88
+.org HALF + 88
+glyph_hook:                     ; 0x8002281C
+    la      t0, HALF
+    lw      v0, 12(t0)
+    nop
+    bnez    v0, @@override
+    nop
+    j       digit_glyph         ; out of branch range
+    nop
+@@override:
+    jr      ra
+    sw      zero, 12(t0)
+
+orig_draw:                      ; 0x80022478's two replaced instructions, then its body
+    lhu     v0, 0x1568(gp)
+    j       0x80022480
+    addiu   sp, sp, -0x20
+
+half_draw:
+    addiu   sp, sp, -0x30
+    sw      ra, 0x2C(sp)
+    sw      s0, 0x28(sp)
+    sw      s1, 0x24(sp)
+    sw      s2, 0x20(sp)
+    sw      s3, 0x1C(sp)
+    sw      s4, 0x18(sp)
+    move    s0, a0
+    move    s1, a1
+    lbu     v0, 0(a0)
+    lbu     t1, 1(a0)
+    sltiu   t0, v0, 0xEB
+    bnez    t0, @@kind
+    move    s2, zero
+    jal     decode              ; v1 = R
+    nop
+    sltiu   s2, v1, 1           ; s2 = a half cell
+@@kind:                         ; s3 phase, s4 behind: the saved ones if this RECT is where the last call left it
+    la      t0, HALF
+    move    s3, zero
+    move    s4, zero
+    lw      t1, 0(t0)
+    lhu     t3, 0(s1)
+    bne     t1, s1, @@go
+    lhu     t4, 4(t0)
+    nop
+    bne     t3, t4, @@go
+    lhu     t3, 2(s1)
+    lhu     t4, 6(t0)
+    nop
+    bne     t3, t4, @@go
+    nop
+    lw      s3, 8(t0)
+    lw      s4, 60(t0)
+@@go:
+    bnez    s3, @@phase1
+    nop
+    bnez    s2, @@open
+    nop
+    bnez    s4, @@short
+    nop
+    move    a0, s0              ; in step: draw as the game does
+    move    a1, s1
+    lw      ra, 0x2C(sp)
+    lw      s0, 0x28(sp)
+    lw      s1, 0x24(sp)
+    lw      s2, 0x20(sp)
+    lw      s3, 0x1C(sp)
+    lw      s4, 0x18(sp)
+    j       orig_draw
+    addiu   sp, sp, 0x30
+@@short:                        ; in step, but cells short of the game's count
+    move    a1, s1
+    jal     orig_draw
+    move    a0, s0
+    b       @@keep
+    nop
+@@open:                         ; draw the half cell, stay on it, keep it as the carry
+    move    a1, s1
+    jal     orig_draw
+    move    a0, s0
+    lhu     t0, 0(s1)
+    nop
+    addiu   t0, t0, -3
+    sh      t0, 0(s1)
+    la      t1, GLYPH           ; pair_glyph composed it (a half cell is a name code)
+    la      t2, HALF + 16
+    addiu   t3, t1, 22
+@@copy:
+    lbu     t4, 0(t1)
+    addiu   t1, t1, 1
+    sb      t4, 0(t2)
+    bne     t1, t3, @@copy
+    addiu   t2, t2, 1
+    addiu   s4, s4, 1
+    b       @@keep
+    addiu   s3, zero, 1
+@@phase1:
+    jal     0x8002281C          ; v0 = this glyph (no digit kerning off the drawer's own call)
+    move    a0, s0
+    la      t0, HALF
+    addiu   t1, t0, 16          ; carry: read as A's left half, then replaced by this glyph's right half
+    addiu   t2, t0, 38          ; A
+    addiu   t8, v0, 22
+@@row:
+    lbu     t4, 0(v0)
+    lbu     t5, 1(v0)
+    sll     t4, t4, 8
+    or      t4, t4, t5
+    lbu     t5, 0(t1)
+    lbu     t6, 1(t1)
+    sll     t5, t5, 8
+    or      t5, t5, t6
+    andi    t5, t5, 0xFC00
+    srl     t6, t4, 6
+    andi    t6, t6, 0x03F0
+    or      t5, t5, t6
+    srl     t6, t5, 8
+    sb      t6, 0(t2)
+    sb      t5, 1(t2)
+    sll     t4, t4, 6
+    andi    t4, t4, 0xFC00
+    srl     t6, t4, 8
+    sb      t6, 0(t1)
+    sb      t4, 1(t1)
+    addiu   v0, v0, 2
+    addiu   t1, t1, 2
+    bne     v0, t8, @@row
+    addiu   t2, t2, 2
+    la      t0, HALF
+    addiu   t1, t0, 38
+    sw      t1, 12(t0)          ; A: carry + this glyph's left half, on the current cell
+    move    a1, s1
+    jal     orig_draw
+    move    a0, s0
+    bnez    s2, @@keep          ; a half cell filled the gap: back in step, a cell short
+    move    s3, zero
+    la      t0, HALF
+    addiu   t1, t0, 16
+    sw      t1, 12(t0)          ; the carry on the next cell, which stays current
+    move    a1, s1
+    jal     orig_draw
+    move    a0, s0
+    lhu     t0, 0(s1)
+    nop
+    addiu   t0, t0, -3
+    sh      t0, 0(s1)
+    addiu   s3, zero, 1         ; still a half cell out (the bnez delay slot cleared it)
+@@keep:
+    ; The box shows as many cells as the game drew chars: the last of them past the text (behind > phase) still
+    ; holds the previous message's glyph ("Hiyuu--!!!", kps1 test) -> blank it at x + 3 * (behind - 1).
+    slt     t0, s3, s4
+    beqz    t0, @@save
+    lhu     t1, 0(s1)
+    addiu   t2, s4, -1
+    sh      t1, 0x10(sp)
+    sll     t3, t2, 1
+    addu    t2, t2, t3
+    addu    t2, t1, t2
+    sh      t2, 0(s1)
+    la      t0, HALF
+    addiu   t1, t0, 64
+    sw      t1, 12(t0)          ; the blank glyph
+    move    a1, s1
+    jal     orig_draw
+    move    a0, s0
+    lhu     t1, 0x10(sp)
+    nop
+    sh      t1, 0(s1)
+@@save:
+    la      t0, HALF
+    sw      s1, 0(t0)
+    lhu     t1, 0(s1)
+    lhu     t2, 2(s1)
+    sw      s3, 8(t0)
+    sw      s4, 60(t0)
+    sh      t1, 4(t0)
+    sh      t2, 6(t0)
+    lw      ra, 0x2C(sp)
+    lw      s0, 0x28(sp)
+    lw      s1, 0x24(sp)
+    lw      s2, 0x20(sp)
+    lw      s3, 0x1C(sp)
+    lw      s4, 0x18(sp)
+    jr      ra
+    addiu   sp, sp, 0x30
+.if . > HALF + 1452
+    .error "half cell code overruns the Cyrillic glyphs"
 .endif
 
 .close

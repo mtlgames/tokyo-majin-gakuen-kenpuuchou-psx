@@ -180,7 +180,8 @@ def writer_regions():
     import emotions
     import statlabels as sl
     f = lambda a, n: (a - font.EXE_BASE, a - font.EXE_BASE + n)      # noqa: E731
-    np = [f(font.LEVEL2 + r.start * font.SIZE, len(r) * font.SIZE) for r in font.NAME_RUNS]
+    np = [f(font.LEVEL2 + r.start * font.SIZE, len(r) * font.SIZE) for r in font.NAME_RUNS] + \
+         [f(font.HALF_REGION, font.HALF_SIZE)]
     # namepairs.asm: its glyph runs, plus every instruction armips emitted outside them (build/namepairs.lst)
     for line in (ROOT / 'build/namepairs.lst').read_text('utf-8-sig').splitlines():
         m = re.match(r'([0-9A-F]{8}) {4}(\S+)', line)

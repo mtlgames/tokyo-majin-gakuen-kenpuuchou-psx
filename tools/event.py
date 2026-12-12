@@ -44,7 +44,7 @@ LIMIT = {'surname': 6, 'given': 6, 'nickname': 12, 'tech': 22, 'place': 39}
 
 def _name(en):
     """A name as letter pairs, or as a condensed strip when pairs need more than the 6-byte field."""
-    b = glyphs.encode(en)
+    b = glyphs.encode_name(en)
     return b if len(b) <= LIMIT['surname'] else glyphs.strip(en, LIMIT['surname'] // 2, dialogue=True).encode('cp932')
 
 
@@ -52,7 +52,7 @@ def encode_en(m, en):
     """bytes; a too-wide surname -> (surname, given) split at '|' or the last space/hyphen that fits, for units
     whose given record is empty (the panels draw surname + space + given)."""
     if m['field'] not in ('surname', 'given'):
-        b = glyphs.encode(en)
+        b = glyphs.encode_name(en) if m['field'] == 'nickname' else glyphs.encode(en)
         if m['field'] == 'nickname':
             # name entry (0x8008703C) loads the 6 slots up to the NUL and keeps stale ones after it, which the
             # confirm loop packs in ("Hi-chan 園"); full-width spaces fill every slot and count as empty

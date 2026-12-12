@@ -190,7 +190,8 @@ def name_pairs(exe: bytearray, captions: bytes, cards: bytes, status: bytes, spl
                         '-equ', 'REGION', hex(font.NAME_REGION), '-equ', 'CODE', hex(font.NAME_CODE),
                         '-equ', 'LONG', hex(font.LONG_REGION), '-equ', 'CARDS', hex(font.CARD_REGION),
                         '-equ', 'STAT', hex(font.STAT_REGION), '-equ', 'UL', hex(font.UL_REGION),
-                        '-equ', 'DIGITS', hex(font.DIGIT_REGION), '-temp', ROOT / 'build/namepairs.lst'],
+                        '-equ', 'DIGITS', hex(font.DIGIT_REGION), '-equ', 'HALF', hex(font.HALF_REGION),
+                        '-temp', ROOT / 'build/namepairs.lst'],
                        capture_output=True, text=True)
     assert r.returncode == 0 and 'warning' not in r.stdout + r.stderr, 'armips: ' + r.stdout + r.stderr
     return f.read_bytes()
