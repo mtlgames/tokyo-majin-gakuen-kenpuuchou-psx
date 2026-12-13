@@ -27,7 +27,9 @@ from skill import SKILL  # noqa: E402
 ROMS = {1: 'rom/Tokyo Majin Gakuen - Kenpuuchou (Japan) (Disc 1) (You)',
         2: 'rom/Tokyo Majin Gakuen - Kenpuuchou (Japan) (Disc 2) (In)'}
 PY = [sys.executable, '-X', 'utf8']
-MAX_CARRY_MB = 16  # what a patch may carry of its own (patchaudit.py); raise only with a ruling in docs/decisions.md
+# what each disc's patch may carry of its own (patchaudit.py). D47: the re-encoded movies with English captions are
+# allowed (2026-12-13: disc 1 57.1 MB, MAJINKOU/MAJINOP; disc 2 85.1 MB, MAJINEND/MAJINPRM), so just above that
+MAX_CARRY_MB = {1: 60, 2: 88}
 
 
 def step(name, cmd, **kw):
@@ -123,7 +125,8 @@ def main():
         patch = out / f'TMGK_EN_v{a.version}_Disc{n}.xdelta'
         patch.unlink(missing_ok=True)
         size = orig.stat().st_size
-        step(f'xdelta disc {n}', ['xdelta3', '-e', '-9', '-B', str(size), '-s', orig, built, patch])
+        # -W 16 MiB (max input window): with the default 8 MiB, disc 2 re-added 67 SYSTEM.ARC sectors the original holds
+        step(f'xdelta disc {n}', ['xdelta3', '-e', '-9', '-W', str(1 << 24), '-B', str(size), '-s', orig, built, patch])
         check = out / f'check{n}.bin'
         step(f're-apply disc {n}', ['xdelta3', '-d', '-f', '-B', str(size), '-s', orig, patch, check])
         info[n] = (hashes(orig), hashes(built))
@@ -132,7 +135,7 @@ def main():
         check.unlink()
         # no original data in the patch, verbatim or moved and re-encoded; raising the limit is the owner's ruling
         step(f'patchaudit disc {n}', PY + [f'{SKILL}/scripts/patchaudit.py', orig, patch, '--built', built,
-                                           '--max-carry', str(MAX_CARRY_MB), '--xdelta', shutil.which('xdelta3')])
+                                           '--max-carry', str(MAX_CARRY_MB[n]), '--xdelta', shutil.which('xdelta3')])
         patches.append(patch)
 
     text = (ROOT / 'docs/release-readme.txt').read_text(encoding='utf8').replace('{version}', a.version)
