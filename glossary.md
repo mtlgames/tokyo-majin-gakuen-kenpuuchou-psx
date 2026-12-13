@@ -632,6 +632,7 @@ One spelling per character and kana, identical in all three repos. Count follows
 | anyone | あはは / あははは | Ahaha / Ahahaha (count kept) |
 | Daigo, Inugami, Kyouichi, Amon, Benii, Kirishima, Yukino, Murasame, Narutaki, Kisaragi, Mikado, Akizuki, Mibu, Komaki, Kurosaki, Magatsu | はは / ははは / ハハハ | Haha / Hahaha (joined) |
 | Higa, Liu (中国人青年) | はは / ははは / ハハハ | Ha ha / Ha ha ha (spaced) |
+| Hodoro, Douma, anyone | ひひ / ひひひ | Hee hee / Hee hee hee (count kept; D48) |
 
 ## Name variables
 
