@@ -31,6 +31,28 @@ Left as art: emblem/kanji video cards, in-game footage with Japanese boxes insid
 
 CRC32, MD5 and the patched hashes are in the release zip's README.
 
+## Playing
+
+- Apply `TMGK_EN_vX.Y_Disc1.xdelta` / `_Disc2.xdelta` to the matching `.bin` (xdelta3, Delta Patcher or
+  [RomPatcher.js](https://www.marcrobledo.com/RomPatcher.js/)); keep your `.cue` and point its FILE line at the new `.bin`.
+- Tested in PCSX-Redux (automated QA) and DuckStation (playtests).
+- Start a new game from a cold boot. Savestates made with another build or the Japanese game can show garbled text (the
+  English font lives in the loaded program); memory card saves keep typed names in build-specific codes, so a card from
+  another version can show garbled names.
+
+## Known issues
+
+- Odd-length speaker names leave a half-cell gap before the tag's closing bracket (fixed 12-px cells).
+- A few surnames are shortened where a battle field holds 3 cells ("Takamiz.", "Musashiy."); dialogue keeps them whole.
+- Labels drawn in the game's 8-px cells squeeze letter pairs: M/N can read as H, m as w (item names in the shop party
+  panel).
+- Video frames left as art: emblem and kanji cards, in-game footage with Japanese dialogue boxes.
+
+## Credits
+
+Translation, tools and hacking: mtlgames, with extensive AI assistance (Claude by Anthropic). Fonts and their licences:
+`docs/fonts.md`. Tools: mkpsxiso/dumpsxiso (Lameguy64), armips (Kingcom), PCSX-Redux.
+
 ## What's here
 
 | Path | What it is |

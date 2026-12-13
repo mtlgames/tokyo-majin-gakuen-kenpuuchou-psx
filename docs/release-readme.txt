@@ -33,7 +33,8 @@ Patched images:
   Disc 2: size {built2_size}, CRC32 {built2_crc32}, SHA-1 {built2_sha1}
 
 Start a new game from a cold boot. Savestates made with other builds or the Japanese game can show
-garbled text (the English font lives in the loaded program); memory card saves are fine.
+garbled text (the English font lives in the loaded program). Memory card saves keep typed names in
+codes that change between versions: a card made with another version can show garbled names.
 
 Tested in PCSX-Redux (automated QA) and DuckStation (playtests).
 
@@ -53,6 +54,8 @@ Known issues
 ------------
 - Odd-length names leave a half-cell gap before the closing bracket of the speaker tag (fixed 12-px cells).
 - A few long surnames are shortened where the battle field holds 3 cells ("Takamiz.", "Musashiy.").
+- Labels drawn in the game's 8-px cells squeeze letter pairs: M/N can read as H, m as w (item names in the
+  shop party panel).
 - Video frames left as art: emblem and kanji cards, in-game footage with Japanese dialogue boxes, a few
   frames of logo flashes.
 

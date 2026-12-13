@@ -2,6 +2,16 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
+- **Release v1.0 prep (2026-12-13, not published):** release.py gained the skill gates (story chapters regenerated +
+  qa_gate init, manifest .build check, template placeholders in both READMEs, unfilled `{x}` fields, xdelta -B on
+  re-apply, patchaudit MAX_CARRY_MB 16); README.md got Playing / Known issues / Credits. `release.py --version 1.0
+  --force` passes build, check, smoke x2, jp_left, textcover (47108/47108), polish, debug-off; STOPS at qa_gate:
+  visual tour 144 sheets stale (ran on 9c20bbce, build now 196b2edd; 8 sheets changed since init), story pass 48/49
+  chapters without a current verdict. Dry-run patches (scratch): disc 1 49.5 MB, disc 2 90.3 MB; patchaudit FAILS
+  both: carries 56.8 / 86.1 MB (re-encoded FMV MAJINKOU 42.7, MAJINOP 5.3, MAJINEND 63.4, MAJINPRM 17.0 MB) and
+  8.2 / 12.4 MB verbatim original data. Needs the owner: re-tour + story re-review, and a carry ruling (or a
+  smaller FMV patch). release/1.0 still holds the 1 Dec build.
+
 - **Done (2026-12-12, playtest kps1 `work/playtest/kps1/report.md`):** High 1 half cells (no gap around the hero's
   name, namepairs.asm `half_draw`, Cyrillic glyphs as HALF_REGION); High 2 formation count digit on the English
   "? " cell; High 3 narration wraps at 20 cells; High 4 Talk replies 21 cells/row (talk.py); High 6 item card

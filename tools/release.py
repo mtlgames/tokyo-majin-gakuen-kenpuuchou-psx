@@ -3,14 +3,17 @@
     python -X utf8 tools/release.py [--version 1.0] [--force] [--skip-smoke]
 
 Steps: build both discs -> tools/check.py (tests, lint, box gate, romcheck) -> smoke both discs -> jp_left.py on every
-changed file (Japanese left must be listed in docs/jp_left.tsv) -> qa_gate.py check on every work/qa/**/manifest.tsv ->
-textcover.py -> boxes (check.py) -> docs/polish.md fully ticked -> no template placeholder in README.md -> no marker
-text in the build (debug off) -> xdelta3 per .bin -> re-apply to the original, compare SHA-1 -> zip (patches +
-README.txt, stored) in release/. Refuses to overwrite release/<version> without --force.
+changed file (Japanese left must be listed in docs/jp_left.tsv) -> story chapters regenerated (tools/story.py, qa_gate
+init) -> qa_gate.py check on every work/qa/**/manifest.tsv (its .build record must name build/) -> textcover.py ->
+boxes (check.py) -> docs/polish.md fully ticked -> no template placeholder in README.md / docs/release-readme.txt -> no
+marker text in the build (debug off) -> xdelta3 per .bin -> re-apply to the original, compare SHA-1 -> patchaudit.py
+(no original data carried) -> zip (patches + README.txt, stored) in release/. Refuses to overwrite release/<version>
+without --force.
 """
 import argparse
 import hashlib
 import re
+import shutil
 import subprocess
 import sys
 import zipfile
@@ -24,6 +27,7 @@ from skill import SKILL  # noqa: E402
 ROMS = {1: 'rom/Tokyo Majin Gakuen - Kenpuuchou (Japan) (Disc 1) (You)',
         2: 'rom/Tokyo Majin Gakuen - Kenpuuchou (Japan) (Disc 2) (In)'}
 PY = [sys.executable, '-X', 'utf8']
+MAX_CARRY_MB = 16  # what a patch may carry of its own (patchaudit.py); raise only with a ruling in docs/decisions.md
 
 
 def step(name, cmd, **kw):
@@ -81,7 +85,18 @@ def main():
             step(f'smoke disc {n}', PY + [f'{SKILL}/scripts/emu.py', f'build/tmgk-en-disc{n}.cue', '--out',
                                           f'work/qa/release-smoke{n}', '--route', 'tools/routes/boot.txt', '--smoke'])
     jp_left()
+    # story pass: regenerate the chapter files from the current script, so a chapter edited since review fails
+    if (ROOT / 'work/qa/story/manifest.tsv').exists():
+        step('story chapters', PY + ['tools/story.py'])
+        step('story manifest', PY + [f'{SKILL}/scripts/qa_gate.py', 'init', 'work/qa/story/manifest.tsv',
+                                     'work/qa/story/chapters', '--glob', '*.txt'])
+    builds = {(ROOT / f'build/tmgk-en-disc{n}{x}').resolve() for n in (1, 2) for x in ('.bin', '.cue')}
     for m in sorted((ROOT / 'work/qa').rglob('manifest.tsv')):
+        rec = m.with_name('manifest.tsv.build')  # a tour recorded on a frozen ROM copy would pass every later build
+        if rec.exists():
+            named = (m.parent / rec.read_text(encoding='utf8').rstrip('\n').split('\t', 1)[-1]).resolve()
+            if named not in builds:
+                sys.exit(f'release stopped: {rec.relative_to(ROOT)} names {named}, not build/tmgk-en-disc*.bin')
         step(f'qa_gate {m.relative_to(ROOT).as_posix()}',
              PY + [f'{SKILL}/scripts/qa_gate.py', 'check', m, m.parent / 'verdicts'])
     # the cover logs hold addresses of the build they ran on; text edits since move addresses, not reachability,
@@ -92,9 +107,12 @@ def main():
     step('textcover', PY + [f'{SKILL}/scripts/textcover.py', 'work/qa/cover', 'work/qa/strings_cover.tsv'])
     step('polish', PY + ['-c', 'import sys; sys.path.insert(0, "tools"); import polish; '
                          'n = len(polish.unticked()); print(n, "unticked"); sys.exit(n > 0)'])
-    readme = (ROOT / 'README.md').read_text(encoding='utf8')
-    if re.search(r'<(Game title|platform|publisher|year|repo|file|size|sha1|game|ext)>', readme):
-        sys.exit('release stopped: README.md still has template placeholders')
+    sys.path.append(f'{SKILL}/scripts/hooks')
+    from guard_bash import PLACEHOLDER  # the template's placeholders, kept in one place by the skill
+    for name in ('README.md', 'docs/release-readme.txt'):
+        left = sorted(set(PLACEHOLDER.findall((ROOT / name).read_text(encoding='utf8'))))
+        if left:
+            sys.exit(f'release stopped: {name} still has template placeholders: {left[:8]}')
     if 'marker text' in (ROOT / 'build/strings.tsv').read_text(encoding='utf8'):
         sys.exit('release stopped: marker text in the build (built with --marker?)')
 
@@ -107,18 +125,22 @@ def main():
         size = orig.stat().st_size
         step(f'xdelta disc {n}', ['xdelta3', '-e', '-9', '-B', str(size), '-s', orig, built, patch])
         check = out / f'check{n}.bin'
-        step(f're-apply disc {n}', ['xdelta3', '-d', '-f', '-s', orig, patch, check])
+        step(f're-apply disc {n}', ['xdelta3', '-d', '-f', '-B', str(size), '-s', orig, patch, check])
         info[n] = (hashes(orig), hashes(built))
         if hashes(check)['sha1'] != info[n][1]['sha1']:
             sys.exit(f'release stopped: disc {n} patch does not reproduce the build')
         check.unlink()
+        # no original data in the patch, verbatim or moved and re-encoded; raising the limit is the owner's ruling
+        step(f'patchaudit disc {n}', PY + [f'{SKILL}/scripts/patchaudit.py', orig, patch, '--built', built,
+                                           '--max-carry', str(MAX_CARRY_MB), '--xdelta', shutil.which('xdelta3')])
         patches.append(patch)
 
     text = (ROOT / 'docs/release-readme.txt').read_text(encoding='utf8').replace('{version}', a.version)
     for n, (o, b) in info.items():
         for k in o:
             text = text.replace(f'{{orig{n}_{k}}}', str(o[k])).replace(f'{{built{n}_{k}}}', str(b[k]))
-    assert not re.search(r'\{(orig|built)\d_', text), 'unfilled hash field in docs/release-readme.txt'
+    if left := sorted(set(re.findall(r'\{[A-Za-z][A-Za-z0-9_]*\}|@[A-Z][A-Z0-9_]*@', text))):
+        sys.exit(f'release stopped: docs/release-readme.txt has unfilled fields {left}')
     (out / 'README.txt').write_text(text, encoding='utf8', newline='\r\n')
     z = out / f'TMGK_EN_v{a.version}.zip'
     with zipfile.ZipFile(z, 'w', zipfile.ZIP_STORED) as zf:
