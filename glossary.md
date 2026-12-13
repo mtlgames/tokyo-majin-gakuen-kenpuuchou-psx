@@ -611,6 +611,28 @@ Speaker tags as the Japanese tag names them.
   Paralyze, Petrify, Sleep, Confuse, Charm, Blind, Curse).
   Dropped g ("stayin'", "somethin'") is allowed for Ryuu and Akai only; everyone else: "gonna"/"ain't" at most.
 
+## Laughs (one table for the NDS, PS1 and Oboro repos; user ruling 2026-12-13, D44 note)
+
+One spelling per character and kana, identical in all three repos. Count follows the kana roughly; trailing ッ/～ don't count. Mid-sentence laughs are lowercase.
+
+| Who | Japanese | English |
+|---|---|---|
+| Maria (also 女の声 when it is Maria) | フフフ(ッ) / フフ / ウフフ | Fufufu / Fufu / Ufufu (Maria only) |
+| everyone else | ふふ / ふふふ / ふふッ / うふふ | Hee hee (4+ ふ: Hee hee hee) |
+| Urami | うふふふ… / うふッ | Hee hee hee (+ one hee per extra ふ) / Hee, |
+| Jill | フフフ / ふふふ | Hee hee hee |
+| Mizuki (物静かな少年, 水岐の声) | フフフ | Heh heh heh |
+| Amano | フフフ | Hee hee hee |
+| Fujisaki (亜里沙), Kyouko, others | フフフ | Hee hee (フフフフ: Hee hee hee) |
+| Mikado | フフフ / フフ | Heh heh heh / Heh heh |
+| anyone | ククク / クク | Heh heh heh / Heh heh |
+| Obiwaki, Tony, Sakuma, thugs | ケケ / ケケケ | Keke / Kekeke |
+| Komaki, Marie, Takamizawa, Hirasaka, anyone | えへへ / エヘヘ (えへへへ) | Ehehe (Ehehehe) |
+| Kyouko | ヘヘヘ | Hehehe |
+| anyone | あはは / あははは | Ahaha / Ahahaha (count kept) |
+| Daigo, Inugami, Kyouichi, Amon, Benii, Kirishima, Yukino, Murasame, Narutaki, Kisaragi, Mikado, Akizuki, Mibu, Komaki, Kurosaki, Magatsu | はは / ははは / ハハハ | Haha / Hahaha (joined) |
+| Higa, Liu (中国人青年) | はは / ははは / ハハハ | Ha ha / Ha ha ha (spaced) |
+
 ## Name variables
 
 Keep every `{pm}` (hero surname), `{pn}` (hero given name), `{pa}` (hero nickname) and `{prNN}` (a cast member's
