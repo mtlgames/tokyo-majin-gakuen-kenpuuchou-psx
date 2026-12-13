@@ -132,11 +132,12 @@ def _fit(en, width):
     import glyphs
     wf = width if callable(width) else lambda k: width
     rows = glyphs.wrap(en, wf)
-    # balance: the narrowest widths that need no more rows, so no row is left with one word
+    # balance: the narrowest common cap that needs no more rows, so no row is left with one word. A cap, not every
+    # row shrunk alike: a long tag's narrow first row kept ~3 cells ("[ Chinese Youth ] Where", QA 2026-12-13)
+    top = max(wf(k) for k in range(len(rows)))
     for d in range(12, 0, -1):
         try:
-            if min(wf(k) - d for k in range(len(rows))) >= 1 and \
-                    len(alt := glyphs.wrap(en, lambda k: wf(k) - d)) == len(rows):
+            if top - d >= 1 and len(alt := glyphs.wrap(en, lambda k: min(wf(k), top - d))) == len(rows):
                 rows = alt
                 break
         except ValueError:

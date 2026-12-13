@@ -2,6 +2,19 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
+- **Visual-QA fixes (2026-12-13, round chunk_72f66ebf1bd4):** (1) half-cell state leaked across messages:
+  namepairs.asm `half_draw` kept a RECT's phase/carry after the RECT moved on (new row/message), so a later message
+  in the same box resumed it when its text reached the saved x, y: last letter of a word lost, a stray half cell
+  ("begi n", "eve rything", "tr i", "Ryuumei>- no", "won't you  trust", S23_1-0022, S13_4-0065, S14_1-0025,
+  S22_2-0004, S19_2-0028). Now a same-RECT call at another x, y drops the saved state. SEEN fixed on all five.
+  (2) `scenario._fit` balance shrank every row alike, so long tags (>= LONG_TAG) left row 1 ~3 cells ("[ Chinese Youth
+  ] Where"); now a common cap: 1322 long-tag lines re-wrapped (row 1 fuller), no other line changed. SEEN S17_1-0030,
+  S24_1-0045. Full tour re-run on the new build (72/72, smoke ok), qa_gate init: 45 of 144 sheets changed and need
+  verdicts, work/qa/chunks/chunk_fa5a98cb4e7d_000.txt and _001.txt.
+  Not changed: rows 2+ under a long tag start at the box's left (kps1 ruling); unselected choice rows spread their
+  cells ("He ad", "Ce me te ry", 08_2) - a different drawer, not looked into; even-length speaker names drop the space
+  before "]" ("[ Sagaya]", pre-existing). Pair pool: 2658 of 2664 used.
+
 - **Release v1.0 prep (2026-12-13, not published):** release.py gained the skill gates (story chapters regenerated +
   qa_gate init, manifest .build check, template placeholders in both READMEs, unfilled `{x}` fields, xdelta -B on
   re-apply, patchaudit MAX_CARRY_MB 16); README.md got Playing / Known issues / Credits. `release.py --version 1.0

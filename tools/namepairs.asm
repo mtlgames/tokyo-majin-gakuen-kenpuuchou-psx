@@ -1040,7 +1040,8 @@ hero_caption:
 ; name code with an empty right half (k % 53 == 0: a name's odd last letter, or glyphs.encode's half space / letter
 ; before a variable, k = 0 / L * 53). From a half cell on, each glyph is drawn 6 px left: its left half fills the
 ; open half of the current cell, its right half opens the next cell (carry). Another half cell closes the gap.
-; The phase lives while the same RECT is where the last call left it (a new row or message moves it: phase 0).
+; The phase lives while the same RECT is where the last call left it (a new row or message moves it: phase 0, and
+; the saved state is dropped).
 ; State: +0 RECT*, +4 x, +6 y (h), +8 phase, +12 glyph override (glyph_hook returns it once), +16 carry, +38 A,
 ; +60 behind (cells the text runs short of the chars drawn), +64 blank glyph. Calls in step with nothing behind
 ; take the game's path and leave the state alone (another RECT's text between two dialogue chars keeps it).
@@ -1091,14 +1092,17 @@ half_draw:
     bne     t1, s1, @@go
     lhu     t4, 4(t0)
     nop
-    bne     t3, t4, @@go
+    bne     t3, t4, @@stale
     lhu     t3, 2(s1)
     lhu     t4, 6(t0)
     nop
-    bne     t3, t4, @@go
+    bne     t3, t4, @@stale
     nop
     lw      s3, 8(t0)
+    b       @@go
     lw      s4, 60(t0)
+@@stale:                        ; this RECT moved on (new row or message): forget the saved phase, or a later message
+    sw      zero, 0(t0)         ; resumed it where its text passed the same x, y ("begi n", "Ryuumei>- no": QA 12-13)
 @@go:
     bnez    s3, @@phase1
     nop

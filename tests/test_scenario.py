@@ -41,6 +41,9 @@ en = 'I came here to drink sake in peace. Nearly spilled it all over myself, you
 rows = sc.encode_en(m, en, {'雹': 'Kyouichi'})
 import glyphs
 assert len(rows) == 4 and rows[2].split(b' ]', 1)[1].startswith(glyphs.encode('Nearly')), rows
+# long tag (narrow row 1, wide row 2): balancing caps the rows, it doesn't leave row 1 one word (QA 2026-12-13)
+w = lambda k: 11 if k % sc.MAX_ROWS == 0 else 20
+assert sc._fit('Where on earth is he...', w) == ['Where on earth', 'is he...']
 # choice slots: replaced in place, NUL-padded; over CHOICE_MAX bytes is refused
 flow = b'\x00\x02\x00\x00' + 'はい'.encode('cp932') + b'\0' * 32 + b'\x00\x02\x00\x01' + 'いいえ'.encode('cp932') + b'\0' * 30
 assert [c[2] for c in sc.choices(flow, 'T')] == ['はい', 'いいえ']
