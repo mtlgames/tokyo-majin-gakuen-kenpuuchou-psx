@@ -2,6 +2,14 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
+- **Polish pass after the story review (2026-12-13, uncommitted):** all 163 open polish.md items ticked (157 fixed,
+  6 waived: S10_1-0204/0477/0550/0677, S15_2-0028, S18_1-1613); ~70 D43 regressions restored to the pre-16e9273
+  wording. Sweeps: D34 Inugami "you lot", ケケケ = "Kekeke", D35 nee-chan; laughs per the D44 note (Fufufu = Maria
+  only; others' ふふ = "Hee hee", one spelling per character; 127 lines). The 140 NDS hard
+  breaks 16e9273 copied into PS1 dialogue dropped (PS1 wraps; the 46 older hand-set breaks, S01_2 etc., kept).
+  Other-repo copies of every reworded line: work/qa/d43_restore.tsv (ps1_id, nds:/oboro: id, new English; PS1 text,
+  so NDS needs its own breaks) for the next cross-version sync; the NDS and Oboro repos were not edited.
+
 - **Visual-QA fixes (2026-12-13, round chunk_72f66ebf1bd4):** (1) half-cell state leaked across messages:
   namepairs.asm `half_draw` kept a RECT's phase/carry after the RECT moved on (new row/message), so a later message
   in the same box resumed it when its text reached the saved x, y: last letter of a word lost, a stray half cell

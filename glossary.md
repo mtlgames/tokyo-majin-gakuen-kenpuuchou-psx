@@ -566,7 +566,7 @@ Speaker tags as the Japanese tag names them.
   replaces "babes"/"older girls"); オネェ様 = "onee-sama". A sibling's own 姉ちゃん works as her name: Akira says
   "Nee-chan" even when talking about her; others say "your sister" (S24_2-0050).
 - Kyouko's drawn-out ～ is dropped (only Urami and Takamizawa keep "~"). Urami's うふふ～ = "Hee hee~"; Misato's うふふ = "Hee hee".
-- Maria's laugh (user ruling 2026-12-09, NDS D25): フフフ / フフフッ = "Fufufu", フフ = "Fufu", ウフフ = "Ufufu".
+- Maria's laugh (user ruling 2026-12-09, NDS D25): フフフ / フフフッ = "Fufufu", フフ = "Fufu", ウフフ = "Ufufu". Maria only (D44 note): everyone else's hiragana ふふ/ふふふ/うふふ = "Hee hee", one spelling per character (Jill's フフフ "Hee hee hee"; Mizuki's フフフ "Heh heh heh").
 - お前ら/お前たち = "you lot" for Inugami and Shigure only (D34); anyone else "you guys"/"you kids".
 - Recaps (Old School "story so far", 15 cells): inverted order is fine to fit ("To Magami Academy in Shinjuku /
   transfers {pn} {pm}.").
