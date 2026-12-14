@@ -629,6 +629,7 @@ One spelling per character and kana, identical in all three repos. Count follows
 | Obiwaki, Tony, Sakuma, thugs | ケケ / ケケケ | Keke / Kekeke |
 | Komaki, Marie, Takamizawa, Hirasaka, anyone | えへへ / エヘヘ (えへへへ) | Ehehe (Ehehehe) |
 | Kyouko | ヘヘヘ | Hehehe |
+| Komaki, Kyouko | へへへ (Komaki also ヘヘヘ) | Heh heh (house laugh, NDS 06a17aa ruling; not by kana count) |
 | anyone | あはは / あははは | Ahaha / Ahahaha (count kept) |
 | Daigo, Inugami, Kyouichi, Amon, Benii, Kirishima, Yukino, Murasame, Narutaki, Kisaragi, Mikado, Akizuki, Mibu, Komaki, Kurosaki, Magatsu | はは / ははは / ハハハ | Haha / Hahaha (joined) |
 | Higa, Liu (中国人青年) | はは / ははは / ハハハ | Ha ha / Ha ha ha (spaced) |
