@@ -2,6 +2,15 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
+- **v1.0 release gate passes (2026-12-14, not published, not pushed):** `release.py --version 1.0 --force` rc=0 on
+  9d0ad22: release/1.0/TMGK_EN_v1.0.zip 146,217,708 bytes; disc 1 sha1 a1baf2db.. (carries 57.1 MB, patch 49.4 MB),
+  disc 2 sha1 740392bf.. (carries 85.1 / limit 88 MB, patch 90.0 MB); log work/qa/release_ps1_r2.log. This stretch:
+  D49/D50/D51 style sweeps (--. / --, / laughs by kana), NDS/Oboro carries (D43, same line number only: S17_2-0492 and
+  S15_1-1423 had been carried to the wrong duplicate, reverted), polish passes 4-6, story delta gate passed, tour with
+  `--cue build/tmgk-en-disc{n}.cue` 144/144 ok (05_1 long-tag row 2 at the left = LONG_TAG by design).
+  patchaudit (shared skill, local fix, uncommitted): CHUNK = 2352*2048*4 and blocks of <= 2 byte values count as
+  fill (the SYSTEM.ARC 0x33 sector). The skill folder gets reset to upstream: re-apply before release.py.
+
 - **Polish pass after the story review (2026-12-13, uncommitted):** all 163 open polish.md items ticked (157 fixed,
   6 waived: S10_1-0204/0477/0550/0677, S15_2-0028, S18_1-1613); ~70 D43 regressions restored to the pre-16e9273
   wording. Sweeps: D34 Inugami "you lot", ケケケ = "Kekeke", D35 nee-chan; laughs per the D44 note (Fufufu = Maria
