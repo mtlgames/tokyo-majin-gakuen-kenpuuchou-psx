@@ -633,6 +633,7 @@ One spelling per character and kana, identical in all three repos. Count follows
 | Daigo, Inugami, Kyouichi, Amon, Benii, Kirishima, Yukino, Murasame, Narutaki, Kisaragi, Mikado, Akizuki, Mibu, Komaki, Kurosaki, Magatsu | はは / ははは / ハハハ | Haha / Hahaha (joined) |
 | Higa, Liu (中国人青年) | はは / ははは / ハハハ | Ha ha / Ha ha ha (spaced) |
 | Hodoro, Douma, anyone | ひひ / ひひひ | Hee hee / Hee hee hee (count kept; D48) |
+| anyone without a row above (Yukino, Umon, Kyouichi, Shigure, Doushin, thugs...) | へへ(へ) / はッはッ(はッ) / ふっふっ(ふ) | One syllable per kana, spaced: Heh heh (heh) / Ha ha (ha) / Heh heh (heh) (D49-D51) |
 
 ## Name variables
 
