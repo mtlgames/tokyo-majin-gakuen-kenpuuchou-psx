@@ -7,7 +7,11 @@ Updated at the end of every session. Keep it to what the next session needs; his
   game's table 0x800F5B50 (build.py asserts it). Item card digits were reading half-cell code bytes before this: glyphs
   378-387 now the small digits (static render; no item with an Effect value in the 01 battle). EXP bars SEEN on a
   fresh cold-boot battle (`work/play/v52`, EXP poked via unit data +0x5B): panel and status bar half at 50, full at
-  99 (`work/qa/exp_check.png`). Equip card (Wristband +4 / +0) SEEN. Name screen cursor stays on a typed half cell, 6 letters then Given:
+  99 (`work/qa/exp_check.png`). Equip card (Wristband +4 / +0) SEEN. Item card "Effect 100" SEEN (kps1 ch20b2/0005
+  state + exe_refresh, `work/qa/ic_ch20b2`; other letters garbled = stale pair codes in RAM). Crash checks on this
+  build: smoke both discs ok, cold-boot entry route to birthday ok (`work/qa/entry_d52`), warp tour 72/72 ok
+  (`work/qa/tour_d52`). kps1 ch21/0022 and ch14q/0074 states crash PCSX-Redux on load with any disc (their own
+  included): unusable states, not the build. Name screen cursor stays on a typed half cell, 6 letters then Given:
   namepairs.asm cursor_hold / del_hold / `held` (SEEN: over the default name, 5 + R1, 5 + Del; `work/qa/name_t6`,
   `name_t5`, `name_td`). Nickname screen the same (SEEN: 12 letters over "Hi-chan", 5 + Del; `work/qa/nick_n12`,
   `nick_nd`; state `work/states/01_1-nick-cold.sstate`). Cold-boot name screen state:
