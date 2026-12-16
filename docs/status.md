@@ -4,8 +4,10 @@ Updated at the end of every session. Keep it to what the next session needs; his
 
 - **Name entry fixes (2026-12-16, D52):** katakana page garbled + "OK愛": font.py put small
   digits / Greek spare / HALF_REGION 64 glyphs low (over katakana シ..ヶ); now Greek 378-425 / Cyrillic 426-491 per the
-  game's table 0x800F5B50 (build.py asserts it). Item card digits were reading half-cell code bytes before this: not
-  re-seen in game (no fresh item-card route). Name screen cursor stays on a typed half cell, 6 letters then Given:
+  game's table 0x800F5B50 (build.py asserts it). Item card digits were reading half-cell code bytes before this: glyphs
+  378-387 now the small digits (static render; no item with an Effect value in the 01 battle). EXP bars SEEN on a
+  fresh cold-boot battle (`work/play/v52`, EXP poked via unit data +0x5B): panel and status bar half at 50, full at
+  99 (`work/qa/exp_check.png`). Equip card (Wristband +4 / +0) SEEN. Name screen cursor stays on a typed half cell, 6 letters then Given:
   namepairs.asm cursor_hold / del_hold / `held` (SEEN: over the default name, 5 + R1, 5 + Del; `work/qa/name_t6`,
   `name_t5`, `name_td`). Nickname screen the same (SEEN: 12 letters over "Hi-chan", 5 + Del; `work/qa/nick_n12`,
   `nick_nd`; state `work/states/01_1-nick-cold.sstate`). Cold-boot name screen state:
