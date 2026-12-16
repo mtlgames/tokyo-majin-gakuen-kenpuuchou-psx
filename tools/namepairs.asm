@@ -296,6 +296,17 @@ LONGTAB equ LONG + 256
 .org 0x800416FC                 ; jal 0x80021E54 (draw string, 12-px cells)
     jal     long_draw12
 
+; Hometown screen: every prefecture but the 4-kanji ones (index 0x11/0x20/0x2E, 神奈川/和歌山/鹿児島) was nudged
+; right to centre 3 kanji: list +6 px (English overran the red cursor box), input box VRAM u +1. English: no nudge.
+.org 0x80085140                 ; addiu s4, zero, 6 (cursor item)
+    addiu   s4, zero, 0
+.org 0x80085318                 ; addiu s4, zero, 6 (list items)
+    addiu   s4, zero, 0
+.org 0x80084840                 ; addiu s0, zero, 1 (chosen hometown in the input box)
+    addiu   s0, zero, 0
+.org 0x80087948                 ; addiu s0, zero, 1 (same, screen init)
+    addiu   s0, zero, 0
+
 .org 0x8004DFA8                 ; battle panel: jal 0x8004E83C (EXP row)
     jal     exp_wide
 .org 0x8004E8C4                 ; sll v1, v0, 4 / addu v1, v1, v0 / sll v1, v1, 2   (68 * exp)

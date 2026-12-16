@@ -2,6 +2,10 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
+- **Hometown screen left-aligned (2026-12-16):** EXE nudged all but the 4-kanji prefectures (index
+  0x11/0x20/0x2E) right: list +6 px (English overran the red cursor box), input box +1 VRAM u (8-letter picks
+  clipped). namepairs.asm zeroes the 4 nudges. SEEN cold boot `work/qa/home4` (list), `home7` ("Kanagawa" in box).
+
 - **v1.0 release gate passes (2026-12-14, not published, not pushed):** `release.py --version 1.0 --force` rc=0 on
   9d0ad22: release/1.0/TMGK_EN_v1.0.zip 146,217,708 bytes; disc 1 sha1 a1baf2db.. (carries 57.1 MB, patch 49.4 MB),
   disc 2 sha1 740392bf.. (carries 85.1 / limit 88 MB, patch 90.0 MB); log work/qa/release_ps1_r2.log. This stretch:
