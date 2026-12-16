@@ -19,14 +19,15 @@ NAME_RUNS = (range(3228, 3269), range(3276, 3301), range(3040, 3081), range(2854
 NAME_REGION, NAME_CODE, LONG_REGION, CARD_REGION, STAT_REGION, UL_REGION, DIGIT_REGION = (LEVEL2 + r.start * SIZE
                                                                                           for r in NAME_RUNS)
 # The pair pool is full, so half cells (namepairs.asm half_draw: state, buffers, code) use the Cyrillic capitals
-# and small letters А..я (non-kanji glyphs 362-427 of the 0x8140-0x84BE table at 0x800D0C24, 1452 B): no game text
-# uses them (script/ja has none).
+# and small letters А..я (non-kanji glyphs 426-491 of the 0x8140-0x84BE table at 0x800D0C24, 1452 B): no game text
+# uses them (script/ja has none). Glyph index = the game's table at 0x800F5B50 (0x839F -> 378, katakana 0x8340 -> 292);
+# until 2026-12-16 these sat 64 glyphs low, over katakana シ..ヶ (garbled name-entry katakana page).
 NONKANJI = 0x800D0C24
-HALF_REGION, HALF_SIZE = NONKANJI + 362 * SIZE, 66 * SIZE
-# Greek capitals Α-Κ (SJIS 0x839F-0x83A8, glyphs 314-323): digits shaped for 8-px cells (item card value, kps1)
-SMALL_DIGITS = NONKANJI + 314 * SIZE
-# the other Greek letters (glyphs 324-361, 836 B) hold relocated EXE strings, after the spare pair-pool slots
-GREEK_SPARE = (NONKANJI + 324 * SIZE - EXE_BASE, 38 * SIZE)
+HALF_REGION, HALF_SIZE = NONKANJI + 426 * SIZE, 66 * SIZE
+# Greek capitals Α-Κ (SJIS 0x839F-0x83A8, glyphs 378-387): digits shaped for 8-px cells (item card value, kps1)
+SMALL_DIGITS = NONKANJI + 378 * SIZE
+# the other Greek letters (glyphs 388-425, 836 B) hold relocated EXE strings, after the spare pair-pool slots
+GREEK_SPARE = (NONKANJI + 388 * SIZE - EXE_BASE, 38 * SIZE)
 ORIG = b''      # the clean original EXE (build.py sets it): put() logs against it, never the work buffer
 WRITES = []     # build/writes-exe.txt lines (romdiff.py --writes)
 

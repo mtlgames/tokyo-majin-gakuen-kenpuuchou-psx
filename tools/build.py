@@ -497,6 +497,11 @@ def _all():
     font.put(exe, 0x80103C88 - font.EXE_BASE, chap + b'\0', 'chapter label', expect='第\0'.encode('cp932'))
     blood(exe, blood_slots)
     statlabels.patch(exe, marks, mark_slots)
+    # the game's non-kanji index table (0x800F5B50: base code, base glyph): Greek Α / Cyrillic А start the regions
+    t = 0x800F5B50 - font.EXE_BASE
+    for i, (code, region) in ((13, (0x839F, font.SMALL_DIGITS)), (15, (0x8440, font.HALF_REGION))):
+        assert int.from_bytes(exe[t + 4 * i:t + 4 * i + 2], 'little') == code
+        assert font.NONKANJI + 22 * int.from_bytes(exe[t + 4 * i + 2:t + 4 * i + 4], 'little') == region, hex(code)
     # item card value (namepairs.asm item_digits swaps ０-９ for Α-Κ): the 8-px draw squeezed ０ to "[]", 999 to "g g g"
     for d in range(10):
         font.put(exe, font.SMALL_DIGITS - font.EXE_BASE + d * font.SIZE,

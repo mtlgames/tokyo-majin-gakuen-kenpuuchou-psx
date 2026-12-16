@@ -210,7 +210,14 @@ Second glyph indexer `0x800228D4` (status screen, name entry; table-driven per h
   cell runs an overwrite animation that leaves the old glyph on screen. The patch turns a typed full-width letter
   into code k = L*53 + R (L 1-52 A-Z a-z, R 0 = empty), SJIS lead 0xEB + k/188, trail 0x40 + k%188 skipping 0x7F,
   and merges the next letter into a one-letter cell before the cursor (not across the surname/given split): 6
-  letters per name, 12 per nickname. The glyph lookup 0x8002281C (all 4 draw routines, each expands at once)
+  letters per name, 12 per nickname. Insert tail 0x8007C268 (cursor++ to 6 at most; at 6 obj+0 = 4) goes through
+  cursor_hold: a typed lone letter keeps the cursor on its cell (`held` = cursor + 1) and the next letter merges
+  into the cell under the cursor; the cursor moves on (surname -> given after 6) once a cell holds two. A default
+  name's lone "u" is not `held`: overwritten. R1 moves on by hand (L1/R1 move the cursor). Del (0x8007C7FC, a
+  backspace; obj+0x4EB = 1 clears the current cell) goes through del_hold: a held lone letter is the one cleared.
+  Six-cell (nickname) screen the same: tail 0x8007C6E0 (cursor_hold6), Del 0x8007CD08 (del_hold6, obj in v1).
+  Before 2026-12-16 the cursor ran one cell ahead (merge into the previous cell) and the 6th surname letter went
+  to the given name. The glyph lookup 0x8002281C (all 4 draw routines, each expands at once)
   composes lead >= 0xEB from 6-px letter halves into one 22-byte buffer, so any pair draws with no pool code and
   survives save/load. Code + table sit in level-2 glyph runs no text uses (`font.NAME_RUNS`, out of the pool).
   Del clears a whole cell (both letters). Seen: name screen, nickname screen, dialogue ("KLMNO -kun").
@@ -220,6 +227,11 @@ Second glyph indexer `0x800228D4` (status screen, name entry; table-driven per h
   shows as many cells as chars drawn. A name code with an empty right half (k % 53 == 0; k = 0 = half space) shifts
   the following glyphs 6 px left in 1 bpp (carry), so odd names and padded literals before {pn} leave no gap;
   glyphs.encode / encode_name emit them. Code lives in the Cyrillic glyphs (font.HALF_REGION): the pair pool is full.
+- **Non-kanji glyph index - verified (disasm 0x800228D4, 2026-12-16).** Table 0x800F5B50: (base SJIS, base glyph)
+  halfword pairs per run, glyph = code - base + glyph: hiragana 0x829F -> 209, katakana 0x8340 -> 292, Greek 0x839F
+  -> 378, Cyrillic 0x8440 -> 426, box drawing to 523. Until 2026-12-16 font.py put small digits, Greek spare and
+  HALF_REGION at 314-427 (katakana シ..ヶ + Greek): the name entry katakana page drew code bytes; build.py now
+  asserts the regions against this table.
 - **Copy sites - verified (disasm, 2026-10-26; `tools/debug/copysites.py`).** $gp = 0x80103A58 (set at 0x800B1F3C).
   strcpy 0x800B2AA8, strcat 0x800B2988, sprintf 0x800B3538: 186 calls. Literal and table sources: only the lucky-bag
   gods grew (handled). The 58 with runtime sources are all safe: number strings from 0x80022590 (value, digits, buf

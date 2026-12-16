@@ -2,6 +2,15 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
+- **Name entry fixes (2026-12-16, D52):** katakana page garbled + "OK愛": font.py put small
+  digits / Greek spare / HALF_REGION 64 glyphs low (over katakana シ..ヶ); now Greek 378-425 / Cyrillic 426-491 per the
+  game's table 0x800F5B50 (build.py asserts it). Item card digits were reading half-cell code bytes before this: not
+  re-seen in game (no fresh item-card route). Name screen cursor stays on a typed half cell, 6 letters then Given:
+  namepairs.asm cursor_hold / del_hold / `held` (SEEN: over the default name, 5 + R1, 5 + Del; `work/qa/name_t6`,
+  `name_t5`, `name_td`). Nickname screen the same (SEEN: 12 letters over "Hi-chan", 5 + Del; `work/qa/nick_n12`,
+  `nick_nd`; state `work/states/01_1-nick-cold.sstate`). Cold-boot name screen state:
+  `work/states/01_1-nameentry-cold.sstate` (route: boot + mash R1 to f26400 with work/qa/blank.mcd). The v1.0 release
+  build predates this: rebuild the release.
 - **Hometown screen left-aligned (2026-12-16):** EXE nudged all but the 4-kanji prefectures (index
   0x11/0x20/0x2E) right: list +6 px (English overran the red cursor box), input box +1 VRAM u (8-letter picks
   clipped). namepairs.asm zeroes the 4 nudges. SEEN cold boot `work/qa/home4` (list), `home7` ("Kanagawa" in box).

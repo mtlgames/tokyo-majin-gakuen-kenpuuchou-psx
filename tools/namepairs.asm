@@ -30,6 +30,18 @@ GLYPH equ REGION + 584        ; 22-byte composed glyph (every caller expands it 
 .org 0x8007BF40
     j       name_insert_table
     nop
+.org 0x8007C268                 ; name screen cursor++ (move v1, v0 / slti v0, v0, 6), see cursor_hold
+    j       cursor_hold
+    nop
+.org 0x8007C7FC                 ; name screen Del: lbu v0, 0x4EB(a0) / nop, see del_hold
+    j       del_hold
+    nop
+.org 0x8007C6E0                 ; six-cell screen cursor++ (move v1, v0 / slti v0, v0, 6), see cursor_hold
+    j       cursor_hold6
+    nop
+.org 0x8007CD08                 ; six-cell screen Del: lbu v0, 0x4EB(v1) / nop, see del_hold
+    j       del_hold6
+    nop
 .org 0x8007C414
     j       pair_insert
     nop
@@ -175,8 +187,8 @@ pair_insert_table:
     j       0x8007C53C
     addu    at, a1, at
 
-; the char at sp+0x18: a letter becomes a pair code, merged into the previous cell when that holds one letter
-; (then s0 and the cursor step back one). t9 = first cell's offset (0x4F2 name screen, 0x52A six-cell screen).
+; the char at sp+0x18: a letter becomes a pair code, merged into the cell under the cursor when cursor_hold kept
+; a letter typed just now there (`held`). t9 = first cell's offset (0x4F2 name screen, 0x52A six-cell screen).
 ; Uses a0-a3, t0-t3, t8, v0, v1.
 pair_letter:
     move    t8, ra
@@ -204,12 +216,10 @@ pair_letter:
     multu   a0, a2
     lb      a3, 0x578(a1)       ; cursor 0-6 (3 = first given-name cell)
     mflo    a0                  ; k = L*53
-    addiu   a3, a3, -1
-    bltz    a3, @@encode
-    li      t2, 2
-    bne     a3, t2, @@prev
-    li      t2, 0x4F2
-    beq     t9, t2, @@encode    ; name screen: never merge across the surname / given boundary
+    lui     t2, hi(held)
+    lb      t2, lo(held)(t2)    ; the cell under the cursor, only when cursor_hold kept a letter typed just now
+    addiu   t0, a3, 1           ; there (a default name's lone "u" is overwritten, not merged)
+    bne     t2, t0, @@encode
     nop
 @@prev:
     sll     t2, a3, 1
@@ -276,10 +286,6 @@ exp_scale:
 @@ret:
     jr      ra
     nop
-exp_back:                       ; a3 = the bar's back width
-    lui     a3, hi(EXPW)
-    jr      ra
-    lw      a3, lo(EXPW)(a3)
 .if . > CODE + 550
     .error "namepairs code overruns its glyph run"
 .endif
@@ -1348,6 +1354,113 @@ long_run:
 @@plain:
     j       pair_glyph
     nop
+
+exp_back:                       ; (exp_scale's) a3 = the bar's back width; here for room in CODE
+    lui     a3, hi(EXPW)
+    jr      ra
+    lw      a3, lo(EXPW)(a3)
+
+; a0 = entry object, t3 = first cell (0x4F2 name screen, 0x52A six-cell screen) -> v0 = 1 when the cell under the
+; cursor (0-5) holds one letter (a pair code with an empty right half), else 0. Uses v1, t0-t2, t8 (ra).
+lone_cell:
+    lb      v1, 0x578(a0)
+    move    t8, ra
+    sltiu   t0, v1, 6
+    beqz    t0, @@no
+    sll     t0, v1, 1
+    addu    t0, t0, a0
+    addu    t0, t0, t3
+    li      t1, 0x4F2
+    bne     t3, t1, @@cell
+    slti    t1, v1, 3
+    xori    t1, t1, 1
+    addu    t0, t0, t1          ; name screen: given cells sit one byte further (7-byte name records)
+@@cell:
+    lbu     t1, 1(t0)
+    lbu     v0, 0(t0)
+    nop
+    sltiu   t0, v0, 0xEB
+    bnez    t0, @@no
+    nop
+    jal     decode
+    nop
+    move    ra, t8
+    jr      ra
+    sltiu   v0, v1, 1           ; right half empty
+@@no:
+    jr      ra
+    move    v0, zero
+
+; Insert tails (name screen 0x8007C268, six-cell screen 0x8007C6E0; v0 = cursor, a0 = entry object): cursor++ up
+; to 6, except that a lone letter keeps the cursor on its cell, and the next letter merges into it (pair_letter):
+; the cursor moves on (and from the surname to the given name) once a cell holds two letters. R1 moves on by hand
+; (a 5-letter surname). held = cursor + 1 of that cell (0: none), so only a letter typed just now merges.
+cursor_hold:
+    li      t4, 0x8007C27C
+    b       hold_go
+    li      t3, 0x4F2
+cursor_hold6:
+    li      t4, 0x8007C6F4
+    li      t3, 0x52A
+hold_go:
+    jal     lone_cell
+    nop
+    lb      v1, 0x578(a0)
+    lui     t0, hi(held)
+    beqz    v0, @@step
+    addiu   t1, v1, 1
+    jr      t4
+    sb      t1, lo(held)(t0)
+@@step:
+    sb      zero, lo(held)(t0)
+    slti    v0, v1, 6
+    beqz    v0, @@done
+    nop
+    sb      t1, 0x578(a0)
+@@done:
+    jr      t4
+    nop
+
+; Del (name screen 0x8007C7FC, a0 = entry object; six-cell screen 0x8007CD08, v1 = entry object) is a backspace
+; (clears the cell before the cursor; mode obj+0x4EB = 1 clears the cell under it). A lone letter under the cursor
+; (cursor_hold) is the one to delete: step the cursor onto the next cell first, so the backspace clears it and
+; comes back. Leaves v1 = entry object (the six-cell code goes on with it).
+del_hold:
+    li      t4, 0x8007C80C
+    li      t5, 0x8007C910
+    b       del_go
+    li      t3, 0x4F2
+del_hold6:
+    move    a0, v1
+    li      t4, 0x8007CD18
+    li      t5, 0x8007CDE8
+    li      t3, 0x52A
+del_go:
+    lbu     v0, 0x4EB(a0)
+    nop
+    bnez    v0, @@cur
+    lui     t0, hi(held)
+    jal     lone_cell
+    nop
+    lb      v1, 0x578(a0)
+    lui     t0, hi(held)
+    lb      t2, lo(held)(t0)
+    addiu   v1, v1, 1
+    beqz    v0, @@back
+    sb      zero, lo(held)(t0)
+    bne     t2, v1, @@back      ; a lone letter not typed just now (default name): plain backspace
+    nop
+    sb      v1, 0x578(a0)
+@@back:
+    jr      t4
+    move    v1, a0
+@@cur:
+    sb      zero, lo(held)(t0)
+    jr      t5
+    move    v1, a0
+held:
+    .byte   0
+.align 4
 .if . > HALF + 1452
     .error "half cell code overruns the Cyrillic glyphs"
 .endif
