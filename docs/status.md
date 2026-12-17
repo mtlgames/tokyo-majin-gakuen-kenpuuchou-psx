@@ -2,6 +2,11 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
+- **v1.0 published (2026-12-17, private repo):** GitHub release v1.0 on mtlgames/tokyo-majin-gakuen-kenpuuchou-psx
+  (PRIVATE): TMGK_EN_v1.0.zip 146,171,963 B + docs/extras.zip. Build 4c4131b: disc 1 b60cd549, disc 2 860c9038; log
+  work/qa/release_ps1_r3.log. D53 (row 2 under row 1 for every tag) checked in emulator on the longest tags. qa_gate
+  waived for b60cd549 (user; D52 crash-checked 72/72); 01_1 sheets re-reviewed ok. patchaudit local fix re-applied.
+
 - **Name entry fixes (2026-12-16, D52):** katakana page garbled + "OK愛": font.py put small
   digits / Greek spare / HALF_REGION 64 glyphs low (over katakana シ..ヶ); now Greek 378-425 / Cyrillic 426-491 per the
   game's table 0x800F5B50 (build.py asserts it). Item card digits were reading half-cell code bytes before this: glyphs
