@@ -12,7 +12,7 @@ Sister project: the NDS port, `H:\translation\tokyo-majin-gakuen-kenpuuchou` (en
 - Warp:     `python -X utf8 tools/debug/warp.py 08_1 [--cue build/tmgk-en-disc1.cue] [--state-out]` -> work/qa/warp/08_1/sheet.png; `all` runs all 72 parts; `--list`. Never ask the user to play to a scene. Dialogue advances with R1 in emu.py.
 - Release:  not built yet; xdelta per .bin, never publish without the user.
 - Review:   `python -X utf8 tools/review_app.py [PORT]` -> http://127.0.0.1:8766 (docs/work/script browser, JP/EN tables + search, bgtext.json pictures original vs English, warp tour frames beside tour_jp + vqa verdicts, docs/boxes shots). In Orca: `orca tab create --url http://127.0.0.1:8766 --split right --json`
-- Clean:    `python -X utf8 tools/clean.py`
+- Clean:    `python -X utf8 "$(python tools/skill.py)/scripts/clean.py"`
 
 ## Paths
 - Original discs: `rom/... (Disc 1) (You).bin/.cue`, `(Disc 2) (In)` (gitignored; SHA-1 in `rom.sha1`, checked by `tools/check_rom.py`). Exe `SLPS_014.32`.
